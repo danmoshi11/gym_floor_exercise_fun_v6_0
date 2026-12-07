@@ -1,0 +1,5 @@
+# 仍在使用的控制器
+
+保留workspace_controller、jury_controller、cache_manager、performance_monitor、help_assistant。工作区方法仍由src/editor/routine_controller.js提供兼容桥接，不能删掉整个workspace_controller。
+
+停用的App/Audio控制器与两版教程已移到archive/legacy-code/controllers，不再作为运行入口。

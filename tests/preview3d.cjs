@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict');
+const C=require('../preview3d/core.js');
+const make=()=>({format:'gymchoreo/routine',schemaVersion:2,metadata:{name:'test'},tracks:[{id:'t1',type:'line',points:[{x:50,y:50},{x:650,y:650}],skills:[{id:'5.101-tuck',instanceId:'s1',nameZh:['后团']},{id:'missing',instanceId:'s2',nameZh:['未做动作']}],audioSync:{startTime:1,endTime:5}}]});
+const dims={width:700,height:700};let count=0;
+function test(name,fn){fn();count++;console.log('PASS '+name);}
+test('compile is pure and retains stable references',()=>{const d=make(),before=JSON.stringify(d),p=C.compile(d,dims);assert.equal(JSON.stringify(d),before);assert.equal(p.events[0].instanceId,'s1');assert.equal(p.events[0].trackId,'t1');});
+test('canvas margins map to correct floor boundaries',()=>{const p=C.compile(make(),dims);assert.deepEqual(p.paths[0].points,[{x:-6,z:-6},{x:6,z:6}]);});
+test('exact ID matching and missing asset is explicit',()=>{const p=C.compile(make(),dims);assert.equal(p.events[1].preset,null);assert.equal(p.events[0].preset.shape,'tuck');assert(p.warnings.some(w=>w.includes('缺少动画')));});
+test('prototype properties cannot masquerade as animation mappings',()=>{const d=make();d.tracks[0].skills[0].id="[object Object]";assert.equal(C.compile(d,dims).events[0].preset,null);});
+test('start, boundary and endpoint sampling',()=>{const p=C.compile(make(),dims);assert.equal(C.sample(p,0).event,null);assert.equal(C.sample(p,1).event.instanceId,'s1');assert.equal(C.sample(p,3).event.instanceId,'s2');assert.equal(C.sample(p,5).position.x,6);});
+test('arc length interpolation skips zero length segments',()=>{assert.deepEqual(C.pointAt([{x:0,z:0},{x:0,z:0},{x:3,z:0},{x:3,z:4}],.5),{x:3,z:.5,heading:Math.PI/2});});
+test('overlapping route times rejected',()=>{const d=make();d.tracks.push({...d.tracks[0],id:'t2',skills:[],audioSync:{startTime:4,endTime:8}});assert.throws(()=>C.compile(d,dims),/重叠/);});
+test('duplicate track and instance identifiers rejected',()=>{const d=make();d.tracks[0].skills[1].instanceId='s1';assert.throws(()=>C.compile(d,dims),/重复/);const b=make();b.tracks.push({...b.tracks[0]});assert.throws(()=>C.compile(b,dims),/唯一/);});
+test('missing timing is labeled as estimated',()=>{const d=make();delete d.tracks[0].audioSync;const p=C.compile(d,dims);assert.equal(p.estimated,true);assert(p.warnings.some(w=>w.includes('估算')));});
+test('nonfinite timing and points rejected',()=>{const d=make();d.tracks[0].audioSync.endTime=Infinity;assert.throws(()=>C.compile(d,dims));const b=make();b.tracks[0].points[0].x=NaN;assert.throws(()=>C.compile(b,dims));});
+test('transit is retained without pretending to execute skills',()=>{const d=make();d.tracks[0].type='transit';assert.equal(C.compile(d,dims).events[0].movement,true);});
+test('gaps hold previous endpoint',()=>{const d=make();d.tracks.push({...d.tracks[0],id:'t2',skills:[],audioSync:{startTime:7,endTime:8}});const p=C.compile(d,dims);assert.equal(C.sample(p,6).event,null);assert.equal(C.sample(p,6).position.x,6);});
+test('invalid version, empty paths and canvas size rejected',()=>{const d=make();d.schemaVersion=3;assert.throws(()=>C.compile(d,dims));const b=make();b.tracks[0].points=[];assert.throws(()=>C.compile(b,dims));assert.throws(()=>C.compile(make(),{width:0,height:700}));});
+console.log(`${count} tests passed`);

@@ -1,0 +1,59 @@
+{
+  "passed": 13,
+  "results": [
+    {
+      "name": "dry run performs no writes or backup",
+      "passed": true
+    },
+    {
+      "name": "apply installs all payloads, backs up originals and removes only verified old paths",
+      "passed": true
+    },
+    {
+      "name": "repeat apply is idempotent",
+      "passed": true
+    },
+    {
+      "name": "already-installed CRLF files are accepted without rewrites",
+      "passed": true
+    },
+    {
+      "name": "CRLF D34 checkout installs correctly",
+      "passed": true
+    },
+    {
+      "name": "edited-index blocks all writes before backup",
+      "passed": true
+    },
+    {
+      "name": "edited-old blocks all writes before backup",
+      "passed": true
+    },
+    {
+      "name": "custom-destination blocks all writes before backup",
+      "passed": true
+    },
+    {
+      "name": "corrupt replacement payload blocks cleanup",
+      "passed": true
+    },
+    {
+      "name": "manifest traversal is rejected",
+      "passed": true
+    },
+    {
+      "name": "file in a destination parent blocks preflight",
+      "passed": true
+    },
+    {
+      "name": "symbolic links cannot redirect reads or writes",
+      "passed": true
+    },
+    {
+      "name": "write failure rolls back modified and newly created files",
+      "passed": true
+    }
+  ],
+  "sourceCommit": "02082c5ade16d6eb127b2ec43654b0223bd7b185",
+  "realBrowserVerified": false
+}

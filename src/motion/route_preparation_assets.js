@@ -1,0 +1,7 @@
+/* Separate run-up preparation, not a salto, scoring skill or athlete motion capture. */
+(function(root){'use strict';const node=typeof module==='object'&&module.exports,T=node?require('./travel_motion'):root.TravelMotion,R=node?require('./motion_rig'):root.MotionRig;
+const a=T.create({steps:8,duration:1.9,distance:6.2,style:'soft',lift:.10});
+Object.assign(a,{assetId:'prep_roundoff_alternating_run',assetVersion:1,name:'踺子前助跑 · 低位交替摆臂（示意）',source:'new-authored-route-run-preparation-not-retimed-front-tuck-study',provenance:{fileName:'feb9d8e701e02e7844d32c2fe2097068.mp4',sha256:'3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df',start:16.4,end:18.3,reviewed:false,observed:'可见交替屈肘助跑；约17.8秒后双臂向前上方预摆进入踺子准备。',adaptation:'独立创作的沿线8步示意。步幅由2D路线决定；触地、解剖左右、摆臂幅度与最后趋步仍为推断，不称原版复原。'},motionStudy:{schemaVersion:1,role:'run-up-reference',classificationConfirmed:false,metricDistanceMeasured:false,notTechnicalSkill:true}});
+for(const f of a.frames){const contacts=R.copy(f.pose.contacts);let p=R.contact(R.contact(f.pose,'footL',true),'footR',true);p=R.orient(p,{lean:.07,side:0,twist:0});p.contacts=contacts;const u=f.time/a.duration,lift=Math.max(0,(u-.70)/.30);for(const [side,sign]of [['L',1],['R',-1]]){const swing=Math.sin(u*Math.PI*8)*sign;p=R.move(p,'hand'+side,[.06+.27*swing*(1-lift)+.26*lift,1.1+.05*swing+.52*lift,.27*sign]);}f.pose=p;}
+R.validate(a);T.validateMapping(a);const API={assets:[a]};if(node)module.exports=API;else root.RoutePreparationAssets=API;
+})(typeof window==='object'?window:globalThis);

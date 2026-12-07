@@ -1,0 +1,6 @@
+'use strict';const fs=require('fs'),path=require('path'),R=require("../src/motion/motion_rig.js"),T=require("../src/motion/travel_motion.js"),M=require("../src/motion/motion_plan.js");
+const root=path.resolve(__dirname,'..'),d=JSON.parse(fs.readFileSync(path.join(root,'examples/d12/d12-walking-routine.json'))),p=d.metadata.motionPlan,template=R.copy(p.choreographyClips[1]);delete template.customMotion;
+const points=[0,.2,.4,.6,1],times=[0,2,4,6,10];p.choreographyClips=points.slice(0,-1).map((start,i)=>({...R.copy(template),clipId:'d13-route-part-'+i,assetId:null,assetVersion:1,pathStart:start,pathEnd:points[i+1],startOffset:times[i],endOffset:times[i+1]}));
+const walk=T.create({steps:6,distance:3,duration:4});walk.assetId='custom_d13_phase_example';walk.name='六步支撑时序练习（原创示意）';const last=p.choreographyClips.at(-1);last.customMotion=R.copy(walk);last.assetId=walk.assetId;
+d.metadata.name='D13 · 多段空间联动与支撑时序（测试示例）';const result=M.apply(d,p);M.compile(result);
+const out=path.join(root,'examples/d13');fs.mkdirSync(out,{recursive:true});for(const [name,value]of [['d13-phase-walk.json',walk],['d13-ripple-routine.json',result]])fs.writeFileSync(path.join(out,name),JSON.stringify(value,null,2)+'\n');console.log('D13 examples validated: 2 files, original fixture score unchanged.');

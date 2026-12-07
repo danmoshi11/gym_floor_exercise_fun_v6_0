@@ -1,0 +1,4 @@
+/* Main workflow: explicit D calculation without beginning an E judging session. */
+(function(){
+ 'use strict';window.RoutineActions={calculateD(){if(!window.EditorPolicy.allow('canEdit'))return false;try{return window.RoutineState.atomic(()=>{const before=window.RoutineState.capture();window.CompositionReview?.assertScorable(before.tracks);if(!before.tracks.some(t=>t.skills.length))throw Error('请先在画板编排计分动作。');window.AppController.runScoringEngine();window.RoutineState.observe();window.WorkspaceManager.saveCurrentState();window.RoutineView.render(canvasManager.tracks,window.currentScoreReport,false);window.ToastManager?.show('success','D分已计算',window.currentScoreReport.totalD.toFixed(3)+'；可继续音乐编排，不需要先给E分。');return true;});}catch(e){window.ToastManager?.show('error','D分未保存',e.message);return false;}}};
+})();

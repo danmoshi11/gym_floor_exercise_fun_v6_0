@@ -1,0 +1,93 @@
+/* Studio visual language: ink, slate, one blue accent. Canvas/athlete pixels stay untouched. */
+:root{--studio-bg:#0b1120;--studio-panel:#111b2b;--studio-raised:#172337;--studio-input:#0d1625;--studio-line:#2c3b50;--studio-text:#e8edf5;--studio-muted:#a4b2c6;--studio-accent:#75a8ff;--studio-primary:#2563eb;--studio-danger:#ff9eae;--studio-radius:10px}
+body.studio-ui{background:var(--studio-bg)!important;color:var(--studio-text)!important;font-family:Inter,"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.studio-ui *, .studio-ui *::before,.studio-ui *::after{box-sizing:border-box}
+.studio-ui :is(h1,h2,h3,h4){color:var(--studio-text);font-weight:600;letter-spacing:-.015em}
+.studio-ui :is(.font-black,.font-extrabold){font-weight:600!important}
+.studio-ui nav{background:#0a101ded!important;border-color:var(--studio-line)!important;box-shadow:none!important}
+.studio-ui :is(.bg-white,.bg-white\/80,.bg-white\/90,.bg-slate-50,.bg-gray-50,.bg-slate-100,.bg-gray-100,#workspaceSidebar,#musicDrawer,#juryCardDeck){background-color:var(--studio-panel)!important;color:var(--studio-text);border-color:var(--studio-line)!important}
+.studio-ui :is(.text-slate-800,.text-slate-700,.text-gray-800,.text-gray-700,.text-slate-900){color:var(--studio-text)!important}
+.studio-ui :is(.text-slate-400,.text-slate-500,.text-slate-600,.text-gray-400,.text-gray-500,.text-gray-600){color:var(--studio-muted)!important}
+.studio-ui :is(.border-slate-100,.border-slate-200,.border-gray-200,.border-slate-300){border-color:var(--studio-line)!important}
+.studio-ui :is(.text-blue-500,.text-blue-600,.text-blue-700,.text-indigo-500,.text-indigo-600,.text-indigo-700,.text-purple-600){color:var(--studio-accent)!important}
+.studio-ui :is(.bg-blue-50,.bg-indigo-50,.bg-purple-50,.bg-blue-100,.bg-indigo-100){background:#192d4b!important;border-color:#34517b!important}
+.studio-ui :is(.bg-emerald-50,.bg-emerald-100,.bg-green-50){background:#13312e!important;color:#a6e1cd!important;border-color:#2d5a4e!important}
+.studio-ui :is(.bg-red-50,.bg-rose-50){background:#362331!important;color:var(--studio-danger)!important;border-color:#654153!important}
+.studio-ui :is(.bg-amber-50,.bg-yellow-50){background:#332d20!important;color:#e9cf97!important;border-color:#655939!important}
+.studio-ui [class*="bg-gradient-"]{background-image:none!important}
+.studio-ui :is(button,.routine-file){border-radius:6px!important;box-shadow:none!important;font-weight:500;transition:background-color .14s ease,border-color .14s ease,color .14s ease}
+.studio-ui button:disabled{opacity:.46!important;cursor:not-allowed!important}
+.studio-ui :is(button,a,input,select,textarea,[tabindex]):focus-visible{outline:2px solid var(--studio-accent)!important;outline-offset:3px!important}
+.studio-ui :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),select,textarea){background:var(--studio-input)!important;border:1px solid var(--studio-line)!important;color:var(--studio-text)!important;border-radius:6px!important;min-height:32px}
+.studio-ui input::placeholder,.studio-ui textarea::placeholder{color:#8e9db1!important}
+.studio-ui :is(input[type=checkbox],input[type=radio],input[type=range]){accent-color:var(--studio-primary)}
+.studio-ui :is([data-studio-window],.routine-modal){padding:20px;background:rgba(3,8,16,.76)!important;backdrop-filter:blur(5px)}
+.studio-ui [data-studio-window].hidden{display:none}
+.studio-ui .studio-window-body{background:var(--studio-panel)!important;border:1px solid var(--studio-line)!important;border-radius:var(--studio-radius)!important;color:var(--studio-text)!important;box-shadow:0 24px 80px #0006!important;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain}
+.studio-ui .studio-window-body :is(h2,h3){font-size:20px;line-height:1.4;font-weight:600!important}
+.studio-ui .studio-window-body header{border-color:var(--studio-line)}
+.studio-ui .studio-window-body [class*="shadow"]{box-shadow:none!important}
+.studio-ui .studio-window-body [class*="rounded-3xl"],.studio-ui .studio-window-body [class*="rounded-2xl"]{border-radius:8px!important}
+.studio-ui .studio-window-body :is(.bg-slate-800,.bg-slate-900){background:var(--studio-raised)!important}
+.studio-ui .studio-window-body button{min-height:32px}
+.studio-ui :is(button.bg-blue-500,button.bg-blue-600,button.bg-indigo-600,button.bg-purple-600,button.bg-emerald-600,button.bg-gradient-to-r){background:var(--studio-primary)!important;border:1px solid #4279ed!important;color:#fff!important}
+.studio-ui :is(button.bg-blue-500,button.bg-blue-600,button.bg-indigo-600,button.bg-purple-600,button.bg-emerald-600):hover{background:#3473ee!important}
+.studio-ui :is(#historyGrid,#routineList){color:var(--studio-text)}
+.studio-ui .routine-track{background:var(--studio-panel);border:1px solid var(--studio-line);border-radius:7px}
+.studio-ui .routine-track header{background:var(--studio-raised);border-color:var(--studio-line);font-weight:500}
+.studio-ui :is(.routine-toolbar button,.routine-file,.routine-track button,.routine-readonly button,.routine-modal-body button){background:var(--studio-panel);border:1px solid var(--studio-line);color:var(--studio-text);padding:6px 9px}
+.studio-ui :is(.routine-toolbar button,.routine-track button,.routine-readonly button):hover{background:var(--studio-raised);border-color:#53729a}
+.studio-ui :is(.routine-route-values,.routine-skill-meta,.routine-rule small,.routine-muted,.routine-legend,.routine-transit,.routine-empty){color:var(--studio-muted)}
+.studio-ui .routine-skill-main strong{color:var(--studio-text)}
+.studio-ui .routine-difficulty{background:#19283d;color:#b8c7da;border-color:#3d506b}
+.studio-ui .is-counted .routine-difficulty{background:#1b3556;color:#a8ccff;border-color:#4972a0}
+.studio-ui :is(.routine-value,.is-counted .routine-value,.routine-d-summary b){color:#b1d1ff}
+.studio-ui :is(.routine-toolbar,.routine-rule,.routine-explanation,.routine-d-summary){border-color:var(--studio-line)}
+.studio-ui .routine-faults{color:#f4b0bd}
+.studio-ui .routine-pending{background:#332d20;color:#e8c98e;border-color:#a98a49}
+.studio-ui .routine-readonly{padding:10px;background:#172c47;border-left:2px solid #75a8ff;margin-bottom:12px;font-size:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.studio-ui .editor-context{font-size:11px;color:var(--studio-muted);font-weight:400;flex-basis:100%;margin:0 0 7px}
+.studio-ui #workspaceList>div{border-width:1px;border-radius:7px;box-shadow:none}
+.studio-ui #workspaceList .bg-blue-50{border-color:#6999dd!important}
+.studio-ui #workspaceList button{display:block!important;font-size:15px;padding:0 5px}
+.studio-ui :is(#motionWorkbench,#referenceRoutineCatalog){background:var(--studio-panel);color:var(--studio-text);border:1px solid var(--studio-line);border-radius:var(--studio-radius);box-shadow:0 24px 80px #0006;font-family:inherit}
+.studio-ui :is(#motionWorkbench,#referenceRoutineCatalog)::backdrop{background:#030810c2;backdrop-filter:blur(5px)}
+.studio-ui #motionWorkbench :is(p,small,.motion-confirm,.motion-fields label,.motion-view-buttons span,.motion-route-times label,.choreo-credit,.choreo-fields label,.choreo-assets span){color:var(--studio-muted)}
+.studio-ui #motionWorkbench :is(button,select,input[type=number]),.studio-ui #referenceRoutineCatalog button{background:var(--studio-input);border-color:var(--studio-line);color:var(--studio-text)}
+.studio-ui #motionWorkbench button:hover,.studio-ui #referenceRoutineCatalog button:hover{background:var(--studio-raised)}
+.studio-ui #motionWorkbench :is(.motion-header,.motion-route>header){background:var(--studio-raised);border-color:var(--studio-line)}
+.studio-ui #motionWorkbench :is(.motion-editor,.motion-route,.motion-route-times,.motion-action,.choreo-block,.choreo-library,.choreo-skill-library){border-color:var(--studio-line)}
+.studio-ui #motionWorkbench :is(.motion-route,.choreo-block){background:var(--studio-panel)}
+.studio-ui #motionWorkbench .motion-action.is-active{background:#1a3049;box-shadow:inset 3px 0 var(--studio-accent)}
+.studio-ui #motionWorkbench [data-motion=save]{background:var(--studio-primary)!important;color:#fff!important}
+.studio-ui #motionWorkbench .choreo-dropzone{background:#162b46;color:#b4d0f8;border-color:#5b82af}
+.studio-ui #motionWorkbench :is(.motion-message,#motionMessage){color:#f1c794}
+.studio-ui #motionWorkbench footer{border-color:var(--studio-line);background:var(--studio-panel);color:var(--studio-muted)}
+.studio-ui #motionWorkbench :is(.motion-action-name,.motion-current){color:var(--studio-text)}
+.studio-ui #referenceRoutineCatalog :is(small,p,details){color:var(--studio-muted)}
+.studio-ui #referenceRoutineCatalog a{color:var(--studio-accent)}
+.studio-ui .reference-cards article{background:var(--studio-raised);border-color:var(--studio-line);border-radius:7px}
+.studio-ui .reference-note{background:#142b3d;border-color:#365770;color:#c5deee}
+.studio-ui .reference-note p{color:var(--studio-muted)!important}
+.studio-ui .choreo-preview{background:var(--studio-panel);color:var(--studio-text);border-color:var(--studio-line)}
+.studio-ui .choreo-preview small{color:var(--studio-muted)}
+.studio-ui :is(table,.routine-value,.routine-d-summary,.motion-transport,output){font-variant-numeric:tabular-nums}
+.studio-ui #ambientBlobs{opacity:.15}
+.studio-ui .animate-heartbeat{animation:none}
+@media(max-width:600px){.studio-ui :is([data-studio-window],.routine-modal){padding:10px}.studio-ui .studio-window-body{max-width:100%;max-height:94dvh}.studio-ui .studio-window-body :is(h2,h3){font-size:18px}.studio-ui #finalScoreModal .studio-window-body{padding:18px}.studio-ui #motionWorkbench .motion-header{align-items:flex-start;gap:8px;padding:12px}.studio-ui #motionWorkbench .motion-header>div:last-child{flex-wrap:wrap}.studio-ui #motionWorkbench h2{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.studio-ui *, .studio-ui *::before,.studio-ui *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{body.studio-ui{background:#fff!important;color:#172337!important}}
+/* Remaining legacy panels use the same tokens, including translucent surfaces. */
+.studio-ui :is(.bg-slate-50\/80,.bg-slate-50\/50,.bg-white\/50,.bg-gray-100\/50){background:var(--studio-raised)!important}
+.studio-ui #motionWorkbench .choreo-editor{background:var(--studio-raised);border-color:var(--studio-line);border-radius:7px}
+.studio-ui #motionWorkbench .choreo-timeline button[aria-pressed=true],.studio-ui #motionWorkbench .motion-view-buttons button[aria-pressed=true]{background:#234978!important;border-color:#6ca0e4!important;color:#fff!important}
+.studio-ui #motionWorkbench :is(#motionCurrent,#motionAudioStatus){color:#bdd2eb}
+.studio-ui #motionWorkbench .motion-warnings{color:#e0c28f;border-color:var(--studio-line)}
+.studio-ui :is(.text-emerald-600,.text-emerald-700,.text-green-600,.text-green-700){color:#8bd7bd!important}
+.studio-ui :is(.text-rose-600,.text-red-600,.text-red-700){color:var(--studio-danger)!important}
+.studio-ui .studio-window-body :is(.scale-105,.scale-110){transform:none}
+.studio-ui #normalRoutineHeader{flex-wrap:wrap}
+.studio-ui #normalRoutineHeader .editor-context{width:100%;flex-basis:100%;order:-1}
+.studio-ui #showcaseOverlay{background:#0b1424bb;backdrop-filter:blur(3px)}
+.studio-ui #showcaseText{font-size:26px;font-weight:500;letter-spacing:.06em}
+.studio-ui #motionWorkbench #motionCurrent{color:#bdd2eb!important}
