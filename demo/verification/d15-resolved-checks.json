@@ -1,0 +1,33 @@
+{
+  "initialRuns": [
+    {
+      "run": "d15-main-first",
+      "failed": [
+        {
+          "name": "13 膝和背部触地点模板可创建并导出为独立版本",
+          "message": "The expression evaluated to a falsy value:\n\n  assert(key==='back'?d.frames[0].pose.contacts.neck:d.frames[0].pose.contacts.kneeL)\n"
+        }
+      ]
+    },
+    {
+      "run": "d15-main-second",
+      "failed": [
+        {
+          "name": "18 实际上传源视频按舞句时间对照，源音轨静音且不启动其他时钟",
+          "message": "page.waitForFunction: Timeout 20000ms exceeded."
+        }
+      ]
+    }
+  ],
+  "resolutions": [
+    "Add explicit creation of a whole static pose clip instead of forcing one contact-locked frame into an incompatible neighbor.",
+    "Use complete Chrome131 with H264 support to verify the original upload; compact Chromium cannot decode it.",
+    "Protect Workbench/Choreography field render against reentrant native blur/change; assert 3→6 seconds across UI/compiled/saved/downloaded state."
+  ],
+  "finalMain": {
+    "passed": 21,
+    "failed": 0,
+    "pageErrors": 0,
+    "skipped": 0
+  }
+}

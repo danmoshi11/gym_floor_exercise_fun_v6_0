@@ -1,0 +1,102 @@
+[
+  {
+    "suite": "d34_json_assets",
+    "exitCode": 0,
+    "passedLines": 11,
+    "lastLines": [
+      "PASS Node load rejects corruption before publishing a partial catalog",
+      "PASS main runtime stops importing reference construction JS and formal example needs no pack",
+      "{\"passed\":11,\"jsonVersions\":71,\"defaultDecorative\":69,\"technical\":2,\"oldVersionsAutoUpgraded\":false}"
+    ]
+  },
+  {
+    "suite": "d33_release",
+    "exitCode": 0,
+    "passedLines": 10,
+    "lastLines": [
+      "PASS native132 mappings and64 built-in transitions remain available",
+      "PASS metadata/diagram exports contain no audio duplication and all stored refs remain valid",
+      "{\"passed\":10,\"densePoseSamples\":1926,\"masterBytesUnchanged\":true,\"assetVersions\":71,\"nativeMappings\":132,\"builtInTransitions\":64,\"professionalReview\":false}"
+    ]
+  },
+  {
+    "suite": "motion_plan",
+    "exitCode": 0,
+    "passedLines": 17,
+    "lastLines": [
+      "PASS support actions and saltos produce finite nonpenetrating schematic poses",
+      "PASS repeated skill IDs use independent instance timing",
+      "17 motion tests passed"
+    ]
+  },
+  {
+    "suite": "choreography",
+    "exitCode": 0,
+    "passedLines": 19,
+    "lastLines": [
+      "PASS export normalization and route reorder keep clip identities",
+      "PASS restoring before delayed canvas initialization cannot crash redraw",
+      "{\"passed\":19,\"failed\":0}"
+    ]
+  },
+  {
+    "suite": "routine_regression",
+    "exitCode": 0,
+    "passedLines": 62,
+    "lastLines": [
+      "PASS opening the same saved performance reuses its read-only workspace",
+      "PASS a nested copy failing its final write cannot persist an intermediate blank workspace",
+      "{\"passed\":62,\"failed\":0}"
+    ]
+  },
+  {
+    "suite": "performance_replay",
+    "exitCode": 0,
+    "passedLines": 31,
+    "lastLines": [
+      "PASS a selected but missing transition asset cannot silently become a walking avatar",
+      "PASS temporary presentation music references round-trip separately from the scoring document",
+      "{\"passed\":31,\"failed\":0}"
+    ]
+  },
+  {
+    "suite": "d11_features",
+    "exitCode": 0,
+    "passedLines": 51,
+    "lastLines": [
+      "PASS oversized autosave keeps current document save available with explicit version gap",
+      "PASS restore provenance is recorded independently of branch parent",
+      "{\"passed\":51,\"failed\":0}"
+    ]
+  },
+  {
+    "suite": "d14_features",
+    "exitCode": 0,
+    "passedLines": 35,
+    "lastLines": [
+      "PASS project rejects music identity mismatch",
+      "PASS project size gates run before reading oversized audio",
+      "{\"passed\":35,\"failed\":0}"
+    ]
+  },
+  {
+    "suite": "d15_features",
+    "exitCode": 0,
+    "passedLines": 30,
+    "lastLines": [
+      "PASS D-only snapshot restores its mode, scores and stable action IDs",
+      "PASS D-only still enforces confirmed techniques and valid motion references",
+      "{\"passed\":30,\"failed\":0}"
+    ]
+  },
+  {
+    "suite": "scoring_regression",
+    "exitCode": 0,
+    "passedLines": 42,
+    "lastLines": [
+      "PASS music showcase owns and removes only its own event listeners",
+      "PASS stopping a music showcase detaches its callbacks without emitting completion",
+      "{\"passed\":42,\"failed\":0}"
+    ]
+  }
+]

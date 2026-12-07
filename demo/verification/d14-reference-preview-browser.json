@@ -1,0 +1,128 @@
+{
+  "scope": "D14 15 independent reference phrase previews, actual browser recording",
+  "startedAt": "2026-12-03T09:48:01.173Z",
+  "steps": [
+    {
+      "name": "01 秦·参考 展臂环抱",
+      "status": "passed",
+      "videoStart": 4.182,
+      "videoEnd": 9.372
+    },
+    {
+      "name": "02 秦·参考 前指回望",
+      "status": "passed",
+      "videoStart": 9.372,
+      "videoEnd": 14.379
+    },
+    {
+      "name": "03 秦·参考 提膝沉起",
+      "status": "passed",
+      "videoStart": 14.379,
+      "videoEnd": 20.509
+    },
+    {
+      "name": "04 秦·参考 碎步与双臂脉冲",
+      "status": "passed",
+      "videoStart": 20.509,
+      "videoEnd": 24.935
+    },
+    {
+      "name": "05 秦·参考 上举后展",
+      "status": "passed",
+      "videoStart": 24.935,
+      "videoEnd": 28.73
+    },
+    {
+      "name": "06 秦·参考 侧点地与开臂",
+      "status": "passed",
+      "videoStart": 28.73,
+      "videoEnd": 33.889
+    },
+    {
+      "name": "07 秦·参考 交替步与绕臂",
+      "status": "passed",
+      "videoStart": 33.889,
+      "videoEnd": 38.908
+    },
+    {
+      "name": "08 秦·参考 斜臂轻步",
+      "status": "passed",
+      "videoStart": 38.908,
+      "videoEnd": 43.122
+    },
+    {
+      "name": "09 秦·参考 弧臂屈伸",
+      "status": "passed",
+      "videoStart": 43.122,
+      "videoEnd": 51.867
+    },
+    {
+      "name": "10 秦·参考 伸展交替步",
+      "status": "passed",
+      "videoStart": 51.868,
+      "videoEnd": 58.544
+    },
+    {
+      "name": "11 秦·参考 收步上举",
+      "status": "passed",
+      "videoStart": 58.544,
+      "videoEnd": 62.477
+    },
+    {
+      "name": "12 秦·参考 低位侧展（简化）",
+      "status": "passed",
+      "videoStart": 62.477,
+      "videoEnd": 68.03
+    },
+    {
+      "name": "13 秦·参考 低位转向展臂（简化）",
+      "status": "passed",
+      "videoStart": 68.03,
+      "videoEnd": 71.682
+    },
+    {
+      "name": "14 秦·参考 起身小步展臂",
+      "status": "passed",
+      "videoStart": 71.682,
+      "videoEnd": 78.134
+    },
+    {
+      "name": "15 秦·参考 弓步结束造型（简化）",
+      "status": "passed",
+      "videoStart": 78.134,
+      "videoEnd": 81.69
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "reference_motion_assets.js": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+    "project_archive.js": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+    "project_session.js": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+    "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "motion_rig.js": "f6cd3dd3d18977cbff32a2b8771471a4bf00d70afc6e9880917a7f3ed489fa21",
+    "pose_studio.js": "dac27bd1ced2c1fba9a5421be8e7ef0e1ab3adeddfd68d8a215feb6c29a8d251",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "5744f9b6da71fde2b0283d5a7e4ca7ec889211dc9f743de59015b2daa69fb985",
+    "motion_workbench.js": "4644eb1a65fe791e8764aa90c06d57508902e4d2eb9bcf99d74fa432e59b8504",
+    "choreography_editor.js": "a7e95ef596a38dd9527636108a0232ce56bdb19764dd27346c3b50c80e793142",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+    "routine_view.js": "088e5f9cb8229b17b1f6489ce170e30f5873fba326c56f2bfa37b96c30b052e4"
+  },
+  "videoClockOrigin": 1796291281582,
+  "summary": {
+    "passed": 15,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T09:49:23.569Z"
+}

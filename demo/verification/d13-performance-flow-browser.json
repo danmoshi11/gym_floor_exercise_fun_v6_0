@@ -1,0 +1,107 @@
+{
+  "scope": "D9 full presentation and frozen E event playback",
+  "startedAt": "2026-12-03T05:33:08.408Z",
+  "steps": [
+    {
+      "name": "01 原画板入场时保持时钟为0，起点亮相后才可播放",
+      "status": "passed"
+    },
+    {
+      "name": "02 同一技巧的屈膝与绞腿属于不同实例和时间段",
+      "status": "passed"
+    },
+    {
+      "name": "03 跳转到末尾与回到起点不会重复扣分，D与ND单列",
+      "status": "passed"
+    },
+    {
+      "name": "04 放映期间阻止主编辑、工作区切换和另开编排窗口",
+      "status": "passed"
+    },
+    {
+      "name": "05 音乐与画面共用时钟，倍速、暂停、跳转保持一致",
+      "status": "passed"
+    },
+    {
+      "name": "06 切到后台会暂停，返回不会重复记分（模拟visibility事件）",
+      "status": "passed"
+    },
+    {
+      "name": "07 实时1倍速完整播放16秒，最终E等于冻结报告",
+      "status": "passed"
+    },
+    {
+      "name": "08 播放、倒退与重播不修改成套、评分和历史",
+      "status": "passed"
+    },
+    {
+      "name": "09 导出与重新导入放映快照保留身份和绑定",
+      "status": "passed"
+    },
+    {
+      "name": "10 被改动的快照事件被拒绝，保留原窗口",
+      "status": "passed"
+    },
+    {
+      "name": "11 入场中退出会取消动画与回调并解除编辑锁",
+      "status": "passed"
+    },
+    {
+      "name": "12 缺少确认、未知变体或失效评分不创建放映窗口",
+      "status": "passed"
+    },
+    {
+      "name": "13 只有旧总E分的记录不生成逐动作扣分",
+      "status": "passed"
+    },
+    {
+      "name": "14 历史只读记录也可放映，错误音乐可重新选择",
+      "status": "passed"
+    },
+    {
+      "name": "15 编排未保存时保留草稿，保存后可带音乐进入完整放映",
+      "status": "passed"
+    },
+    {
+      "name": "16 小屏能查看全部扣分与退出，切换文档关闭旧放映",
+      "status": "passed"
+    },
+    {
+      "name": "17 空白草稿也能独立导入放映快照，不覆盖草稿内容",
+      "status": "passed"
+    },
+    {
+      "name": "18 音乐运行错误会暂停，过期错误回调不能清掉新音乐",
+      "status": "passed"
+    },
+    {
+      "name": "19 减少动态效果时直接就绪，读取音乐时退出不会复活播放器",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Faults are text labels in D9; no joint deformation or automatic shots."
+  ],
+  "sourceHashes": {
+    "performance_replay.js": "50bd67c7e31ac6bf629d45f6717115963d7d568d3f06dfaf138536e7bd21b297",
+    "performance_stage.js": "25a16d4715904280ab94e7624a9a65375cce88b2e5ce14ab8f5ca9e477021b57",
+    "performance_stage.css": "8df8f600c85cbabbf7470055c929d9700a252146095a5a94c2e5334f944c3f6d",
+    "scoring_session.js": "39dacb838f6e86067abccae9d64a8c67076312a836f827069e114aa22a72f739",
+    "motion_renderer.js": "b592090b635326ef7ff493e33057b0154f4379066ba229a15e9196b91cbd7ce1",
+    "motion_workbench.js": "82924523f9b1c64eef4241783ce3618bfe7eb9b6987703c6c9ee4d38d73d6a69",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+    "e_score.js": "f8a2a43c9c4722a16e5b0a3f984bb3484a65d016ba352bcb33bfd009736c2a82",
+    "routine_view.js": "049ddf2be399a201bec6fa722c091a4048b7c246658e75288e26c2f1881b2928"
+  },
+  "videoClockOrigin": 1796275988693,
+  "summary": {
+    "passed": 19,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T05:33:56.664Z"
+}

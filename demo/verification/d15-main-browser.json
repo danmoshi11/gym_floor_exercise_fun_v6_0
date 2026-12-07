@@ -1,0 +1,174 @@
+{
+  "scope": "D15 draw-calculate-D-music-2D/3D workflow, opt-in multipoint floor editor",
+  "startedAt": "2026-12-03T11:13:51.376Z",
+  "steps": [
+    {
+      "name": "01 新建成套，真实鼠标在2D画板画技巧路线并选择两个动作",
+      "status": "passed",
+      "videoStart": 4.256,
+      "videoEnd": 7.688
+    },
+    {
+      "name": "02 计算D分不创建E报告、不进入执裁、不改写历史",
+      "status": "passed",
+      "videoStart": 7.689,
+      "videoEnd": 8.459
+    },
+    {
+      "name": "03 从画板进入音乐编排，选择音频并明确确认动作时间",
+      "status": "passed",
+      "videoStart": 8.459,
+      "videoEnd": 10.739
+    },
+    {
+      "name": "04 不给E分即可完整播放，播放中2D/3D切换不重置音乐",
+      "status": "passed",
+      "videoStart": 10.74,
+      "videoEnd": 19.487
+    },
+    {
+      "name": "05 工程往返恢复实际画板成套和音乐，仍无需E报告",
+      "status": "passed",
+      "videoStart": 19.487,
+      "videoEnd": 21.813
+    },
+    {
+      "name": "06 旧E过期不阻止基础播放，E分回放仍拒绝过期数据",
+      "status": "passed",
+      "videoStart": 21.813,
+      "videoEnd": 24.326
+    },
+    {
+      "name": "07 D分存储失败整体回滚，原E与历史仍保留",
+      "status": "passed",
+      "videoStart": 24.326,
+      "videoEnd": 25.034
+    },
+    {
+      "name": "08 地面参考新旧版本同时可选，独立悬停不启动成套时钟",
+      "status": "passed",
+      "videoStart": 25.034,
+      "videoEnd": 27.181
+    },
+    {
+      "name": "09 地面片段直接进入v4创作，膝支点可见且父编排暂停",
+      "status": "passed",
+      "videoStart": 27.181,
+      "videoEnd": 28.051
+    },
+    {
+      "name": "10 锁定髋位置变化拒绝，解除支点后可编辑并撤销",
+      "status": "passed",
+      "videoStart": 28.051,
+      "videoEnd": 29.113
+    },
+    {
+      "name": "11 保存新版本回填仅当前片段，旧资产与评分不变",
+      "status": "passed",
+      "videoStart": 29.113,
+      "videoEnd": 30.647
+    },
+    {
+      "name": "12 每个地面版本在真实3D预览中完整原速播放",
+      "status": "passed",
+      "videoStart": 30.647,
+      "videoEnd": 52.07
+    },
+    {
+      "name": "13 膝和背部触地点模板可创建并导出为独立版本",
+      "status": "passed",
+      "videoStart": 52.071,
+      "videoEnd": 53.556
+    },
+    {
+      "name": "14 显式升级旧v2为地面副本，保存新版本不修改旧成套",
+      "status": "passed",
+      "videoStart": 53.556,
+      "videoEnd": 55.612
+    },
+    {
+      "name": "15 只读记录禁止地面回填，文件切换释放创作与主编辑锁",
+      "status": "passed",
+      "videoStart": 55.612,
+      "videoEnd": 57.468
+    },
+    {
+      "name": "16 小屏地面支点/保存按钮可访问，没有横向溢出",
+      "status": "passed",
+      "videoStart": 57.468,
+      "videoEnd": 57.921
+    },
+    {
+      "name": "17 整段地面成套与音乐共用时钟，2D/3D完整播放15.9秒",
+      "status": "passed",
+      "videoStart": 57.921,
+      "videoEnd": 77.782
+    },
+    {
+      "name": "18 空段从实际坐姿/跪姿端点生成地面衔接，经保存显式拖回",
+      "status": "passed",
+      "videoStart": 77.783,
+      "videoEnd": 79.742
+    },
+    {
+      "name": "19 实际上传源视频按舞句时间对照，源音轨静音且不启动其他时钟",
+      "status": "passed",
+      "videoStart": 79.742,
+      "videoEnd": 81.3
+    },
+    {
+      "name": "20 个人动作库损坏时保留原数据，参考目录仍可预览",
+      "status": "passed",
+      "videoStart": 81.3,
+      "videoEnd": 81.977
+    },
+    {
+      "name": "21 新建未保存地面动作关闭可取消，统一编辑锁随后释放",
+      "status": "passed",
+      "videoStart": 81.978,
+      "videoEnd": 82.709
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "reference_video.js": "07ee90d45099b543276156dce3e4176353481eae83bccc3cd499393825900967",
+    "floor_motion.js": "fe8630ec650232fa36f7ae7117aa902db225612d142d9f4a1c3c5a89ee408f30",
+    "floor_motion_assets.js": "99cee8d0b89d143be784ce1c586615faa07f45a967a7187b7543129b7ee3692f",
+    "floor_studio.js": "9505465a3a750866df20cadab74e3e3a5ca55d46609e087f10442e03654b4b95",
+    "routine_actions.js": "4c68c9adf234cdc3e3faa59cfb40099170fa5e81d8ba17e854ecec3c54636905",
+    "performance_replay.js": "29728b24287eac09d791c09fccadb1e654aef46b54622fc4c76ddbfddb0b64cf",
+    "performance_stage.js": "282e839f26dd5e67ad5e897b601528748664ad0ccf53beea2fd283e336e3cfe3",
+    "reference_motion_assets.js": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+    "project_archive.js": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+    "project_session.js": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+    "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+    "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+    "motion_workbench.js": "3818eceb8ecfa8501ff2277bd93d5b00657b683871995b78c6a04505fedaf207",
+    "choreography_editor.js": "f8f4ccefcab41ec31a1df9372d8aaf8888208b026d11f8feb64579d2fb082df5",
+    "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+    "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+  },
+  "browserVersion": "131.0.6778.33",
+  "browserMode": "legacy-headless",
+  "videoClockOrigin": 1796296431944,
+  "summary": {
+    "passed": 21,
+    "failed": 0,
+    "pageErrors": 0,
+    "skipped": 0
+  },
+  "finishedAt": "2026-12-03T11:15:15.907Z"
+}

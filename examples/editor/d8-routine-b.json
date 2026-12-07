@@ -1,0 +1,181 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "d8-editor-example-b",
+  "revision": 0,
+  "metadata": {
+    "name": "B · 步法路线编排",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "本项目原创示意编舞；非运动员原版，不含真实比赛音乐。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "d8-editor-example-b",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "travel-variety-transition",
+          "start": 0,
+          "end": 24
+        }
+      ],
+      "actions": [],
+      "choreographyClips": [
+        {
+          "clipId": "travel-variety-clip-1",
+          "trackId": "travel-variety-transition",
+          "assetId": "choreo.travel.04",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 4,
+          "pathStart": 0,
+          "pathEnd": 0.16666666666666666,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "travel-variety-clip-2",
+          "trackId": "travel-variety-transition",
+          "assetId": "choreo.travel.13",
+          "assetVersion": 1,
+          "startOffset": 4,
+          "endOffset": 8,
+          "pathStart": 0.16666666666666666,
+          "pathEnd": 0.3333333333333333,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "travel-variety-clip-3",
+          "trackId": "travel-variety-transition",
+          "assetId": "choreo.travel.18",
+          "assetVersion": 1,
+          "startOffset": 8,
+          "endOffset": 12,
+          "pathStart": 0.3333333333333333,
+          "pathEnd": 0.5,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "travel-variety-clip-4",
+          "trackId": "travel-variety-transition",
+          "assetId": "choreo.travel.21",
+          "assetVersion": 1,
+          "startOffset": 12,
+          "endOffset": 16,
+          "pathStart": 0.5,
+          "pathEnd": 0.6666666666666666,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "travel-variety-clip-5",
+          "trackId": "travel-variety-transition",
+          "assetId": "choreo.travel.26",
+          "assetVersion": 1,
+          "startOffset": 16,
+          "endOffset": 20,
+          "pathStart": 0.6666666666666666,
+          "pathEnd": 0.8333333333333334,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "travel-variety-clip-6",
+          "trackId": "travel-variety-transition",
+          "assetId": "choreo.travel.32",
+          "assetVersion": 1,
+          "startOffset": 20,
+          "endOffset": 24,
+          "pathStart": 0.8333333333333334,
+          "pathEnd": 1,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "travel-variety-transition",
+        "trackId": "travel-variety-transition",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 24
+      }
+    ],
+    "editorExample": {
+      "version": 1,
+      "source": "examples/choreography/travel-variety.json",
+      "purpose": "独立成套和工作草稿核查；程序化编排示意，并非运动员比赛复刻"
+    }
+  },
+  "tracks": [
+    {
+      "id": "travel-variety-transition",
+      "type": "transit",
+      "points": [
+        {
+          "x": 220,
+          "y": 400
+        },
+        {
+          "x": 580,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 24
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": true,
+  "isViewing": false
+}

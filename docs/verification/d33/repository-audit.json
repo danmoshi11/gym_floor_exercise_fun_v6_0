@@ -1,0 +1,62 @@
+{
+  "repository": "danmoshi11/gym_floor_exercise_fun_choreo_v_5_0",
+  "commit": "22914238a03ec3291e878d0723d96dda8a3269ab",
+  "d15ManifestEntries": 57,
+  "d15ManifestExactMatch": true,
+  "v5OnlyFilesRetained": 33,
+  "v5OnlyFileList": [
+    "gym_floor_full_audit_upgrade_plan.md",
+    "scripts/migrate_video_array.py",
+    "musictemp/2017 刘婷婷 CHN.mp3",
+    "musictemp/2010-2011 眭禄 CHN.mp3",
+    "musictemp/2023 Melanie de Jesus dos Santos FRA.mp3",
+    "musictemp/2018 Simone Biles USA.mp3",
+    "musictemp/2023_Simone Biles USA.mp3",
+    "musictemp/2021 村上茉愛 JPN.mp3",
+    "musictemp/2023 Flavia Saraiva BRA.mp3",
+    "musictemp/2008 江钰源 CHN.mp3",
+    "musictemp/2016 Aliya Mustafina RUS.mp3",
+    "musictemp/2023 Shilese Jones USA.mp3",
+    "musictemp/2021-2022 韦筱圆 CHN.mp3",
+    "musictemp/2023 Manila Esposito ITA.mp3",
+    "musictemp/2009-2010 Aliya Mustafina RUS.mp3",
+    "musictemp/2019 李诗佳 CHN.mp3",
+    "musictemp/2016 王妍 CHN.mp3",
+    "musictemp/2023 畠田千愛 JPN.mp3",
+    "musictemp/2023 Jessica Gadirova GBR.mp3",
+    "musictemp/2023 Elsabeth Black CAN.mp3",
+    "musictemp/2021 Nina Derwael BEL.mp3",
+    "musictemp/2023 Sabrina Maneca Voinea ROU.mp3",
+    "musictemp/2023 Eythora Thorsdottir NED.mp3",
+    "musictemp/2021 Sunisa Lee USA.mp3",
+    "musictemp/2021 Brooklyn Moors CAN.mp3",
+    "musictemp/2021 Jennifer Gadirova GBR.mp3",
+    "musictemp/2019 Brooklyn Moors CAN.mp3",
+    "musictemp/2019 2022 唐茜靖 CHN.mp3",
+    "musictemp/2021 Vladislava Urazova ROC.mp3",
+    "musictemp/2021-2022 章瑾 CHN.mp3",
+    "musictemp/2023 Alice Kinsella GBR.mp3",
+    "cards/cardvideos/5_301_540_Shang_Chunsong_CHN.mp4",
+    "cards/cardvideos/5_301_720_Qiu_Qiyuan_CHN.mp4"
+  ],
+  "v5CustomizedMaintenanceFilesRetained": [
+    {
+      "path": "scripts/groups_info.json",
+      "sha256": "5756047051f52be8619a4210566873eaacd72d973e22145aff46a31e09680a9e"
+    },
+    {
+      "path": "scripts/safe_update_video.py",
+      "sha256": "7b00c92076bdafb8485bc9804a3f25bbaf50f9cf1d2518b445c2704f86457923"
+    },
+    {
+      "path": "scripts/update_video_info.py",
+      "sha256": "c1518d79f5ff200c65394a6859c32e8286c2e13f4ee3a5c9e185d2938710b78a"
+    },
+    {
+      "path": "scripts/migrate_video_array.py",
+      "sha256": "ab3e9187983220b03cfa6b970a3dd1cf353db99f1de5a490cfc43ecd38be3e99"
+    }
+  ],
+  "baseFilesRemoved": [],
+  "remoteWrites": false
+}

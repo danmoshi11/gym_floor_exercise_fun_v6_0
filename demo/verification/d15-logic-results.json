@@ -1,0 +1,126 @@
+{
+  "suites": [
+    {
+      "file": "tests/asset_expansion.cjs",
+      "passed": 14,
+      "sha256": "6689a33742aadc13e1223f9380d0df5531c685b5bbbba92430dde24e0b4efa1e",
+      "summary": "{\"passed\":14,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/basic_skills.cjs",
+      "passed": 16,
+      "sha256": "63871061c78c0508815090301261ec516424790a9c1cd63988162921d3e1baac",
+      "summary": "{\"passed\":16,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/choreography.cjs",
+      "passed": 19,
+      "sha256": "29daeca8b55ab62fd13e12a9d8c78c30448dd79b6b7490a8091c0de1f5f70f17",
+      "summary": "{\"passed\":19,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/creative_tools.cjs",
+      "passed": 41,
+      "sha256": "c11fd525fcc6c4ae539c2c612c8bc80bf443d56049060edc79f16ebdda8cda8c",
+      "summary": "{\"passed\":41,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d11_features.cjs",
+      "passed": 51,
+      "sha256": "36ea8816c8bc3a69dfe17b37ec43b635226c08f2dcd7d8ba12fe5c0570dfc6d8",
+      "summary": "{\"passed\":51,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d12_features.cjs",
+      "passed": 26,
+      "sha256": "1424076a027841a042ea8863a5cecbf6c0bbf5a438fb7c0089994e1fca7a0031",
+      "summary": "{\"passed\":26,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d13_features.cjs",
+      "passed": 25,
+      "sha256": "29691489252c3acae799abc2108ff970ca721768ad6451bc6f9b3bbde8041e8d",
+      "summary": "{\"passed\":25,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d14_features.cjs",
+      "passed": 35,
+      "sha256": "210f87083f9046627a4695a48664abe70959b240ee239b11bedefc8e67bf7f95",
+      "summary": "{\"passed\":35,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d15_features.cjs",
+      "passed": 30,
+      "sha256": "26099d19c0e07779af26d6acc54f63d47314d349890506b7fd9768ab65be9e3d",
+      "summary": "{\"passed\":30,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/final_assets.cjs",
+      "passed": 30,
+      "sha256": "4bf733bf2c2393cfd6bcfeae7be6eeb7541a9e687de8ab6ac056123ca749078a",
+      "summary": "{\"passed\":30,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/motion_plan.cjs",
+      "passed": 17,
+      "sha256": "d682a1ef6eb730bd0fe54f549605320f233bb20f99144f5f30a5accf43563cd3",
+      "summary": "17 motion tests passed",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/performance_replay.cjs",
+      "passed": 31,
+      "sha256": "2129a38630b3cca942e93ae66751674496a2d6c502d7dc1655a7665ba397bf95",
+      "summary": "{\"passed\":31,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/real_routines.cjs",
+      "passed": 12,
+      "sha256": "6c24bbf54b0564cae2f574594501ebee8cc9770877af4e0dba35538e27fca783",
+      "summary": "12 reference-routine checks passed",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/release_readiness.cjs",
+      "passed": 4,
+      "sha256": "b3503dde60901348ea07cb62fc69f185a78a444fabf11ae96b9cd3a5ef492372",
+      "summary": "{\"passed\":4,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/routine_regression.cjs",
+      "passed": 62,
+      "sha256": "b1ffd21c6f40b8ca6ff1960abcaf21ff2e645d2fc5b60d91b947834ca2a88793",
+      "summary": "{\"passed\":62,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/salto_turn_assets.cjs",
+      "passed": 25,
+      "sha256": "994cd1d7fd74d7f0898eda4b9128b8a11f0da13e4331492e611707ac9913f087",
+      "summary": "{\"passed\":25,\"failed\":0}",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/scoring_regression.cjs",
+      "passed": 42,
+      "sha256": "a5172b693daa9ec2421b4e755dac5c1edb3bbd1b806028c5f51897b9ef082209",
+      "summary": "{\"passed\":42,\"failed\":0}",
+      "exitCode": 0
+    }
+  ],
+  "totalCodeChecks": 480,
+  "demoSelfChecks": 28,
+  "legacyMockChecksExcluded": 22
+}

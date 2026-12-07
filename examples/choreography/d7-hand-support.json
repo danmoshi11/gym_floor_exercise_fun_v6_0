@@ -1,0 +1,693 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_d7-hand-support",
+  "revision": 0,
+  "metadata": {
+    "name": "D7 · 10项倒立、滚翻与特殊手翻示意",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "原创独立资产检视：非比赛成套；相邻技巧不构成已核验连接；俯撑退出/特殊朝向请按提示人工补编；无音乐和评分。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_d7-hand-support",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "d7-hand-support-tech-0",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "trackId": "d7-hand-support-tech-1",
+          "start": 3,
+          "end": 6.6
+        },
+        {
+          "trackId": "d7-hand-support-tech-2",
+          "start": 6.6,
+          "end": 9.6
+        },
+        {
+          "trackId": "d7-hand-support-tech-3",
+          "start": 9.6,
+          "end": 13.2
+        },
+        {
+          "trackId": "d7-hand-support-tech-4",
+          "start": 13.2,
+          "end": 16.8
+        },
+        {
+          "trackId": "d7-hand-support-tech-5",
+          "start": 16.8,
+          "end": 19.2
+        },
+        {
+          "trackId": "d7-hand-support-tech-6",
+          "start": 19.2,
+          "end": 21.2
+        },
+        {
+          "trackId": "d7-hand-support-tech-7",
+          "start": 21.2,
+          "end": 23.2
+        },
+        {
+          "trackId": "d7-hand-support-tech-8",
+          "start": 23.2,
+          "end": 25.2
+        },
+        {
+          "trackId": "d7-hand-support-tech-9",
+          "start": 25.2,
+          "end": 27.4
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "d7-hand-support-instance-3.101",
+          "skillId": "3.101",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.101-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.201",
+          "skillId": "3.201",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.201-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.103",
+          "skillId": "3.103",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.103-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.203",
+          "skillId": "3.203",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.203-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.104",
+          "skillId": "3.104",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.104-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.102",
+          "skillId": "3.102",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-hecht-roll-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.105b",
+          "skillId": "3.105b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.105b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.305",
+          "skillId": "3.305",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.305-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.207",
+          "skillId": "3.207",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.207-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-hand-support-instance-3.107b",
+          "skillId": "3.107b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-tsavdaridou-stages",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": []
+    },
+    "placedActions": [
+      {
+        "id": "d7-hand-support-tech-0",
+        "trackId": "d7-hand-support-tech-0",
+        "trackIndex": 0,
+        "name": "跳起踢腿成倒立",
+        "startTime": 0,
+        "endTime": 3
+      },
+      {
+        "id": "d7-hand-support-tech-1",
+        "trackId": "d7-hand-support-tech-1",
+        "trackIndex": 1,
+        "name": "跳起踢腿成倒立转体540/720",
+        "startTime": 3,
+        "endTime": 6.6
+      },
+      {
+        "id": "d7-hand-support-tech-2",
+        "trackId": "d7-hand-support-tech-2",
+        "trackIndex": 2,
+        "name": "后滚翻成倒立转体180/360",
+        "startTime": 6.6,
+        "endTime": 9.6
+      },
+      {
+        "id": "d7-hand-support-tech-3",
+        "trackId": "d7-hand-support-tech-3",
+        "trackIndex": 3,
+        "name": "后滚翻成倒立转体540/720",
+        "startTime": 9.6,
+        "endTime": 13.2
+      },
+      {
+        "id": "d7-hand-support-tech-4",
+        "trackId": "d7-hand-support-tech-4",
+        "trackIndex": 4,
+        "name": "后软翻成倒立转体360",
+        "startTime": 13.2,
+        "endTime": 16.8
+      },
+      {
+        "id": "d7-hand-support-tech-5",
+        "trackId": "d7-hand-support-tech-5",
+        "trackIndex": 5,
+        "name": "鱼跃前滚翻",
+        "startTime": 16.8,
+        "endTime": 19.2
+      },
+      {
+        "id": "d7-hand-support-tech-6",
+        "trackId": "d7-hand-support-tech-6",
+        "trackIndex": 6,
+        "name": "后跳转体180成前手翻",
+        "startTime": 19.2,
+        "endTime": 21.2
+      },
+      {
+        "id": "d7-hand-support-tech-7",
+        "trackId": "d7-hand-support-tech-7",
+        "trackIndex": 7,
+        "name": "前手翻转体360",
+        "startTime": 21.2,
+        "endTime": 23.2
+      },
+      {
+        "id": "d7-hand-support-tech-8",
+        "trackId": "d7-hand-support-tech-8",
+        "trackIndex": 8,
+        "name": "后手翻转体360",
+        "startTime": 23.2,
+        "endTime": 25.2
+      },
+      {
+        "id": "d7-hand-support-tech-9",
+        "trackId": "d7-hand-support-tech-9",
+        "trackIndex": 9,
+        "name": "阿拉伯手翻成俯撑",
+        "startTime": 25.2,
+        "endTime": 27.4
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "d7-hand-support-tech-0",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.101",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Jump kick or press to hstd - return movement optional, also with ½ and 1/1 turn (180° - 360°) in hstd",
+          "nameZh": [
+            "跳起踢腿成倒立",
+            "跳起踢腿成倒立，落下成任意姿势",
+            "压上成倒立，落下成任意姿势",
+            "跳起踢腿成倒立，倒立转体180°，落下成任意姿势",
+            "踢腿成倒立，倒立转体180°，落下成任意姿势",
+            "跳起踢腿成倒立，倒立转体360°，落下成任意姿势",
+            "压上成倒立，倒立转体360°，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_101.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.101"
+        }
+      ],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 3
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 踢起倒立转180°后站回",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-1",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.201",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Jump kick or press to hstd with 1½ - 2/1 turn (540° - 720°) in hstd - return movement optional",
+          "nameZh": [
+            "跳起踢腿成倒立转体540/720",
+            "跳起踢腿成倒立，倒立转体540°，落下成任意姿势",
+            "压上成倒立，倒立转体540°，落下成任意姿势",
+            "跳起踢腿成倒立，倒立转体720°，落下成任意姿势",
+            "压上成倒立，倒立转体720°，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_201.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.201"
+        }
+      ],
+      "audioSync": {
+        "startTime": 3,
+        "endTime": 6.6
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 踢起倒立转540°后站回",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-2",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.103",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Roll bwd to hstd with ½ or 1/1 turn (180° - 360°) in hstd",
+          "nameZh": [
+            "后滚翻成倒立转体180/360",
+            "后滚翻成倒立，倒立转体180°",
+            "后滚翻成倒立，倒立转体360°"
+          ],
+          "image": "./cards/cardimages/group03/3_103.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.103"
+        }
+      ],
+      "audioSync": {
+        "startTime": 6.6,
+        "endTime": 9.6
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后滚翻至倒立转180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-3",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.203",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Roll bwd to hstd with 1½ - 2/1 (540° - 720°) turn in hstd",
+          "nameZh": [
+            "后滚翻成倒立转体540/720",
+            "后滚翻成倒立，倒立转体540°",
+            "后滚翻成倒立，倒立转体720°"
+          ],
+          "image": "./cards/cardimages/group03/3_203.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.203"
+        }
+      ],
+      "audioSync": {
+        "startTime": 9.6,
+        "endTime": 13.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后滚翻至倒立转540°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-4",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.104",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Walkover bwd from stand or extended tuck-sit to hstd with 1/1 turn (360°) in hstd - return movement optional",
+          "nameZh": [
+            "后软翻成倒立转体360",
+            "从站立开始，后软翻成倒立，倒立转体360°，落下成任意姿势",
+            "从一腿前伸团身坐开始，后软翻成倒立，倒立转体360°，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_104.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.104"
+        }
+      ],
+      "audioSync": {
+        "startTime": 13.2,
+        "endTime": 16.8
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后软翻至倒立转360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-5",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 272,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.102",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hecht roll",
+          "nameZh": [
+            "鱼跃前滚翻"
+          ],
+          "image": "./cards/cardimages/group03/3_102.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.102"
+        }
+      ],
+      "audioSync": {
+        "startTime": 16.8,
+        "endTime": 19.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 鱼跃前滚翻",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-6",
+      "type": "line",
+      "points": [
+        {
+          "x": 272,
+          "y": 400
+        },
+        {
+          "x": 304,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.105b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Jump bwd with ½ twist (180°) to handspring fwd - landing optional",
+          "nameZh": [
+            "后跳转体180成前手翻",
+            "后跳转体180°成前手翻，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_105b.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.105b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 19.2,
+        "endTime": 21.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后跳半转成前手翻",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-7",
+      "type": "line",
+      "points": [
+        {
+          "x": 304,
+          "y": 400
+        },
+        {
+          "x": 336,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.305",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Handspring fwd with 1/1 twist (360°) after hand support or before",
+          "namedAfter": "Mostepanova 莫斯特潘诺娃",
+          "nameZh": [
+            "前手翻转体360",
+            "前手翻转体360°(手撑后转体)",
+            "前跳转体360°前手翻(手撑前转体)",
+            "Mostepanova",
+            "莫斯特潘诺娃"
+          ],
+          "image": "./cards/cardimages/group03/3_305.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.305"
+        }
+      ],
+      "audioSync": {
+        "startTime": 21.2,
+        "endTime": 23.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 前手翻支撑后转360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-8",
+      "type": "line",
+      "points": [
+        {
+          "x": 336,
+          "y": 400
+        },
+        {
+          "x": 368,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.207",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Flic-flac with 1/1 twist (360°) before hand support",
+          "nameZh": [
+            "后手翻转体360",
+            "后跳转体360°后手翻(手撑前转体)"
+          ],
+          "image": "./cards/cardimages/group03/3_207.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.207"
+        }
+      ],
+      "audioSync": {
+        "startTime": 23.2,
+        "endTime": 25.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后手翻支撑前转360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-hand-support-tech-9",
+      "type": "line",
+      "points": [
+        {
+          "x": 368,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.107b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Arabian (bwd take-off) with ¼ twist (90°) - free (aerial) cartwheel - continuing with ¼ twist (90°) to front lying support",
+          "namedAfter": "Tsavdaridou 查瓦里杜",
+          "nameZh": [
+            "阿拉伯手翻成俯撑",
+            "阿拉伯后手翻转体90成俯撑",
+            "阿拉伯(后跳)转体90°，挺身侧空翻转体90°成俯撑落",
+            "Tsavdaridou",
+            "查瓦里杜"
+          ],
+          "image": "./cards/cardimages/group03/3_107b.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-hand-support-instance-3.107b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 25.2,
+        "endTime": 27.4
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 阿拉伯侧空翻接俯撑（阶段示意）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

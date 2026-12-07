@@ -1,0 +1,226 @@
+{
+  "base": "D7.1 / v1.9.1",
+  "target": "D8 / v2.0.0",
+  "format": "changed-files-only",
+  "requires": "A complete D7.1 project, not the original GitHub version",
+  "removedFiles": [],
+  "files": [
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "operation": "modified",
+      "d7_1Sha256": "66451eea3aba5960d4c11fa20825f1dbebad933e070757d50ba5cafbb7d8311b",
+      "sha256": "04c2cadd02da7f1f9cd9d66ba00e42d3a61292a26ee19d8fb51e2f6c71bd1fd6",
+      "bytes": 12540
+    },
+    {
+      "path": "UPDATE_D8_EDITOR_FOUNDATION.md",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "a9e1df7d17e450ffea5bfbb644b4596e6e5f5cfbcd32dc749aadfcdb1ec9da81",
+      "bytes": 10932
+    },
+    {
+      "path": "app.js",
+      "operation": "modified",
+      "d7_1Sha256": "37668175f752cab583eaedd99f74e669afb8906f3a1c65434fc4acc552563c77",
+      "sha256": "290e7f0671d77e280d28048d252a89b7c5a57d62fb3267e839f335181e518873",
+      "bytes": 237506
+    },
+    {
+      "path": "canvas.js",
+      "operation": "modified",
+      "d7_1Sha256": "c99a3e8e8e3ea67cb9884e2fe5107a6b6b5de2f8bf298eab29292f6bc6fcdd5f",
+      "sha256": "1c6ab721dbbdada8d68f90fda509fb27ec8ed6ad0c8a1161bc6b46ab74c104b5",
+      "bytes": 52626
+    },
+    {
+      "path": "demo/README.md",
+      "operation": "modified",
+      "d7_1Sha256": "009305ebda36c1f6efa0cf436a256eddca1dd3ab5e6d4e348d263a44413e5ffb",
+      "sha256": "14ec5bb239938a7b77db2f866da2a9e85c340a61535885f9b7f0730e7fd8e993",
+      "bytes": 16097
+    },
+    {
+      "path": "demo/editor-audit.cjs",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "631fdadc7250cd94f37e3d5d007bd8413b40267d1b7580deaa0879b9e2e5d2e5",
+      "bytes": 26961
+    },
+    {
+      "path": "demo/package.json",
+      "operation": "modified",
+      "d7_1Sha256": "a49f820b4bc3308122e36afdfee14a77e5264ebdb687ee755573a8a230ce6335",
+      "sha256": "4c210715f9db15e8da9dc275d658419b65990f5614c1fbca2f187422b063776b",
+      "bytes": 1568
+    },
+    {
+      "path": "demo/run-editor-audit.cmd",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "0f9a8f68f9d08e24aab997345269a2a70dfd93295f7b4a9e1e1211630f4f9438",
+      "bytes": 132
+    },
+    {
+      "path": "demo/verification/d8-before-editor-logic.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "560a9bcdede9c5e0428209d96a4bd06e3d23cedee4cab8a5b4bbabb91a11c2eb",
+      "bytes": 1005
+    },
+    {
+      "path": "demo/verification/d8-editor-report.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "b3bc004251012fcec80a544ff690f84829acd5bd5b11dabc8dc1fa041bab73d3",
+      "bytes": 8357
+    },
+    {
+      "path": "demo/verification/d8-example-validation.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "33f6fddf3a234f3176a88665eb9f73ba806f1d7b2f1b31c3adafc1e0ec6ee34b",
+      "bytes": 477
+    },
+    {
+      "path": "demo/verification/d8-full-regression.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "2f7aa9a9d1ba5da5be911007908d1b28e972b3e5f1bf941483130264900a4823",
+      "bytes": 8639
+    },
+    {
+      "path": "demo/verification/d8-logic-report.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "a6cd225c15c4344950939dd1d6b6ad76d81d6ed4edc762f33920ba8d33b78985",
+      "bytes": 1392
+    },
+    {
+      "path": "demo/verification/d8-patch-validation.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "22e572bdf40d82fd27986316839e3c9ae1a6b72c0eebae56bf5d482402206714",
+      "bytes": 327
+    },
+    {
+      "path": "demo/verification/d8-release-regression.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "70d9430fc3b2c73eef06f0d89bbfca3f8bbc50a78d2037ca5c2395458c77cf13",
+      "bytes": 2308
+    },
+    {
+      "path": "demo/verification/d8-validation-summary.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "0be48482677a2e819872ad34513f418252345e1730f683dd04ea890cddc22686",
+      "bytes": 1696
+    },
+    {
+      "path": "editor_policy.js",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "d789153f0a939ccda5b9cdb545f103e4d871f44331b99df7374132cf49351905",
+      "bytes": 4015
+    },
+    {
+      "path": "examples/editor/README.md",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "4ce464daaef36c71a92eed1d5a6d601a9d2a9c0df9384b6d017ce1d977e3611d",
+      "bytes": 823
+    },
+    {
+      "path": "examples/editor/d8-routine-a.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "09e8c5a2fb7ebf1931f936dd81c7c3dc5ff2e7d88ca5767a3a28ba6c1f6c11ca",
+      "bytes": 8632
+    },
+    {
+      "path": "examples/editor/d8-routine-b.json",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "a61360e5ff8c9c1dec6a97ed9a41cd37f51f1005871a1f2ff26e67954ddd061a",
+      "bytes": 5040
+    },
+    {
+      "path": "flow_state_manager.js",
+      "operation": "modified",
+      "d7_1Sha256": "697e5503231bcc00643476a7d504c66052edc4db5756e4d1c9e0a49930ef8406",
+      "sha256": "d33b868db283c2946a0e4a37f9518cf0d4dbd7d96c3432d835b05e0d4e5f6c8b",
+      "bytes": 25193
+    },
+    {
+      "path": "index.html",
+      "operation": "modified",
+      "d7_1Sha256": "b568ee22d37b71bc37eaf6cdbf7b85ec4331035dbadea3f97f5626791ef6e0d4",
+      "sha256": "c3a81e8d6669d454f3badf04c2b4aa1ab2344491b8340f781317971ff3e3c1e1",
+      "bytes": 125285
+    },
+    {
+      "path": "motion_workbench.js",
+      "operation": "modified",
+      "d7_1Sha256": "65c6cb64f61140996ea009ca576c0625c40c617c59f2c9a4a6e11630f6ef89e5",
+      "sha256": "1288fb7647b0deded1f14bce792db4a7a39bce664343834983440d5659aec2fe",
+      "bytes": 23072
+    },
+    {
+      "path": "music_flow_controller.js",
+      "operation": "modified",
+      "d7_1Sha256": "af59cef2f8923313b3a76e0630aa01001a2f3f8e59374ca8b0dac0f587d7dc65",
+      "sha256": "623fc2d8fb3314a1821ec64b0e0005493a7f88ebf7cb9d31e38749960921dfc7",
+      "bytes": 94567
+    },
+    {
+      "path": "reference_routines.js",
+      "operation": "modified",
+      "d7_1Sha256": "76df9db68e3a855da56ded3cbf77b349bff8dbcf79c7fffa5561d441fb197214",
+      "sha256": "c6208262a9d393a487a5d4de225abbc22ad30c2286346e81950008daa46daa1d",
+      "bytes": 4743
+    },
+    {
+      "path": "routine_controller.js",
+      "operation": "modified",
+      "d7_1Sha256": "6faac2c81da88611a4a392a18593dd599320d8dfd0f8bb24aec773e9ba26197b",
+      "sha256": "f0a95dd54082e4d0a5f18d2351addaf683896e13f0cc29ddcd8f417749592bcd",
+      "bytes": 25529
+    },
+    {
+      "path": "routine_document.js",
+      "operation": "modified",
+      "d7_1Sha256": "03c1c777999b737d12a9314597d79bef56c3cb997f1fb349f5792fa3dbe89bda",
+      "sha256": "dceb626e47b575c85a13ccae91a1a048d92d698cf2d1e297f243b05f5a8e0911",
+      "bytes": 10301
+    },
+    {
+      "path": "routine_view.js",
+      "operation": "modified",
+      "d7_1Sha256": "cd05e8aa21be55e1834e48271053dc12d93f815c55ee58d73e57b1e3b12f7a57",
+      "sha256": "bf26184ced4097467809b24f85d2a9ad0b1a348833b995494e690ff339cb1365",
+      "bytes": 14126
+    },
+    {
+      "path": "studio_ui.css",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "4be1d14cff3bedffaca1b936e32dc1a18e48385b0153d5da2601e8013a9868a0",
+      "bytes": 11507
+    },
+    {
+      "path": "studio_ui.js",
+      "operation": "added",
+      "d7_1Sha256": null,
+      "sha256": "f8e51fd91b3673cac083754000d0307f6acb6a661c26b5fcb19c3336bd5e260f",
+      "bytes": 1816
+    },
+    {
+      "path": "tests/routine_regression.cjs",
+      "operation": "modified",
+      "d7_1Sha256": "26b7bf22056abf472b51f5a2ce44ca4c604de6754fcf0a08fe0378e20d8151cf",
+      "sha256": "f20107500143c11994f26c33237c5f9910a01ec5da8bbf7b9218bfacf9a21e84",
+      "bytes": 30819
+    }
+  ]
+}

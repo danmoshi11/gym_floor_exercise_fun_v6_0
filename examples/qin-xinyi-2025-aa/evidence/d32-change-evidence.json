@@ -1,0 +1,231 @@
+{
+  "baseline": "D31",
+  "videoTimeOffset": 0.9,
+  "directionWindows": [
+    {
+      "videoRange": [
+        50,
+        57
+      ],
+      "sourceRange": [
+        50.9,
+        57.9
+      ],
+      "rampSeconds": 0.35
+    },
+    {
+      "videoRange": [
+        75,
+        78
+      ],
+      "sourceRange": [
+        75.9,
+        78.9
+      ],
+      "rampSeconds": 0.35
+    }
+  ],
+  "modifiedClips": [
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-post720-cross-clip",
+      "sourceRange": [
+        49.65,
+        52.3
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          0
+        ],
+        [
+          0.4716981132075474,
+          0
+        ],
+        [
+          0.6037735849056612,
+          3.141592653589793
+        ],
+        [
+          1,
+          3.141592653589793
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-post720-ring-clip",
+      "sourceRange": [
+        52.3,
+        55.4
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          3.141592653589793
+        ],
+        [
+          1,
+          3.141592653589793
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-jump-preparation-clip",
+      "sourceRange": [
+        55.4,
+        55.8
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          3.141592653589793
+        ],
+        [
+          1,
+          3.141592653589793
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-straight-jump-clip",
+      "sourceRange": [
+        55.8,
+        56.55
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          3.141592653589793
+        ],
+        [
+          1,
+          3.141592653589793
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-between-jumps-clip",
+      "sourceRange": [
+        56.55,
+        57.75
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          3.141592653589793
+        ],
+        [
+          0.8333333333333314,
+          3.141592653589793
+        ],
+        [
+          1,
+          1.2364869044740898
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-popa-preparation-clip",
+      "sourceRange": [
+        57.75,
+        58.379999999999995
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          1.2364869044740898
+        ],
+        [
+          0.23809523809523755,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-rise-crossing-clip",
+      "sourceRange": [
+        75.30000000000001,
+        78.5
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          0
+        ],
+        [
+          0.1874999999999989,
+          0
+        ],
+        [
+          0.2968749999999975,
+          3.141592653589793
+        ],
+        [
+          1,
+          3.141592653589793
+        ]
+      ]
+    },
+    {
+      "clipId": "d26-qin-assembly-review-qin2025-corner-set-clip",
+      "sourceRange": [
+        78.5,
+        81.10000000000001
+      ],
+      "headingKeyframes": [
+        [
+          0,
+          3.141592653589793
+        ],
+        [
+          0.01923076923077354,
+          3.141592653589793
+        ],
+        [
+          0.15384615384615552,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "D30RouteUnchanged": true,
+  "existingAssetsUnchanged": true,
+  "newTechnicalStudies": [
+    {
+      "assetId": "ref_qin2025_late-jump-d32",
+      "assetVersion": 1,
+      "sourceRange": [
+        88.9,
+        89.9
+      ],
+      "frames": 10,
+      "role": "technical-reference",
+      "classificationConfirmed": false
+    },
+    {
+      "assetId": "ref_qin2025_switch-ring-d32",
+      "assetVersion": 1,
+      "sourceRange": [
+        92.55,
+        93.1
+      ],
+      "frames": 9,
+      "role": "technical-reference",
+      "classificationConfirmed": true
+    }
+  ],
+  "unresolvedTechniqueIntervals": 1,
+  "unresolvedVisualPreviews": 1,
+  "newScoringActions": 0,
+  "pauseInserted": false,
+  "duration": 96.25,
+  "professionalReview": false,
+  "sourceFidelityApproved": false
+}

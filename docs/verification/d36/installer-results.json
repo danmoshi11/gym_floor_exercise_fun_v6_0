@@ -1,0 +1,43 @@
+{
+  "passed": 9,
+  "results": [
+    {
+      "name": "preflight is read-only for the incomplete V6",
+      "passed": true
+    },
+    {
+      "name": "missing files restore, targeted fixes back up, unrelated user data stays",
+      "passed": true
+    },
+    {
+      "name": "repeat recovery makes no further changes",
+      "passed": true
+    },
+    {
+      "name": "CRLF baseline and context are accepted",
+      "passed": true
+    },
+    {
+      "name": "local source modifications stop the entire repair",
+      "passed": true
+    },
+    {
+      "name": "existing user configuration is never overwritten as a new file",
+      "passed": true
+    },
+    {
+      "name": "wrong project selection fails before writing",
+      "passed": true
+    },
+    {
+      "name": "corrupted recovery payload is rejected",
+      "passed": true
+    },
+    {
+      "name": "failed writes roll back newly installed files",
+      "passed": true
+    }
+  ],
+  "folderPickerNativeGUIVerified": false,
+  "remoteWrites": false
+}

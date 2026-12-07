@@ -1,0 +1,150 @@
+{
+  "scope": "D7 45 new leap/support representative mappings, 26 original phrases, 132-ID and 64-phrase registry",
+  "sourceIds": [
+    "chiles2024",
+    "chilesShoulders",
+    "hernandez2016",
+    "carey2024"
+  ],
+  "startedAt": "2026-12-02T12:22:34.707Z",
+  "steps": [
+    {
+      "name": "64 transition cards and 132 exact skill preview cards",
+      "status": "passed"
+    },
+    {
+      "name": "26 new transitions animate in independent hover previews",
+      "status": "passed"
+    },
+    {
+      "name": "45 new skills animate in independent hover previews without placement or scoring",
+      "status": "passed"
+    },
+    {
+      "name": "reverse-facing hover matches playback and keyboard focus is independent",
+      "status": "passed"
+    },
+    {
+      "name": "new phrase supports native drag and clip-scoped undo redo",
+      "status": "passed"
+    },
+    {
+      "name": "all 78 instances reached at 1x with shared music clock",
+      "status": "passed"
+    },
+    {
+      "name": "full JSON export and reload preserve clips mappings and null E",
+      "status": "passed"
+    },
+    {
+      "name": "saved unavailable choices require explicit adoption and survive clip undo",
+      "status": "passed"
+    },
+    {
+      "name": "reference competition template remains available with historical scores separate",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Original procedural choreography, not athlete motion capture.",
+    "64 assets implemented; individual variants and professional review are incomplete.",
+    "Existing skill mapping is 132 of 132.",
+    "Step contact is schematic, not physically solved foot locking.",
+    "Test audio is synthesized; video is silent."
+  ],
+  "videoClockOrigin": 1796214155109,
+  "playbackVideoStartSeconds": 62.993,
+  "playback": {
+    "seen": [
+      "d7-complete-asset-review-clip-0",
+      "d7-complete-asset-review-clip-1",
+      "d7-complete-asset-review-clip-2",
+      "d7-complete-asset-review-clip-3",
+      "d7-complete-asset-review-clip-4",
+      "d7-complete-asset-review-clip-5",
+      "d7-complete-asset-review-clip-6",
+      "d7-complete-asset-review-clip-7",
+      "d7-complete-asset-review-clip-8",
+      "d7-complete-asset-review-clip-9",
+      "d7-complete-asset-review-clip-10",
+      "d7-complete-asset-review-clip-11",
+      "d7-complete-asset-review-clip-12",
+      "d7-complete-asset-review-clip-13",
+      "d7-complete-asset-review-clip-14",
+      "d7-complete-asset-review-clip-15",
+      "d7-complete-asset-review-clip-16",
+      "d7-complete-asset-review-clip-17",
+      "d7-complete-asset-review-clip-18",
+      "d7-complete-asset-review-clip-19",
+      "d7-complete-asset-review-clip-20",
+      "d7-complete-asset-review-clip-21",
+      "d7-complete-asset-review-clip-22",
+      "d7-complete-asset-review-clip-23",
+      "d7-complete-asset-review-clip-24",
+      "d7-complete-asset-review-clip-25",
+      "d7-complete-asset-review-clip-26",
+      "d7-complete-asset-review-clip-27",
+      "d7-complete-asset-review-clip-28",
+      "d7-complete-asset-review-clip-29",
+      "d7-complete-asset-review-clip-30",
+      "d7-complete-asset-review-clip-31",
+      "d7-complete-asset-review-clip-32",
+      "d7-complete-asset-review-instance-1.202",
+      "d7-complete-asset-review-instance-1.302",
+      "d7-complete-asset-review-instance-1.204",
+      "d7-complete-asset-review-instance-1.105",
+      "d7-complete-asset-review-instance-1.305",
+      "d7-complete-asset-review-instance-1.405",
+      "d7-complete-asset-review-instance-1.206",
+      "d7-complete-asset-review-instance-1.306",
+      "d7-complete-asset-review-instance-1.407",
+      "d7-complete-asset-review-instance-1.108",
+      "d7-complete-asset-review-instance-1.108b",
+      "d7-complete-asset-review-instance-1.208",
+      "d7-complete-asset-review-instance-1.208b",
+      "d7-complete-asset-review-instance-1.109b",
+      "d7-complete-asset-review-instance-1.209",
+      "d7-complete-asset-review-instance-1.209b",
+      "d7-complete-asset-review-instance-1.209c",
+      "d7-complete-asset-review-instance-1.209d",
+      "d7-complete-asset-review-instance-1.309",
+      "d7-complete-asset-review-instance-1.309b",
+      "d7-complete-asset-review-instance-1.409",
+      "d7-complete-asset-review-instance-1.409b",
+      "d7-complete-asset-review-instance-1.310",
+      "d7-complete-asset-review-instance-1.111b",
+      "d7-complete-asset-review-instance-1.211",
+      "d7-complete-asset-review-instance-1.311",
+      "d7-complete-asset-review-instance-1.112",
+      "d7-complete-asset-review-instance-1.112b",
+      "d7-complete-asset-review-instance-1.212",
+      "d7-complete-asset-review-instance-1.213",
+      "d7-complete-asset-review-instance-1.313",
+      "d7-complete-asset-review-instance-1.313b",
+      "d7-complete-asset-review-instance-1.214",
+      "d7-complete-asset-review-instance-1.214b",
+      "d7-complete-asset-review-instance-1.514",
+      "d7-complete-asset-review-instance-3.101",
+      "d7-complete-asset-review-instance-3.201",
+      "d7-complete-asset-review-instance-3.103",
+      "d7-complete-asset-review-instance-3.203",
+      "d7-complete-asset-review-instance-3.104",
+      "d7-complete-asset-review-instance-3.102",
+      "d7-complete-asset-review-instance-3.105b",
+      "d7-complete-asset-review-instance-3.305",
+      "d7-complete-asset-review-instance-3.207",
+      "d7-complete-asset-review-instance-3.107b"
+    ],
+    "lag": 0.08049299999998993,
+    "rate": 1,
+    "expectedInstances": 78
+  },
+  "playbackVideoEndSeconds": 283.316,
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-02T12:27:27.813Z"
+}

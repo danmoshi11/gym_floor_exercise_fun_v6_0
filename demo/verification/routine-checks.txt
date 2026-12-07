@@ -1,0 +1,46 @@
+PASS new entry modules parse and load after all legacy controllers
+PASS canonical round trip retains flags, faults, connections and music
+PASS normalizer neither aliases nor mutates the source
+PASS each repeated action has its own stable instance identity
+PASS unsupported version and invalid input are rejected before application
+PASS invalid points, unknown connection and duplicate track IDs are refused
+PASS orphan action faults cannot silently migrate
+PASS a legacy history row migrates latest E and correct D separately
+PASS v2 share round trip preserves precise points and all routine metadata
+PASS legacy share import clones dictionary objects rather than poisoning them
+PASS malformed and unsupported shares fail without changing the board
+PASS workspace switch restores E, mode, artistry and music rather than leaking them
+PASS duplicate initialization does not discard open workspaces
+PASS page reload restores all workspaces and active index
+PASS same composition accumulates distinct performances in one history row
+PASS saving the same performance twice is idempotent
+PASS editing and saving does not erase previous performance snapshots
+PASS undo and redo restore actual tracks, scores and dirty state
+PASS unchanged rendering does not create phantom revisions or undo steps
+PASS editing after undo clears redo
+PASS manual judging blocks load, switching, undo and saving
+PASS quota failure preserves the previous history and never reports saved
+PASS malformed history is left intact instead of overwritten by an empty list
+PASS corrupt workspace startup preserves original bytes and blocks replacement
+PASS the workspace limit is enforced even through direct methods
+PASS loading an invalid history item leaves current composition intact
+PASS full action ledger includes supporting, repeated and uncounted actions
+PASS DV explanations match counted skills and their sum
+PASS CR explanation contains actual source actions
+PASS CV award traces exactly sum to the engine result
+PASS suppressed track CV traces do not claim an award
+PASS transit placeholders no longer crash the D engine
+PASS display escapes imported names and fault strings
+PASS history display uses escaped text and preserves action count badges
+PASS clearing a landing marker clears its ND boolean too
+PASS toolbar offers real save/undo/redo and portable document controls
+PASS legacy aggregate E deductions migrate without being lost
+PASS inconsistent result totals are refused before state changes
+PASS switching identical composition copies keeps undo stacks isolated
+PASS flow cancellation restores tracks, metadata and score together
+PASS cancel judging restores the complete prior viewing document
+PASS selecting an old performance restores its own action snapshot
+PASS workspace quota failure after history success reports partial persistence accurately
+PASS clearing the board can undo back to its complete scored document
+PASS importing history into a new draft forks identity instead of overwriting source
+{"passed":45,"failed":0}

@@ -1,0 +1,11 @@
+{
+  "case": "Focused field change and synchronous blur reentry",
+  "beforeSeconds": 3,
+  "requestedSeconds": 6,
+  "compiledSeconds": 6,
+  "savedSeconds": 6,
+  "actualDownloadedPackageSeconds": 6,
+  "eReport": null,
+  "projectSha256": "ae534dba1396dba4d63d023f1a5b89611e727a7401eb4b01f2d33dc247cc223c",
+  "source": "D15 main browser case 03 and case 04 assertions, actual downloaded artifact"
+}

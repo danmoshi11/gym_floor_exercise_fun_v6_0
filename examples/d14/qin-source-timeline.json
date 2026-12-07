@@ -1,0 +1,292 @@
+{
+  "source": {
+    "fileName": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+    "duration": 101.517642,
+    "sha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+    "event": "2025全国体操锦标赛女子全能决赛",
+    "athlete": "秦心怡",
+    "timebase": "seconds-from-uploaded-file-start",
+    "method": "manual-frame-observation-and-authored-schematic-keyframes",
+    "reviewed": false
+  },
+  "cutToleranceSeconds": 0.25,
+  "notOfficialElementRecognition": true,
+  "timeline": [
+    {
+      "start": 0,
+      "end": 0.9,
+      "type": "preparation",
+      "note": "起势/定位",
+      "assetId": null
+    },
+    {
+      "start": 0.9,
+      "end": 4.8,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_opening-fan",
+      "assetVersion": 1,
+      "name": "秦·参考 展臂环抱",
+      "observed": "开场展开双臂、举臂收合，再打开。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 4.8,
+      "end": 8.5,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_point-and-gaze",
+      "assetVersion": 1,
+      "name": "秦·参考 前指回望",
+      "observed": "单臂前伸、另一手靠腰；近景遮住足部。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 8.5,
+      "end": 8.6,
+      "type": "unmapped-transition",
+      "note": "未制作的衔接或舞蹈，请人工复核。",
+      "assetId": null
+    },
+    {
+      "start": 8.6,
+      "end": 13.4,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_knee-and-rise",
+      "assetVersion": 1,
+      "name": "秦·参考 提膝沉起",
+      "observed": "提膝、举臂、转向后屈膝沉起；全身方向变化被简化。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_pulse-walk",
+      "assetVersion": 1,
+      "name": "秦·参考 碎步与双臂脉冲",
+      "observed": "小步屈膝与双臂短促开合。",
+      "adaptation": "落脚时序和1.8米参考路程为补编；非画面测量。"
+    },
+    {
+      "start": 16.4,
+      "end": 21.2,
+      "type": "acro-excluded",
+      "note": "技巧串，未逐FIG编号复核；本批不从舞句入口导入。",
+      "assetId": null
+    },
+    {
+      "start": 21.2,
+      "end": 23.7,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_lift-and-open",
+      "assetVersion": 1,
+      "name": "秦·参考 上举后展",
+      "observed": "技巧落地后举臂、上体后展，再收回。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 23.7,
+      "end": 24,
+      "type": "unmapped-transition",
+      "note": "落步/衔接边界",
+      "assetId": null
+    },
+    {
+      "start": 24,
+      "end": 27.9,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_side-touch",
+      "assetVersion": 1,
+      "name": "秦·参考 侧点地与开臂",
+      "observed": "屈膝、侧伸腿、开臂；高踢腿幅度做了下调。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 27.9,
+      "end": 28,
+      "type": "unmapped-transition",
+      "note": "未制作的衔接或舞蹈，请人工复核。",
+      "assetId": null
+    },
+    {
+      "start": 28,
+      "end": 31.7,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_ribbon-walk",
+      "assetVersion": 1,
+      "name": "秦·参考 交替步与绕臂",
+      "observed": "连续行进、双臂上举与斜向打开。",
+      "adaptation": "落脚时序和1.8米参考路程为补编；非画面测量。"
+    },
+    {
+      "start": 31.7,
+      "end": 33.5,
+      "type": "turn-excluded",
+      "note": "单腿转身段，准确周数与难度待复核。",
+      "assetId": null
+    },
+    {
+      "start": 33.5,
+      "end": 36.3,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_diagonal-walk",
+      "assetVersion": 1,
+      "name": "秦·参考 斜臂轻步",
+      "observed": "单腿转身之后轻步、斜向伸臂；不包含之前转体难度。",
+      "adaptation": "落脚时序和1.8米参考路程为补编；非画面测量。"
+    },
+    {
+      "start": 36.3,
+      "end": 36.4,
+      "type": "unmapped-transition",
+      "note": "未制作的衔接或舞蹈，请人工复核。",
+      "assetId": null
+    },
+    {
+      "start": 36.4,
+      "end": 43.8,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_arc-and-fold",
+      "assetVersion": 1,
+      "name": "秦·参考 弧臂屈伸",
+      "observed": "弓步打开、举臂成环、上体后展、双臂收合。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 43.8,
+      "end": 50.1,
+      "type": "acro-excluded",
+      "note": "技巧串与落地准备，未逐FIG编号复核。",
+      "assetId": null
+    },
+    {
+      "start": 50.1,
+      "end": 55.4,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_reach-step",
+      "assetVersion": 1,
+      "name": "秦·参考 伸展交替步",
+      "observed": "交替步伴单臂斜上伸展与双臂开合。",
+      "adaptation": "落脚时序和1.8米参考路程为补编；非画面测量。"
+    },
+    {
+      "start": 55.4,
+      "end": 55.5,
+      "type": "unmapped-transition",
+      "note": "未制作的衔接或舞蹈，请人工复核。",
+      "assetId": null
+    },
+    {
+      "start": 55.5,
+      "end": 58.1,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_gather-before-leap",
+      "assetVersion": 1,
+      "name": "秦·参考 收步上举",
+      "observed": "跳跃前的收步、双臂打开与上举；不含58秒后的腾空跳跃。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 58.1,
+      "end": 59.5,
+      "type": "leap-excluded",
+      "note": "腾空分腿跳跃，须走技巧动作与确认流程。",
+      "assetId": null
+    },
+    {
+      "start": 59.5,
+      "end": 61.8,
+      "type": "unmapped-transition",
+      "note": "跳跃后的立姿收臂、侧展与下沉，未独立制作。",
+      "assetId": null
+    },
+    {
+      "start": 61.8,
+      "end": 67.5,
+      "type": "floor-pending",
+      "note": "坐转/后弯手足支撑/跪坐：现15点骨架和手足支点不足以准确重建。",
+      "assetId": null
+    },
+    {
+      "start": 67.5,
+      "end": 71.7,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_low-side-reach",
+      "assetVersion": 1,
+      "name": "秦·参考 低位侧展（简化）",
+      "observed": "由跪姿转为低侧弓步、单手近地、另一臂侧展；骨架不能锁膝，起势改为低蹲。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 71.7,
+      "end": 71.8,
+      "type": "unmapped-transition",
+      "note": "未制作的衔接或舞蹈，请人工复核。",
+      "assetId": null
+    },
+    {
+      "start": 71.8,
+      "end": 74.1,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_low-turn-reach",
+      "assetVersion": 1,
+      "name": "秦·参考 低位转向展臂（简化）",
+      "observed": "低位侧伸腿、转向、双臂交替；只重建躯干转向，不重建臀部滑转。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 74.1,
+      "end": 74.7,
+      "type": "unmapped-transition",
+      "note": "未制作的衔接或舞蹈，请人工复核。",
+      "assetId": null
+    },
+    {
+      "start": 74.7,
+      "end": 79.8,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_rise-and-flourish",
+      "assetVersion": 1,
+      "name": "秦·参考 起身小步展臂",
+      "observed": "由地面起身后的行进与手臂花饰；省略起身前的手撑坐姿。",
+      "adaptation": "落脚时序和1.8米参考路程为补编；非画面测量。"
+    },
+    {
+      "start": 79.8,
+      "end": 89.3,
+      "type": "acro-excluded",
+      "note": "技巧准备与技巧串。",
+      "assetId": null
+    },
+    {
+      "start": 89.3,
+      "end": 94,
+      "type": "leap-excluded",
+      "note": "跳跃序列、落地与入地面；不自动归为非计分步伐。",
+      "assetId": null
+    },
+    {
+      "start": 94,
+      "end": 95.5,
+      "type": "floor-pending",
+      "note": "低位收腿/转姿到跪起，地面支撑待扩展。",
+      "assetId": null
+    },
+    {
+      "start": 95.5,
+      "end": 97.7,
+      "type": "schematic-adaptation",
+      "assetId": "ref_qin2025_final-lunge",
+      "assetVersion": 1,
+      "name": "秦·参考 弓步结束造型（简化）",
+      "observed": "跪起后伸出一腿、弓步与手臂造型；后膝/小腿贴地无法由现有支点准确表达。",
+      "adaptation": "15点骨架关键帧推断；局部位移/手指/表情/足尖/精确旋转省略。"
+    },
+    {
+      "start": 97.7,
+      "end": 101.517642,
+      "type": "post-routine",
+      "assetId": null,
+      "note": "结束后起身/近景；非舞句资产。"
+    }
+  ]
+}

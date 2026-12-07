@@ -1,0 +1,125 @@
+{
+  "scope": "D6 45 new salto/turn mappings, 8 original transitions, compatibility and isolated previews",
+  "sourceIds": [
+    "chiles2024",
+    "chilesShoulders",
+    "hernandez2016",
+    "carey2024"
+  ],
+  "startedAt": "2026-12-02T11:39:36.679Z",
+  "steps": [
+    {
+      "name": "38 transition cards and 87 skill preview cards",
+      "status": "passed"
+    },
+    {
+      "name": "eight new transitions animate in independent hover previews",
+      "status": "passed"
+    },
+    {
+      "name": "45 new skills animate in independent hover previews without placement or scoring",
+      "status": "passed"
+    },
+    {
+      "name": "reverse-facing hover matches playback and keyboard focus is independent",
+      "status": "passed"
+    },
+    {
+      "name": "new phrase supports native drag and clip-scoped undo redo",
+      "status": "passed"
+    },
+    {
+      "name": "all 56 instances reached at 1x with shared music clock",
+      "status": "passed"
+    },
+    {
+      "name": "full JSON export and reload preserve clips mappings and null E",
+      "status": "passed"
+    },
+    {
+      "name": "saved unavailable choices require explicit adoption and survive clip undo",
+      "status": "passed"
+    },
+    {
+      "name": "reference competition template remains available with historical scores separate",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Original procedural choreography, not athlete motion capture.",
+    "38 assets implemented; 64-item design is not yet complete.",
+    "Existing skill mapping is 87 of 132.",
+    "Step contact is schematic, not physically solved foot locking.",
+    "Test audio is synthesized; video is silent."
+  ],
+  "playback": {
+    "seen": [
+      "salto-turn-catalog-clip-0",
+      "salto-turn-catalog-clip-1",
+      "salto-turn-catalog-clip-2",
+      "salto-turn-catalog-clip-3",
+      "salto-turn-catalog-clip-4",
+      "salto-turn-catalog-clip-5",
+      "salto-turn-catalog-clip-6",
+      "salto-turn-catalog-clip-7",
+      "salto-turn-catalog-clip-8",
+      "salto-turn-catalog-clip-9",
+      "salto-turn-catalog-clip-10",
+      "salto-turn-catalog-instance-4.201-360tuck",
+      "salto-turn-catalog-instance-4.201-180tuck",
+      "salto-turn-catalog-instance-4.201-180pike",
+      "salto-turn-catalog-instance-4.202-180",
+      "salto-turn-catalog-instance-4.302-360",
+      "salto-turn-catalog-instance-4.302-540",
+      "salto-turn-catalog-instance-4.402",
+      "salto-turn-catalog-instance-4.502",
+      "salto-turn-catalog-instance-4.602",
+      "salto-turn-catalog-instance-4.501",
+      "salto-turn-catalog-instance-4.601-180",
+      "salto-turn-catalog-instance-4.601-pike",
+      "salto-turn-catalog-instance-4.205-tuck",
+      "salto-turn-catalog-instance-4.205-pike",
+      "salto-turn-catalog-instance-4.805",
+      "salto-turn-catalog-instance-5.201-360layout",
+      "salto-turn-catalog-instance-5.201-360tuck",
+      "salto-turn-catalog-instance-5.201-180",
+      "salto-turn-catalog-instance-5.301-720",
+      "salto-turn-catalog-instance-5.401",
+      "salto-turn-catalog-instance-5.501",
+      "salto-turn-catalog-instance-5.601",
+      "salto-turn-catalog-instance-5.502-pike360",
+      "salto-turn-catalog-instance-5.602",
+      "salto-turn-catalog-instance-5.1002",
+      "salto-turn-catalog-instance-5.903",
+      "salto-turn-catalog-instance-5.104",
+      "salto-turn-catalog-instance-5.204",
+      "salto-turn-catalog-instance-5.304",
+      "salto-turn-catalog-instance-4.105-tuck",
+      "salto-turn-catalog-instance-4.105-pike",
+      "salto-turn-catalog-instance-4.104",
+      "salto-turn-catalog-instance-2.501",
+      "salto-turn-catalog-instance-2.502",
+      "salto-turn-catalog-instance-2.203",
+      "salto-turn-catalog-instance-2.403",
+      "salto-turn-catalog-instance-2.503",
+      "salto-turn-catalog-instance-2.204",
+      "salto-turn-catalog-instance-2.404",
+      "salto-turn-catalog-instance-2.404b",
+      "salto-turn-catalog-instance-2.205",
+      "salto-turn-catalog-instance-2.206",
+      "salto-turn-catalog-instance-2.207",
+      "salto-turn-catalog-instance-2.507",
+      "salto-turn-catalog-instance-2.208"
+    ],
+    "lag": 0.11426900000000006,
+    "rate": 1,
+    "expectedInstances": 56
+  },
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-02T11:43:02.281Z"
+}

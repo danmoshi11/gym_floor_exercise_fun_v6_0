@@ -1,0 +1,1120 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "d9-performance-example",
+  "revision": 0,
+  "metadata": {
+    "name": "D10 · 关节修饰、镜头与自定义舞句演示",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "initialized": true,
+    "gymnastName": "",
+    "documentId": "d9-performance-example",
+    "artistryDeductions": [
+      {
+        "ruleId": "demo-artistry",
+        "name": "全局艺术示例",
+        "deduction": 0.1
+      }
+    ],
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "d9-route-1",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "trackId": "d9-travel",
+          "start": 8,
+          "end": 12
+        },
+        {
+          "trackId": "d9-route-2",
+          "start": 12,
+          "end": 16
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "d9-first",
+          "skillId": "5.201-360layout",
+          "timeStart": 0,
+          "timeEnd": 0.5,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "d6-5.201-360layout-schematic",
+          "confirmed": true
+        },
+        {
+          "instanceId": "d9-second",
+          "skillId": "5.201-360layout",
+          "timeStart": 0.5,
+          "timeEnd": 1,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.201-360layout-schematic",
+          "confirmed": true
+        },
+        {
+          "instanceId": "d9-third",
+          "skillId": "4.101-tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": true
+        }
+      ],
+      "choreographyClips": [
+        {
+          "clipId": "d10-transition-wave",
+          "trackId": "d9-travel",
+          "assetId": "custom_demo_wave_d10",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 2,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription",
+          "customMotion": {
+            "format": "gymchoreo/custom-motion",
+            "schemaVersion": 1,
+            "rigId": "schematic-15-v1",
+            "assetId": "custom_demo_wave_d10",
+            "assetVersion": 1,
+            "name": "双足支点 · 抬手致意",
+            "duration": 4,
+            "nonScoring": true,
+            "source": "original-editorial-demo-not-athlete-reconstruction",
+            "frames": [
+              {
+                "time": 0,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      1.05,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      1.55,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      1.82,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      1.05,
+                      0.12
+                    ],
+                    "kneeL": [
+                      1.8908485888147197e-15,
+                      0.55,
+                      0.12
+                    ],
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "shoulderL": [
+                      0,
+                      1.5,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0,
+                      1.2,
+                      0.48
+                    ],
+                    "handL": [
+                      0,
+                      0.95,
+                      0.62
+                    ],
+                    "hipR": [
+                      0,
+                      1.05,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      1.8908485888147197e-15,
+                      0.55,
+                      -0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "shoulderR": [
+                      0,
+                      1.5,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0,
+                      1.2,
+                      -0.48
+                    ],
+                    "handR": [
+                      0,
+                      0.95,
+                      -0.62
+                    ]
+                  },
+                  "contacts": {
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ]
+                  }
+                }
+              },
+              {
+                "time": 1.4,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      0.92,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      1.42,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      1.69,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      0.92,
+                      0.12
+                    ],
+                    "kneeL": [
+                      -0.2224601827303244,
+                      0.47221493202699355,
+                      0.12
+                    ],
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "shoulderL": [
+                      0,
+                      1.37,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0,
+                      1.5737845604092882,
+                      0.5561907535840781
+                    ],
+                    "handL": [
+                      0,
+                      1.85,
+                      0.48
+                    ],
+                    "hipR": [
+                      0,
+                      0.92,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      -0.2224601827303244,
+                      0.47221493202699355,
+                      -0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "shoulderR": [
+                      0,
+                      1.37,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0,
+                      1.0699999999999998,
+                      -0.48000000000000015
+                    ],
+                    "handR": [
+                      0,
+                      0.82,
+                      -0.62
+                    ]
+                  },
+                  "contacts": {
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ]
+                  }
+                }
+              },
+              {
+                "time": 2.7,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      0.97,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      1.47,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      1.74,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      0.97,
+                      0.12
+                    ],
+                    "kneeL": [
+                      -0.17232533358330734,
+                      0.5006344927400375,
+                      0.12
+                    ],
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "shoulderL": [
+                      0,
+                      1.42,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0,
+                      1.1199999999999999,
+                      0.48000000000000004
+                    ],
+                    "handL": [
+                      0,
+                      0.8699999999999999,
+                      0.62
+                    ],
+                    "hipR": [
+                      0,
+                      0.97,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      -0.17232533358330734,
+                      0.5006344927400375,
+                      -0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "shoulderR": [
+                      0,
+                      1.42,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0.08946151210711047,
+                      1.481662402886777,
+                      -0.5957200853150345
+                    ],
+                    "handR": [
+                      0.12,
+                      1.75,
+                      -0.5
+                    ]
+                  },
+                  "contacts": {
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ]
+                  }
+                }
+              },
+              {
+                "time": 4,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      1.05,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      1.55,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      1.82,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      1.05,
+                      0.12
+                    ],
+                    "kneeL": [
+                      1.8908485888147197e-15,
+                      0.55,
+                      0.12
+                    ],
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "shoulderL": [
+                      0,
+                      1.5,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0,
+                      1.2,
+                      0.48
+                    ],
+                    "handL": [
+                      0,
+                      0.95,
+                      0.62
+                    ],
+                    "hipR": [
+                      0,
+                      1.05,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      1.8908485888147197e-15,
+                      0.55,
+                      -0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "shoulderR": [
+                      0,
+                      1.5,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0,
+                      1.2,
+                      -0.48
+                    ],
+                    "handR": [
+                      0,
+                      0.95,
+                      -0.62
+                    ]
+                  },
+                  "contacts": {
+                    "footL": [
+                      0.05,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footR": [
+                      0.05,
+                      0.050000000000000044,
+                      -0.12
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "clipId": "d10-transition-walk",
+          "trackId": "d9-travel",
+          "assetId": "choreo.travel.01",
+          "assetVersion": 1,
+          "startOffset": 2,
+          "endOffset": 4,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        }
+      ]
+    },
+    "performanceExample": "原创流程验证夹具；金额由现有手动评分引擎计算，非运动员比赛记录；时间是编排示意。"
+  },
+  "tracks": [
+    {
+      "id": "d9-route-1",
+      "type": "line",
+      "points": [
+        {
+          "x": 130,
+          "y": 660
+        },
+        {
+          "x": 660,
+          "y": 130
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.201-360layout",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto bwd stretched with 1/1 twist (360°)",
+          "nameZh": [
+            "后直360",
+            "直体后空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group05/5_201_180.png",
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "d9-first"
+        },
+        {
+          "id": "5.201-360layout",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto bwd stretched with 1/1 twist (360°)",
+          "nameZh": [
+            "后直360",
+            "直体后空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group05/5_201_180.png",
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "d9-second"
+        }
+      ],
+      "connections": [
+        "direct"
+      ],
+      "manualDeductions": [
+        {
+          "skillIdx": 0,
+          "ruleId": "bent_knees_small",
+          "faultName": "屈膝（第一实例）",
+          "deduction": 0.1
+        },
+        {
+          "skillIdx": 1,
+          "ruleId": "twist_crossing_legs_med",
+          "faultName": "绞腿（第二实例）",
+          "deduction": 0.3
+        },
+        {
+          "skillIdx": 0,
+          "ruleId": "demo-d",
+          "faultName": "D裁示例判定（独立列示）",
+          "deduction": 0,
+          "isDScore": true
+        }
+      ],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 8
+      },
+      "connectionType": "direct"
+    },
+    {
+      "id": "d9-travel",
+      "type": "transit",
+      "points": [
+        {
+          "x": 660,
+          "y": 130
+        },
+        {
+          "x": 660,
+          "y": 660
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 8,
+        "endTime": 12
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d9-route-2",
+      "type": "line",
+      "points": [
+        {
+          "x": 660,
+          "y": 660
+        },
+        {
+          "x": 130,
+          "y": 130
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.101-tuck",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto fwd tucked",
+          "nameZh": [
+            "前团",
+            "团身前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_101_pike.png",
+          "video": {
+            "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+            "athlete": "Qiu Qiyuan",
+            "country": "CHN"
+          },
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "d9-third"
+        }
+      ],
+      "nd": -0.1,
+      "manualDeductions": [
+        {
+          "scope": "track",
+          "ruleId": "demo-route",
+          "faultName": "路线整体执行示例",
+          "deduction": 0.1
+        }
+      ],
+      "audioSync": {
+        "startTime": 12,
+        "endTime": 16
+      },
+      "connections": [],
+      "connectionType": "direct"
+    }
+  ],
+  "reports": {
+    "d": {
+      "dv": 0.3,
+      "cr": 1,
+      "cv": 0,
+      "dmtBonus": 0,
+      "compositionPenalty": 0,
+      "totalD": 1.3,
+      "warnings": [
+        "⚠️ 动作 [后直360] 重复，只计入第一次 DV。",
+        "⚠️ 舞蹈不足！当前 0/3 个。",
+        "⚠️ 技巧不足！当前 2/3 个。",
+        "⚠️ CR1未满足：缺少舞蹈串(含180°劈叉)。",
+        "⚠️ CR3未满足：缺双周空翻。",
+        "⚠️ 只有 2 串技巧，无法获得 0.2 下法加分（需3串及以上）。"
+      ],
+      "countedSkills": [
+        {
+          "id": "5.201-360layout",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto bwd stretched with 1/1 twist (360°)",
+          "nameZh": [
+            "后直360",
+            "直体后空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group05/5_201_180.png",
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "d9-first",
+          "_trace": {
+            "trackId": "d9-route-1",
+            "skillIndex": 0,
+            "instanceId": "d9-first",
+            "dvStatus": "counted"
+          },
+          "figInvalid": false,
+          "_noCV": false,
+          "_noCR": false,
+          "_noDMT": false,
+          "isDance": false
+        },
+        {
+          "id": "4.101-tuck",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto fwd tucked",
+          "nameZh": [
+            "前团",
+            "团身前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_101_pike.png",
+          "video": {
+            "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+            "athlete": "Qiu Qiyuan",
+            "country": "CHN"
+          },
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "d9-third",
+          "_trace": {
+            "trackId": "d9-route-2",
+            "skillIndex": 0,
+            "instanceId": "d9-third",
+            "dvStatus": "counted"
+          },
+          "figInvalid": false,
+          "_noCV": false,
+          "_noCR": false,
+          "_noDMT": false,
+          "isDance": false
+        }
+      ],
+      "crDetails": {
+        "cr1": false,
+        "cr2": true,
+        "cr3": false,
+        "cr4": true
+      },
+      "crEvidence": {
+        "cr1": [],
+        "cr2": [
+          {
+            "trackId": "d9-route-1",
+            "skillIndex": 0,
+            "instanceId": "d9-first",
+            "dvStatus": "counted",
+            "name": "后直360"
+          }
+        ],
+        "cr3": [],
+        "cr4": [
+          {
+            "trackId": "d9-route-2",
+            "skillIndex": 0,
+            "instanceId": "d9-third",
+            "dvStatus": "counted",
+            "name": "前团"
+          },
+          {
+            "trackId": "d9-route-1",
+            "skillIndex": 0,
+            "instanceId": "d9-first",
+            "dvStatus": "counted",
+            "name": "后直360"
+          }
+        ]
+      },
+      "downgradePenalty": 0,
+      "trackReports": [
+        {
+          "id": "d9-route-1",
+          "cvValue": 0,
+          "dmtBonus": 0,
+          "skills": [
+            {
+              "trackId": "d9-route-1",
+              "skillIndex": 0,
+              "instanceId": "d9-first",
+              "dvStatus": "counted",
+              "invalid": false,
+              "noCR": false,
+              "noCV": false,
+              "ghost": false,
+              "difficulty": "B",
+              "id": "5.201-360layout",
+              "name": "后直360"
+            },
+            {
+              "trackId": "d9-route-1",
+              "skillIndex": 1,
+              "instanceId": "d9-second",
+              "dvStatus": "repeat",
+              "invalid": false,
+              "noCR": false,
+              "noCV": false,
+              "ghost": false,
+              "difficulty": "B",
+              "id": "5.201-360layout",
+              "name": "后直360"
+            }
+          ],
+          "cvAwards": []
+        },
+        {
+          "id": "d9-travel",
+          "cvValue": 0,
+          "dmtBonus": 0,
+          "skills": [],
+          "cvAwards": []
+        },
+        {
+          "id": "d9-route-2",
+          "cvValue": 0,
+          "dmtBonus": 0,
+          "skills": [
+            {
+              "trackId": "d9-route-2",
+              "skillIndex": 0,
+              "instanceId": "d9-third",
+              "dvStatus": "counted",
+              "invalid": false,
+              "noCR": false,
+              "noCV": false,
+              "ghost": false,
+              "difficulty": "A",
+              "id": "4.101-tuck",
+              "name": "前团"
+            }
+          ],
+          "cvAwards": []
+        }
+      ]
+    },
+    "e": {
+      "baseScore": 10,
+      "fallCount": 0,
+      "fallDeduction": 0,
+      "totalDeduction": 0.8,
+      "finalEScore": 9.2,
+      "fallTrackIds": [],
+      "details": [
+        "[路线1] 屈膝（第一实例） : -0.1",
+        "[路线1] 绞腿（第二实例） : -0.3",
+        "[路线3] 路线整体执行示例 : -0.1",
+        "[全局艺术] 开场接技巧 : -0.1",
+        "[全局艺术] 收尾无舞蹈 : -0.1",
+        "[全局艺术] 全局艺术示例 : -0.1"
+      ],
+      "judgesScores": [
+        9.2,
+        9.2,
+        9.2,
+        9.2,
+        9.2,
+        9.2
+      ],
+      "artistryItems": [
+        {
+          "ruleId": "artistry_start_with_acro",
+          "name": "开场接技巧",
+          "deduction": 0.1
+        },
+        {
+          "ruleId": "artistry_end_with_acro",
+          "name": "收尾无舞蹈",
+          "deduction": 0.1
+        },
+        {
+          "ruleId": "demo-artistry",
+          "name": "全局艺术示例",
+          "deduction": 0.1
+        }
+      ],
+      "artisticDeduction": 0.3,
+      "performanceId": "d9-manual-demo-performance",
+      "isFrozen": true,
+      "status": "completed",
+      "inputKey": "v1:1405:7afef666:bab7efae"
+    },
+    "result": {
+      "performanceId": "d9-manual-demo-performance",
+      "dReport": {
+        "dv": 0.3,
+        "cr": 1,
+        "cv": 0,
+        "dmtBonus": 0,
+        "compositionPenalty": 0,
+        "totalD": 1.3,
+        "warnings": [
+          "⚠️ 动作 [后直360] 重复，只计入第一次 DV。",
+          "⚠️ 舞蹈不足！当前 0/3 个。",
+          "⚠️ 技巧不足！当前 2/3 个。",
+          "⚠️ CR1未满足：缺少舞蹈串(含180°劈叉)。",
+          "⚠️ CR3未满足：缺双周空翻。",
+          "⚠️ 只有 2 串技巧，无法获得 0.2 下法加分（需3串及以上）。"
+        ],
+        "countedSkills": [
+          {
+            "id": "5.201-360layout",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "Salto bwd stretched with 1/1 twist (360°)",
+            "nameZh": [
+              "后直360",
+              "直体后空翻转体360°"
+            ],
+            "image": "./cards/cardimages/group05/5_201_180.png",
+            "tags": [
+              "bwd",
+              "cr2"
+            ],
+            "type": "acro",
+            "instanceId": "d9-first",
+            "_trace": {
+              "trackId": "d9-route-1",
+              "skillIndex": 0,
+              "instanceId": "d9-first",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "isDance": false
+          },
+          {
+            "id": "4.101-tuck",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Salto fwd tucked",
+            "nameZh": [
+              "前团",
+              "团身前空翻"
+            ],
+            "image": "./cards/cardimages/group04/4_101_pike.png",
+            "video": {
+              "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+              "athlete": "Qiu Qiyuan",
+              "country": "CHN"
+            },
+            "tags": [
+              "fwd"
+            ],
+            "type": "acro",
+            "instanceId": "d9-third",
+            "_trace": {
+              "trackId": "d9-route-2",
+              "skillIndex": 0,
+              "instanceId": "d9-third",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "isDance": false
+          }
+        ],
+        "crDetails": {
+          "cr1": false,
+          "cr2": true,
+          "cr3": false,
+          "cr4": true
+        },
+        "crEvidence": {
+          "cr1": [],
+          "cr2": [
+            {
+              "trackId": "d9-route-1",
+              "skillIndex": 0,
+              "instanceId": "d9-first",
+              "dvStatus": "counted",
+              "name": "后直360"
+            }
+          ],
+          "cr3": [],
+          "cr4": [
+            {
+              "trackId": "d9-route-2",
+              "skillIndex": 0,
+              "instanceId": "d9-third",
+              "dvStatus": "counted",
+              "name": "前团"
+            },
+            {
+              "trackId": "d9-route-1",
+              "skillIndex": 0,
+              "instanceId": "d9-first",
+              "dvStatus": "counted",
+              "name": "后直360"
+            }
+          ]
+        },
+        "downgradePenalty": 0,
+        "trackReports": [
+          {
+            "id": "d9-route-1",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d9-route-1",
+                "skillIndex": 0,
+                "instanceId": "d9-first",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "B",
+                "id": "5.201-360layout",
+                "name": "后直360"
+              },
+              {
+                "trackId": "d9-route-1",
+                "skillIndex": 1,
+                "instanceId": "d9-second",
+                "dvStatus": "repeat",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "B",
+                "id": "5.201-360layout",
+                "name": "后直360"
+              }
+            ],
+            "cvAwards": []
+          },
+          {
+            "id": "d9-travel",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [],
+            "cvAwards": []
+          },
+          {
+            "id": "d9-route-2",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d9-route-2",
+                "skillIndex": 0,
+                "instanceId": "d9-third",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "A",
+                "id": "4.101-tuck",
+                "name": "前团"
+              }
+            ],
+            "cvAwards": []
+          }
+        ]
+      },
+      "eReport": {
+        "baseScore": 10,
+        "fallCount": 0,
+        "fallDeduction": 0,
+        "totalDeduction": 0.8,
+        "finalEScore": 9.2,
+        "fallTrackIds": [],
+        "details": [
+          "[路线1] 屈膝（第一实例） : -0.1",
+          "[路线1] 绞腿（第二实例） : -0.3",
+          "[路线3] 路线整体执行示例 : -0.1",
+          "[全局艺术] 开场接技巧 : -0.1",
+          "[全局艺术] 收尾无舞蹈 : -0.1",
+          "[全局艺术] 全局艺术示例 : -0.1"
+        ],
+        "judgesScores": [
+          9.2,
+          9.2,
+          9.2,
+          9.2,
+          9.2,
+          9.2
+        ],
+        "artistryItems": [
+          {
+            "ruleId": "artistry_start_with_acro",
+            "name": "开场接技巧",
+            "deduction": 0.1
+          },
+          {
+            "ruleId": "artistry_end_with_acro",
+            "name": "收尾无舞蹈",
+            "deduction": 0.1
+          },
+          {
+            "ruleId": "demo-artistry",
+            "name": "全局艺术示例",
+            "deduction": 0.1
+          }
+        ],
+        "artisticDeduction": 0.3,
+        "performanceId": "d9-manual-demo-performance",
+        "isFrozen": true,
+        "status": "completed",
+        "inputKey": "v1:1405:7afef666:bab7efae"
+      },
+      "neutralDeduction": 0.1,
+      "total": 10.4,
+      "inputKey": "v1:1405:7afef666:bab7efae",
+      "status": "completed"
+    }
+  },
+  "playbackMode": "manual_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

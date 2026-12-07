@@ -1,0 +1,369 @@
+{
+  "format": "gymchoreo/example-assets",
+  "schemaVersion": 1,
+  "projectId": "d32-qin-targeted-fixes",
+  "assets": [
+    {
+      "assetId": "ref_qin2025_opening-events-material",
+      "assetVersion": 2,
+      "payloadSHA256": "3c4949abc97c8a758d80568aac56e72e841bbb87cd51c135eea07490fcfb2841",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_opening-hold-material",
+      "assetVersion": 2,
+      "payloadSHA256": "cd998e820d5fc712a850a86779394c24739fb1829713c67b9c586bbdd802480b",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_opening-release-material",
+      "assetVersion": 2,
+      "payloadSHA256": "ae56b3019ce378b672200b8caad7f6294266672446a302aaa44eb1cc2a19210f",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_turn-knee-study",
+      "assetVersion": 1,
+      "payloadSHA256": "426d5511c3dfaced8016a34d5e6333f6a4247f13909e0061991cc54a3875a622",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_turn-step-study",
+      "assetVersion": 1,
+      "payloadSHA256": "043b400127dd064a0fc46442eb98e5fe37d64edf63ad75084267a837427d3c0b",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_pulse-point-study",
+      "assetVersion": 2,
+      "payloadSHA256": "9d642aa61e364a1c3378ebd273f2f290561087c32ba70c6344cc1512feaf2b4c",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_first-source-run-material",
+      "assetVersion": 2,
+      "payloadSHA256": "246b8333da93775972f9a266008326b079ba5f306d455f66f099c08498ca25a3",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_first-landing-recovery-material",
+      "assetVersion": 2,
+      "payloadSHA256": "1aaae833683882107720d1de0461d0420d3e9887a151693773052a58f80187aa",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_rebound-arch-study",
+      "assetVersion": 1,
+      "payloadSHA256": "e4558435fa9a652929cd43643ae1648a58f11b32c04b2f2eaae817c12bbbd282",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_side-kick-study",
+      "assetVersion": 1,
+      "payloadSHA256": "96fd37b0460329f98600ea45059a954cacac65c95d8fdb4578c4c049556ae466",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_forward-step-armline-study",
+      "assetVersion": 1,
+      "payloadSHA256": "7f2b630b1fadeae09269b1c85c35f392172cccc73cbe2f63f8cd9d0eb62f8635",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_held-turn-preparation-material",
+      "assetVersion": 1,
+      "payloadSHA256": "83501eee8af0ea548b855591a7e1f38b4e0f9955eed381084448d94c63286c9c",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_turn-exit-arch-study",
+      "assetVersion": 1,
+      "payloadSHA256": "440c25be4179f0a1e1dfd3265ef57b335b7e4c95007a9eeaa33853ba799594c6",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_point-step-overhead-study",
+      "assetVersion": 1,
+      "payloadSHA256": "469dd8b14a131c8305cfb11e4c53be59dbadb4af950409d240b0fc903987b793",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_corner-arc-pulse-study",
+      "assetVersion": 1,
+      "payloadSHA256": "457f09e9d2653d8303c05293c565584a58b8d10a432e95f006bdd13f7fb0dec0",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_runup-hurdle-study",
+      "assetVersion": 1,
+      "payloadSHA256": "c67975d8574cde09eeda62f5820b16faa2de66288e7ea2b2377fb36fb4d050ae",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_post720_arm-cross-material",
+      "assetVersion": 2,
+      "payloadSHA256": "dc88853c848f3cabc16776bc6e8b117bcd4fa9f40ec44e7d11349f266d55776d",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_post720_point-ring-material",
+      "assetVersion": 1,
+      "payloadSHA256": "af60af60a3f8d19bafe1a073b78bcc21d6135d2781c750654a60dea748493a9c",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_arm-step-preparation-material",
+      "assetVersion": 1,
+      "payloadSHA256": "20380f0468b94779f2ccf90fa39213b39f89fff624f736cbae64c2b9835fd99f",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_overhead-portdebras-material",
+      "assetVersion": 1,
+      "payloadSHA256": "61bb3011983e2dcfcf3f9d85a4556c08853184e909a6cda77d74337c517bd21c",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_between-jumps-walk-material",
+      "assetVersion": 1,
+      "payloadSHA256": "5395d9c8ec6b714b65c2de0c7cc5b67c8dbeb9d7258969ff78d2d85dbcd1ec94",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_popa-preparation-material",
+      "assetVersion": 1,
+      "payloadSHA256": "999a2f4efb95b702e1896ce8ef26008d079000e67366a827647ad5f3e1371e60",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_popa-recovery-material",
+      "assetVersion": 1,
+      "payloadSHA256": "60746b7f973e8e14fe260837eb03f65e14945130d08c6e821b660e81a35ac6e8",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_floor-entry-events-material",
+      "assetVersion": 1,
+      "payloadSHA256": "e3e106adcd0ecc30b6240531ad805b3ad86aa6a8c2ab7ac706bbc66641c5fc41",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_kneeling-backbend-events-material",
+      "assetVersion": 1,
+      "payloadSHA256": "d7990854f2cdbe5c3ca95afd87ecaa944d3bf5a5e1d9a3fd6102344663f7fb39",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_kneel-rise-waist-material",
+      "assetVersion": 1,
+      "payloadSHA256": "6993198624b7aee47d32621f99a64071c764b03c9b6761824d2f9b0534af402e",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_hand-support-side-extension-material",
+      "assetVersion": 1,
+      "payloadSHA256": "d316f945f02db6372183f28482a4a56e6244c227c79f636bb5f227acdb3fa517",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_low-crouch-arm-preparation-material",
+      "assetVersion": 1,
+      "payloadSHA256": "606b636359cebfee08d7f36348200d0d36ed5d6e3fecc76c84ffca38a2703889",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_low-turn-exit-events-material",
+      "assetVersion": 1,
+      "payloadSHA256": "f740c3a56f742641a751cc2ebc5d8781d7a2d11c6acde0162d51367c2785a20f",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_rise-cross-step-material",
+      "assetVersion": 1,
+      "payloadSHA256": "8fabb6c4fab66a36d20ce900ae74dfe80d76c4bd13b41af409bbe84ef7540ffc",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_corner-back-leg-set-material",
+      "assetVersion": 1,
+      "payloadSHA256": "9aa961d32635bdd3feda3cc71fc6300bfc8e3bd2e9f4930fcfe5a3a0fe4fc347",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_last-source-run-material",
+      "assetVersion": 1,
+      "payloadSHA256": "606a872d678f0cf05f90f694045ee88957da108f0deeb5d78f70d4b06de14732",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_last-landing-armline-material",
+      "assetVersion": 2,
+      "payloadSHA256": "4d29efa2439c0895e615a181411df8d118a6d591d41aab24620bc3f6af6aa430",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_late-jump-d32",
+      "assetVersion": 1,
+      "payloadSHA256": "f254e74f6595c5510b3ea6696958e7074933add4ebb88fad2518926dd279e4c4",
+      "role": "unresolved-technical-study",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_late-link-steps-material",
+      "assetVersion": 1,
+      "payloadSHA256": "e377423197c7c83415fc5c98c66d14c67f2240202afad3cbe67558fc5456c98e",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_switch-ring-approach-material",
+      "assetVersion": 1,
+      "payloadSHA256": "ecb73f5a94724c6d3de31786fe2fd105d1494dfcba5365bec95f57c25b40e0e2",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_switch-ring-d32",
+      "assetVersion": 1,
+      "payloadSHA256": "ed87cceb49f9348fbeb8c611197938323ce0c75b1198adffddafb615132f1105",
+      "role": "technical-study",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_closing-hop-events-material",
+      "assetVersion": 1,
+      "payloadSHA256": "f959644bc841d9343696fa59c6a3e4bea5aaa3b9cb385f2daca9d5941ce02e74",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_closing-floor-entry-events-material",
+      "assetVersion": 1,
+      "payloadSHA256": "ae53f32f5f48843920d25110d6401c8bded084f53ccbb7d0c02a7e0a0cf7720a",
+      "role": "decorative",
+      "embedded": true
+    },
+    {
+      "assetId": "ref_qin2025_final-kneeling-lunge-material",
+      "assetVersion": 1,
+      "payloadSHA256": "ad71646f61e113e1f11edd93eb40ccdbc21466277a78372f8e5e33f233a33dc5",
+      "role": "decorative",
+      "embedded": true
+    }
+  ],
+  "nativeSkillInstances": [
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-first-acro-instance-0",
+      "skillId": "3.106",
+      "variantId": "standard",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-first-acro-instance-1",
+      "skillId": "3.107",
+      "variantId": "two-arm",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-first-acro-instance-2",
+      "skillId": "5.402-pike",
+      "variantId": "standard",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-held-turn-instance-0",
+      "skillId": "2.403",
+      "variantId": "d6-2.403-schematic",
+      "acroProfile": null
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-front-tuck-instance-0",
+      "skillId": "4.101-tuck",
+      "variantId": "standard",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-second-acro-instance-0",
+      "skillId": "3.106",
+      "variantId": "standard",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-second-acro-instance-1",
+      "skillId": "3.107",
+      "variantId": "two-arm",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-second-acro-instance-2",
+      "skillId": "5.301-720",
+      "variantId": "d6-5.301-720-schematic",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-split-jump-instance-0",
+      "skillId": "1.307",
+      "variantId": "straddle-full-schematic",
+      "acroProfile": null
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-low-turn-instance-0",
+      "skillId": "2.407",
+      "variantId": "wolf-double-schematic",
+      "acroProfile": null
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-0",
+      "skillId": "3.106",
+      "variantId": "standard",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-1",
+      "skillId": "3.107",
+      "variantId": "two-arm",
+      "acroProfile": "canonical-acro-v1"
+    },
+    {
+      "instanceId": "d26-qin-assembly-review-qin2025-last-salto-instance-0",
+      "skillId": "5.402-pike",
+      "variantId": "standard",
+      "acroProfile": "canonical-acro-v1"
+    }
+  ],
+  "registryRef": "../../assets/reference/qin-xinyi/catalog.json",
+  "automaticAssetUpgrade": false
+}

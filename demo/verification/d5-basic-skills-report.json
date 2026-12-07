@@ -1,0 +1,91 @@
+{
+  "scope": "D5 twelve basic skill mappings, six new floor assets, and independent skill hover previews",
+  "sourceIds": [
+    "chiles2024",
+    "chilesShoulders",
+    "hernandez2016",
+    "carey2024"
+  ],
+  "startedAt": "2026-12-02T08:03:29.879Z",
+  "steps": [
+    {
+      "name": "30 transition cards and 42 separate skill preview cards",
+      "status": "passed"
+    },
+    {
+      "name": "six new floor assets animate in independent hover previews",
+      "status": "passed"
+    },
+    {
+      "name": "all twelve new skill profiles animate on hover without placement or scoring",
+      "status": "passed"
+    },
+    {
+      "name": "new side-lying asset supports native drag undo redo",
+      "status": "passed"
+    },
+    {
+      "name": "fourteen floor clips and twelve skills are all reached during complete playback",
+      "status": "passed"
+    },
+    {
+      "name": "full JSON export and reload preserve clips mappings and null E",
+      "status": "passed"
+    },
+    {
+      "name": "saved unavailable choices require explicit adoption and survive clip undo",
+      "status": "passed"
+    },
+    {
+      "name": "reference competition template remains available with historical scores separate",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Original procedural choreography, not athlete motion capture.",
+    "30 assets implemented; 64-item design is not yet complete.",
+    "Existing skill mapping is 42 of 132.",
+    "Step contact is schematic, not physically solved foot locking.",
+    "Test audio is synthesized; video is silent."
+  ],
+  "playback": {
+    "seen": [
+      "floor-extension-clip-1",
+      "floor-extension-clip-2",
+      "floor-extension-clip-3",
+      "floor-extension-clip-4",
+      "floor-extension-clip-5",
+      "floor-extension-clip-6",
+      "floor-extension-clip-7",
+      "floor-extension-clip-8",
+      "floor-extension-clip-9",
+      "floor-extension-clip-10",
+      "floor-extension-clip-11",
+      "floor-extension-clip-12",
+      "floor-extension-clip-13",
+      "floor-extension-clip-14",
+      "floor-extension-1.101",
+      "floor-extension-1.201",
+      "floor-extension-1.302-switch",
+      "floor-extension-1.106",
+      "floor-extension-1.207",
+      "floor-extension-1.110",
+      "floor-extension-1.111",
+      "floor-extension-1.114",
+      "floor-extension-2.201",
+      "floor-extension-2.301",
+      "floor-extension-2.202",
+      "floor-extension-3.105"
+    ],
+    "lag": 0.11215699999999984,
+    "rate": 1,
+    "expectedInstances": 26
+  },
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-02T08:04:55.106Z"
+}

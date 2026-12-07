@@ -1,0 +1,135 @@
+{
+  "scope": "D12 authored endpoint references, manual alignment and route walking",
+  "startedAt": "2026-12-03T10:57:13.631Z",
+  "steps": [
+    {
+      "name": "01 原始首尾参考轮廓、误差与来源随动作一起导入",
+      "status": "passed"
+    },
+    {
+      "name": "02 显隐蓝色参考不改动作内容或保存状态",
+      "status": "passed"
+    },
+    {
+      "name": "03 手动髋水平微调、撤销与重做保留骨架约束",
+      "status": "passed"
+    },
+    {
+      "name": "04 贴近参考手脚显示实际剩余误差，不伪称全身无缝",
+      "status": "passed"
+    },
+    {
+      "name": "05 首次编辑外部版本保存为新版本，旧嵌入副本保持v1",
+      "status": "passed"
+    },
+    {
+      "name": "06 中间帧禁用端点对齐，参考数据保留供首尾使用",
+      "status": "passed"
+    },
+    {
+      "name": "07 实际编排可重新读取两侧参考，父播放器暂停",
+      "status": "passed"
+    },
+    {
+      "name": "08 新建十二步原创沿线模板，髋XZ由路线控制",
+      "status": "passed"
+    },
+    {
+      "name": "09 独立走步预览沿参考线移动，相机跟随防止小人出框",
+      "status": "passed"
+    },
+    {
+      "name": "10 沿线动作独立悬停预览，不启动成套时钟",
+      "status": "passed"
+    },
+    {
+      "name": "11 拖入第二时间段保留路线空间范围与完整动作身份",
+      "status": "passed"
+    },
+    {
+      "name": "12 路线进度拖动读取实际步态，前后寻址结果一致",
+      "status": "passed"
+    },
+    {
+      "name": "13 步数不足拖入长路线被拒绝，旧片段保持原样",
+      "status": "passed"
+    },
+    {
+      "name": "14 旧固定舞句仍拒绝路线位移，不自动迁移为走步",
+      "status": "passed"
+    },
+    {
+      "name": "15 无效沿线动作导入拒绝，当前编辑资产不丢失",
+      "status": "passed"
+    },
+    {
+      "name": "16 新走步不能直接用原始局部帧生成固定桥接",
+      "status": "passed"
+    },
+    {
+      "name": "17 新旧版本库导出后可合并，身份和版本不重复覆盖",
+      "status": "passed"
+    },
+    {
+      "name": "18 较新外部版本的再次保存不回退到本地旧版本号",
+      "status": "passed"
+    },
+    {
+      "name": "19 完整成套导出再载入保持参考、走步和冻结E分",
+      "status": "passed"
+    },
+    {
+      "name": "20 保存版本保留完整沿线数据，只读回看不允许改编排",
+      "status": "passed"
+    },
+    {
+      "name": "21 小屏可滚动访问参考与走步设置，无横向溢出",
+      "status": "passed"
+    },
+    {
+      "name": "22 完整22秒成套与音乐共用时钟，最终E仍为9.2",
+      "status": "passed"
+    },
+    {
+      "name": "23 沿线放映快照真实导出与文件导入保留完整编排",
+      "status": "passed"
+    },
+    {
+      "name": "24 删除本地版本后修改同版外部动作，版本号只递增一次",
+      "status": "passed"
+    },
+    {
+      "name": "25 刷新后内嵌走步、参考目标和版本记录仍完整",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+    "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+    "motion_workbench.js": "e6b035e5643ab84b0fe23aadca669558663d55f6713a6371fa249da5df4e77b0",
+    "choreography_editor.js": "623a58a24eb1e6359f272ef36a5efa7bcbe0c951a3d42bd1458065ec2cd2f398",
+    "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+    "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+  },
+  "videoClockOrigin": 1796295434078,
+  "summary": {
+    "passed": 25,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T10:58:08.868Z"
+}

@@ -1,0 +1,95 @@
+{
+  "scope": "12 procedural choreography assets, independent hover preview and real browser editing",
+  "sourceIds": [
+    "chiles2024",
+    "chilesShoulders",
+    "hernandez2016",
+    "carey2024"
+  ],
+  "startedAt": "2026-12-02T06:55:08.841Z",
+  "steps": [
+    {
+      "name": "12 named asset cards and animated independent hover previews",
+      "status": "passed"
+    },
+    {
+      "name": "create and split transition into four real UI slots",
+      "status": "passed"
+    },
+    {
+      "name": "click applies stationary dance and native mouse drag applies deer step",
+      "status": "passed"
+    },
+    {
+      "name": "complete turning phrase and stationary finish have separate spatial anchors",
+      "status": "passed"
+    },
+    {
+      "name": "local undo redo and explicit split protection",
+      "status": "passed"
+    },
+    {
+      "name": "posture warning and missing assets do not fabricate scores",
+      "status": "passed"
+    },
+    {
+      "name": "save audio, run all four clips plus a skill on one clock",
+      "status": "passed"
+    },
+    {
+      "name": "JSON export includes stable independent clip instances and evidence",
+      "status": "passed"
+    },
+    {
+      "name": "page reload preserves the saved choreography",
+      "status": "passed"
+    },
+    {
+      "name": "keyboard focus previews without changing saved composition",
+      "status": "passed"
+    },
+    {
+      "name": "Rio reference opens in a new draft and user choreography is preserved",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Original procedural choreography, not athlete motion capture.",
+    "12 assets implemented; 64-item design is not yet complete.",
+    "Existing skill mapping remains 28 of 132.",
+    "Step contact is schematic, not physically solved foot locking.",
+    "Test audio is synthesized; video is silent."
+  ],
+  "playback": {
+    "seen": [
+      "choreo_mx5runjk_1_yzkvqg",
+      "choreo_mx5rup6q_4_doryhz",
+      "choreo_mx5ruo89_2_urzfjm",
+      "choreo_mx5ruoo8_3_9i8exf",
+      "demo-tuck"
+    ],
+    "error": 0.16071299999999766,
+    "expected": [
+      "choreo_mx5runjk_1_yzkvqg",
+      "choreo_mx5ruo89_2_urzfjm",
+      "choreo_mx5ruoo8_3_9i8exf",
+      "choreo_mx5rup6q_4_doryhz"
+    ]
+  },
+  "reloadBefore": {
+    "live": true,
+    "stored": [
+      {
+        "id": "ws_mx5ru4d8_1_d9yjmz1",
+        "plan": true
+      }
+    ]
+  },
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-02T06:56:31.455Z"
+}

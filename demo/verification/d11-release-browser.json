@@ -1,0 +1,75 @@
+{
+  "scope": "D7 release audit: transport, boundaries, metadata, identity and malformed-plan recovery",
+  "sourceIds": [
+    "chiles2024",
+    "chilesShoulders",
+    "hernandez2016",
+    "carey2024"
+  ],
+  "startedAt": "2026-12-03T02:52:42.318Z",
+  "steps": [
+    {
+      "name": "actual handspring profile names appear in the variant selector",
+      "status": "passed"
+    },
+    {
+      "name": "unknown saved variants remain visibly selected and export unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "remove music then export does not resurrect the previous metadata",
+      "status": "passed"
+    },
+    {
+      "name": "an invalid replacement music file clears the active-loaded status",
+      "status": "passed"
+    },
+    {
+      "name": "runtime audio errors clear loaded status and stale error callbacks cannot clear a new file",
+      "status": "passed"
+    },
+    {
+      "name": "closing at the end of a tail gap cannot jump back to the previous skill",
+      "status": "passed"
+    },
+    {
+      "name": "malformed plan open failure leaves no modal or changed document",
+      "status": "passed"
+    },
+    {
+      "name": "play pause seek view changes and rate use one audio clock",
+      "status": "passed"
+    },
+    {
+      "name": "3D editing preserves E reports, fault instances and stored history",
+      "status": "passed"
+    },
+    {
+      "name": "history mode keeps editor controls read-only",
+      "status": "passed"
+    },
+    {
+      "name": "narrow-screen layout can reach and play the stage",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Original procedural choreography, not athlete motion capture.",
+    "64 assets implemented; individual variants and professional review are incomplete.",
+    "Existing skill mapping is 132 of 132.",
+    "Step contact is schematic, not physically solved foot locking.",
+    "Test audio is synthesized; video is silent."
+  ],
+  "sourceHashes": {
+    "motion_plan.js": "fef911ad371e13bc4e7c1c1d5c539f354384598faaf4512309e14c26d9b2898a",
+    "motion_workbench.js": "db1d3fd5105927ef1e0d92eb70c8e8177b61e5de4408c582c74b66d0ec5a0b1e"
+  },
+  "videoClockOrigin": 1796266362889,
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T02:53:10.877Z"
+}

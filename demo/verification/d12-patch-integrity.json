@@ -1,0 +1,9 @@
+{
+  "base": "D11 / v2.3.0",
+  "target": "D12 / v2.4.0",
+  "baselineRecoveryMapMatched": true,
+  "allChangedBytesChecked": true,
+  "appliedPatchEqualsTargetFileMap": true,
+  "removedFiles": [],
+  "method": "Re-read zip entries, verify baseline hash for every modified file, apply only changed/new entries to D11 complete recovered file map; compare with final target map. Manifest hashes each payload file."
+}

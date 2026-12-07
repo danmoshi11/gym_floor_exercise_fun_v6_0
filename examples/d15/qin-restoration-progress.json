@@ -1,0 +1,79 @@
+{
+  "source": {
+    "fileName": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+    "duration": 101.517642,
+    "sha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+    "event": "2025全国体操锦标赛女子全能决赛",
+    "athlete": "秦心怡",
+    "timebase": "seconds-from-uploaded-file-start",
+    "method": "manual-frame-observation-and-authored-schematic-keyframes",
+    "reviewed": false
+  },
+  "goal": "画板动作/路线 → D分 → 同一音乐时钟2D/3D完整播放",
+  "newFloorVersions": [
+    {
+      "assetId": "ref_qin2025_seated-to-kneel",
+      "assetVersion": 1,
+      "start": 61.8,
+      "end": 63.2,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    },
+    {
+      "assetId": "ref_qin2025_floor-bridge",
+      "assetVersion": 1,
+      "start": 63.2,
+      "end": 65.4,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    },
+    {
+      "assetId": "ref_qin2025_kneeling-arms",
+      "assetVersion": 1,
+      "start": 65.4,
+      "end": 67.5,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    },
+    {
+      "assetId": "ref_qin2025_low-side-reach",
+      "assetVersion": 2,
+      "start": 67.5,
+      "end": 71.7,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    },
+    {
+      "assetId": "ref_qin2025_low-turn-reach",
+      "assetVersion": 2,
+      "start": 71.8,
+      "end": 74.1,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    },
+    {
+      "assetId": "ref_qin2025_seated-return",
+      "assetVersion": 1,
+      "start": 94,
+      "end": 95.5,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    },
+    {
+      "assetId": "ref_qin2025_final-lunge",
+      "assetVersion": 2,
+      "start": 95.5,
+      "end": 97.7,
+      "rig": "schematic-15-floor-v1",
+      "status": "schematic-adaptation-not-original"
+    }
+  ],
+  "pending": [
+    "精确技巧串识别与FIG编号核对",
+    "跳跃/转体精确变体与时间/路线",
+    "未覆盖舞句及全套端点/朝向连续性",
+    "完整背弓/足尖/人体碰撞及专业审核",
+    "单机位深度与遮挡仍需AI推断并保留标记"
+  ],
+  "notCompleteRoutine": true
+}

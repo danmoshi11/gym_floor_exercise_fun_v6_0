@@ -1,0 +1,329 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "d8-editor-example-a",
+  "revision": 0,
+  "metadata": {
+    "name": "A · 地面舞句编排",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "本项目原创示意编舞；非运动员原版，不含真实比赛音乐。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "d8-editor-example-a",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "floor-chain-transition",
+          "start": 0,
+          "end": 24
+        },
+        {
+          "trackId": "floor-chain-skill-0",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "trackId": "floor-chain-skill-1",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "floor-chain-4.103",
+          "skillId": "4.103",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "front-aerial-stepout-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-chain-2.101",
+          "skillId": "2.101",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "single-leg-low-schematic",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": [
+        {
+          "clipId": "floor-chain-clip-1",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.dance.25",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 3,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-2",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.dance.27",
+          "assetVersion": 1,
+          "startOffset": 3,
+          "endOffset": 6,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-3",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.dance.19",
+          "assetVersion": 1,
+          "startOffset": 6,
+          "endOffset": 9,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-4",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.bridge.sit-lie",
+          "assetVersion": 1,
+          "startOffset": 9,
+          "endOffset": 12,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-5",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.dance.24",
+          "assetVersion": 1,
+          "startOffset": 12,
+          "endOffset": 15,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-6",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.bridge.lie-sit",
+          "assetVersion": 1,
+          "startOffset": 15,
+          "endOffset": 18,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-7",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.dance.28",
+          "assetVersion": 1,
+          "startOffset": 18,
+          "endOffset": 21,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-chain-clip-8",
+          "trackId": "floor-chain-transition",
+          "assetId": "choreo.dance.26",
+          "assetVersion": 1,
+          "startOffset": 21,
+          "endOffset": 24,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "floor-chain-transition",
+        "trackId": "floor-chain-transition",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 24
+      },
+      {
+        "id": "floor-chain-skill-0",
+        "trackId": "floor-chain-skill-0",
+        "trackIndex": 1,
+        "name": "前挺",
+        "startTime": 24,
+        "endTime": 26
+      },
+      {
+        "id": "floor-chain-skill-1",
+        "trackId": "floor-chain-skill-1",
+        "trackIndex": 2,
+        "name": "立转360",
+        "startTime": 26,
+        "endTime": 28
+      }
+    ],
+    "editorExample": {
+      "version": 1,
+      "source": "examples/choreography/floor-chain.json",
+      "purpose": "独立成套和工作草稿核查；程序化编排示意，并非运动员比赛复刻"
+    }
+  },
+  "tracks": [
+    {
+      "id": "floor-chain-transition",
+      "type": "transit",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 24
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-chain-skill-0",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 470,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.103",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Free (aerial) walkover fwd",
+          "nameZh": [
+            "前挺",
+            "挺身前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_103.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "floor-chain-4.103"
+        }
+      ],
+      "audioSync": {
+        "startTime": 24,
+        "endTime": 26
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-chain-skill-1",
+      "type": "point",
+      "points": [
+        {
+          "x": 470,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.101",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "1/1 turn (360°) on one leg - free leg optional below horizontal",
+          "nameZh": [
+            "立转360",
+            "自由腿低于水平立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_101.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "floor-chain-2.101"
+        }
+      ],
+      "audioSync": {
+        "startTime": 26,
+        "endTime": 28
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": true,
+  "isViewing": false
+}

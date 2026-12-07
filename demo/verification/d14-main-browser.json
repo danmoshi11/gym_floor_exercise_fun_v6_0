@@ -1,0 +1,176 @@
+{
+  "scope": "D14 uploaded-video reference assets, direct clip editing, gait styles, portable project package",
+  "startedAt": "2026-12-03T09:51:20.939Z",
+  "steps": [
+    {
+      "name": "01 原D13成套打开，新增15个参考舞句保留来源范围",
+      "status": "passed",
+      "videoStart": 4.989,
+      "videoEnd": 7.332
+    },
+    {
+      "name": "02 真实拖入参考舞句，父编排待保存而旧成套与评分不变",
+      "status": "passed",
+      "videoStart": 7.332,
+      "videoEnd": 8.721
+    },
+    {
+      "name": "03 从当前片段直接编辑独立副本，父播放器暂停",
+      "status": "passed",
+      "videoStart": 8.721,
+      "videoEnd": 9.832
+    },
+    {
+      "name": "04 保存新版本并只替换所选片段，仍需保存父编排",
+      "status": "passed",
+      "videoStart": 9.833,
+      "videoEnd": 11.559
+    },
+    {
+      "name": "05 替换可撤销重做，旧资产与历史不受影响",
+      "status": "passed",
+      "videoStart": 11.559,
+      "videoEnd": 13.927
+    },
+    {
+      "name": "06 只保存到库不自动替换片段，旧嵌入版本保持",
+      "status": "passed",
+      "videoStart": 13.928,
+      "videoEnd": 15.344
+    },
+    {
+      "name": "07 目标片段变更时拒绝旧编辑回填，独立库和评分不被覆盖",
+      "status": "passed",
+      "videoStart": 15.344,
+      "videoEnd": 17
+    },
+    {
+      "name": "08 v3沿线片段可以直接编辑，路线范围与clipId保留",
+      "status": "passed",
+      "videoStart": 17,
+      "videoEnd": 19.422
+    },
+    {
+      "name": "09 未修改也显式另存新版本，不复用外部旧版本身份",
+      "status": "passed",
+      "videoStart": 19.424,
+      "videoEnd": 22.304
+    },
+    {
+      "name": "10 只读记录禁止片段编辑，仍允许独立预览",
+      "status": "passed",
+      "videoStart": 22.305,
+      "videoEnd": 23.884
+    },
+    {
+      "name": "11 三种新步型可实际创建、预览并导出，支撑时序可见",
+      "status": "passed",
+      "videoStart": 23.885,
+      "videoEnd": 30.496
+    },
+    {
+      "name": "12 统一工程下载包含真实音频字节、所有内嵌版本和冻结评分",
+      "status": "passed",
+      "videoStart": 30.496,
+      "videoEnd": 32.689
+    },
+    {
+      "name": "13 完整放映编辑镜头并导出工程，音乐与镜头共用时钟",
+      "status": "passed",
+      "videoStart": 32.689,
+      "videoEnd": 38.105
+    },
+    {
+      "name": "14 从真实工程文件入口恢复，旧JSON入口继续兼容",
+      "status": "passed",
+      "videoStart": 38.105,
+      "videoEnd": 41.796
+    },
+    {
+      "name": "15 原速完整放映恢复工程，末帧E=9.2、时钟与存档不变",
+      "status": "passed",
+      "videoStart": 41.796,
+      "videoEnd": 66.481
+    },
+    {
+      "name": "16 篡改音频工程导入失败，当前草稿和历史保持原样",
+      "status": "passed",
+      "videoStart": 66.481,
+      "videoEnd": 67.329
+    },
+    {
+      "name": "17 不可解码或过短音乐在提交前拒绝，当前草稿保持",
+      "status": "passed",
+      "videoStart": 67.329,
+      "videoEnd": 67.885
+    },
+    {
+      "name": "18 慢工程不能覆盖后选择的JSON，两个入口共用导入序号",
+      "status": "passed",
+      "videoStart": 67.885,
+      "videoEnd": 69.728
+    },
+    {
+      "name": "19 换草稿不继承其他成套的音乐和镜头",
+      "status": "passed",
+      "videoStart": 69.728,
+      "videoEnd": 72.035
+    },
+    {
+      "name": "20 全15舞句首中尾实际3D渲染并原速完整播放选段合集",
+      "status": "passed",
+      "videoStart": 72.035,
+      "videoEnd": 136.251
+    },
+    {
+      "name": "21 刷新后成套仍保存，重新打开工程恢复二进制音频与镜头",
+      "status": "passed",
+      "videoStart": 136.252,
+      "videoEnd": 144.389
+    },
+    {
+      "name": "22 工程写入失败保持草稿、历史和原工作附件，不误报成功",
+      "status": "passed",
+      "videoStart": 144.389,
+      "videoEnd": 145.132
+    },
+    {
+      "name": "23 小屏工程入口与直接片段创作仍可操作",
+      "status": "passed",
+      "videoStart": 145.132,
+      "videoEnd": 146.788
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "reference_motion_assets.js": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+    "project_archive.js": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+    "project_session.js": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+    "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "motion_rig.js": "f6cd3dd3d18977cbff32a2b8771471a4bf00d70afc6e9880917a7f3ed489fa21",
+    "pose_studio.js": "888df94628ddf2f29052da3cd14c454635f7eafde3fdb081b9961b370fb9182c",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "5744f9b6da71fde2b0283d5a7e4ca7ec889211dc9f743de59015b2daa69fb985",
+    "motion_workbench.js": "4644eb1a65fe791e8764aa90c06d57508902e4d2eb9bcf99d74fa432e59b8504",
+    "choreography_editor.js": "a7e95ef596a38dd9527636108a0232ce56bdb19764dd27346c3b50c80e793142",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+    "routine_view.js": "088e5f9cb8229b17b1f6489ce170e30f5873fba326c56f2bfa37b96c30b052e4"
+  },
+  "videoClockOrigin": 1796291481305,
+  "summary": {
+    "passed": 23,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T09:53:49.694Z"
+}

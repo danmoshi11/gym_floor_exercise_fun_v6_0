@@ -1,0 +1,254 @@
+{
+  "base": "D9 / v2.1.0",
+  "target": "D10 / v2.2.0",
+  "format": "changed-files-only",
+  "requires": "A complete D9 project; not original GitHub baseline",
+  "removedFiles": [],
+  "files": [
+    {
+      "path": "ASSET_COVERAGE.md",
+      "operation": "modified",
+      "d9Sha256": "f4f9ba7fb19f7d270d3e1a364ebd933be88a70f761c32a6e08c73eddac43b0c8",
+      "sha256": "6fc33f56553fdc2a102549b82e7647e305c97069584c1a9a9075ff4813f4a4f6",
+      "bytes": 15860
+    },
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "operation": "modified",
+      "d9Sha256": "5d2abac17f5a8521e0a5f377b30e243b5bedad6f2de50d7f2053dfada9db4eaa",
+      "sha256": "8b552b9e6c7ec0b0e41a98af540cd0ce4e068b53999f1891245f3f4154b34a29",
+      "bytes": 9217
+    },
+    {
+      "path": "UPDATE_D10_CREATIVE_TOOLS.md",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "7ce8c397ca1ad266e34ddfb9c0a058f196faeecea70b4fa1f74014436a6d0fc4",
+      "bytes": 7436
+    },
+    {
+      "path": "camera_track.js",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "2d3f302467dc2bc4e526836de610acd2f75ef654ac78b6a76154fd96591771b4",
+      "bytes": 3533
+    },
+    {
+      "path": "choreography_editor.js",
+      "operation": "modified",
+      "d9Sha256": "239013bb05f2324b7601903d66a3e0e70ba03a2218371e6750829d2ff4331d8d",
+      "sha256": "995cab21032427a91b8def7d185cbcac33cacb48a13029549a3906711efb2629",
+      "bytes": 16243
+    },
+    {
+      "path": "choreography_plan.js",
+      "operation": "modified",
+      "d9Sha256": "7a9458f31ca05b7cd03e96d250aefc5befaf75bd76d01b8a614c525ec83da314",
+      "sha256": "c9dd500b34f4195e8b205cc1e4934b508f7ef69cb2bf9adec36bade13ef90eb5",
+      "bytes": 10499
+    },
+    {
+      "path": "demo/README.md",
+      "operation": "modified",
+      "d9Sha256": "fa6bd50394dcf53fbe3c2bd3b5b9db0b303a7c70dc77823bb803d5c15641c336",
+      "sha256": "40cc3b211ce90748c6ed8af9468a14dca775d8ac323071f6307857a71902ae1b",
+      "bytes": 18169
+    },
+    {
+      "path": "demo/creative-flow.cjs",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "b3b942bc6d452fb9b3fa4e421512a3b7fa82371a8483f66249a697337ad7d1b4",
+      "bytes": 26277
+    },
+    {
+      "path": "demo/package.json",
+      "operation": "modified",
+      "d9Sha256": "225abf0c8ff9280240ffdb6110fe290a516461226b949499303175e99526dc40",
+      "sha256": "dc054f9501f2ec053af71217de92f5f75fb863a4099d96a4d9edd4d546fed489",
+      "bytes": 1924
+    },
+    {
+      "path": "demo/run-creative.cmd",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "488a21f77d488736976da2e979fabf533f7348f403b01ddc521fd8fc76836b05",
+      "bytes": 84
+    },
+    {
+      "path": "demo/verification/d10-creative-browser.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "d4a7a5f1b9ecbe8fb9699d6c7e4c8f15b6b86a52ac5eb408624cb5bae142db91",
+      "bytes": 4580
+    },
+    {
+      "path": "demo/verification/d10-editor-browser.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "7bd89e393ed6df38ea2edd7c35c305da6daa81f955c2a29d2e884d630898cae8",
+      "bytes": 8358
+    },
+    {
+      "path": "demo/verification/d10-full-browser.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "fb95baeb0fbbe297faf2beb0a06bab66ae67f896dc831cdc8c9265e38372471c",
+      "bytes": 8646
+    },
+    {
+      "path": "demo/verification/d10-logic-results.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "ee73fa076d9bc1860ad295f2d96e5c8a06ec8e4157614f3a98392efc27290e54",
+      "bytes": 1210
+    },
+    {
+      "path": "demo/verification/d10-performance-browser.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "66b4649078bcab726a018c8b87c56829ca2ae0fa4b8d84fbfec8435466373e90",
+      "bytes": 3828
+    },
+    {
+      "path": "demo/verification/d10-pose-compatibility.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "607a6de641068d885d1793a7007088aaad6fbf3314ab483adeffbaf47645c5e7",
+      "bytes": 306
+    },
+    {
+      "path": "demo/verification/d10-release-browser.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "1fdcb40667b9c38a55db1906b33970a3f6ea398f92018bac9c112c2a880fb540",
+      "bytes": 2309
+    },
+    {
+      "path": "demo/verification/d10-validation-summary.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "665319f1606b4fbe146512fecd519539866082b33f5d08b7578ddd371e0f792a",
+      "bytes": 3087
+    },
+    {
+      "path": "editor_policy.js",
+      "operation": "modified",
+      "d9Sha256": "ccf7d576ed06fad016984fdd1390c4afd355f97426778b8522a7d2c6d2f577f1",
+      "sha256": "c851ec4abdee3bb7c8711b776a5f73c9d4ae03a5dc53c2fe3caf9d658d59e640",
+      "bytes": 4356
+    },
+    {
+      "path": "examples/creative/d10-creative-replay.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "25bd79facfc70c881c0bd6a7fc40500cff3d4cd5d38d90ceab5fed82c17179df",
+      "bytes": 51384
+    },
+    {
+      "path": "examples/creative/d10-creative-routine.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "7f43e73b38676236467fc1b4d8e15d976ec0bf24d2f1ad9dddc30be222881836",
+      "bytes": 30420
+    },
+    {
+      "path": "examples/creative/d10-custom-wave.json",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "e95d6e4a93aed35b887608dc930d1047efccb4acdb8e735b06fe05ef7f5ced43",
+      "bytes": 7151
+    },
+    {
+      "path": "index.html",
+      "operation": "modified",
+      "d9Sha256": "18ea675304142a2b11a91461046140076d91648e345cc406a35b127525c7e0db",
+      "sha256": "84caf36c9b10e9d0a880a33d4766e62e3043dfc7ab844dc112768037187bcb05",
+      "bytes": 125667
+    },
+    {
+      "path": "motion_renderer.js",
+      "operation": "modified",
+      "d9Sha256": "5b99ee0f0c0ec8d3e30dc74cc4b7d34f2c9bd9a38f69e2cf9e6b8346037c92ec",
+      "sha256": "196ff80303e5dce13927172ac6e0c7221fb56b9c9e3af9a71b57cd036bbcdd6f",
+      "bytes": 13288
+    },
+    {
+      "path": "motion_rig.js",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "f142cd49815c0ec74aaf47ac1f42bafec66a65a0a834b3d0358519b58028d5e7",
+      "bytes": 8319
+    },
+    {
+      "path": "motion_workbench.js",
+      "operation": "modified",
+      "d9Sha256": "a486b74abf6903580e8286c5b8be05246ab679cfa85f946215d77813feb14f79",
+      "sha256": "b1e9eb10a1e6ae5ba25d7f0b6ca2d27b47664855209c968de835c7fc828acc37",
+      "bytes": 23609
+    },
+    {
+      "path": "performance_replay.js",
+      "operation": "modified",
+      "d9Sha256": "dd39674a8d2ad32c1e227b054f5ac708460369068a02a2c698e03a894387c429",
+      "sha256": "50bd67c7e31ac6bf629d45f6717115963d7d568d3f06dfaf138536e7bd21b297",
+      "bytes": 7799
+    },
+    {
+      "path": "performance_stage.css",
+      "operation": "modified",
+      "d9Sha256": "6acd53f2ccb37db9958935226171abe400afa828757f8fd00c5a66f66f2b6798",
+      "sha256": "8df8f600c85cbabbf7470055c929d9700a252146095a5a94c2e5334f944c3f6d",
+      "bytes": 5401
+    },
+    {
+      "path": "performance_stage.js",
+      "operation": "modified",
+      "d9Sha256": "769a567285484b444ba44e6fbbbb8f60edddac97517a24d2778e6e744bca9cc4",
+      "sha256": "8c0145bddcff4ef36bbac2b73152dcc0eeafd1f720d8ad10caea7d4e00566bfd",
+      "bytes": 23548
+    },
+    {
+      "path": "pose_studio.css",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "aa22c6678eb65729362dba5a7f1f36931227852d660f88dc488e22b964b910ad",
+      "bytes": 2289
+    },
+    {
+      "path": "pose_studio.js",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "031cd9fc52ce37929d96453d1b69209f7ce6a82b37c638c31d4010a0a40643bb",
+      "bytes": 16886
+    },
+    {
+      "path": "routine_view.js",
+      "operation": "modified",
+      "d9Sha256": "c9519c0f1e5b9e749185d35104de772a36610bdcd2e8823907e9af7d8e6c032e",
+      "sha256": "259c436cbcd14b243619ce8c6c7453a00a9fd4a16773af672f561ad7fa527536",
+      "bytes": 14741
+    },
+    {
+      "path": "scripts/build-creative-examples.cjs",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "a9b8ce1c02c72df0e48dcb2b24b8f64e6f54c63f743cdb4b79e8e87b8f44f692",
+      "bytes": 2169
+    },
+    {
+      "path": "tests/creative_tools.cjs",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "c11fd525fcc6c4ae539c2c612c8bc80bf443d56049060edc79f16ebdda8cda8c",
+      "bytes": 11748
+    },
+    {
+      "path": "visual_effects.js",
+      "operation": "added",
+      "d9Sha256": null,
+      "sha256": "b6ab26016046b6a9ae1b8051900387b24afaf554e86257182a3b4bfe792a88a8",
+      "bytes": 2568
+    }
+  ]
+}

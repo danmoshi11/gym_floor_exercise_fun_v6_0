@@ -1,0 +1,102 @@
+{
+  "suites": [
+    {
+      "file": "tests/asset_expansion.cjs",
+      "passed": 14,
+      "failed": 0,
+      "summary": "{\"passed\":14,\"failed\":0}"
+    },
+    {
+      "file": "tests/basic_skills.cjs",
+      "passed": 16,
+      "failed": 0,
+      "summary": "{\"passed\":16,\"failed\":0}"
+    },
+    {
+      "file": "tests/choreography.cjs",
+      "passed": 19,
+      "failed": 0,
+      "summary": "{\"passed\":19,\"failed\":0}"
+    },
+    {
+      "file": "tests/creative_tools.cjs",
+      "passed": 41,
+      "failed": 0,
+      "summary": "{\"passed\":41,\"failed\":0}"
+    },
+    {
+      "file": "tests/d11_features.cjs",
+      "passed": 51,
+      "failed": 0,
+      "summary": "{\"passed\":51,\"failed\":0}"
+    },
+    {
+      "file": "tests/d12_features.cjs",
+      "passed": 26,
+      "failed": 0,
+      "summary": "{\"passed\":26,\"failed\":0}"
+    },
+    {
+      "file": "tests/final_assets.cjs",
+      "passed": 30,
+      "failed": 0,
+      "summary": "{\"passed\":30,\"failed\":0}"
+    },
+    {
+      "file": "tests/motion_plan.cjs",
+      "passed": 17,
+      "failed": 0,
+      "summary": "17 motion tests passed"
+    },
+    {
+      "file": "tests/performance_replay.cjs",
+      "passed": 31,
+      "failed": 0,
+      "summary": "{\"passed\":31,\"failed\":0}"
+    },
+    {
+      "file": "tests/preview3d.cjs",
+      "passed": 13,
+      "failed": 0,
+      "summary": "13 tests passed"
+    },
+    {
+      "file": "tests/preview3d_viewer.cjs",
+      "passed": 9,
+      "failed": 0,
+      "summary": "9 UI smoke checks passed (mock DOM)"
+    },
+    {
+      "file": "tests/real_routines.cjs",
+      "passed": 12,
+      "failed": 0,
+      "summary": "12 reference-routine checks passed"
+    },
+    {
+      "file": "tests/release_readiness.cjs",
+      "passed": 4,
+      "failed": 0,
+      "summary": "{\"passed\":4,\"failed\":0}"
+    },
+    {
+      "file": "tests/routine_regression.cjs",
+      "passed": 62,
+      "failed": 0,
+      "summary": "{\"passed\":62,\"failed\":0}"
+    },
+    {
+      "file": "tests/salto_turn_assets.cjs",
+      "passed": 25,
+      "failed": 0,
+      "summary": "{\"passed\":25,\"failed\":0}"
+    },
+    {
+      "file": "tests/scoring_regression.cjs",
+      "passed": 42,
+      "failed": 0,
+      "summary": "{\"passed\":42,\"failed\":0}"
+    }
+  ],
+  "totalCodeChecks": 412,
+  "demoSelfChecks": 28
+}

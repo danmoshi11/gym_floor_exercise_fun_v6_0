@@ -1,0 +1,132 @@
+{
+  "projectId": "d32-qin-targeted-fixes",
+  "derived": true,
+  "skills": [
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-first-acro",
+      "instanceId": "d26-qin-assembly-review-qin2025-first-acro-instance-0",
+      "skillId": "3.106",
+      "name": "踺子",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-first-acro",
+      "instanceId": "d26-qin-assembly-review-qin2025-first-acro-instance-1",
+      "skillId": "3.107",
+      "name": "小翻",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-first-acro",
+      "instanceId": "d26-qin-assembly-review-qin2025-first-acro-instance-2",
+      "skillId": "5.402-pike",
+      "name": "后屈两周",
+      "difficulty": "D",
+      "catalogValue": "0.40",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-held-turn",
+      "instanceId": "d26-qin-assembly-review-qin2025-held-turn-instance-0",
+      "skillId": "2.403",
+      "name": "高举腿720",
+      "difficulty": "D",
+      "catalogValue": "0.40",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-front-tuck",
+      "instanceId": "d26-qin-assembly-review-qin2025-front-tuck-instance-0",
+      "skillId": "4.101-tuck",
+      "name": "前团",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-second-acro",
+      "instanceId": "d26-qin-assembly-review-qin2025-second-acro-instance-0",
+      "skillId": "3.106",
+      "name": "踺子",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-second-acro",
+      "instanceId": "d26-qin-assembly-review-qin2025-second-acro-instance-1",
+      "skillId": "3.107",
+      "name": "小翻",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-second-acro",
+      "instanceId": "d26-qin-assembly-review-qin2025-second-acro-instance-2",
+      "skillId": "5.301-720",
+      "name": "后直720",
+      "difficulty": "C",
+      "catalogValue": "0.30",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-split-jump",
+      "instanceId": "d26-qin-assembly-review-qin2025-split-jump-instance-0",
+      "skillId": "1.307",
+      "name": "劈叉360",
+      "difficulty": "C",
+      "catalogValue": "0.30",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-low-turn",
+      "instanceId": "d26-qin-assembly-review-qin2025-low-turn-instance-0",
+      "skillId": "2.407",
+      "name": "蹲转720",
+      "difficulty": "D",
+      "catalogValue": "0.40",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-last-roundoff",
+      "instanceId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-0",
+      "skillId": "3.106",
+      "name": "踺子",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-last-roundoff",
+      "instanceId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-1",
+      "skillId": "3.107",
+      "name": "小翻",
+      "difficulty": "A",
+      "catalogValue": "0.10",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-last-salto",
+      "instanceId": "d26-qin-assembly-review-qin2025-last-salto-instance-0",
+      "skillId": "5.402-pike",
+      "name": "后屈两周",
+      "difficulty": "D",
+      "catalogValue": "0.40",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    },
+    {
+      "trackId": "d26-qin-assembly-review-qin2025-switch-ring",
+      "instanceId": "d26-qin-assembly-review-qin2025-switch-ring-instance-0",
+      "skillId": "1.305",
+      "name": "交换腿结环",
+      "difficulty": "C",
+      "catalogValue": "0.30",
+      "classificationStatus": "existing-editor-selection-not-professional-verification"
+    }
+  ]
+}

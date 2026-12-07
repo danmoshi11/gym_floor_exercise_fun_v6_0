@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "name": "01 delayed JSON pack never publishes partial cards or invalidates embedded playback",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "browser": "131.0.6778.204",
+  "failed": "page.waitForFunction: Timeout 30000ms exceeded.\n    at main (/workspace/scratch/470f00522f7e/work/current/demo/json-assets-flow.cjs:3:62)\n    at async /workspace/scratch/470f00522f7e/work/current/demo/json-assets-flow.cjs:8:24"
+}

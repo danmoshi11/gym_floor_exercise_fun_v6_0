@@ -1,0 +1,16 @@
+{
+  "format": "gymchoreo/example-playback-reference",
+  "schemaVersion": 1,
+  "projectRef": "project.gymproject",
+  "projectSHA256": "e71a6f74824eea040fe472aeeed217151c6897aafc44dedf6c53bfd318e07c6b",
+  "duration": 96.25,
+  "viewSource": "same project routes + motionPlan + embedded audio; not an independent editable timeline",
+  "presentation": {
+    "schemaVersion": 1,
+    "visualEffects": false,
+    "cameraTrack": {
+      "schemaVersion": 1,
+      "shots": []
+    }
+  }
+}

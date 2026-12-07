@@ -1,0 +1,45 @@
+{
+  "release": "D7 / v1.9",
+  "catalogIds": 132,
+  "representativeMappings": 132,
+  "missingInternalIds": 0,
+  "choreographyAssets": 64,
+  "newTechniqueMappings": 45,
+  "newChoreographyAssets": 26,
+  "logicChecks": 222,
+  "demoSupportChecks": 28,
+  "newBrowserChecks": 9,
+  "legacyBrowserChapters": 27,
+  "pageErrors": 0,
+  "playback": {
+    "duration": 220.4,
+    "rate": 1,
+    "visitedInstances": 78,
+    "expectedInstances": 78,
+    "maxSampledClockLag": 0.08049299999998993
+  },
+  "limitations": [
+    "Only one representative preset per current internal ID, not all variants or the complete FIG catalog",
+    "No professional technical review or motion capture",
+    "Staged interpolation, no full IK, collision/force solver or contact locking",
+    "No automatic arbitrary skill-to-skill blending; front support and quarter-turn exits require manual choreography",
+    "No mobile/weak-device acceptance"
+  ],
+  "sourceHashes": {
+    "data.js": "656de81a59ffca72a77f4fc853f4eea2dfa73d7488f79090a3effcee82d971de",
+    "motion_plan.js": "36f6ef97c1adec46a69b46deb34f2b638599bfa59aa15ac9b6b99ae8b56192af",
+    "motion_renderer.js": "d9bb76264ad22f404daaf1b4aabe2cdc02f0944c1e2c0c1517d14eee9bb8a013",
+    "technical_poses.js": "4b204e368c64cc9f1780f577a8c72d3c2e0a5e3e037aadd3d1e220ece60f4f23",
+    "choreography_studies.js": "6b5a3c960d75e9438314d1499818cf9a9c3596a3564020be8af7bbc69ae9ef4d",
+    "choreography_assets.js": "25d6acf4b35e442198e91dc47a95cea5b1854d9e1791b0593610b40fb0165f89",
+    "choreography_plan.js": "7a9458f31ca05b7cd03e96d250aefc5befaf75bd76d01b8a614c525ec83da314",
+    "choreography_editor.js": "239013bb05f2324b7601903d66a3e0e70ba03a2218371e6750829d2ff4331d8d",
+    "motion_workbench.js": "c255eb9acc14376d6581caa6272ed951528db070cc16b9c735e507669d73b0f1",
+    "index.html": "b568ee22d37b71bc37eaf6cdbf7b85ec4331035dbadea3f97f5626791ef6e0d4"
+  },
+  "video": {
+    "durationSeconds": 293.28,
+    "silent": true,
+    "sameRecordingMagnifiedInset": true
+  }
+}

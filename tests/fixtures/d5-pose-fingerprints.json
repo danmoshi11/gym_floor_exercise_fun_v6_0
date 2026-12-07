@@ -1,0 +1,303 @@
+{
+  "scope": "D5 original profiles and poses; 42*5 + 30*2*5 = 510 pose samples",
+  "progress": [
+    0,
+    0.17,
+    0.5,
+    0.83,
+    1
+  ],
+  "heading": 0.3,
+  "skills": {
+    "3.106": {
+      "profile": "82c24f90def9112f798595e1a2865f35f0caf12f1513c10d32eb64692bd20295",
+      "poses": "b6972c0be721bd1f57f5fa285de6833feff610cd6bf34bd5dd97396c0fe9748e"
+    },
+    "3.107": {
+      "profile": "61580c0415f80edb90b814001deec00084ab09e7bb34515c23335803997c1cb1",
+      "poses": "8af9111d5763173205a96135874d14eaf05d82868be4bd47c0d7689f068b6517"
+    },
+    "4.101-tuck": {
+      "profile": "2a4bf183472c5e89f4c1668036fcd0289df1de6dcccf38423d977d5acc8a9286",
+      "poses": "83691513c605f0bb77c75aa58bdb8910ca5f87885328d015edd51ec529703a9a"
+    },
+    "4.101-pike": {
+      "profile": "a24fd8c82498ae15bc769ec7d97b0dacf89b2757efef34234cc28c9e1f1260a6",
+      "poses": "23735373efc5092c548cb0ec15250d091c1d194dd02d4a5f297344763ba12677"
+    },
+    "4.202": {
+      "profile": "e171190ee195f856d17f3e4ba3081f1caa48b0fbce44e57ed822e415ac0c3dff",
+      "poses": "5af5984bb4ff758546e6f31f8ded432f56bf98cbf50b418406a1f452d2ace9e1"
+    },
+    "5.101-tuck": {
+      "profile": "ec01cfcd4a466138b2da044d6767a72a41de7a26842283b3c0bc3c7abadf2548",
+      "poses": "a0c6f33229c1f6a42e42efcadbe6d11272fc2f5b7baa4c35fef0e561970e4171"
+    },
+    "5.101-pike": {
+      "profile": "44862071661d3f4702bbc7078f53a11af301a24f808250512a9bad025358d834",
+      "poses": "9e05b24db6a61dd709d86f0e890b0c455d40c5d971c41af1d4ff90243fe9f3d1"
+    },
+    "5.101-layout": {
+      "profile": "7ad45adb120be30552f864f8d795531101bc0f5bb97753050d3744534ab7d487",
+      "poses": "4914d6969e2b0908d9db92e6a565a92e4ff2ee2e204dd921a0ca9d754f9da9d8"
+    },
+    "2.101": {
+      "profile": "56292eea293c19c71c3ef381b568c814f0a174901426308bc2e15a47ae7fd11b",
+      "poses": "2f94916d3af59f65db687b755d48db2296acaba10a7b4ac537570b3ae6f16935"
+    },
+    "4.103": {
+      "profile": "662f54fa3085733a8dbdfa37b042da77c56d3f58d89f9b3ecbc541fb54ae8659",
+      "poses": "6bf4c4dd852b4da6c496a5c1bd1cf83e736fa8e2f4cd3bc979bd1c0329434317"
+    },
+    "5.803": {
+      "profile": "b5004520f2dd37a759b4809e18f210dc9780b4018f8935212607531afa87a45e",
+      "poses": "e2a44713761d8cd5e40a2cdb3fe94a3527cc8c0fcc5931085d7cd4780683ba24"
+    },
+    "5.703": {
+      "profile": "1bd115c26236f1edfae20604801114928de67069b0d54926d0798ef9016d09f0",
+      "poses": "5cdf0cd549b9e97c98d454b910604a09bb8c71b638bd64e12e3a56e242140a32"
+    },
+    "5.802": {
+      "profile": "92d26ab572f21ef11ff034af4f3e7400a96090ce6807da972d79b24641869869",
+      "poses": "0d71f3b34b0592f681f7995ce5521737976d5b5cc1da3b1e01ccf139a9f7056d"
+    },
+    "5.502-tuck360": {
+      "profile": "11762efe80f387dc73e8b0ea4eebbdf9026b3dc49743f26bffe7358cbc6b98a2",
+      "poses": "a832c998afbd3f9144e56816622b56eb53299fb4f21a6b3393eee91947efcc10"
+    },
+    "5.603": {
+      "profile": "e35cd93175452efae6fd053a3b2233db361341be27b05862ea2747624b151f19",
+      "poses": "f16c683cd97cee58d7742fbbc8dce7675da69fadbfa3ed02d2b1ae4b4a51f443"
+    },
+    "5.402-tuck": {
+      "profile": "da2aada9aece2bedd8ea52bc7b1fa097efdf3386284618134744085c87fa8d02",
+      "poses": "c2a31197e93ca8cd5b10e001f470126a9502ebe62debd8d0c325a36ecb67b9d6"
+    },
+    "5.402-pike": {
+      "profile": "745d232eff99202a88889384329db1ea37c5a57dc5b532d6dbf1f564f83b59e7",
+      "poses": "eb217b4e4460dbbe1240b411008b7c68385bd83a7daaa9913b9421a24c402c64"
+    },
+    "5.301-540": {
+      "profile": "7913d155e8704a350309cb889eb8520c5341ddf64e4c68bebda894d709bdd630",
+      "poses": "01d06853d06dc7c4f0f762793a6552251ceed2a88dad51f5139b3c1b50a562fe"
+    },
+    "4.505": {
+      "profile": "30355ba645f89fd21b8d5209c13f9712dcdf4a7119b6974a70518ec9e3374092",
+      "poses": "1d659979ef89f498f53e9c1657da20148067bc5f280b235b254e215489962992"
+    },
+    "4.605": {
+      "profile": "0bfebc099b261970cd87e9dfa1e708bc18a185282b6edbccc1035bc1c237cfad",
+      "poses": "0d34e55edf4c21a52af1f35dbb71354149a307ef51240c6dea7b375e68cb68fb"
+    },
+    "1.307": {
+      "profile": "4fc9b9754da768aa5ca2ab340f0ca587a1d7132842c165530e09472b1e6cfd8f",
+      "poses": "47f72f9f72b964df68102ab9c45b7ee7931465a3f84f3db6d1e154ca332b2e1e"
+    },
+    "1.109": {
+      "profile": "74e57f7b4e49caf5b9e262e0dc315106e08b302bd00c1c5526c8e888256dedca",
+      "poses": "866bf0467b2864ac7adeaa13a469258d39a854aa03b9efd08ef5d7223c5fef72"
+    },
+    "1.109c": {
+      "profile": "aa787126b0504d1ff6ba48633e710d70e0da66e9c8e0d08806016bd44780af9b",
+      "poses": "7b2a978c8506ba4c33fa383f9c2af3bd0c4091769f85552628418477a3fb1f70"
+    },
+    "1.301-switch": {
+      "profile": "967f716995fd47d336900533d6c728a8b1fe3dfcfcb8f6b302d5fa8e5070698b",
+      "poses": "e847a08f05ca89cf23880323f5073fcf22858b17052baf8891f9965c023abbad"
+    },
+    "1.301": {
+      "profile": "47aa2a723d6f621f7ead9f943a1927a5da4f3654cb333abe0a00dcfaf6efe3bb",
+      "poses": "4ff2a70d61faa87c1337526fafcd258f90fd88b228fe196324ede8aaa058ac77"
+    },
+    "1.402-tour": {
+      "profile": "215a3b083989a93925d137d9aac53e08ff7b33b5d8b2d79de2617f1a565aa499",
+      "poses": "fc7b670364e791919201ef9c8d0351b1ee650061e97b5ef6417224e04ff6b9a3"
+    },
+    "1.402": {
+      "profile": "425e657d07b200a9c0305b48740aed7bef988d03bdea4d8153f2ca1007f0394b",
+      "poses": "6faf1968ec0ae18c218e4855130a11fd3e8aaecb9e250c5e207cdb10e538f943"
+    },
+    "1.107": {
+      "profile": "cc927df6e962834a931ff2010715a9c0f812283d988bb05d9e5d6d97ac926312",
+      "poses": "7b2a978c8506ba4c33fa383f9c2af3bd0c4091769f85552628418477a3fb1f70"
+    },
+    "2.407": {
+      "profile": "e1644a58030c131dc8361c0a6c8d5251ffcaa91da98c39bec1983ab428fc9967",
+      "poses": "7126c913a097150f9ac96c2a8a25b7d78244f951cd6d811ab6a8ee683de19cb2"
+    },
+    "2.402": {
+      "profile": "45a4874176a74a61080f79ca52b8a2a0fa7d00722269f2cd8dce84580045b187",
+      "poses": "d33d0d054a2fc4293956e40ba9c6d73b24b06a855a536f21ac4bc13470edfe0a"
+    },
+    "1.101": {
+      "profile": "5a2000c905bd8b278e200abd2d8d96630739cf3101516dd2ac20ae056bc30a96",
+      "poses": "21133a7ab90138cac8c1782fc8d923b6d0d5102b967cc170d6360d2aa3c39bf8"
+    },
+    "1.201": {
+      "profile": "465f36960e07eca5eaaf4377387421a108a03db3b2891fdec595e31239189ef8",
+      "poses": "d3e1542eacc0804380f0084c973c9b5d14241f147acd554c78df3a93a5d2cd53"
+    },
+    "1.302-switch": {
+      "profile": "c83cc11264cfb974c70049c861a5d60276a47b881b704beb65e571fed7145e66",
+      "poses": "d058ee261f47233473ffc63c8667dd2ea63f16354e2ccc351f85291cd2747abb"
+    },
+    "1.106": {
+      "profile": "cb30ccaa91505b4f2b15026b17d2840672ccdbc8039921ca69193a2ee00a39cb",
+      "poses": "b74df00ccbd3391f8eaa908706b65e1606f643a59e3ebf957e9fe40ba3f61583"
+    },
+    "1.207": {
+      "profile": "cc5a4fc1b91c3326d77d1e8246d2c89bfbcb6783cfe0630636e451f7c0888148",
+      "poses": "a0d9f11ccf5863fe9dbb4b3827b52cab2a1824e480879db7b8db8ca570bfb1b4"
+    },
+    "1.110": {
+      "profile": "60fda8146805ef2158dadcd95977791a9e939f83906312aabcf7f259066532f7",
+      "poses": "7180596073eba74e61270241adcfd092ff256e50286635eacb9b0c0d81181bc7"
+    },
+    "1.111": {
+      "profile": "439c612481e54432059259ae18649edea76a125d600353181026295de7141187",
+      "poses": "c7efb2c3ce7ba590b3653c98bf50291e5645ee75d20755bff95a544f10108073"
+    },
+    "1.114": {
+      "profile": "58516b9038e6869fd587336f320dd6e85250cdc1ede11a9afd6e1eaa2c08cd96",
+      "poses": "c1c3a40a0391a77a2314428e19913cc9ebf92439353fe8f7e25b07f2ea212613"
+    },
+    "2.201": {
+      "profile": "a7e1726236ae2a2a8a095eb4b68cbf7712f1b0021fac2357b45d520cd33000a2",
+      "poses": "0eb03047608798adf0f9e658768cf77626a3f0750ecfd78fa6de6f3324f4b072"
+    },
+    "2.301": {
+      "profile": "afde72b7332afb5105f0e5507f833ec4a8f0cc8a56a1d806be9eee04f84785f2",
+      "poses": "c2bdceca02e00d868f6748bff1e795bda175c745e1777ba91a87c550632907f8"
+    },
+    "2.202": {
+      "profile": "3c4b52b0b19e2e47fdcd6e86880dede7a60c633c4eb6ca5979ee1b682a413efd",
+      "poses": "466788f46c57e6c241cafe3a47d4989ab2e52331582a9a177ab529d59c28959e"
+    },
+    "3.105": {
+      "profile": "20ce1728ed9b23fe435b9a830ae6d3a38e117de105a74e5d9a8e3cf56a2df418",
+      "poses": "4edebb3a1e40abb30650cce79290192dcaa81c45a14a1a2ca9a293c7962adf44"
+    }
+  },
+  "choreography": {
+    "choreo.dance.01": {
+      "profile": "dd9281aec1f3e1dd6cb2dfa733f9dbd429393452797bf120d5ed2ab29f7046c4",
+      "poses": "6828f59e358243ad304c3b71bb011cd92d82ef1410e2cb5854588fe583fbcaf2"
+    },
+    "choreo.dance.02": {
+      "profile": "850b98161038696bb3567d112202451db90f72781b5cbae8f00d9f39d1c3d41a",
+      "poses": "a7b3a7378490c42776b70bf0754dc7932a18624f986cd296a869dcda4185053d"
+    },
+    "choreo.dance.11": {
+      "profile": "22cfb9bb8b461e8e0c766c50a5c6f4a365aa0a83b48420a15968bfc05a45b0e7",
+      "poses": "30e2fe2c242e6c391af31e2cbde88e44f5a0bbf2f1c83d8e9fc367284169101d"
+    },
+    "choreo.dance.17": {
+      "profile": "ae1bdff3e740ae909b8a015c37a6836137a123c279d0e62af66be56cbdf5b1fd",
+      "poses": "44aa0f24a8b2ea50d6ee9d79208c5df830bceccd38a9525ef9578cba5cc5aa5d"
+    },
+    "choreo.dance.25": {
+      "profile": "07301a4d64b1082e3232f420c24b47c479c846dee29b80bb5b1f1491400efa1c",
+      "poses": "156e34001b38c1093287b84fdc7a6258a75f7477ee9f9915f559b21d4717e469"
+    },
+    "choreo.dance.26": {
+      "profile": "2f94580f353767cfb26c8976dd357ee677fb31ecc73862651d1876b994bd44bb",
+      "poses": "b4e3a9e24d88b707e77a643f0413e5ef3eaa3ce5dbdd79552023b36ca2668051"
+    },
+    "choreo.travel.01": {
+      "profile": "db658514fe2c8eafb02a9e15daaf49cafeaea2802cd1e60b6c35344780a74461",
+      "poses": "30e2fe2c242e6c391af31e2cbde88e44f5a0bbf2f1c83d8e9fc367284169101d"
+    },
+    "choreo.travel.05": {
+      "profile": "c8c051c0777425cab2b4c6a3b2306eb672fa422f8e9a6f621e8ca93b5a2e1825",
+      "poses": "800e8c65c332af57593d12caeae0a0b0b4f1efdd5382c30c78f1807480068b4b"
+    },
+    "choreo.travel.08": {
+      "profile": "0f81e27814a4f2fd24d260dbacf023d30b46a1d4f691bb928e35f23abf2f4c2e",
+      "poses": "e66c88d8295364ffe5f7e9e9bc4dde2a630f01f336edbfb96dd30ec989c30d25"
+    },
+    "choreo.travel.12": {
+      "profile": "725a6f6a4a1eb144dad051c65245856d94a298e0e5977fc7326b8fc82d41b374",
+      "poses": "070084f28887e82d919292490be4931a07c53a1e3396b74ffe7f5fedb1317e92"
+    },
+    "choreo.travel.14": {
+      "profile": "cc4bc4551cffcb1f7f7ca7e8d3be55d1ac91f9dfb5549f31659b152e75f3811c",
+      "poses": "a475a8d28422f84875af57f905564aa6e78b7321a5b8427ff5eb86e4353656b0"
+    },
+    "choreo.dance.19": {
+      "profile": "00b528ad778bd31ae72992d087e92f289981c8934c976b4d49be7b6cd702941a",
+      "poses": "caf4b488288ab14480e9ef8456d0fa0cd338da12e54116e1f2bed68c7ee0ebfd"
+    },
+    "choreo.dance.24": {
+      "profile": "afa9690a93e2bdfb11a9b88cf674f2c418904480715e8414af00284437be19aa",
+      "poses": "d1ff03229a7d587596afca315f20b6892c05993f5b828d9b513bb08711845c1a"
+    },
+    "choreo.dance.27": {
+      "profile": "71b7fee9b694e8d5492e00459e09ec16b3f4e9f87d5b3ac8cec2a75f01152651",
+      "poses": "3a3cabea3b55c154b78d5c76ccfc8fc155ac68ef5160982a8d87063305dfa175"
+    },
+    "choreo.dance.28": {
+      "profile": "b5e4e37a05f7a9d363265004cc34029abaf77f605346a92f539f603715d30648",
+      "poses": "c2590a6074217535aa2e9002d52726c3dffa1eb8c604261ca05dfdd84b3a26d9"
+    },
+    "choreo.bridge.sit-lie": {
+      "profile": "23d2803fa3d207dd9f7499d31cef9c75566536d1cf3421364d67ef19a5a40dbb",
+      "poses": "1df482179e6ca173f6ef8692afd7672713e223f1d29244e9e102effb10126eab"
+    },
+    "choreo.bridge.lie-sit": {
+      "profile": "79c561497c89ec1049d7b002e279babfab560127c40c7ca63a6c89e6121baf26",
+      "poses": "ad5f9b64b188fe561263548858e13c8aac9c6a19c8c3e705b7a0d09dfee115a3"
+    },
+    "choreo.travel.04": {
+      "profile": "17b0b5fc92b8aa4373c3e0c3263b1c5429f7d914b4571f4082265d76ebcdf49f",
+      "poses": "8491629e0f9045e43fa0b71c6645a754c7a5a90eda54283e5d6a38d581e0c174"
+    },
+    "choreo.travel.13": {
+      "profile": "073330be31b10a124241cf05036ee41dd464ab9eb2f97d90ba5fbed73624d17b",
+      "poses": "f22bb2d15de03b7dc4d176ae319f8f29f58d61c673950cab5c59fc9dd5b6d910"
+    },
+    "choreo.travel.18": {
+      "profile": "8119ea64ec8718ec7c96cbc7d1529ac797eede0bb3c1f97df473e3a04a7c66a6",
+      "poses": "fbc4889fb585564fbdebe32839b3990673744dfc77a261ca36e68a5933cf446d"
+    },
+    "choreo.travel.21": {
+      "profile": "8f216955dd7272b97f4aa32a49fc2f0d7a02fedf761c349183e41dbda7e42094",
+      "poses": "091defe0c722f12a3ff9da9748c903e8182183e308a9362f13d7484499a9690e"
+    },
+    "choreo.travel.26": {
+      "profile": "c3588ee9fbaef36a4b6d9737702a8a6b38a1dfd06eb1ed4cbaca7c6576187add",
+      "poses": "4399f5480144123f4573dc23b22c844778f734e904f58f96f572c44163a421d6"
+    },
+    "choreo.travel.32": {
+      "profile": "b2e271ebb1ab1b22a94934481fe5a97d93cae9a4b93a7ef7bd3341aefc05be93",
+      "poses": "2893b84e8e10e9182328f2caed06272f02798f6d09433ce9b6a3b18c5bae2208"
+    },
+    "choreo.dance.22": {
+      "profile": "8c8712d6761cff6448ddff796207c224818dc37763d5892bd913b4a72acff7ce",
+      "poses": "70ec7d7e42dfdcb65f841f7fe19f3b551e0f282630baae6bf27a7636c7336798"
+    },
+    "choreo.dance.23": {
+      "profile": "6a04bb43742bfeb14684e09309dde5fcc8fe3d634c7523ef366c947c4bf7ed36",
+      "poses": "ab0c200dfb90c0b86f468790255e65f355414e58b86e54eb802e06221bd23294"
+    },
+    "choreo.bridge.lie-side": {
+      "profile": "5d99f04da8fa5a441e9bb39882b5810bd11e1666bcd723c924541c7c96ff6069",
+      "poses": "12e495666023b3c7177437bfd41ebf5f6ff4fe2b2c33ac74a715f7adc7dbb8df"
+    },
+    "choreo.bridge.side-lie": {
+      "profile": "a3be13c3b0911011043d2406e2c7db40bb142f7f5e556d212abd1127b378d55d",
+      "poses": "c64674508bff43f28e9101f94eade58638275710bd955385bc8cd8ec9ab0608f"
+    },
+    "choreo.bridge.side-prone": {
+      "profile": "b490b5c8e8826d0e20e4f8968510bc41734fe048140dd91cee2f698ffac854ba",
+      "poses": "efbd5bfaf9593df2232bf36ac8fbdeda6657ca7816abb799a5561215255dae9e"
+    },
+    "choreo.bridge.prone-side": {
+      "profile": "0dac8fc38aa047a4351ccb60e4993b59e75160f79e4ed802c336db3d972969df",
+      "poses": "a2cda43e8218aa19a9ab76aa3a21d5de5cd42fbf2419e989f83ee0c8b6558a51"
+    },
+    "choreo.travel.30": {
+      "profile": "1c83e95170c62d4f48a4bb438fd8184ecb41fcc2de6898133425774086a9f40a",
+      "poses": "7ee05c419007e3d558330e33395925b1d2af2e602b1894432104e6ada2cc94cc"
+    }
+  }
+}

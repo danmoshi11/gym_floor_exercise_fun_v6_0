@@ -1,0 +1,762 @@
+{
+  "scope": "targeted-direction-and-late-leap-studies; local-contact-not-world-lock",
+  "joins": [
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-opening-movement-clip",
+      "toId": "d26-qin-assembly-review-qin2025-opening-hold-clip",
+      "names": [
+        "秦·开场复核 横胸手势—圆臂—侧抬腿",
+        "秦·开场复核 宽站横胸定势与释放"
+      ],
+      "at": 4.8,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.440892098500626e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-opening-hold-clip",
+      "toId": "d26-qin-assembly-review-qin2025-opening-release-clip",
+      "names": [
+        "秦·开场复核 宽站横胸定势与释放",
+        "秦·开场复核 展臂转向接快速舞句"
+      ],
+      "at": 7.7,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 6.280369834735101e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-opening-release-clip",
+      "toId": "d26-qin-assembly-review-qin2025-turn-knee-clip",
+      "names": [
+        "秦·开场复核 展臂转向接快速舞句",
+        "秦·细拆试作 转身—沉膝—提膝落步"
+      ],
+      "at": 8.1,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.440892098500626e-16,
+      "yawChange": 1.1102230246251565e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-turn-knee-clip",
+      "toId": "d26-qin-assembly-review-qin2025-turn-step-clip",
+      "names": [
+        "秦·细拆试作 转身—沉膝—提膝落步",
+        "秦·细拆试作 收臂转向—展臂侧步"
+      ],
+      "at": 9.9,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.2755491433176288e-15,
+      "yawChange": 4.440892098500626e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-turn-step-clip",
+      "toId": "d26-qin-assembly-review-qin2025-pulse-point-clip",
+      "names": [
+        "秦·细拆试作 收臂转向—展臂侧步",
+        "秦·俯身复核 后坐前送—斜前伸臂—收臂起跑"
+      ],
+      "at": 12.5,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.6653345369377348e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-pulse-point-clip",
+      "toId": "d26-qin-assembly-review-qin2025-first-run-clip",
+      "names": [
+        "秦·俯身复核 后坐前送—斜前伸臂—收臂起跑",
+        "秦·衔接复核 收臂起跑与低摆臂趋步"
+      ],
+      "at": 15.5,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 9.930136612989092e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-first-run-clip",
+      "toId": "d26-qin-assembly-review-qin2025-first-acro-instance-0",
+      "names": [
+        "秦·衔接复核 收臂起跑与低摆臂趋步",
+        "踺子"
+      ],
+      "at": 17.4,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 3.8459253727671276e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-first-acro-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-first-acro-instance-1",
+      "names": [
+        "踺子",
+        "小翻"
+      ],
+      "at": 18.15,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.5700924586837751e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-first-acro-instance-1",
+      "toId": "d26-qin-assembly-review-qin2025-first-acro-instance-2",
+      "names": [
+        "小翻",
+        "后屈两周"
+      ],
+      "at": 18.75,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.8841109504205303e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-first-acro-instance-2",
+      "toId": "d26-qin-assembly-review-qin2025-first-recovery-clip",
+      "names": [
+        "后屈两周",
+        "秦·衔接适配 首串落地屈膝回升与展臂"
+      ],
+      "at": 19.8,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 9.155133597044475e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-first-recovery-clip",
+      "toId": "d26-qin-assembly-review-qin2025-rebound-arch-clip",
+      "names": [
+        "秦·衔接适配 首串落地屈膝回升与展臂",
+        "秦·细拆续作 轻弹交叉步与后展回收"
+      ],
+      "at": 20.3,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 5.551115123125783e-17,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-rebound-arch-clip",
+      "toId": "d26-qin-assembly-review-qin2025-side-kick-clip",
+      "names": [
+        "秦·细拆续作 轻弹交叉步与后展回收",
+        "秦·细拆续作 收放臂侧步与屈膝后摆腿"
+      ],
+      "at": 23.1,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 9.155133597044475e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-side-kick-clip",
+      "toId": "d26-qin-assembly-review-qin2025-forward-phrase-clip",
+      "names": [
+        "秦·细拆续作 收放臂侧步与屈膝后摆腿",
+        "秦·向右行进与前后分臂收势"
+      ],
+      "at": 27,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 9.155133597044475e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-forward-phrase-clip",
+      "toId": "d26-qin-assembly-review-qin2025-held-turn-preparation-clip",
+      "names": [
+        "秦·向右行进与前后分臂收势",
+        "秦·续补 高举腿转体前的交叉步与提腿"
+      ],
+      "at": 30.65,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大",
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 0.5652108064485059,
+      "yawChange": 0.5827425036461553
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-held-turn-preparation-clip",
+      "toId": "d26-qin-assembly-review-qin2025-held-turn-instance-0",
+      "names": [
+        "秦·续补 高举腿转体前的交叉步与提腿",
+        "高举腿720"
+      ],
+      "at": 31.58,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大",
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.3760873898193333,
+      "yawChange": 2.1710383071276236
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-held-turn-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-turn-exit-clip",
+      "names": [
+        "高举腿720",
+        "秦·落腿转身轻步与后展沉起"
+      ],
+      "at": 32.75,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大",
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.7050771310660968,
+      "yawChange": 2.628617135856782
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-turn-exit-clip",
+      "toId": "d26-qin-assembly-review-qin2025-point-overhead-clip",
+      "names": [
+        "秦·落腿转身轻步与后展沉起",
+        "秦·点步展臂与头顶环臂"
+      ],
+      "at": 35.5,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.440892098500626e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-point-overhead-clip",
+      "toId": "d26-qin-assembly-review-qin2025-corner-pulse-clip",
+      "names": [
+        "秦·点步展臂与头顶环臂",
+        "秦·转身小摆腿与角区环臂沉起"
+      ],
+      "at": 38.5,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.1102230246251565e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-corner-pulse-clip",
+      "toId": "d26-qin-assembly-review-qin2025-front-run-clip",
+      "names": [
+        "秦·转身小摆腿与角区环臂沉起",
+        "秦·助跑趋步与前空翻预压"
+      ],
+      "at": 42.9,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 2.220446049250313e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-front-run-clip",
+      "toId": "d26-qin-assembly-review-qin2025-front-tuck-instance-0",
+      "names": [
+        "秦·助跑趋步与前空翻预压",
+        "前团"
+      ],
+      "at": 45.2,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 3.1401849173675503e-16,
+      "yawChange": 1.1102230246251565e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-front-tuck-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-second-acro-instance-0",
+      "names": [
+        "前团",
+        "踺子"
+      ],
+      "at": 46,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 9.42055475210265e-16,
+      "yawChange": 1.1102230246251565e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-second-acro-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-second-acro-instance-1",
+      "names": [
+        "踺子",
+        "小翻"
+      ],
+      "at": 46.75,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.5700924586837751e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-second-acro-instance-1",
+      "toId": "d26-qin-assembly-review-qin2025-second-acro-instance-2",
+      "names": [
+        "小翻",
+        "后直720"
+      ],
+      "at": 47.4,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 6.377745716588144e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-second-acro-instance-2",
+      "toId": "d26-qin-assembly-review-qin2025-post720-cross-clip",
+      "names": [
+        "后直720",
+        "秦·衔接适配 素材细拆 单臂送出、交叉步与胸前后展"
+      ],
+      "at": 48.75,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 8.899114524108741e-16,
+      "yawChange": 2.4492935982947064e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-post720-cross-clip",
+      "toId": "d26-qin-assembly-review-qin2025-post720-ring-clip",
+      "names": [
+        "秦·衔接适配 素材细拆 单臂送出、交叉步与胸前后展",
+        "秦·素材细拆 点步沉起、转背环臂与侧点"
+      ],
+      "at": 51.4,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 0.25018018750132937,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-post720-ring-clip",
+      "toId": "d26-qin-assembly-review-qin2025-jump-preparation-clip",
+      "names": [
+        "秦·素材细拆 点步沉起、转背环臂与侧点",
+        "秦·续补 提膝落步与高臂胸前绕手"
+      ],
+      "at": 54.5,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大",
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.0661144403862093,
+      "yawChange": 3.141592653589793
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-jump-preparation-clip",
+      "toId": "d26-qin-assembly-review-qin2025-straight-jump-clip",
+      "names": [
+        "秦·续补 提膝落步与高臂胸前绕手",
+        "秦·续补 环臂后展、收脚提踵与向前落步"
+      ],
+      "at": 54.9,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 2.220446049250313e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-straight-jump-clip",
+      "toId": "d26-qin-assembly-review-qin2025-between-jumps-clip",
+      "names": [
+        "秦·续补 环臂后展、收脚提踵与向前落步",
+        "秦·续补 低臂交替行进与前踢开臂"
+      ],
+      "at": 55.65,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.1102230246251565e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-between-jumps-clip",
+      "toId": "d26-qin-assembly-review-qin2025-popa-preparation-clip",
+      "names": [
+        "秦·续补 低臂交替行进与前踢开臂",
+        "秦·续补 分腿跳360前的下蹲转向与摆臂"
+      ],
+      "at": 56.85,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 0.40874029305570614,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-popa-preparation-clip",
+      "toId": "d26-qin-assembly-review-qin2025-split-jump-instance-0",
+      "names": [
+        "秦·续补 分腿跳360前的下蹲转向与摆臂",
+        "劈叉360"
+      ],
+      "at": 57.48,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.3787335820579762,
+      "yawChange": 0.29996201981656734
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-split-jump-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-jump-recovery-clip",
+      "names": [
+        "劈叉360",
+        "秦·续补 分腿跳落地后的展臂上举与屈肘"
+      ],
+      "at": 58.35,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.2860411453285299,
+      "yawChange": 0.29996201981656734
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-jump-recovery-clip",
+      "toId": "d26-qin-assembly-review-qin2025-floor-entry-clip",
+      "names": [
+        "秦·续补 分腿跳落地后的展臂上举与屈肘",
+        "秦·续补 收臂转向、单手下地与侧坐转跪"
+      ],
+      "at": 59.3,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 0.049777016224501015,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-floor-entry-clip",
+      "toId": "d26-qin-assembly-review-qin2025-backbend-clip",
+      "names": [
+        "秦·续补 收臂转向、单手下地与侧坐转跪",
+        "秦·续补 跪姿后弯、双手支撑转侧与回跪"
+      ],
+      "at": 62.3,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 8.95090418262362e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-backbend-clip",
+      "toId": "d26-qin-assembly-review-qin2025-kneeling-rise-clip",
+      "names": [
+        "秦·续补 跪姿后弯、双手支撑转侧与回跪",
+        "秦·素材细拆 跪坐起髋、转向收腰"
+      ],
+      "at": 64.6,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大",
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.1339632090135796,
+      "yawChange": 3.141592653589793
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-kneeling-rise-clip",
+      "toId": "d26-qin-assembly-review-qin2025-hand-side-extension-clip",
+      "names": [
+        "秦·素材细拆 跪坐起髋、转向收腰",
+        "秦·素材细拆 前置踏脚、手撑与低侧弓步"
+      ],
+      "at": 66.6,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 0.0000017345210214791962,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-hand-side-extension-clip",
+      "toId": "d26-qin-assembly-review-qin2025-low-turn-preparation-clip",
+      "names": [
+        "秦·素材细拆 前置踏脚、手撑与低侧弓步",
+        "秦·素材细拆 低侧弓步展臂与转前收臂"
+      ],
+      "at": 68.8,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.577566798522237e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-low-turn-preparation-clip",
+      "toId": "d26-qin-assembly-review-qin2025-low-turn-instance-0",
+      "names": [
+        "秦·素材细拆 低侧弓步展臂与转前收臂",
+        "蹲转720"
+      ],
+      "at": 70.8,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大",
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.070116711059811,
+      "yawChange": 2.819658215165533
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-low-turn-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-low-turn-exit-clip",
+      "names": [
+        "蹲转720",
+        "秦·续补 蹲转后的高臂、侧坐收腿与起身"
+      ],
+      "at": 72.65,
+      "gap": 0,
+      "issues": [
+        "姿态变化较大"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 1.6394305205550337,
+      "yawChange": 0.3219344384242598
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-low-turn-exit-clip",
+      "toId": "d26-qin-assembly-review-qin2025-rise-crossing-clip",
+      "names": [
+        "秦·续补 蹲转后的高臂、侧坐收腿与起身",
+        "秦·素材细拆 高臂交叉步、展臂转向与沉膝"
+      ],
+      "at": 74.4,
+      "gap": 0,
+      "issues": [
+        "朝向变化超过30°"
+      ],
+      "anchorDistance": 0,
+      "jointDistance": 0.30762512235907896,
+      "yawChange": 0.7853981633974483
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-rise-crossing-clip",
+      "toId": "d26-qin-assembly-review-qin2025-corner-set-clip",
+      "names": [
+        "秦·素材细拆 高臂交叉步、展臂转向与沉膝",
+        "秦·素材细拆 屈腿后摆、收脚与高臂定势"
+      ],
+      "at": 77.6,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 0.24515301344262502,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-corner-set-clip",
+      "toId": "d26-qin-assembly-review-qin2025-last-run-clip",
+      "names": [
+        "秦·素材细拆 屈腿后摆、收脚与高臂定势",
+        "秦·续补 末串收脚起跑、加速与趋步前送"
+      ],
+      "at": 80.2,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 0.3904164443257995,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-last-run-clip",
+      "toId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-0",
+      "names": [
+        "秦·续补 末串收脚起跑、加速与趋步前送",
+        "踺子"
+      ],
+      "at": 82.85,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.996003610813204e-16,
+      "yawChange": 3.3306690738754696e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-1",
+      "names": [
+        "踺子",
+        "小翻"
+      ],
+      "at": 83.55,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.5700924586837751e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-last-roundoff-instance-1",
+      "toId": "d26-qin-assembly-review-qin2025-last-salto-instance-0",
+      "names": [
+        "小翻",
+        "后屈两周"
+      ],
+      "at": 84.35,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.8841109504205303e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-last-salto-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-last-recovery-clip",
+      "names": [
+        "后屈两周",
+        "秦·衔接适配 末串落地伸膝、单臂上举与行进"
+      ],
+      "at": 85.5,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.2560739669470201e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-last-recovery-clip",
+      "toId": "d26-qin-assembly-review-qin2025-late-jump:unresolved",
+      "names": [
+        "秦·衔接适配 末串落地伸膝、单臂上举与行进",
+        "待识别：双屈腿后弓跳，羊跳/鹿结环待区分"
+      ],
+      "at": 88,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 3.1401849173675503e-16,
+      "yawChange": 2.220446049250313e-16
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-late-jump:unresolved",
+      "toId": "d26-qin-assembly-review-qin2025-late-step-clip",
+      "names": [
+        "待识别：双屈腿后弓跳，羊跳/鹿结环待区分",
+        "秦·续补 后弓跳后轻步、屈膝与高臂小弹跳"
+      ],
+      "at": 89,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.965068306494546e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-late-step-clip",
+      "toId": "d26-qin-assembly-review-qin2025-switch-ring-approach-clip",
+      "names": [
+        "秦·续补 后弓跳后轻步、屈膝与高臂小弹跳",
+        "秦·续补 轻弹落步与交换腿结环前连接跑步"
+      ],
+      "at": 90.3,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 3.1401849173675503e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-switch-ring-approach-clip",
+      "toId": "d26-qin-assembly-review-qin2025-switch-ring-instance-0",
+      "names": [
+        "秦·续补 轻弹落步与交换腿结环前连接跑步",
+        "交换腿结环"
+      ],
+      "at": 91.65,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 1.0877919644084146e-15,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-switch-ring-instance-0",
+      "toId": "d26-qin-assembly-review-qin2025-closing-hop-clip",
+      "names": [
+        "交换腿结环",
+        "秦·续补 交换腿结环落地后的轻跳落跪"
+      ],
+      "at": 92.2,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 2.220446049250313e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-closing-hop-clip",
+      "toId": "d26-qin-assembly-review-qin2025-closing-floor-entry-clip",
+      "names": [
+        "秦·续补 交换腿结环落地后的轻跳落跪",
+        "秦·续补 跪地前俯、单手侧撑与侧坐回跪"
+      ],
+      "at": 93.15,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.577566798522237e-16,
+      "yawChange": 0
+    },
+    {
+      "fromId": "d26-qin-assembly-review-qin2025-closing-floor-entry-clip",
+      "toId": "d26-qin-assembly-review-qin2025-final-pose-clip",
+      "names": [
+        "秦·续补 跪地前俯、单手侧撑与侧坐回跪",
+        "秦·素材细拆 跪起伸臂与低弓步定势"
+      ],
+      "at": 94.5,
+      "gap": 0,
+      "issues": [],
+      "anchorDistance": 0,
+      "jointDistance": 4.965068306494546e-16,
+      "yawChange": 0
+    }
+  ],
+  "unresolvedTrackIds": [
+    "d26-qin-assembly-review-qin2025-late-jump"
+  ]
+}

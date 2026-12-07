@@ -1,0 +1,213 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "reference_choreography_showcase_v1",
+  "revision": 0,
+  "metadata": {
+    "name": "过渡舞句工作台示例（非运动员原版）",
+    "initialized": true,
+    "playbackMode": "no_e",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "reference_choreography_showcase_v1",
+    "documentRevision": 0,
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "choreo-demo-transition",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "trackId": "choreo-demo-skill",
+          "start": 16,
+          "end": 18
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "demo-tuck",
+          "skillId": "5.101-tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": [
+        {
+          "clipId": "choreo_mx5runjk_1_yzkvqg",
+          "trackId": "choreo-demo-transition",
+          "assetId": "choreo.dance.01",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 4,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "choreo_mx5ruo89_2_urzfjm",
+          "trackId": "choreo-demo-transition",
+          "assetId": "choreo.travel.08",
+          "assetVersion": 1,
+          "startOffset": 8,
+          "endOffset": 12,
+          "pathStart": 0.65,
+          "pathEnd": 1,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "choreo_mx5ruoo8_3_9i8exf",
+          "trackId": "choreo-demo-transition",
+          "assetId": "choreo.travel.30",
+          "assetVersion": 1,
+          "startOffset": 12,
+          "endOffset": 16,
+          "pathStart": 1,
+          "pathEnd": 1,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "choreo_mx5rup6q_4_doryhz",
+          "trackId": "choreo-demo-transition",
+          "assetId": "choreo.travel.12",
+          "assetVersion": 1,
+          "startOffset": 4,
+          "endOffset": 8,
+          "pathStart": 0,
+          "pathEnd": 0.65,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        }
+      ]
+    },
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "placedActions": [
+      {
+        "id": "choreo-demo-transition",
+        "trackId": "choreo-demo-transition",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 16
+      },
+      {
+        "id": "choreo-demo-skill",
+        "trackId": "choreo-demo-skill",
+        "trackIndex": 1,
+        "name": "后团",
+        "startTime": 16,
+        "endTime": 18
+      }
+    ],
+    "demoOnly": true
+  },
+  "tracks": [
+    {
+      "id": "choreo-demo-transition",
+      "type": "transit",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 16
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": [],
+      "cvValue": 0,
+      "dmtBonus": 0
+    },
+    {
+      "id": "choreo-demo-skill",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 560,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.101-tuck",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto bwd tucked",
+          "nameZh": [
+            "后团",
+            "团身后空翻"
+          ],
+          "image": "./cards/cardimages/group05/5_101_layout.png",
+          "tags": [
+            "bwd"
+          ],
+          "type": "acro",
+          "instanceId": "demo-tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 16,
+        "endTime": 18
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": [],
+      "cvValue": 0,
+      "dmtBonus": 0
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

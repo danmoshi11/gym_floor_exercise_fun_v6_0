@@ -1,0 +1,125 @@
+{
+  "baseline": "D11 / v2.3.0",
+  "target": "D12 / v2.4.0",
+  "date": "2026-12-03 Asia/Shanghai",
+  "code": {
+    "existingLogic": 364,
+    "newLogic": 26,
+    "logicPassed": 390,
+    "legacy3dAndMockDom": 22,
+    "totalCodeChecks": 412,
+    "failed": 0
+  },
+  "demoSelfChecks": 28,
+  "browser": {
+    "walking": {
+      "file": "demo/verification/d12-walking-browser.json",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "continuity-flow": {
+      "file": "demo/verification/d12-continuity-flow-browser.json",
+      "summary": {
+        "passed": 34,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "creative-flow": {
+      "file": "demo/verification/d12-creative-flow-browser.json",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "editor-audit": {
+      "file": "demo/verification/d12-editor-audit-browser.json",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "release-audit": {
+      "file": "demo/verification/d12-release-audit-browser.json",
+      "summary": {
+        "passed": 11,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "performance-flow": {
+      "file": "demo/verification/d12-performance-flow-browser.json",
+      "summary": {
+        "passed": 19,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "full-flow": {
+      "file": "demo/verification/d12-full-flow-browser.json",
+      "summary": {
+        "passed": 27,
+        "failed": 0,
+        "skipped": 0,
+        "stopped": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    }
+  },
+  "browserTotal": 163,
+  "recovery": {
+    "verifiedD11PatchEntries": 45,
+    "verifiedSavedSourceChecks": 40,
+    "verifiedUniqueSavedSourceFiles": 27,
+    "githubWasOnlyUsedForUnchangedOriginals": true
+  },
+  "assetCounts": {
+    "skillRepresentativeMappings": 132,
+    "allSkillVariantsComplete": false,
+    "builtInTransitions": 64,
+    "newBuiltInAssets": 0,
+    "customExamples": 2
+  },
+  "video": {
+    "file": "gym_floor_D12_alignment_and_walking_demo.mp4",
+    "durationSeconds": 73.96,
+    "bytes": 5930186,
+    "sha256": "173335f2002e1d4e03b9080a0a3ac8757a2d01d435803a33f4325085d3189c9e",
+    "capture": "Actual local Chromium 131 / Playwright,1440x1000,25fps,original speed,silent. 3s opening and4s closing title cards. Isolated fixtures, synthetic audio; remote writes blocked."
+  },
+  "limitations": [
+    "Schematic geometry only; no professional review or full body dynamics/collision.",
+    "Only opt-in v3 walk has world planted feet; legacy 132/64 were not migrated.",
+    "Mapping checks use samples and runtime guards, not continuous-time physical proof.",
+    "Only grounded same-anchor stationary references; no automatic aerial/inverted or arbitrary-space handoff.",
+    "No live production cloud, real mobile hardware or multi-engine verification.",
+    "Audio binary needs reselecting; recorded video is silent."
+  ],
+  "sourceHashes": {
+    "choreography_plan.js": "e87658a91d9661cca6c3075937dec8ba105b2e6df78c35b74c2c424348de7211",
+    "motion_handoffs.js": "b8ae4052dc57650b8b98c1a2b47521c44340c533d8a0129dd2846fe383c8a63d",
+    "travel_motion.js": "bd9096e121f29fd6d8f7afc510669bc74b0fc494ee57a38f939d9e3c0bb7261e",
+    "choreography_editor.js": "6fe0c5d31f484e51c92f01f21e7d15d595f21a740ae2d843639f7d230884e6f7",
+    "pose_studio.css": "1fa0e9c0fdd417325dbb8ce45983fbf7a6996759da6eb4957997415a67075a74",
+    "motion_renderer.js": "b592090b635326ef7ff493e33057b0154f4379066ba229a15e9196b91cbd7ce1",
+    "motion_plan.js": "509d7d8b4bbea22935b60ff851bff69610ca938938758ca399b5c09c175b3ef3",
+    "pose_studio.js": "28eb9a94e18ce97dca4c581fe0155bd9ea4d19c65792137bc84ffb2e4b1d4982",
+    "motion_rig.js": "2ef99bb3880fc7f5ce4bfc40591be5190fc42dbad8322a2cf8b995168ee48966",
+    "index.html": "45b6e1c093774cf009c6ecb9fee808a920f923d30ba9ca0d2fc2f56398a19dbe",
+    "scripts/build-d12-examples.cjs": "68f0b4480745d9597bbd93a1f7444a7e3775408f8d15afcc4edb499e991beb69",
+    "demo/route-walking-flow.cjs": "fe9fd59e29cfdd5b8279dfc3da4748ca8306e793c6510d59ef91b4ec62a701ee",
+    "tests/d12_features.cjs": "1424076a027841a042ea8863a5cecbf6c0bbf5a438fb7c0089994e1fca7a0031"
+  }
+}

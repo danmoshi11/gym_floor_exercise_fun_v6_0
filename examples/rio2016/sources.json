@@ -1,0 +1,47 @@
+{
+  "researchDate": "2026-11-28",
+  "sources": [
+    {
+      "id": "results",
+      "name": "Rio 2016 官方女子自由操决赛成绩单",
+      "url": "https://static.usagym.org/PDFs/Results/w_16olympics_fx.pdf",
+      "kind": "official-results"
+    },
+    {
+      "id": "usag",
+      "name": "美国体操协会当日决赛报道",
+      "url": "https://members.usagym.org/pages/post.html?PostID=19163",
+      "kind": "federation-report"
+    },
+    {
+      "id": "live",
+      "name": "The Gymternet 当日决赛现场实录",
+      "url": "https://thegymter.net/2016/08/16/olympic-event-finals-day-3-live-blog/",
+      "kind": "firsthand-live-report"
+    },
+    {
+      "id": "bbs",
+      "name": "Balance Beam Situation 当日实录",
+      "url": "https://balancebeamsituation.com/2016/08/16/event-finals-day-3-live-blog/",
+      "kind": "firsthand-live-report"
+    },
+    {
+      "id": "season",
+      "name": "2016赛季动作表对照（非同场逐帧记录）",
+      "url": "https://balancebeamsituation.com/2018/07/27/us-classic-podium-training/comment-page-1/?noamp=mobile",
+      "kind": "secondary-season-reference"
+    },
+    {
+      "id": "bilesVideo",
+      "name": "奥运会官方拜尔斯里约夺冠视频参考",
+      "url": "https://www.youtube.com/watch?v=8CLG3TplO0Q",
+      "kind": "video-reference-not-frame-verified"
+    }
+  ],
+  "notes": [
+    "主干技巧顺序取自当日比赛实录；舞蹈细节与手撑进入仍有复核项。",
+    "路线、动作位置和86秒时间轴为编辑示意，未与比赛录像逐帧同步。",
+    "官方成绩为2016历史记录，当前项目试算使用现有规则；二者独立。",
+    "未附比赛原曲；可自行选择音频并重新对齐。"
+  ]
+}

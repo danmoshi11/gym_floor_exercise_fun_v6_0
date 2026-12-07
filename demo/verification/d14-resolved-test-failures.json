@@ -1,0 +1,56 @@
+{
+  "initialRuns": [
+    {
+      "run": "d14-main-first",
+      "failures": [
+        {
+          "name": "14 从真实工程文件入口恢复，旧JSON入口继续兼容",
+          "message": "page.waitForFunction: Timeout 15000ms exceeded."
+        },
+        {
+          "name": "15 原速完整放映恢复工程，末帧E=9.2、时钟与存档不变",
+          "message": "page.waitForFunction: Timeout 15000ms exceeded."
+        },
+        {
+          "name": "21 刷新后成套仍保存，重新打开工程恢复二进制音频与镜头",
+          "message": "page.waitForFunction: Timeout 15000ms exceeded."
+        }
+      ]
+    },
+    {
+      "run": "d14-regression-continuity-flow",
+      "failures": [
+        {
+          "name": "21 预留空片段可从两侧地面姿态生成衔接并保存",
+          "message": "Cannot read properties of undefined (reading 'endpointReferences')"
+        }
+      ]
+    },
+    {
+      "run": "d14-regression-creative-flow",
+      "failures": [
+        {
+          "name": "16 真实拖放自定义动作进片段，保留实例并保存",
+          "message": "The expression evaluated to a falsy value:\n\n  assert((await page.locator('#motionMessage').textContent()).includes('已嵌入'))\n"
+        },
+        {
+          "name": "17 新动作版本不会重定向旧成套，保存重新打开仍嵌入v2",
+          "message": "locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#routineList [data-action=\"motion\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-action=\"motion\">音乐与 3D 演示</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <canvas width=\"77"
+        },
+        {
+          "name": "23 刷新后动作版本库与嵌入成套的版本均可恢复",
+          "message": "Expected values to be strictly equal:\n\n18 !== 3\n"
+        },
+        {
+          "name": "24 两个草稿保持各自的自定义动作版本与片段参数",
+          "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    amplitude: 1,\n    assetId: 'custom_demo_wave_d10',\n+   assetVersion: 1,\n-   assetVersion: 3,\n    clipId: 'd10-transition-wave',\n    customMotion: {\n      assetId: 'custom_demo_wave_d10',\n+     assetVersion: 1,\n-     assetVersion: 3,\n      duration: 4,\n      format: 'gymchoreo/custom-motion',\n      frames: [\n        {\n          pose: {\n...\n      ],\n+     name: '双足支点 · 抬手致意',\n-     name: '新版名称',\n      nonScor"
+        }
+      ]
+    }
+  ],
+  "resolutions": [
+    "Restore presentation with P.restore instead of mutating the frozen P.create result.",
+    "Legacy demo chooses the saved asset identity/version and the nearby custom dropzone; expected count includes the separately counted reference catalogue."
+  ],
+  "finalRunsAllPass": true
+}

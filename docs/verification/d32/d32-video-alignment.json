@@ -1,0 +1,196 @@
+{
+  "recordingSource": "actual-Playwright-browser-recordings",
+  "audioSource": "exact-D31-D32-project-audio-muxed-after-recording",
+  "systemAudioDirectCapture": false,
+  "alignmentMethod": "first-frame-after-magenta-marker-removal-at-25fps",
+  "professionalAVCertification": false,
+  "closeupOrder": [
+    "direction-video50-57",
+    "direction-video75-78",
+    "both-late-leaps-original-speed",
+    "first-late-leap-half-speed",
+    "switch-ring-half-speed"
+  ],
+  "rows": [
+    {
+      "file": "D32-full-routine.mp4",
+      "sourceRecording": "D32-full-source-assembly.webm",
+      "projectAudioStart": 0,
+      "sourceVideoStart": 0.9,
+      "sourceIntervalDuration": 96.25,
+      "browserPlaybackRate": 1,
+      "videoSpeedChangedAfterRecording": false,
+      "markerStart": 6.4,
+      "firstFrameAfterMarker": 6.84,
+      "frameGrid": 0.04,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1500,
+            "height": 1120
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "96.280000",
+          "size": "14402499"
+        }
+      }
+    },
+    {
+      "file": "part-1.mp4",
+      "sourceRecording": "D32-facing-one.webm",
+      "projectAudioStart": 50,
+      "sourceVideoStart": 50.9,
+      "sourceIntervalDuration": 7,
+      "browserPlaybackRate": 1,
+      "videoSpeedChangedAfterRecording": false,
+      "markerStart": 4.48,
+      "firstFrameAfterMarker": 4.88,
+      "frameGrid": 0.04,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1500,
+            "height": 1120
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "7.000000",
+          "size": "1176371"
+        }
+      }
+    },
+    {
+      "file": "part-2.mp4",
+      "sourceRecording": "D32-facing-two.webm",
+      "projectAudioStart": 75,
+      "sourceVideoStart": 75.9,
+      "sourceIntervalDuration": 3,
+      "browserPlaybackRate": 1,
+      "videoSpeedChangedAfterRecording": false,
+      "markerStart": 4.04,
+      "firstFrameAfterMarker": 4.36,
+      "frameGrid": 0.04,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1500,
+            "height": 1120
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "3.000000",
+          "size": "674345"
+        }
+      }
+    },
+    {
+      "file": "part-3.mp4",
+      "sourceRecording": "D32-last-two-leaps.webm",
+      "projectAudioStart": 88,
+      "sourceVideoStart": 88.9,
+      "sourceIntervalDuration": 4.2,
+      "browserPlaybackRate": 1,
+      "videoSpeedChangedAfterRecording": false,
+      "markerStart": 4.08,
+      "firstFrameAfterMarker": 4.44,
+      "frameGrid": 0.04,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1500,
+            "height": 1120
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "4.200000",
+          "size": "851561"
+        }
+      }
+    },
+    {
+      "file": "part-4.mp4",
+      "sourceRecording": "D32-late-jump-half.webm",
+      "projectAudioStart": 88,
+      "sourceVideoStart": 88.9,
+      "sourceIntervalDuration": 1,
+      "browserPlaybackRate": 0.5,
+      "videoSpeedChangedAfterRecording": false,
+      "markerStart": 4.04,
+      "firstFrameAfterMarker": 4.36,
+      "frameGrid": 0.04,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1500,
+            "height": 1120
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "2.000000",
+          "size": "484251"
+        }
+      }
+    },
+    {
+      "file": "part-5.mp4",
+      "sourceRecording": "D32-switch-ring-half.webm",
+      "projectAudioStart": 91.65,
+      "sourceVideoStart": 92.55000000000001,
+      "sourceIntervalDuration": 0.55,
+      "browserPlaybackRate": 0.5,
+      "videoSpeedChangedAfterRecording": false,
+      "markerStart": 4.2,
+      "firstFrameAfterMarker": 4.52,
+      "frameGrid": 0.04,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1500,
+            "height": 1120
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "1.120000",
+          "size": "309681"
+        }
+      }
+    }
+  ]
+}

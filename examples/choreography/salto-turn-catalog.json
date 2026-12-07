@@ -1,0 +1,3388 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_salto-turn-catalog",
+  "revision": 0,
+  "metadata": {
+    "name": "D6 · 45项空翻与转体逐项示意",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "原创逐项资产展示，不是比赛成套；朝向和动作接续需编排者确认，不含音乐、自动D/E或运动员原版舞句。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_salto-turn-catalog",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "salto-turn-catalog-transition",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-0",
+          "start": 37,
+          "end": 39.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-1",
+          "start": 39.4,
+          "end": 41.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-2",
+          "start": 41.8,
+          "end": 44.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-3",
+          "start": 44.2,
+          "end": 46.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-4",
+          "start": 46.6,
+          "end": 49
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-5",
+          "start": 49,
+          "end": 51.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-6",
+          "start": 51.4,
+          "end": 53.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-7",
+          "start": 53.8,
+          "end": 56.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-8",
+          "start": 56.2,
+          "end": 58.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-9",
+          "start": 58.6,
+          "end": 61
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-10",
+          "start": 61,
+          "end": 63.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-11",
+          "start": 63.4,
+          "end": 65.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-12",
+          "start": 65.8,
+          "end": 68.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-13",
+          "start": 68.2,
+          "end": 70.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-14",
+          "start": 70.6,
+          "end": 73
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-15",
+          "start": 73,
+          "end": 75.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-16",
+          "start": 75.4,
+          "end": 77.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-17",
+          "start": 77.8,
+          "end": 80.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-18",
+          "start": 80.2,
+          "end": 82.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-19",
+          "start": 82.6,
+          "end": 85
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-20",
+          "start": 85,
+          "end": 87.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-21",
+          "start": 87.4,
+          "end": 89.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-22",
+          "start": 89.8,
+          "end": 92.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-23",
+          "start": 92.2,
+          "end": 94.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-24",
+          "start": 94.6,
+          "end": 97
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-25",
+          "start": 97,
+          "end": 99.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-26",
+          "start": 99.4,
+          "end": 101.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-27",
+          "start": 101.2,
+          "end": 103
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-28",
+          "start": 103,
+          "end": 104.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-29",
+          "start": 104.8,
+          "end": 107.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-30",
+          "start": 107.2,
+          "end": 109.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-31",
+          "start": 109.6,
+          "end": 112
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-32",
+          "start": 112,
+          "end": 115.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-33",
+          "start": 115.6,
+          "end": 118.3
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-34",
+          "start": 118.3,
+          "end": 120.7
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-35",
+          "start": 120.7,
+          "end": 123.1
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-36",
+          "start": 123.1,
+          "end": 125.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-37",
+          "start": 125.8,
+          "end": 128.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-38",
+          "start": 128.2,
+          "end": 130.6
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-39",
+          "start": 130.6,
+          "end": 133
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-40",
+          "start": 133,
+          "end": 135.4
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-41",
+          "start": 135.4,
+          "end": 137.8
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-42",
+          "start": 137.8,
+          "end": 140.2
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-43",
+          "start": 140.2,
+          "end": 142.9
+        },
+        {
+          "trackId": "salto-turn-catalog-skill-44",
+          "start": 142.9,
+          "end": 145.3
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "salto-turn-catalog-instance-4.201-360tuck",
+          "skillId": "4.201-360tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.201-360tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.201-180tuck",
+          "skillId": "4.201-180tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.201-180tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.201-180pike",
+          "skillId": "4.201-180pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.201-180pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.202-180",
+          "skillId": "4.202-180",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.202-180-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.302-360",
+          "skillId": "4.302-360",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.302-360-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.302-540",
+          "skillId": "4.302-540",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.302-540-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.402",
+          "skillId": "4.402",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.402-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.502",
+          "skillId": "4.502",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.502-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.602",
+          "skillId": "4.602",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.602-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.501",
+          "skillId": "4.501",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.501-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.601-180",
+          "skillId": "4.601-180",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.601-180-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.601-pike",
+          "skillId": "4.601-pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.601-pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.205-tuck",
+          "skillId": "4.205-tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.205-tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.205-pike",
+          "skillId": "4.205-pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.205-pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.805",
+          "skillId": "4.805",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.805-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.201-360layout",
+          "skillId": "5.201-360layout",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.201-360layout-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.201-360tuck",
+          "skillId": "5.201-360tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.201-360tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.201-180",
+          "skillId": "5.201-180",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.201-180-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.301-720",
+          "skillId": "5.301-720",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.301-720-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.401",
+          "skillId": "5.401",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.401-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.501",
+          "skillId": "5.501",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.501-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.601",
+          "skillId": "5.601",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.601-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.502-pike360",
+          "skillId": "5.502-pike360",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.502-pike360-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.602",
+          "skillId": "5.602",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.602-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.1002",
+          "skillId": "5.1002",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.1002-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.903",
+          "skillId": "5.903",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.903-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.104",
+          "skillId": "5.104",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.104-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.204",
+          "skillId": "5.204",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.204-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-5.304",
+          "skillId": "5.304",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-5.304-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.105-tuck",
+          "skillId": "4.105-tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.105-tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.105-pike",
+          "skillId": "4.105-pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.105-pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-4.104",
+          "skillId": "4.104",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-side-aerial-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.501",
+          "skillId": "2.501",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.501-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.502",
+          "skillId": "2.502",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.502-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.203",
+          "skillId": "2.203",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.203-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.403",
+          "skillId": "2.403",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.403-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.503",
+          "skillId": "2.503",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.503-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.204",
+          "skillId": "2.204",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.204-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.404",
+          "skillId": "2.404",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.404-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.404b",
+          "skillId": "2.404b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.404b-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.205",
+          "skillId": "2.205",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.205-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.206",
+          "skillId": "2.206",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.206-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.207",
+          "skillId": "2.207",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.207-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.507",
+          "skillId": "2.507",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.507-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-turn-catalog-instance-2.208",
+          "skillId": "2.208",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.208-schematic",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": [
+        {
+          "clipId": "salto-turn-catalog-clip-0",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.03",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 4,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-1",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.04",
+          "assetVersion": 1,
+          "startOffset": 4,
+          "endOffset": 8,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-2",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.05",
+          "assetVersion": 1,
+          "startOffset": 8,
+          "endOffset": 12,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-3",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.06",
+          "assetVersion": 1,
+          "startOffset": 12,
+          "endOffset": 16,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-4",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.25",
+          "assetVersion": 1,
+          "startOffset": 16,
+          "endOffset": 18,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-5",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.bridge.kneel-prone",
+          "assetVersion": 1,
+          "startOffset": 18,
+          "endOffset": 21,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-6",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.23",
+          "assetVersion": 1,
+          "startOffset": 21,
+          "endOffset": 25,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-7",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.bridge.prone-kneel",
+          "assetVersion": 1,
+          "startOffset": 25,
+          "endOffset": 28,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-8",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.dance.26",
+          "assetVersion": 1,
+          "startOffset": 28,
+          "endOffset": 30,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-9",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.travel.02",
+          "assetVersion": 1,
+          "startOffset": 30,
+          "endOffset": 33,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        },
+        {
+          "clipId": "salto-turn-catalog-clip-10",
+          "trackId": "salto-turn-catalog-transition",
+          "assetId": "choreo.travel.03",
+          "assetVersion": 1,
+          "startOffset": 33,
+          "endOffset": 37,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-phrase-not-athlete-transcription"
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "salto-turn-catalog-transition",
+        "trackId": "salto-turn-catalog-transition",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 37
+      },
+      {
+        "id": "salto-turn-catalog-skill-0",
+        "trackId": "salto-turn-catalog-skill-0",
+        "trackIndex": 1,
+        "name": "前团360",
+        "startTime": 37,
+        "endTime": 39.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-1",
+        "trackId": "salto-turn-catalog-skill-1",
+        "trackIndex": 2,
+        "name": "前团180",
+        "startTime": 39.4,
+        "endTime": 41.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-2",
+        "trackId": "salto-turn-catalog-skill-2",
+        "trackIndex": 3,
+        "name": "前屈180",
+        "startTime": 41.8,
+        "endTime": 44.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-3",
+        "trackId": "salto-turn-catalog-skill-3",
+        "trackIndex": 4,
+        "name": "前直180",
+        "startTime": 44.2,
+        "endTime": 46.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-4",
+        "trackId": "salto-turn-catalog-skill-4",
+        "trackIndex": 5,
+        "name": "前直360",
+        "startTime": 46.6,
+        "endTime": 49
+      },
+      {
+        "id": "salto-turn-catalog-skill-5",
+        "trackId": "salto-turn-catalog-skill-5",
+        "trackIndex": 6,
+        "name": "前直540",
+        "startTime": 49,
+        "endTime": 51.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-6",
+        "trackId": "salto-turn-catalog-skill-6",
+        "trackIndex": 7,
+        "name": "前直720",
+        "startTime": 51.4,
+        "endTime": 53.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-7",
+        "trackId": "salto-turn-catalog-skill-7",
+        "trackIndex": 8,
+        "name": "前直900",
+        "startTime": 53.8,
+        "endTime": 56.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-8",
+        "trackId": "salto-turn-catalog-skill-8",
+        "trackIndex": 9,
+        "name": "前直1080",
+        "startTime": 56.2,
+        "endTime": 58.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-9",
+        "trackId": "salto-turn-catalog-skill-9",
+        "trackIndex": 10,
+        "name": "前团两周",
+        "startTime": 58.6,
+        "endTime": 61
+      },
+      {
+        "id": "salto-turn-catalog-skill-10",
+        "trackId": "salto-turn-catalog-skill-10",
+        "trackIndex": 11,
+        "name": "前团两周180",
+        "startTime": 61,
+        "endTime": 63.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-11",
+        "trackId": "salto-turn-catalog-skill-11",
+        "trackIndex": 12,
+        "name": "前屈两周",
+        "startTime": 63.4,
+        "endTime": 65.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-12",
+        "trackId": "salto-turn-catalog-skill-12",
+        "trackIndex": 13,
+        "name": "阿团",
+        "startTime": 65.8,
+        "endTime": 68.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-13",
+        "trackId": "salto-turn-catalog-skill-13",
+        "trackIndex": 14,
+        "name": "阿屈",
+        "startTime": 68.2,
+        "endTime": 70.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-14",
+        "trackId": "salto-turn-catalog-skill-14",
+        "trackIndex": 15,
+        "name": "阿直两周",
+        "startTime": 70.6,
+        "endTime": 73
+      },
+      {
+        "id": "salto-turn-catalog-skill-15",
+        "trackId": "salto-turn-catalog-skill-15",
+        "trackIndex": 16,
+        "name": "后直360",
+        "startTime": 73,
+        "endTime": 75.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-16",
+        "trackId": "salto-turn-catalog-skill-16",
+        "trackIndex": 17,
+        "name": "后团360",
+        "startTime": 75.4,
+        "endTime": 77.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-17",
+        "trackId": "salto-turn-catalog-skill-17",
+        "trackIndex": 18,
+        "name": "后直180",
+        "startTime": 77.8,
+        "endTime": 80.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-18",
+        "trackId": "salto-turn-catalog-skill-18",
+        "trackIndex": 19,
+        "name": "后直720",
+        "startTime": 80.2,
+        "endTime": 82.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-19",
+        "trackId": "salto-turn-catalog-skill-19",
+        "trackIndex": 20,
+        "name": "后直900",
+        "startTime": 82.6,
+        "endTime": 85
+      },
+      {
+        "id": "salto-turn-catalog-skill-20",
+        "trackId": "salto-turn-catalog-skill-20",
+        "trackIndex": 21,
+        "name": "后直1080",
+        "startTime": 85,
+        "endTime": 87.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-21",
+        "trackId": "salto-turn-catalog-skill-21",
+        "trackIndex": 22,
+        "name": "后直1260",
+        "startTime": 87.4,
+        "endTime": 89.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-22",
+        "trackId": "salto-turn-catalog-skill-22",
+        "trackIndex": 23,
+        "name": "屈体旋",
+        "startTime": 89.8,
+        "endTime": 92.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-23",
+        "trackId": "salto-turn-catalog-skill-23",
+        "trackIndex": 24,
+        "name": "后团540旋",
+        "startTime": 92.2,
+        "endTime": 94.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-24",
+        "trackId": "salto-turn-catalog-skill-24",
+        "trackIndex": 25,
+        "name": "后团1080旋",
+        "startTime": 94.6,
+        "endTime": 97
+      },
+      {
+        "id": "salto-turn-catalog-skill-25",
+        "trackId": "salto-turn-catalog-skill-25",
+        "trackIndex": 26,
+        "name": "后直720旋",
+        "startTime": 97,
+        "endTime": 99.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-26",
+        "trackId": "salto-turn-catalog-skill-26",
+        "trackIndex": 27,
+        "name": "快速后空翻",
+        "startTime": 99.4,
+        "endTime": 101.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-27",
+        "trackId": "salto-turn-catalog-skill-27",
+        "trackIndex": 28,
+        "name": "快速180",
+        "startTime": 101.2,
+        "endTime": 103
+      },
+      {
+        "id": "salto-turn-catalog-skill-28",
+        "trackId": "salto-turn-catalog-skill-28",
+        "trackIndex": 29,
+        "name": "快速360",
+        "startTime": 103,
+        "endTime": 104.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-29",
+        "trackId": "salto-turn-catalog-skill-29",
+        "trackIndex": 30,
+        "name": "侧团",
+        "startTime": 104.8,
+        "endTime": 107.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-30",
+        "trackId": "salto-turn-catalog-skill-30",
+        "trackIndex": 31,
+        "name": "侧屈",
+        "startTime": 107.2,
+        "endTime": 109.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-31",
+        "trackId": "salto-turn-catalog-skill-31",
+        "trackIndex": 32,
+        "name": "侧挺",
+        "startTime": 109.6,
+        "endTime": 112
+      },
+      {
+        "id": "salto-turn-catalog-skill-32",
+        "trackId": "salto-turn-catalog-skill-32",
+        "trackIndex": 33,
+        "name": "立转1440",
+        "startTime": 112,
+        "endTime": 115.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-33",
+        "trackId": "salto-turn-catalog-skill-33",
+        "trackIndex": 34,
+        "name": "水平1080",
+        "startTime": 115.6,
+        "endTime": 118.3
+      },
+      {
+        "id": "salto-turn-catalog-skill-34",
+        "trackId": "salto-turn-catalog-skill-34",
+        "trackIndex": 35,
+        "name": "高举腿360",
+        "startTime": 118.3,
+        "endTime": 120.7
+      },
+      {
+        "id": "salto-turn-catalog-skill-35",
+        "trackId": "salto-turn-catalog-skill-35",
+        "trackIndex": 36,
+        "name": "高举腿720",
+        "startTime": 120.7,
+        "endTime": 123.1
+      },
+      {
+        "id": "salto-turn-catalog-skill-36",
+        "trackId": "salto-turn-catalog-skill-36",
+        "trackIndex": 37,
+        "name": "高举腿1080",
+        "startTime": 123.1,
+        "endTime": 125.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-37",
+        "trackId": "salto-turn-catalog-skill-37",
+        "trackIndex": 38,
+        "name": "阿提丢360",
+        "startTime": 125.8,
+        "endTime": 128.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-38",
+        "trackId": "salto-turn-catalog-skill-38",
+        "trackIndex": 39,
+        "name": "阿提丢720",
+        "startTime": 128.2,
+        "endTime": 130.6
+      },
+      {
+        "id": "salto-turn-catalog-skill-39",
+        "trackId": "salto-turn-catalog-skill-39",
+        "trackIndex": 40,
+        "name": "后扳腿720",
+        "startTime": 130.6,
+        "endTime": 133
+      },
+      {
+        "id": "salto-turn-catalog-skill-40",
+        "trackId": "salto-turn-catalog-skill-40",
+        "trackIndex": 41,
+        "name": "俯平衡360",
+        "startTime": 133,
+        "endTime": 135.4
+      },
+      {
+        "id": "salto-turn-catalog-skill-41",
+        "trackId": "salto-turn-catalog-skill-41",
+        "trackIndex": 42,
+        "name": "依柳辛",
+        "startTime": 135.4,
+        "endTime": 137.8
+      },
+      {
+        "id": "salto-turn-catalog-skill-42",
+        "trackId": "salto-turn-catalog-skill-42",
+        "trackIndex": 43,
+        "name": "蹲转360",
+        "startTime": 137.8,
+        "endTime": 140.2
+      },
+      {
+        "id": "salto-turn-catalog-skill-43",
+        "trackId": "salto-turn-catalog-skill-43",
+        "trackIndex": 44,
+        "name": "蹲转1080",
+        "startTime": 140.2,
+        "endTime": 142.9
+      },
+      {
+        "id": "salto-turn-catalog-skill-44",
+        "trackId": "salto-turn-catalog-skill-44",
+        "trackIndex": 45,
+        "name": "背转720",
+        "startTime": 142.9,
+        "endTime": 145.3
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "salto-turn-catalog-transition",
+      "type": "transit",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 37
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-0",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 360,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.201-360tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd tucked with 1/1 twist (360°)",
+          "nameZh": [
+            "前团360",
+            "团身前空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group04/4_201_360tuck.png",
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.201-360tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 37,
+        "endTime": 39.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-1",
+      "type": "line",
+      "points": [
+        {
+          "x": 360,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.201-180tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd tucked with ½ twist (180°)",
+          "nameZh": [
+            "前团180",
+            "团身前空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group04/4_201_360tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.201-180tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 39.4,
+        "endTime": 41.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-2",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 440,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.201-180pike",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd piked with ½ twist (180°)",
+          "nameZh": [
+            "前屈180",
+            "屈体前空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group04/4_201_360tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.201-180pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 41.8,
+        "endTime": 44.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前屈180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-3",
+      "type": "line",
+      "points": [
+        {
+          "x": 440,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.202-180",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd stretched, also with ½ twist (180°)",
+          "nameZh": [
+            "前直180",
+            "直体前空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group04/4_202.png",
+          "video": {
+            "src": "./cards/cardvideos/4_202_Wang_Yan_CHN.mp4",
+            "athlete": "Wang Yan",
+            "country": "CHN"
+          },
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.202-180"
+        }
+      ],
+      "audioSync": {
+        "startTime": 44.2,
+        "endTime": 46.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-4",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.302-360",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto fwd stretched with 1/1 twist (360°)",
+          "nameZh": [
+            "前直360",
+            "直体前空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group04/4_302_540.png",
+          "video": {
+            "src": "./cards/cardvideos/4_302_360_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.302-360"
+        }
+      ],
+      "audioSync": {
+        "startTime": 46.6,
+        "endTime": 49
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-5",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 560,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.302-540",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto fwd stretched with 1½ twist (540°)",
+          "nameZh": [
+            "前直540",
+            "直体前空翻转体540°"
+          ],
+          "image": "./cards/cardimages/group04/4_302_540.png",
+          "video": {
+            "src": "./cards/cardvideos/4_302_540_Qiu_Qiyuan_CHN.mp4",
+            "athlete": "Qiu Qiyuan",
+            "country": "CHN"
+          },
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.302-540"
+        }
+      ],
+      "audioSync": {
+        "startTime": 49,
+        "endTime": 51.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直540°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-6",
+      "type": "line",
+      "points": [
+        {
+          "x": 560,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.402",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Salto fwd stretched with 2/1 twist (720°)",
+          "namedAfter": "Tarasevich 塔拉塞维奇",
+          "nameZh": [
+            "前直720",
+            "直体前空翻转体720°",
+            "Tarasevich",
+            "塔拉塞维奇"
+          ],
+          "image": "./cards/cardimages/group04/4_402.png",
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.402"
+        }
+      ],
+      "audioSync": {
+        "startTime": 51.4,
+        "endTime": 53.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-7",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.502",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Salto fwd stretched with 2 ½ twist (900°)",
+          "namedAfter": "Cojocar 科诺卡鲁",
+          "nameZh": [
+            "前直900",
+            "直体前空翻转体900°",
+            "Cojocar",
+            "科诺卡鲁"
+          ],
+          "image": "./cards/cardimages/group04/4_502.png",
+          "video": {
+            "src": "./cards/cardvideos/4_502_Ruby_Evans_GBR.mp4",
+            "athlete": "Ruby Evans",
+            "country": "GBR"
+          },
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.502"
+        }
+      ],
+      "audioSync": {
+        "startTime": 53.8,
+        "endTime": 56.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直900°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-8",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 440,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.602",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Salto fwd stretched with 3/1 twist (1080°)",
+          "namedAfter": "Maldonado 马尔多纳多",
+          "nameZh": [
+            "前直1080",
+            "直体前空翻转体1080°",
+            "Maldonado",
+            "马尔多纳多"
+          ],
+          "image": "./cards/cardimages/group04/4_602.png",
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.602"
+        }
+      ],
+      "audioSync": {
+        "startTime": 56.2,
+        "endTime": 58.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-9",
+      "type": "line",
+      "points": [
+        {
+          "x": 440,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.501",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Double salto fwd tucked",
+          "namedAfter": "Podkopayeva 波德科帕耶娃",
+          "nameZh": [
+            "前团两周",
+            "团身前空翻两周",
+            "Podkopayeva",
+            "波德科帕耶娃"
+          ],
+          "image": "./cards/cardimages/group04/4_501.png",
+          "video": {
+            "src": "./cards/cardvideos/4_501_Emma_Fioravanti_ITA.mp4",
+            "athlete": "Emma Fioravanti",
+            "country": "ITA"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.501"
+        }
+      ],
+      "audioSync": {
+        "startTime": 58.6,
+        "endTime": 61
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团两周",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-10",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 360,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.601-180",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Double salto fwd tucked with ½ twist (180°)",
+          "namedAfter": "Podkopayeva 波德科帕耶娃",
+          "nameZh": [
+            "前团两周180",
+            "前团180旋",
+            "团身前空翻两周转体180°",
+            "Podkopayeva",
+            "波德科帕耶娃"
+          ],
+          "image": "./cards/cardimages/group04/4_601_pike.png",
+          "video": {
+            "src": "./cards/cardvideos/4_601_180_Brooklyn_Moors_CAN.mp4",
+            "athlete": "Brooklyn Moors",
+            "country": "CAN"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.601-180"
+        }
+      ],
+      "audioSync": {
+        "startTime": 61,
+        "endTime": 63.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团两周180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-11",
+      "type": "line",
+      "points": [
+        {
+          "x": 360,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.601-pike",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Double salto fwd piked",
+          "namedAfter": "Dowell 道威尔",
+          "nameZh": [
+            "前屈两周",
+            "屈体前空翻两周",
+            "Dowell",
+            "道威尔"
+          ],
+          "image": "./cards/cardimages/group04/4_601_180.png",
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.601-pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 63.4,
+        "endTime": 65.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前屈两周",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-12",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.205-tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Arabian salto tucked",
+          "nameZh": [
+            "阿团",
+            "阿拉伯前团",
+            "阿拉伯团身前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_205_tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "video": {
+            "src": "./cards/cardvideos/4_205_tuck_Amalia_Ghigoarta_ROU.mp4",
+            "athlete": "Amalia Ghigoarta",
+            "country": "ROU"
+          },
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.205-tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 65.8,
+        "endTime": 68.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿拉伯前团",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-13",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.205-pike",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Arabian salto piked",
+          "nameZh": [
+            "阿屈",
+            "阿拉伯前屈",
+            "阿拉伯屈体前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_205_tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.205-pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 68.2,
+        "endTime": 70.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿拉伯前屈",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-14",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.805",
+          "difficulty": "H",
+          "value": "0.80",
+          "nameEn": "Arabian double salto stretched",
+          "namedAfter": "Dos Santos 道斯 桑托斯",
+          "nameZh": [
+            "阿直两周",
+            "阿拉伯前直两周",
+            "阿拉伯直体前空翻两周",
+            "Dos Santos",
+            "道斯 桑托斯"
+          ],
+          "image": "./cards/cardimages/group04/4_805.png",
+          "video": {
+            "src": "./cards/cardvideos/4_805_Daiane_Dos_Santos_BRA.mp4",
+            "athlete": "Daiane Dos Santos",
+            "country": "BRA"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.805"
+        }
+      ],
+      "audioSync": {
+        "startTime": 70.6,
+        "endTime": 73
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿拉伯前直两周",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-15",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.201-360layout",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto bwd stretched with 1/1 twist (360°)",
+          "nameZh": [
+            "后直360",
+            "直体后空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group05/5_201_180.png",
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.201-360layout"
+        }
+      ],
+      "audioSync": {
+        "startTime": 73,
+        "endTime": 75.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-16",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 360,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.201-360tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto bwd tucked with 1/1 twist (360°)",
+          "nameZh": [
+            "后团360",
+            "团身后空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group05/5_201_180.png",
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.201-360tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 75.4,
+        "endTime": 77.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后团360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-17",
+      "type": "line",
+      "points": [
+        {
+          "x": 360,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.201-180",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto bwd stretched with ½ twist (180°)",
+          "nameZh": [
+            "后直180",
+            "直体后空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group05/5_201_180.png",
+          "tags": [
+            "bwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.201-180"
+        }
+      ],
+      "audioSync": {
+        "startTime": 77.8,
+        "endTime": 80.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-18",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 440,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.301-720",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto bwd stretched with 2/1 twist (720°)",
+          "nameZh": [
+            "后直720",
+            "直体后空翻转体720°"
+          ],
+          "image": "./cards/cardimages/group05/5_301_540.png",
+          "video": {
+            "src": "./cards/cardvideos/5_301_720_Qiu_Qiyuan_CHN.mp4",
+            "athlete": "Qiu Qiyuan",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.301-720"
+        }
+      ],
+      "audioSync": {
+        "startTime": 80.2,
+        "endTime": 82.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-19",
+      "type": "line",
+      "points": [
+        {
+          "x": 440,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.401",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Salto bwd stretched with 2½ twist (900°)",
+          "nameZh": [
+            "后直900",
+            "直体后空翻转体900°"
+          ],
+          "image": "./cards/cardimages/group05/5_401.png",
+          "video": {
+            "src": "./cards/cardvideos/5_401_Cheng_Fei_CHN.mp4",
+            "athlete": "Cheng Fei",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.401"
+        }
+      ],
+      "audioSync": {
+        "startTime": 82.6,
+        "endTime": 85
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直900°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-20",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.501",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Salto bwd stretched with 3/1 twist (1080°)",
+          "nameZh": [
+            "后直1080",
+            "直体后空翻转体1080°"
+          ],
+          "image": "./cards/cardimages/group05/5_501.png",
+          "video": {
+            "src": "./cards/cardvideos/5_501_Cheng_Fei_CHN.mp4",
+            "athlete": "Cheng Fei",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.501"
+        }
+      ],
+      "audioSync": {
+        "startTime": 85,
+        "endTime": 87.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-21",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 560,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.601",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Salto bwd stretched with 3½ twist (1260°)",
+          "nameZh": [
+            "后直1260",
+            "直体后空翻转体1260°"
+          ],
+          "image": "./cards/cardimages/group05/5_601.png",
+          "video": {
+            "src": "./cards/cardvideos/5_601_Mao_Yi_CHN.mp4",
+            "athlete": "Mao Yi",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.601"
+        }
+      ],
+      "audioSync": {
+        "startTime": 87.4,
+        "endTime": 89.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直1260°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-22",
+      "type": "line",
+      "points": [
+        {
+          "x": 560,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.502-pike360",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Double salto bwd piked with 1/1 twist (360°)",
+          "namedAfter": "Oliveira 奥利维拉",
+          "nameZh": [
+            "屈体旋",
+            "后屈360旋",
+            "后屈360炫",
+            "屈体后空翻两周转体360°",
+            "Oliveira",
+            "奥利维拉"
+          ],
+          "image": "./cards/cardimages/group05/5_502_tuck360.png",
+          "video": {
+            "src": "./cards/cardvideos/5_502_pike360_Huang_Qiushuang_CHN.mp4",
+            "athlete": "Huang Qiushuang",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.502-pike360"
+        }
+      ],
+      "audioSync": {
+        "startTime": 89.8,
+        "endTime": 92.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后屈两周360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-23",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.602",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Double salto bwd tucked with 1¼ twist (540°)",
+          "namedAfter": "Heron 赫伦",
+          "nameZh": [
+            "后团540旋",
+            "后团540炫",
+            "团身后空翻两周转体540°",
+            "Heron",
+            "赫伦"
+          ],
+          "image": "./cards/cardimages/group05/5_602.png",
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.602"
+        }
+      ],
+      "audioSync": {
+        "startTime": 92.2,
+        "endTime": 94.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后团两周540°（Heron）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-24",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 440,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.1002",
+          "difficulty": "J",
+          "value": "1.00",
+          "nameEn": "Double salto bwd tucked with 3/1 twist (1080°)",
+          "namedAfter": "Biles 拜尔斯",
+          "nameZh": [
+            "后团1080旋",
+            "后团1080炫",
+            "团身后空翻两周转体1080°",
+            "Biles",
+            "拜尔斯"
+          ],
+          "image": "./cards/cardimages/group05/5_1002.png",
+          "video": {
+            "src": "./cards/cardvideos/5_1002_Simone_Biles_USA.mp4",
+            "athlete": "Simone Biles",
+            "country": "USA"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.1002"
+        }
+      ],
+      "audioSync": {
+        "startTime": 94.6,
+        "endTime": 97
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后团两周1080°（Biles II）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-25",
+      "type": "line",
+      "points": [
+        {
+          "x": 440,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.903",
+          "difficulty": "I",
+          "value": "0.90",
+          "nameEn": "Double salto bwd stretched with 2/1 twist (720°)",
+          "namedAfter": "Moors 莫尔斯",
+          "nameZh": [
+            "后直720旋",
+            "后直720炫",
+            "直体后空翻两周转体720°",
+            "Moors",
+            "莫尔斯"
+          ],
+          "image": "./cards/cardimages/group05/5_903.png",
+          "video": {
+            "src": "./cards/cardvideos/5_903_Jessica_Gadirova_GBR.mp4",
+            "athlete": "Jessica Gadirova",
+            "country": "GBR"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.903"
+        }
+      ],
+      "audioSync": {
+        "startTime": 97,
+        "endTime": 99.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后直两周720°（Moors）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-26",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 360,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.104",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Whip salto bwd",
+          "nameZh": [
+            "快速后空翻",
+            "快速",
+            "小翻"
+          ],
+          "image": "./cards/cardimages/group05/5_104.png",
+          "tags": [
+            "bwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.104"
+        }
+      ],
+      "audioSync": {
+        "startTime": 99.4,
+        "endTime": 101.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 快速后空翻",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-27",
+      "type": "line",
+      "points": [
+        {
+          "x": 360,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.204",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Whip salto bwd with ½ twist (180°)",
+          "nameZh": [
+            "快速180",
+            "快速后空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group05/5_204.png",
+          "tags": [
+            "bwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.204"
+        }
+      ],
+      "audioSync": {
+        "startTime": 101.2,
+        "endTime": 103
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 快速后空翻180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-28",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "5.304",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Whip salto bwd with 1/1 twist (360°)",
+          "nameZh": [
+            "快速360",
+            "快速后空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group05/5_304.png",
+          "video": {
+            "src": "./cards/cardvideos/5_304_Angela_Andreoli_ITA.mp4",
+            "athlete": "Angela Andreoli",
+            "country": "ITA"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-5.304"
+        }
+      ],
+      "audioSync": {
+        "startTime": 103,
+        "endTime": 104.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 快速后空翻360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-29",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.105-tuck",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto swd tucked",
+          "nameZh": [
+            "侧团",
+            "单脚/双脚起跳的团身侧空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_105_tuck.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.105-tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 104.8,
+        "endTime": 107.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 侧团（双脚起落示意）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-30",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.105-pike",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto swd piked",
+          "nameZh": [
+            "侧屈",
+            "单脚/双脚起跳的屈体侧空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_105_tuck.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.105-pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 107.2,
+        "endTime": 109.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 侧屈（双脚起落示意）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-31",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.104",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Free (aerial) cartwheel or free (aerial) round-off",
+          "nameZh": [
+            "侧挺",
+            "挺身侧空翻",
+            "无手撑的踺子"
+          ],
+          "image": "./cards/cardimages/group04/4_104.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "salto-turn-catalog-instance-4.104"
+        }
+      ],
+      "audioSync": {
+        "startTime": 109.6,
+        "endTime": 112
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 侧挺（无手侧手翻代表变体）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-32",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.501",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "4/1 turn (1440°) on one leg - free leg optional below horizontal",
+          "namedAfter": "Gomez 戈麦兹",
+          "nameZh": [
+            "立转1440",
+            "自由腿低于水平立转1440°",
+            "Gomez",
+            "戈麦兹"
+          ],
+          "image": "./cards/cardimages/group02/2_501.png",
+          "video": {
+            "src": "./cards/cardvideos/2_501_Zhou_Yaqin_CHN.mp4",
+            "athlete": "Zhou Yaqin",
+            "country": "CHN"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.501"
+        }
+      ],
+      "audioSync": {
+        "startTime": 112,
+        "endTime": 115.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 立转1440°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-33",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.502",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "3/1 turn (1080°) with heel of extended free leg fwd at horizontal throughout turn (support leg may be straight or bent)",
+          "nameZh": [
+            "水平1080",
+            "水平腿立转1080°(支撑腿可直可屈)"
+          ],
+          "image": "./cards/cardimages/group02/2_502.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.502"
+        }
+      ],
+      "audioSync": {
+        "startTime": 115.6,
+        "endTime": 118.3
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 水平1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-34",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.203",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) with free leg held upward in 180° split position throughout turn",
+          "nameZh": [
+            "高举腿360",
+            "自由腿全程上举、纵劈叉分腿180°(高举腿)立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_203.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.203"
+        }
+      ],
+      "audioSync": {
+        "startTime": 118.3,
+        "endTime": 120.7
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 高举腿360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-35",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.403",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+          "namedAfter": "Memmel 梅梅尔",
+          "nameZh": [
+            "高举腿720",
+            "高举腿立转720°",
+            "Memmel",
+            "梅梅尔"
+          ],
+          "image": "./cards/cardimages/group02/2_403.png",
+          "video": {
+            "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+            "athlete": "Liu Tingting",
+            "country": "CHN"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.403"
+        }
+      ],
+      "audioSync": {
+        "startTime": 120.7,
+        "endTime": 123.1
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 高举腿720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-36",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.503",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "3/1 turn (1080°) with free leg held upward in 180° split position throughout turn",
+          "namedAfter": "Mustafina 穆斯塔芬娜",
+          "nameZh": [
+            "高举腿1080",
+            "高举腿立转1080°",
+            "Mustafina",
+            "穆斯塔芬娜"
+          ],
+          "image": "./cards/cardimages/group02/2_503.png",
+          "video": {
+            "src": "./cards/cardvideos/2_503_Manila_Esposito_ITA.mp4",
+            "athlete": "Manila Esposito",
+            "country": "ITA"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.503"
+        }
+      ],
+      "audioSync": {
+        "startTime": 123.1,
+        "endTime": 125.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 高举腿1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-37",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.204",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) in back attitude (thigh of free leg at horizontal throughout turn)",
+          "nameZh": [
+            "阿提丢360",
+            "一腿后阿提丢，自由腿大腿全程位于水平(阿提丢)立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_204.png",
+          "video": {
+            "src": "./cards/cardvideos/2_204_Ksenia_Afanaseva_RUS.mp4",
+            "athlete": "Ksenia Afanaseva",
+            "country": "RUS"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.204"
+        }
+      ],
+      "audioSync": {
+        "startTime": 125.8,
+        "endTime": 128.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿提丢360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-38",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.404",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) in back attitude (thigh of free leg at horizontal throughout turn)",
+          "namedAfter": "Semenova 塞梅诺娃",
+          "nameZh": [
+            "阿提丢720",
+            "阿提丢立转720°",
+            "Semenova",
+            "塞梅诺娃"
+          ],
+          "image": "./cards/cardimages/group02/2_404.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.404"
+        }
+      ],
+      "audioSync": {
+        "startTime": 128.2,
+        "endTime": 130.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿提丢720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-39",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.404b",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) with free leg held with both hands bwd/upward throughout turn",
+          "namedAfter": "Berar 贝拉尔",
+          "nameZh": [
+            "后扳腿720",
+            "自由腿全程后上举、手抱自由腿(后扳腿)立转360°",
+            "Berar",
+            "贝拉尔"
+          ],
+          "image": "./cards/cardimages/group02/2_404b.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.404b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 130.6,
+        "endTime": 133
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后扳腿720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-40",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.205",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) in scale fwd with free leg above horizontal throughout turn",
+          "nameZh": [
+            "俯平衡360",
+            "自由腿全程高于水平俯平衡立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_205.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.205"
+        }
+      ],
+      "audioSync": {
+        "startTime": 133,
+        "endTime": 135.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 俯平衡360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-41",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.206",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 illusion turn (360°) through standing split without touching floor with hand",
+          "nameZh": [
+            "依柳辛",
+            "无单手触地全程站立纵劈叉(分腿180°)(依柳辛)立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_206.png",
+          "video": {
+            "src": "./cards/cardvideos/2_206_Eythora_Thorsdottir_NED.mp4",
+            "athlete": "Eythora Thorsdottir",
+            "country": "NED"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.206"
+        }
+      ],
+      "audioSync": {
+        "startTime": 135.4,
+        "endTime": 137.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 依柳辛360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-42",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.207",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) in tuck stand on one leg - free leg straight throughout turn",
+          "nameZh": [
+            "蹲转360",
+            "单腿团身站，自由腿全程伸直立转(蹲转)360°"
+          ],
+          "image": "./cards/cardimages/group02/2_207.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.207"
+        }
+      ],
+      "audioSync": {
+        "startTime": 137.8,
+        "endTime": 140.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 蹲转360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-43",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.507",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "3/1 turn (1080°) in tuck stand on one leg - free leg straight throughout turn (no turn initiation with a push from hands on floor)",
+          "namedAfter": "Mitchell 米切尔",
+          "nameZh": [
+            "蹲转1080",
+            "蹲转1080°(无立转开始手撑地面助力)",
+            "Mitchell",
+            "米切尔"
+          ],
+          "image": "./cards/cardimages/group02/2_507.png",
+          "video": {
+            "src": "./cards/cardvideos/2_507_Ou_Yushan_CHN.mp4",
+            "athlete": "Ou Yushan",
+            "country": "CHN"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.507"
+        }
+      ],
+      "audioSync": {
+        "startTime": 140.2,
+        "endTime": 142.9
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 蹲转1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-turn-catalog-skill-44",
+      "type": "point",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.208",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "2/1 spin (720°) or more on back in kip position (hip-leg < closed)",
+          "nameZh": [
+            "背转720",
+            "屈髋(髋腿闭合)背立转720°或更多"
+          ],
+          "image": "./cards/cardimages/group02/2_208.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "salto-turn-catalog-instance-2.208"
+        }
+      ],
+      "audioSync": {
+        "startTime": 142.9,
+        "endTime": 145.3
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 背转720°（代表周数）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

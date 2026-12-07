@@ -1,0 +1,60 @@
+﻿athlete,track,track_kind,track_start_seconds_estimated,track_end_seconds_estimated,instance_id,internal_skill_id,action_name,evidence_status,mapping_status,review_note
+Simone Biles,技巧线1：直体两周转体360°,pass,4,10,rio2016_biles_skill_1,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Simone Biles,技巧线1：直体两周转体360°,pass,4,10,rio2016_biles_skill_2,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Simone Biles,技巧线1：直体两周转体360°,pass,4,10,rio2016_biles_skill_3,5.803,直炫,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,分腿跳360° + 鹿跳,dance,10,16,rio2016_biles_skill_4,1.307,劈叉360,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,分腿跳360° + 鹿跳,dance,10,16,rio2016_biles_skill_5,1.109,鹿跳,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,技巧线2：Biles I + 西松跳,pass,19,26,rio2016_biles_skill_6,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Simone Biles,技巧线2：Biles I + 西松跳,pass,19,26,rio2016_biles_skill_7,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Simone Biles,技巧线2：Biles I + 西松跳,pass,19,26,rio2016_biles_skill_8,5.703,后直两周180,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,技巧线2：Biles I + 西松跳,pass,19,26,rio2016_biles_skill_9,1.109c,西松跳,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,前挺（赛季参考，待同场核验）,dance,26,30,rio2016_biles_skill_10,4.103,前挺,season-reference,catalog,赛季对照包含；未由本场文字实录证实。
+Simone Biles,蹲转720°,dance,30,36,rio2016_biles_skill_11,2.407,蹲转720,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,交换腿跳 → 跨跳540°,dance,36,47,rio2016_biles_skill_12,1.301-switch,交换腿跳,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,交换腿跳 → 跨跳540°,dance,36,47,rio2016_biles_skill_13,1.402-tour,跨跳转体540°（split 1½，映射待复核）,live-report,provisional,当日实录记作 split 1½；当前动作表将 Gogean 项归于此内部ID，正式动作分类和编号仍待核验。
+Simone Biles,技巧线3：团身两周转体720°,pass,50,57,rio2016_biles_skill_14,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Simone Biles,技巧线3：团身两周转体720°,pass,50,57,rio2016_biles_skill_15,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Simone Biles,技巧线3：团身两周转体720°,pass,50,57,rio2016_biles_skill_16,5.802,水炫,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Simone Biles,转体跳360°（来源记述有分歧）,dance,57,67,rio2016_biles_skill_17,1.301,跨跳360,conflicting-accounts,catalog,本场实录写 split 1/1，赛季对照写 switch 1/1，暂不标记为最终确认。
+Simone Biles,技巧线4：团身两周转体360°,pass,71,79,rio2016_biles_skill_18,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Simone Biles,技巧线4：团身两周转体360°,pass,71,79,rio2016_biles_skill_19,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Simone Biles,技巧线4：团身两周转体360°,pass,71,79,rio2016_biles_skill_20,5.502-tuck360,团身旋,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线1：后直540° → 阿团两周 + 前直,pass,3,14,rio2016_raisman_skill_1,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Aly Raisman,技巧线1：后直540° → 阿团两周 + 前直,pass,3,14,rio2016_raisman_skill_2,5.301-540,后直540,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线1：后直540° → 阿团两周 + 前直,pass,3,14,rio2016_raisman_skill_3,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Aly Raisman,技巧线1：后直540° → 阿团两周 + 前直,pass,3,14,rio2016_raisman_skill_4,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Aly Raisman,技巧线1：后直540° → 阿团两周 + 前直,pass,3,14,rio2016_raisman_skill_5,4.505,阿团两周,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线1：后直540° → 阿团两周 + 前直,pass,3,14,rio2016_raisman_skill_6,4.202,前直,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,跨跳540°、水平720°,dance,14,24,rio2016_raisman_skill_7,1.402-tour,跨跳转体540°（split 1½，映射待复核）,live-report,provisional,当日实录记作 split 1½；当前动作表将 Gogean 项归于此内部ID，正式动作分类和编号仍待核验。
+Aly Raisman,跨跳540°、水平720°,dance,14,24,rio2016_raisman_skill_8,2.402,水平720,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线2：阿拉伯屈体两周 + 鹿跳,pass,28,36,rio2016_raisman_skill_9,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Aly Raisman,技巧线2：阿拉伯屈体两周 + 鹿跳,pass,28,36,rio2016_raisman_skill_10,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Aly Raisman,技巧线2：阿拉伯屈体两周 + 鹿跳,pass,28,36,rio2016_raisman_skill_11,4.605,阿屈两周,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线2：阿拉伯屈体两周 + 鹿跳,pass,28,36,rio2016_raisman_skill_12,1.109,鹿跳,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线3：直体后空翻两周,pass,44,52,rio2016_raisman_skill_13,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Aly Raisman,技巧线3：直体后空翻两周,pass,44,52,rio2016_raisman_skill_14,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Aly Raisman,技巧线3：直体后空翻两周,pass,44,52,rio2016_raisman_skill_15,5.603,后直两周,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,交换腿360° + 劈叉跳,dance,52,65,rio2016_raisman_skill_16,1.402,交换腿360,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,交换腿360° + 劈叉跳,dance,52,65,rio2016_raisman_skill_17,1.107,劈叉跳,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Aly Raisman,技巧线4：屈体后空翻两周,pass,70,79,rio2016_raisman_skill_18,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Aly Raisman,技巧线4：屈体后空翻两周,pass,70,79,rio2016_raisman_skill_19,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Aly Raisman,技巧线4：屈体后空翻两周,pass,70,79,rio2016_raisman_skill_20,5.402-pike,后屈两周,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,开场立转360°、分腿跳360°,dance,0,8,rio2016_tinkler_skill_1,2.101,立转360,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,开场立转360°、分腿跳360°,dance,0,8,rio2016_tinkler_skill_2,1.307,劈叉360,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,技巧线1：直体两周转体360°,pass,10,17,rio2016_tinkler_skill_3,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Amy Tinkler,技巧线1：直体两周转体360°,pass,10,17,rio2016_tinkler_skill_4,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Amy Tinkler,技巧线1：直体两周转体360°,pass,10,17,rio2016_tinkler_skill_5,5.803,直炫,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,技巧线2：团身两周转体720°,pass,20,27,rio2016_tinkler_skill_6,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Amy Tinkler,技巧线2：团身两周转体720°,pass,20,27,rio2016_tinkler_skill_7,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Amy Tinkler,技巧线2：团身两周转体720°,pass,20,27,rio2016_tinkler_skill_8,5.802,水炫,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,交换腿跳 → 跨跳540°,dance,27,43,rio2016_tinkler_skill_9,1.301-switch,交换腿跳,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,交换腿跳 → 跨跳540°,dance,27,43,rio2016_tinkler_skill_10,1.402-tour,跨跳转体540°（split 1½，映射待复核）,live-report,provisional,当日实录记作 split 1½；当前动作表将 Gogean 项归于此内部ID，正式动作分类和编号仍待核验。
+Amy Tinkler,技巧线3：后直540° → 后团两周,pass,47,58,rio2016_tinkler_skill_11,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Amy Tinkler,技巧线3：后直540° → 后团两周,pass,47,58,rio2016_tinkler_skill_12,5.301-540,后直540,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,技巧线3：后直540° → 后团两周,pass,47,58,rio2016_tinkler_skill_13,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Amy Tinkler,技巧线3：后直540° → 后团两周,pass,47,58,rio2016_tinkler_skill_14,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Amy Tinkler,技巧线3：后直540° → 后团两周,pass,47,58,rio2016_tinkler_skill_15,5.402-tuck,后团两周,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,交换腿360°,dance,58,69,rio2016_tinkler_skill_16,1.402,交换腿360,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。
+Amy Tinkler,技巧线4：屈体后空翻两周,pass,73,80,rio2016_tinkler_skill_17,3.106,踺子,inferred-entry,catalog,手撑进入按常见技巧结构补入，未逐帧核验。
+Amy Tinkler,技巧线4：屈体后空翻两周,pass,73,80,rio2016_tinkler_skill_18,3.107,小翻,inferred-entry,catalog,暂按双臂后手翻表示，实际做法待录像复核。
+Amy Tinkler,技巧线4：屈体后空翻两周,pass,73,80,rio2016_tinkler_skill_19,5.402-pike,后屈两周,live-report,catalog,同场文字实录列出该动作；不表示技术执行质量已核验。

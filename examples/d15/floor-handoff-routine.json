@@ -1,0 +1,646 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "d15-floor-handoff",
+  "revision": 0,
+  "metadata": {
+    "name": "D15 · 膝/髋地面端点衔接练习",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "initialized": true,
+    "documentId": "d15-floor-handoff",
+    "referenceStudy": {
+      "source": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+      "notAthleteOriginal": true,
+      "notCompleteRoutine": true
+    },
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "d15-handoff-track-0",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "trackId": "d15-handoff-track-1",
+          "start": 2,
+          "end": 2.8
+        },
+        {
+          "trackId": "d15-handoff-track-2",
+          "start": 2.8,
+          "end": 4.8
+        }
+      ],
+      "actions": [],
+      "choreographyClips": [
+        {
+          "clipId": "d15-handoff-clip-0",
+          "trackId": "d15-handoff-track-0",
+          "assetId": "floor_d15_seated",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 2,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription",
+          "customMotion": {
+            "format": "gymchoreo/custom-motion",
+            "schemaVersion": 4,
+            "rigId": "schematic-15-floor-v1",
+            "assetId": "floor_d15_seated",
+            "assetVersion": 1,
+            "name": "多支点练习 · seated",
+            "duration": 2,
+            "nonScoring": true,
+            "source": "authored-multipoint-floor-keyframes-not-reviewed",
+            "frames": [
+              {
+                "time": 0,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      0.05,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      0.55,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      0.8200000000000001,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      0.05,
+                      0.12
+                    ],
+                    "kneeL": [
+                      0.409824727759697,
+                      0.3238835449323231,
+                      0.20385401798360295
+                    ],
+                    "footL": [
+                      0.82,
+                      0.05,
+                      0.29999999999999993
+                    ],
+                    "shoulderL": [
+                      0,
+                      0.49999999999999994,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0.03082877425675129,
+                      0.21424686782176974,
+                      0.4929073814845867
+                    ],
+                    "handL": [
+                      -0.2,
+                      0.04999999999999999,
+                      0.45
+                    ],
+                    "hipR": [
+                      0,
+                      0.05,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      0.2741738631616976,
+                      0.45779507915721135,
+                      -0.212368101496969
+                    ],
+                    "footR": [
+                      0.5,
+                      0.05,
+                      -0.4
+                    ],
+                    "shoulderR": [
+                      0,
+                      0.49999999999999994,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0.15107834021016317,
+                      0.4483778622024004,
+                      -0.578035038069949
+                    ],
+                    "handR": [
+                      0.2,
+                      0.7,
+                      -0.45
+                    ]
+                  },
+                  "contacts": {
+                    "hip": [
+                      0,
+                      0.05,
+                      0
+                    ],
+                    "handL": [
+                      -0.2,
+                      0.04999999999999999,
+                      0.45
+                    ]
+                  },
+                  "orientation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "time": 2,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      0.05,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      0.55,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      0.8200000000000001,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      0.05,
+                      0.12
+                    ],
+                    "kneeL": [
+                      0.409824727759697,
+                      0.3238835449323231,
+                      0.20385401798360295
+                    ],
+                    "footL": [
+                      0.82,
+                      0.05,
+                      0.29999999999999993
+                    ],
+                    "shoulderL": [
+                      0,
+                      0.49999999999999994,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0.03082877425675129,
+                      0.21424686782176974,
+                      0.4929073814845867
+                    ],
+                    "handL": [
+                      -0.2,
+                      0.04999999999999999,
+                      0.45
+                    ],
+                    "hipR": [
+                      0,
+                      0.05,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      0.2741738631616976,
+                      0.45779507915721135,
+                      -0.212368101496969
+                    ],
+                    "footR": [
+                      0.5,
+                      0.05,
+                      -0.4
+                    ],
+                    "shoulderR": [
+                      0,
+                      0.49999999999999994,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0.15107834021016317,
+                      0.4483778622024004,
+                      -0.578035038069949
+                    ],
+                    "handR": [
+                      0.2,
+                      0.7,
+                      -0.45
+                    ]
+                  },
+                  "contacts": {
+                    "hip": [
+                      0,
+                      0.05,
+                      0
+                    ],
+                    "handL": [
+                      -0.2,
+                      0.04999999999999999,
+                      0.45
+                    ]
+                  },
+                  "orientation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "clipId": "d15-handoff-clip-1",
+          "trackId": "d15-handoff-track-1",
+          "assetId": null,
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 0.7999999999999998,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "d15-handoff-clip-2",
+          "trackId": "d15-handoff-track-2",
+          "assetId": "floor_d15_kneel",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 2,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription",
+          "customMotion": {
+            "format": "gymchoreo/custom-motion",
+            "schemaVersion": 4,
+            "rigId": "schematic-15-floor-v1",
+            "assetId": "floor_d15_kneel",
+            "assetVersion": 1,
+            "name": "多支点练习 · kneel",
+            "duration": 2,
+            "nonScoring": true,
+            "source": "authored-multipoint-floor-keyframes-not-reviewed",
+            "frames": [
+              {
+                "time": 0,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      0.53,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      1.03,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      1.3,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      0.53,
+                      0.12
+                    ],
+                    "kneeL": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footL": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "shoulderL": [
+                      0,
+                      0.98,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0.000912509814230883,
+                      0.6811502902963764,
+                      0.48122592045524365
+                    ],
+                    "handL": [
+                      0.1,
+                      0.95,
+                      0.48
+                    ],
+                    "hipR": [
+                      0,
+                      0.53,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "footR": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "shoulderR": [
+                      0,
+                      0.98,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0.000912509814230883,
+                      0.6811502902963764,
+                      -0.48122592045524365
+                    ],
+                    "handR": [
+                      0.1,
+                      0.95,
+                      -0.48
+                    ]
+                  },
+                  "contacts": {
+                    "kneeL": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "kneeR": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "footL": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footR": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      -0.12
+                    ]
+                  },
+                  "orientation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "time": 2,
+                "pose": {
+                  "joints": {
+                    "hip": [
+                      0,
+                      0.53,
+                      0
+                    ],
+                    "neck": [
+                      0,
+                      1.03,
+                      0
+                    ],
+                    "head": [
+                      0,
+                      1.3,
+                      0
+                    ],
+                    "hipL": [
+                      0,
+                      0.53,
+                      0.12
+                    ],
+                    "kneeL": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footL": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "shoulderL": [
+                      0,
+                      0.98,
+                      0.2
+                    ],
+                    "elbowL": [
+                      0.000912509814230883,
+                      0.6811502902963764,
+                      0.48122592045524365
+                    ],
+                    "handL": [
+                      0.1,
+                      0.95,
+                      0.48
+                    ],
+                    "hipR": [
+                      0,
+                      0.53,
+                      -0.12
+                    ],
+                    "kneeR": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "footR": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "shoulderR": [
+                      0,
+                      0.98,
+                      -0.2
+                    ],
+                    "elbowR": [
+                      0.000912509814230883,
+                      0.6811502902963764,
+                      -0.48122592045524365
+                    ],
+                    "handR": [
+                      0.1,
+                      0.95,
+                      -0.48
+                    ]
+                  },
+                  "contacts": {
+                    "kneeL": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "kneeR": [
+                      0.13999999999999996,
+                      0.050000000000000044,
+                      -0.12
+                    ],
+                    "footL": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      0.12
+                    ],
+                    "footR": [
+                      -0.36249378105604446,
+                      0.050000000000000044,
+                      -0.12
+                    ]
+                  },
+                  "orientation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "placedActions": [
+      {
+        "id": "d15-handoff-track-0",
+        "trackId": "d15-handoff-track-0",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 2
+      },
+      {
+        "id": "d15-handoff-track-1",
+        "trackId": "d15-handoff-track-1",
+        "trackIndex": 1,
+        "name": "移动路线",
+        "startTime": 2,
+        "endTime": 2.8
+      },
+      {
+        "id": "d15-handoff-track-2",
+        "trackId": "d15-handoff-track-2",
+        "trackIndex": 2,
+        "name": "移动路线",
+        "startTime": 2.8,
+        "endTime": 4.8
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "d15-handoff-track-0",
+      "type": "transit",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 2
+      }
+    },
+    {
+      "id": "d15-handoff-track-1",
+      "type": "transit",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": [],
+      "audioSync": {
+        "startTime": 2,
+        "endTime": 2.8
+      }
+    },
+    {
+      "id": "d15-handoff-track-2",
+      "type": "transit",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": [],
+      "audioSync": {
+        "startTime": 2.8,
+        "endTime": 4.8
+      }
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

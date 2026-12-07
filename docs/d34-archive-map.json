@@ -1,0 +1,86 @@
+[
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_bow_d28.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_bow_d28.js",
+    "sha256": "9385c3f65ee2e5d4e7ad80227515292a02bac77f5b8d51802dbf10f35559af03",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_handoffs_d29.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_handoffs_d29.js",
+    "sha256": "018903bd65365baae65fb321e6046cf0a75ad17917a8646a0359506fecc5c828",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_leaps_d32.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_leaps_d32.js",
+    "sha256": "0c95b34996bf940d026e4259d347c2d66943fef9ec765fe11cbc90072cbfe1e0",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_material_catalog.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_material_catalog.js",
+    "sha256": "5257049d975542cf8c4a1aac7d5d83d9afb66420869d386c8d142d37e17f7433",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_materials_d25.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_materials_d25.js",
+    "sha256": "0444c2962390eccc05d31516abaea6e8134affd637a0ae43088da2b861a31b41",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_materials_d26.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_materials_d26.js",
+    "sha256": "db5bd99cad7d6c090b9dc0315db4d69e32f81abfa402220740dfe42e5722916c",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_motion_acro_entry.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_motion_acro_entry.js",
+    "sha256": "98728ed43eb358ba8b509d88f420232a98c9d81966a46b5928e33c2e52af1b62",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_motion_continuation.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_motion_continuation.js",
+    "sha256": "2fe13e7a85dbf3fcfdb95dc6f32dfda8fb5c67cebfa19667d3f4592797e73c70",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_motion_corner_phrase.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_motion_corner_phrase.js",
+    "sha256": "d93091c11a4443c3c90e6802949daace4006a8d012b3ac8af53459b421a5999c",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_motion_followthrough.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_motion_followthrough.js",
+    "sha256": "61d1f9b0190c56bd4e8d34a96ec771de116b375ab0f334d09b40af54ed1949f7",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_motion_study.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_motion_study.js",
+    "sha256": "bda80c6f12dcbec99e05ff12a39cdc88a1d4a8f2365beaf4d0465d9f17dceb68",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_motion_turn_exit.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_motion_turn_exit.js",
+    "sha256": "800d76337e9f826f350ee98ce157bd16ee312a408f1eccd9cda9b83a5728b499",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_opening_d27.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_opening_d27.js",
+    "sha256": "2d9c8a3fba34dab59efa31ea5678abe6cb9ab97c8988b17ae98fcee7b7f653e1",
+    "automaticDeletion": false
+  },
+  {
+    "oldPath": "assets/reference/qin-xinyi/qin_source_assembly.js",
+    "archivePath": "archive/asset-builders/qin-xinyi/qin_source_assembly.js",
+    "sha256": "9148de036d1a5ea18a423b05cef93200797e3cf17844947804a1698d149d294d",
+    "automaticDeletion": false
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "path": "examples/editor/d8-routine-a.json",
+    "status": "passed",
+    "routineId": "d8-editor-example-a",
+    "tracks": 3,
+    "events": 10,
+    "duration": 28,
+    "scope": "document normalization and MotionPlan compile"
+  },
+  {
+    "path": "examples/editor/d8-routine-b.json",
+    "status": "passed",
+    "routineId": "d8-editor-example-b",
+    "tracks": 1,
+    "events": 6,
+    "duration": 24,
+    "scope": "document normalization and MotionPlan compile"
+  }
+]

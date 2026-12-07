@@ -16,7 +16,8 @@
    if(body){body.classList.add('studio-window-body');body.dataset.studioBody=node.id;}
   }
  }
- document.body.classList.add('studio-ui');
+ // Keep the existing light appearance. The withdrawn global dark skin is not enabled.
+ // Dialog roles, labels and lifecycle decoration remain active.
  decorate(document);
  new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes)if(node.nodeType===1)decorate(node);}).observe(document.body,{childList:true,subtree:true});
  window.StudioUI={windowIds:ids,decorate:()=>decorate(document)};

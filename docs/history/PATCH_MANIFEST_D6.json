@@ -1,0 +1,182 @@
+{
+  "base": "D5 / v1.7",
+  "target": "D6 / v1.8",
+  "scope": "Delta files only; requires the complete D5 project. Manifest excludes itself.",
+  "deleted": [],
+  "files": [
+    {
+      "path": "ASSET_COVERAGE.md",
+      "change": "modified",
+      "sha256": "7f548c4232b678d0ad71b30eda8e5526e46cd4aad671fce90bb85398ac8ed112",
+      "d5Sha256": "c93b1f392eece9c896f10dbda0a4e4db5c155e0e1b68effba99425c69d81933d"
+    },
+    {
+      "path": "UPDATE_D6_SALTOS_TURNS.md",
+      "change": "added",
+      "sha256": "f48e42bd2de58dd1b87f60fa1c0b97611fe36800ea29c659b0eec59850e424d9",
+      "d5Sha256": null
+    },
+    {
+      "path": "choreography_assets.js",
+      "change": "modified",
+      "sha256": "c005807bc710124a08d901be60c6535429e4c684ed9484c00890a4e5b725e3fd",
+      "d5Sha256": "0ff956f689dc19a25786978a206798c7a65af1051d3f84035e8b7f8f24097d6a"
+    },
+    {
+      "path": "choreography_editor.js",
+      "change": "modified",
+      "sha256": "239013bb05f2324b7601903d66a3e0e70ba03a2218371e6750829d2ff4331d8d",
+      "d5Sha256": "4f4bcc97109abbc2e4cd0afd410a361887f7ce50f0dc937a87c0af2ca5387b5e"
+    },
+    {
+      "path": "demo/README.md",
+      "change": "modified",
+      "sha256": "b4013ad341a9ec1ca121f027c6fdd2ffb7ac343502686f012abad4728cfd780b",
+      "d5Sha256": "3292f608c67fec1ab796f96073d5f2730d3f0fadc8cf8ea24a92cdc4e6963ab6"
+    },
+    {
+      "path": "demo/basic-skills-flow.cjs",
+      "change": "modified",
+      "sha256": "678b5e2e8f461313dd62c611943a5e76597485a739688b9f361a9309358fa238",
+      "d5Sha256": "4f2463c792bf39ab318ee60c88039c7eab9d0c8030386ba37ef889451aacd40f"
+    },
+    {
+      "path": "demo/full-flow.cjs",
+      "change": "modified",
+      "sha256": "55792cd968934ab1016bd5b1db526146f1e245ccc6a67ffcb57c0a5f3cd6de7b",
+      "d5Sha256": "7a644c72588fc9916b7ddc78c3cb257c04cd883f656a275f3cc3200785e37009"
+    },
+    {
+      "path": "demo/package.json",
+      "change": "modified",
+      "sha256": "5b90aa2b504f0eae7486a61de8f53f0568ea7e88bf528b55c33f6cedcf52e1c8",
+      "d5Sha256": "b90e539b51c8b71d0c7e1223748f7d602e77eb2a502f872711ad3fa9711741a7"
+    },
+    {
+      "path": "demo/run-salto-turn-demo.cmd",
+      "change": "added",
+      "sha256": "f0a9397a02ea5de8916d1a758816c3b19dd56a2a8d04658acef786788e3908c2",
+      "d5Sha256": null
+    },
+    {
+      "path": "demo/salto-turn-flow.cjs",
+      "change": "added",
+      "sha256": "9988dc2612724b33a55617d6f5753b594684a29af7305f4afa54a3560511a7bd",
+      "d5Sha256": null
+    },
+    {
+      "path": "demo/verification/d6-full-regression-report.json",
+      "change": "added",
+      "sha256": "8e910687ba423cefb687bcb3844f4068efd59a77b8f693099909a062ec56920c",
+      "d5Sha256": null
+    },
+    {
+      "path": "demo/verification/d6-logic-report.json",
+      "change": "added",
+      "sha256": "5da63b03af5f58d3ac93da71d46dc4a9defcdf8e0e9df300472e0ed1f80f1039",
+      "d5Sha256": null
+    },
+    {
+      "path": "demo/verification/d6-saltos-turns-report.json",
+      "change": "added",
+      "sha256": "fc7e6df426c2a08c215fda9e0a960cea46aea73f4dd81a70ac140fe6f7fb8b07",
+      "d5Sha256": null
+    },
+    {
+      "path": "demo/verification/d6-validation-summary.json",
+      "change": "added",
+      "sha256": "b270f0f421fa129fed7a5699162c006e632d129e0bac113a5840760d2efa7164",
+      "d5Sha256": null
+    },
+    {
+      "path": "examples/asset-audit/choreography_assets.json",
+      "change": "modified",
+      "sha256": "dce807ab8b4cf9ffc905d9ad30ae3a4481f1839c29fa3156e829eb1971ac9b29",
+      "d5Sha256": "5b8679535883a5e1ac438dd28887dbaa818f9bd983ca54958a5e9038c35073e7"
+    },
+    {
+      "path": "examples/asset-audit/skill_animation_coverage.csv",
+      "change": "modified",
+      "sha256": "9dc2a2948a7418251245adea07cfb368fab86d4cdbb878e443bee377b0fce9b2",
+      "d5Sha256": "e3639a9cd8d3ce6e55690e026b27558e17a1e3a413bbfa3c7b2b2d5d53866377"
+    },
+    {
+      "path": "examples/asset-audit/skill_animation_profiles.json",
+      "change": "added",
+      "sha256": "3381cf005c6aa0916a363c82381fcce0357c375159fea38e62f355c2abc3d5fd",
+      "d5Sha256": null
+    },
+    {
+      "path": "examples/choreography/salto-backward.json",
+      "change": "added",
+      "sha256": "371554b9ce36d70f7221d2bff559f819e60359db0ddac285a4fae1b7b1d06729",
+      "d5Sha256": null
+    },
+    {
+      "path": "examples/choreography/salto-forward.json",
+      "change": "added",
+      "sha256": "1c434e5f1a023de8d84b150a80ceb4398e5a3a1debce40039b458d71a41465b1",
+      "d5Sha256": null
+    },
+    {
+      "path": "examples/choreography/salto-turn-catalog.json",
+      "change": "added",
+      "sha256": "9e179055f666ce306d4a11403316e4b0f9d74b5f0f44f033c0dfab56f65fedf5",
+      "d5Sha256": null
+    },
+    {
+      "path": "examples/choreography/turn-postures.json",
+      "change": "added",
+      "sha256": "b292a6738d1a583d1b569f4772c1a23508b26365f7484fba3a5177550edb1857",
+      "d5Sha256": null
+    },
+    {
+      "path": "motion_plan.js",
+      "change": "modified",
+      "sha256": "ca70634bbb39bba566fe828745d146871c44f8dc36a4a18c166c18cec353e689",
+      "d5Sha256": "13a720de9a6acb8eec01523839df1bbd1474e2a19dc375dcab752412c5393e90"
+    },
+    {
+      "path": "motion_renderer.js",
+      "change": "modified",
+      "sha256": "4294a0ef08c71181e18af76d7c76e56bb0502cc8434519e57b432c18385a0305",
+      "d5Sha256": "333b1c18f79f8df59b7780047c6e8363461c32532112d801ee7af3358578072d"
+    },
+    {
+      "path": "scripts/audit-motion-assets.cjs",
+      "change": "modified",
+      "sha256": "5a8c545f6be234459959558f93fecfd065c37f6401e2ab30ca96b142172f74e0",
+      "d5Sha256": "2f3eb904dce541247a745d36a256b8f8e8212129603d733ba7675f53098e22bb"
+    },
+    {
+      "path": "scripts/build-salto-turn-examples.cjs",
+      "change": "added",
+      "sha256": "7bdb924177ed64e3886cbd2716b77d5257e849eb66e2aacec4484a5d58a2b283",
+      "d5Sha256": null
+    },
+    {
+      "path": "tests/basic_skills.cjs",
+      "change": "modified",
+      "sha256": "63871061c78c0508815090301261ec516424790a9c1cd63988162921d3e1baac",
+      "d5Sha256": "84c445cc567803fa5d08e7a2a004a6e912e2d5e06d7a4de4d351239bdc7c759f"
+    },
+    {
+      "path": "tests/choreography.cjs",
+      "change": "modified",
+      "sha256": "29daeca8b55ab62fd13e12a9d8c78c30448dd79b6b7490a8091c0de1f5f70f17",
+      "d5Sha256": "60677794332ff541c9165fd40c0b35d7425eacbc97164727a9e24f8738eccc61"
+    },
+    {
+      "path": "tests/fixtures/d5-pose-fingerprints.json",
+      "change": "added",
+      "sha256": "3612545501c5e90f1af24352fe671c97e003d5998304d964ea839ad1f3f9a966",
+      "d5Sha256": null
+    },
+    {
+      "path": "tests/salto_turn_assets.cjs",
+      "change": "added",
+      "sha256": "b5bb90c4266e014a1f6e2e38a6c2d2f4a1abdfc4b134fc10a0b204cf437651a4",
+      "d5Sha256": null
+    }
+  ]
+}

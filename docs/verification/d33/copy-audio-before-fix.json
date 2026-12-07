@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "name": "01 examples popup and downloadable views do not alter current routine",
+      "passed": true
+    },
+    {
+      "name": "02 project, report, arrangement and diagram URLs all serve successfully",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "failed": "AssertionError [ERR_ASSERTION]: copy should carry the immutable audio file into its own attachment scope\n+ actual - expected\n\n+ undefined\n- 1541151\n\n    at /workspace/scratch/470f00522f7e/work/release_d33/demo/d33-example-library.cjs:5:624\n    at async check (/workspace/scratch/470f00522f7e/work/release_d33/demo/d33-example-library.cjs:1:475)\n    at async /workspace/scratch/470f00522f7e/work/release_d33/demo/d33-example-library.cjs:5:1"
+}

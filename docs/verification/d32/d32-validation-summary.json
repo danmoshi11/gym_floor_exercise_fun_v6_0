@@ -1,0 +1,157 @@
+{
+  "release": "D32",
+  "baseline": "D31",
+  "date": "2026-12-06 Asia/Shanghai",
+  "scope": "only two requested facing windows and final two leap visual studies",
+  "logicSuites": 7,
+  "logicCases": 139,
+  "logic": {
+    "passed": 10,
+    "unchangedRenderedPoseSamples": 1691,
+    "unchangedRootSamples": 1926,
+    "newLeapPoseSamples": 602,
+    "professionalReview": false,
+    "pauseImplemented": false
+  },
+  "browserChecks": 17,
+  "browserReports": [
+    "d32-browser-results.json",
+    "d32-closeups-results.json",
+    "d32-viewport-results.json"
+  ],
+  "browserErrors": [],
+  "browserFullPlayback": {
+    "lagSamples": [],
+    "samples": 408,
+    "visibleDecodedFrames": 408,
+    "maxMusicClockLag": 0.03088499999999994,
+    "maxDecodedSourceLag": 0.080646,
+    "unresolvedSeen": true,
+    "fixedCamera": true,
+    "originalSpeed": true,
+    "duration": 96.25
+  },
+  "wholeCameraEqualsD31At1500x1120": true,
+  "wholeCamera": {
+    "target": [
+      0,
+      0.8,
+      0
+    ],
+    "yaw": -0.65,
+    "pitch": 0.64,
+    "zoom": 0.9041630254687498
+  },
+  "latestCloseups": [
+    {
+      "id": "d32-facing-one",
+      "playbackRate": 1,
+      "range": [
+        50,
+        57
+      ],
+      "sourceRange": [
+        50.9,
+        57.9
+      ],
+      "duration": 7,
+      "maxSampledClockLag": 0.027633999999999048,
+      "maxDecodedSourceLag": 0.05811299999999875,
+      "visibleFrames": 66,
+      "samples": 66,
+      "file": "D32-facing-one.webm"
+    },
+    {
+      "id": "d32-facing-two",
+      "playbackRate": 1,
+      "range": [
+        75,
+        78
+      ],
+      "sourceRange": [
+        75.9,
+        78.9
+      ],
+      "duration": 3,
+      "maxSampledClockLag": 0.060600999999991245,
+      "maxDecodedSourceLag": 0.0774239999999935,
+      "visibleFrames": 30,
+      "samples": 30,
+      "file": "D32-facing-two.webm"
+    },
+    {
+      "id": "d32-last-two-leaps",
+      "playbackRate": 1,
+      "range": [
+        88,
+        92.2
+      ],
+      "sourceRange": [
+        88.9,
+        93.1
+      ],
+      "duration": 4.2,
+      "maxSampledClockLag": 0.026633000000003904,
+      "maxDecodedSourceLag": 0.0642390000000006,
+      "visibleFrames": 41,
+      "samples": 41,
+      "file": "D32-last-two-leaps.webm"
+    },
+    {
+      "id": "qin2025-late-jump",
+      "playbackRate": 0.5,
+      "range": [
+        88,
+        89
+      ],
+      "sourceRange": [
+        88.9,
+        89.9
+      ],
+      "duration": 1,
+      "maxSampledClockLag": 0.01168200000000752,
+      "maxDecodedSourceLag": 0.025655999999997903,
+      "visibleFrames": 21,
+      "samples": 21,
+      "file": "D32-late-jump-half.webm"
+    },
+    {
+      "id": "qin2025-switch-ring",
+      "playbackRate": 0.5,
+      "range": [
+        91.65,
+        92.2
+      ],
+      "sourceRange": [
+        92.55,
+        93.1
+      ],
+      "duration": 0.55,
+      "maxSampledClockLag": 0.010486999999997693,
+      "maxDecodedSourceLag": 0.0241839999999911,
+      "visibleFrames": 12,
+      "samples": 12,
+      "file": "D32-switch-ring-half.webm"
+    }
+  ],
+  "nativeTechniqueInstances": 13,
+  "existingTechniqueInstanceWithNewVisualStudy": 1,
+  "unresolvedTechniqueIntervals": 1,
+  "unresolvedVisualPreviews": 1,
+  "existingSourceDanceClips": 38,
+  "newTechnicalStudyIds": 2,
+  "newTechnicalStudyVersions": 2,
+  "newAssetKeyframes": 19,
+  "newSourceObservationKeyframes": 15,
+  "neighborEndpointAdaptations": 4,
+  "joinWarningsRemaining": 10,
+  "worldContactLocksComplete": false,
+  "clipsWithSupportHintDriftOver3cm": 36,
+  "maximumSupportHintDriftMetres": 1.262437769630798,
+  "pauseInserted": false,
+  "pauseEditorImplemented": false,
+  "D30RouteFilesUnchanged": true,
+  "professionalReview": false,
+  "sourceFidelityApproved": false,
+  "preliminaryCloseupRecordingsSuperseded": "earlier default-profile camera recordings are not delivered; final independent tail profile view projects travel toward screen-left to aid source comparison; whole view unchanged"
+}

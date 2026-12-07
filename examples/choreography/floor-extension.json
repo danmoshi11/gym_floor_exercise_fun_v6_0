@@ -1,0 +1,1041 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_floor-extension",
+  "revision": 0,
+  "metadata": {
+    "name": "侧卧俯卧与12项常用技巧 · 逐项示意",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "本项目原创示意编舞；非运动员原版，不含真实比赛音乐。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_floor-extension",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "floor-extension-transition",
+          "start": 0,
+          "end": 28
+        },
+        {
+          "trackId": "floor-extension-skill-0",
+          "start": 28,
+          "end": 29.8
+        },
+        {
+          "trackId": "floor-extension-skill-1",
+          "start": 29.8,
+          "end": 31.6
+        },
+        {
+          "trackId": "floor-extension-skill-2",
+          "start": 31.6,
+          "end": 33.4
+        },
+        {
+          "trackId": "floor-extension-skill-3",
+          "start": 33.4,
+          "end": 35.2
+        },
+        {
+          "trackId": "floor-extension-skill-4",
+          "start": 35.2,
+          "end": 37
+        },
+        {
+          "trackId": "floor-extension-skill-5",
+          "start": 37,
+          "end": 38.8
+        },
+        {
+          "trackId": "floor-extension-skill-6",
+          "start": 38.8,
+          "end": 40.6
+        },
+        {
+          "trackId": "floor-extension-skill-7",
+          "start": 40.6,
+          "end": 42.4
+        },
+        {
+          "trackId": "floor-extension-skill-8",
+          "start": 42.4,
+          "end": 44.9
+        },
+        {
+          "trackId": "floor-extension-skill-9",
+          "start": 44.9,
+          "end": 47.9
+        },
+        {
+          "trackId": "floor-extension-skill-10",
+          "start": 47.9,
+          "end": 49.7
+        },
+        {
+          "trackId": "floor-extension-skill-11",
+          "start": 49.7,
+          "end": 51.5
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "floor-extension-1.101",
+          "skillId": "1.101",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "split-leap-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.201",
+          "skillId": "1.201",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "split-leap-half-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.302-switch",
+          "skillId": "1.302-switch",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "switch-half-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.106",
+          "skillId": "1.106",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "pike-jump-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.207",
+          "skillId": "1.207",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "split-jump-half-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.110",
+          "skillId": "1.110",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "straight-full-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.111",
+          "skillId": "1.111",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "cat-leap-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-1.114",
+          "skillId": "1.114",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "wolf-jump-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-2.201",
+          "skillId": "2.201",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "single-leg-double-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-2.301",
+          "skillId": "2.301",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "single-leg-triple-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-2.202",
+          "skillId": "2.202",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "L-single-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "floor-extension-3.105",
+          "skillId": "3.105",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "front-stepout-schematic",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": [
+        {
+          "clipId": "floor-extension-clip-1",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.25",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 2,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-2",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.27",
+          "assetVersion": 1,
+          "startOffset": 2,
+          "endOffset": 4,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-3",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.19",
+          "assetVersion": 1,
+          "startOffset": 4,
+          "endOffset": 6,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-4",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.bridge.sit-lie",
+          "assetVersion": 1,
+          "startOffset": 6,
+          "endOffset": 8,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-5",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.24",
+          "assetVersion": 1,
+          "startOffset": 8,
+          "endOffset": 10,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-6",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.bridge.lie-side",
+          "assetVersion": 1,
+          "startOffset": 10,
+          "endOffset": 12,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-7",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.22",
+          "assetVersion": 1,
+          "startOffset": 12,
+          "endOffset": 14,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-8",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.bridge.side-prone",
+          "assetVersion": 1,
+          "startOffset": 14,
+          "endOffset": 16,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-9",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.23",
+          "assetVersion": 1,
+          "startOffset": 16,
+          "endOffset": 18,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-10",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.bridge.prone-side",
+          "assetVersion": 1,
+          "startOffset": 18,
+          "endOffset": 20,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-11",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.bridge.side-lie",
+          "assetVersion": 1,
+          "startOffset": 20,
+          "endOffset": 22,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-12",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.bridge.lie-sit",
+          "assetVersion": 1,
+          "startOffset": 22,
+          "endOffset": 24,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-13",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.28",
+          "assetVersion": 1,
+          "startOffset": 24,
+          "endOffset": 26,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        },
+        {
+          "clipId": "floor-extension-clip-14",
+          "trackId": "floor-extension-transition",
+          "assetId": "choreo.dance.26",
+          "assetVersion": 1,
+          "startOffset": 26,
+          "endOffset": 28,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "editorial-choreography-not-competition-transcription"
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "floor-extension-transition",
+        "trackId": "floor-extension-transition",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 28
+      },
+      {
+        "id": "floor-extension-skill-0",
+        "trackId": "floor-extension-skill-0",
+        "trackIndex": 1,
+        "name": "跨跳",
+        "startTime": 28,
+        "endTime": 29.8
+      },
+      {
+        "id": "floor-extension-skill-1",
+        "trackId": "floor-extension-skill-1",
+        "trackIndex": 2,
+        "name": "跨跳180",
+        "startTime": 29.8,
+        "endTime": 31.6
+      },
+      {
+        "id": "floor-extension-skill-2",
+        "trackId": "floor-extension-skill-2",
+        "trackIndex": 3,
+        "name": "交换腿180",
+        "startTime": 31.6,
+        "endTime": 33.4
+      },
+      {
+        "id": "floor-extension-skill-3",
+        "trackId": "floor-extension-skill-3",
+        "trackIndex": 4,
+        "name": "屈体跳",
+        "startTime": 33.4,
+        "endTime": 35.2
+      },
+      {
+        "id": "floor-extension-skill-4",
+        "trackId": "floor-extension-skill-4",
+        "trackIndex": 5,
+        "name": "劈叉180",
+        "startTime": 35.2,
+        "endTime": 37
+      },
+      {
+        "id": "floor-extension-skill-5",
+        "trackId": "floor-extension-skill-5",
+        "trackIndex": 6,
+        "name": "冰棍360",
+        "startTime": 37,
+        "endTime": 38.8
+      },
+      {
+        "id": "floor-extension-skill-6",
+        "trackId": "floor-extension-skill-6",
+        "trackIndex": 7,
+        "name": "猫跳",
+        "startTime": 38.8,
+        "endTime": 40.6
+      },
+      {
+        "id": "floor-extension-skill-7",
+        "trackId": "floor-extension-skill-7",
+        "trackIndex": 8,
+        "name": "狼跳",
+        "startTime": 40.6,
+        "endTime": 42.4
+      },
+      {
+        "id": "floor-extension-skill-8",
+        "trackId": "floor-extension-skill-8",
+        "trackIndex": 9,
+        "name": "立转720",
+        "startTime": 42.4,
+        "endTime": 44.9
+      },
+      {
+        "id": "floor-extension-skill-9",
+        "trackId": "floor-extension-skill-9",
+        "trackIndex": 10,
+        "name": "立转1080",
+        "startTime": 44.9,
+        "endTime": 47.9
+      },
+      {
+        "id": "floor-extension-skill-10",
+        "trackId": "floor-extension-skill-10",
+        "trackIndex": 11,
+        "name": "水平360",
+        "startTime": 47.9,
+        "endTime": 49.7
+      },
+      {
+        "id": "floor-extension-skill-11",
+        "trackId": "floor-extension-skill-11",
+        "trackIndex": 12,
+        "name": "前手翻",
+        "startTime": 49.7,
+        "endTime": 51.5
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "floor-extension-transition",
+      "type": "transit",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 28
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-0",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 435,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.101",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Split leap fwd (leg separation 180°)",
+          "nameZh": [
+            "跨跳",
+            "向前纵劈叉单脚(跨)跳(劈叉180°)",
+            "向前纵劈叉单脚跳"
+          ],
+          "image": "./cards/cardimages/group01/1_101.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.101"
+        }
+      ],
+      "audioSync": {
+        "startTime": 28,
+        "endTime": 29.8
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-1",
+      "type": "line",
+      "points": [
+        {
+          "x": 435,
+          "y": 400
+        },
+        {
+          "x": 470,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.201",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Split leap with ½ turn (180°)",
+          "nameZh": [
+            "跨跳180",
+            "跨跳转体180度",
+            "跨跳转体半周"
+          ],
+          "image": "./cards/cardimages/group01/1_201.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.201"
+        }
+      ],
+      "audioSync": {
+        "startTime": 29.8,
+        "endTime": 31.6
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-2",
+      "type": "line",
+      "points": [
+        {
+          "x": 470,
+          "y": 400
+        },
+        {
+          "x": 505,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.302-switch",
+          "legacyId": "1.302",
+          "catalogNumber": "1.302",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Switch leap with ½ turn (180°)",
+          "nameZh": [
+            "交换腿180",
+            "交换腿跨跳转体 180°"
+          ],
+          "image": "./cards/cardimages/group01/1_302.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.302-switch"
+        }
+      ],
+      "audioSync": {
+        "startTime": 31.6,
+        "endTime": 33.4
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-3",
+      "type": "line",
+      "points": [
+        {
+          "x": 505,
+          "y": 400
+        },
+        {
+          "x": 540,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Pike jump (hip < 90°)",
+          "nameZh": [
+            "屈体跳",
+            "屈体跳(髋角<90°)"
+          ],
+          "image": "./cards/cardimages/group01/1_106.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.106"
+        }
+      ],
+      "audioSync": {
+        "startTime": 33.4,
+        "endTime": 35.2
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-4",
+      "type": "line",
+      "points": [
+        {
+          "x": 540,
+          "y": 400
+        },
+        {
+          "x": 575,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.207",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Split Jump with ½ turn (180°)",
+          "nameZh": [
+            "劈叉180",
+            "纵劈叉跳转体180°"
+          ],
+          "image": "./cards/cardimages/group01/1_207.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.207"
+        }
+      ],
+      "audioSync": {
+        "startTime": 35.2,
+        "endTime": 37
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-5",
+      "type": "line",
+      "points": [
+        {
+          "x": 575,
+          "y": 400
+        },
+        {
+          "x": 610,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.110",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stretched hop or jump with 1/1 turn (360°)",
+          "nameZh": [
+            "冰棍360",
+            "直体跳转体360°",
+            "直体双脚跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_110.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.110"
+        }
+      ],
+      "audioSync": {
+        "startTime": 37,
+        "endTime": 38.8
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-6",
+      "type": "line",
+      "points": [
+        {
+          "x": 610,
+          "y": 400
+        },
+        {
+          "x": 645,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.111",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Leap with alternate leg change (knees above horizontal) (Cat leap)",
+          "nameZh": [
+            "猫跳",
+            "交换腿半脚跳",
+            "交换腿半脚跳(双膝依次高于水平)"
+          ],
+          "image": "./cards/cardimages/group01/1_111.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.111"
+        }
+      ],
+      "audioSync": {
+        "startTime": 38.8,
+        "endTime": 40.6
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-7",
+      "type": "line",
+      "points": [
+        {
+          "x": 645,
+          "y": 400
+        },
+        {
+          "x": 680,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.114",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop or Jump with one leg bent and the other extended straight, fwd above horizontal with knees together (Wolf hop or jump)",
+          "nameZh": [
+            "狼跳",
+            "狼小跳",
+            "狼双脚跳",
+            "一腿弯曲，另一腿并膝前伸高于水平(狼)小跳"
+          ],
+          "image": "./cards/cardimages/group01/1_114.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "floor-extension-1.114"
+        }
+      ],
+      "audioSync": {
+        "startTime": 40.6,
+        "endTime": 42.4
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-8",
+      "type": "point",
+      "points": [
+        {
+          "x": 680,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.201",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+          "nameZh": [
+            "立转720",
+            "自由腿低于水平立转720°"
+          ],
+          "image": "./cards/cardimages/group02/2_201.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "floor-extension-2.201"
+        }
+      ],
+      "audioSync": {
+        "startTime": 42.4,
+        "endTime": 44.9
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-9",
+      "type": "point",
+      "points": [
+        {
+          "x": 680,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.301",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "3/1 turn (1080°) on one leg - free leg optional below horizontal",
+          "nameZh": [
+            "立转1080",
+            "自由腿低于水平立转1080°"
+          ],
+          "image": "./cards/cardimages/group02/2_301.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "floor-extension-2.301"
+        }
+      ],
+      "audioSync": {
+        "startTime": 44.9,
+        "endTime": 47.9
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-10",
+      "type": "point",
+      "points": [
+        {
+          "x": 680,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.202",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) with heel of extended free leg fwd at horizontal throughout turn (support leg may be straight or bent)",
+          "nameZh": [
+            "水平360",
+            "自由腿全程前举前伸，脚跟位于水平(水平腿)立转360°(支撑腿可直可屈)"
+          ],
+          "image": "./cards/cardimages/group02/2_202.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "floor-extension-2.202"
+        }
+      ],
+      "audioSync": {
+        "startTime": 47.9,
+        "endTime": 49.7
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "floor-extension-skill-11",
+      "type": "line",
+      "points": [
+        {
+          "x": 680,
+          "y": 400
+        },
+        {
+          "x": 715,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.105",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Handspring fwd, take-off from one leg or Flyspring fwd, take-off from both legs - with or without hecht phase before hand support - landing optional",
+          "nameZh": [
+            "前手翻",
+            "手撑前无鱼跃阶段单脚起跳前手翻，落下成任意姿势",
+            "手撑有无鱼跃阶段单脚起跳前手翻，落下成任意姿势",
+            "手撑前有鱼跃阶段双脚起跳前手翻，落下成任意姿势",
+            "手撑前有鱼跃阶段双脚起跳前手翻，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_105.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "floor-extension-3.105"
+        }
+      ],
+      "audioSync": {
+        "startTime": 49.7,
+        "endTime": 51.5
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

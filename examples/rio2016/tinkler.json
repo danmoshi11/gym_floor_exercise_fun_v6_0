@@ -1,0 +1,1361 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "reference_rio2016-fx-final-tinkler",
+  "revision": 0,
+  "metadata": {
+    "name": "艾米·廷克勒 · 里约2016自由操决赛（重建示例）",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "Amy Tinkler",
+    "initialized": true,
+    "referenceCompetition": {
+      "id": "rio2016-fx-final-tinkler",
+      "event": "2016里约奥运会 · 女子自由操决赛",
+      "date": "2016-08-16",
+      "athlete": "Amy Tinkler",
+      "athleteZh": "艾米·廷克勒",
+      "country": "GBR",
+      "rank": 3,
+      "ruleCycle": "2013–2016",
+      "officialScore": {
+        "d": 6.4,
+        "e": 8.533,
+        "neutralDeduction": 0,
+        "total": 14.933
+      },
+      "sourceIds": [
+        "results",
+        "usag",
+        "live",
+        "bbs"
+      ],
+      "notes": [
+        "主干技巧顺序取自当日比赛实录；舞蹈细节与手撑进入仍有复核项。",
+        "路线、动作位置和86秒时间轴为编辑示意，未与比赛录像逐帧同步。",
+        "官方成绩为2016历史记录，当前项目试算使用现有规则；二者独立。",
+        "未附比赛原曲；可自行选择音频并重新对齐。",
+        "立转360°与分腿跳360°的实际连接方式待视频复核。",
+        "第三串的手撑进入为结构示意，未把步出和触地时刻当作已核实。"
+      ],
+      "completeness": "main-elements-with-explicit-review-gaps",
+      "timing": "editorial-estimate-not-broadcast-synchronized",
+      "geometry": "illustrative-not-video-traced"
+    },
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "documentId": "reference_rio2016-fx-final-tinkler",
+    "motionPlan": {
+      "schemaVersion": 1,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "rio2016_tinkler_route_1",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "trackId": "rio2016_tinkler_route_2",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "trackId": "rio2016_tinkler_route_3",
+          "start": 10,
+          "end": 17
+        },
+        {
+          "trackId": "rio2016_tinkler_route_4",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "trackId": "rio2016_tinkler_route_5",
+          "start": 20,
+          "end": 27
+        },
+        {
+          "trackId": "rio2016_tinkler_route_6",
+          "start": 27,
+          "end": 43
+        },
+        {
+          "trackId": "rio2016_tinkler_route_7",
+          "start": 43,
+          "end": 47
+        },
+        {
+          "trackId": "rio2016_tinkler_route_8",
+          "start": 47,
+          "end": 58
+        },
+        {
+          "trackId": "rio2016_tinkler_route_9",
+          "start": 58,
+          "end": 69
+        },
+        {
+          "trackId": "rio2016_tinkler_route_10",
+          "start": 69,
+          "end": 73
+        },
+        {
+          "trackId": "rio2016_tinkler_route_11",
+          "start": 73,
+          "end": 80
+        },
+        {
+          "trackId": "rio2016_tinkler_route_12",
+          "start": 80,
+          "end": 86
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "rio2016_tinkler_skill_1",
+          "skillId": "2.101",
+          "timeStart": 0.38125,
+          "timeEnd": 0.51875,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "unavailable",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_2",
+          "skillId": "1.307",
+          "timeStart": 0.51875,
+          "timeEnd": 0.61875,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "straddle-full-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_3",
+          "skillId": "3.106",
+          "timeStart": 0.5071428571428572,
+          "timeEnd": 0.6357142857142858,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_4",
+          "skillId": "3.107",
+          "timeStart": 0.6357142857142858,
+          "timeEnd": 0.7642857142857143,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_5",
+          "skillId": "5.803",
+          "timeStart": 0.7642857142857143,
+          "timeEnd": 0.9785714285714286,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "full-out-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_6",
+          "skillId": "3.106",
+          "timeStart": 0.5071428571428572,
+          "timeEnd": 0.6357142857142858,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_7",
+          "skillId": "3.107",
+          "timeStart": 0.6357142857142858,
+          "timeEnd": 0.7642857142857143,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_8",
+          "skillId": "5.802",
+          "timeStart": 0.7642857142857143,
+          "timeEnd": 0.9785714285714286,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "double-double-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_9",
+          "skillId": "1.301-switch",
+          "timeStart": 0.44375,
+          "timeEnd": 0.49374999999999997,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "switch-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_10",
+          "skillId": "1.402-tour",
+          "timeStart": 0.49374999999999997,
+          "timeEnd": 0.5562499999999999,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "leap-540-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_11",
+          "skillId": "3.106",
+          "timeStart": 0.49545454545454537,
+          "timeEnd": 0.5772727272727273,
+          "pathStart": 0.42,
+          "pathEnd": 0.536,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_12",
+          "skillId": "5.301-540",
+          "timeStart": 0.5772727272727273,
+          "timeEnd": 0.6863636363636364,
+          "pathStart": 0.536,
+          "pathEnd": 0.652,
+          "facing": "auto",
+          "variantId": "step-out-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_13",
+          "skillId": "3.106",
+          "timeStart": 0.6863636363636364,
+          "timeEnd": 0.7681818181818181,
+          "pathStart": 0.652,
+          "pathEnd": 0.768,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_14",
+          "skillId": "3.107",
+          "timeStart": 0.7681818181818181,
+          "timeEnd": 0.85,
+          "pathStart": 0.768,
+          "pathEnd": 0.884,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_15",
+          "skillId": "5.402-tuck",
+          "timeStart": 0.85,
+          "timeEnd": 0.9863636363636363,
+          "pathStart": 0.884,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_16",
+          "skillId": "1.402",
+          "timeStart": 0.45454545454545453,
+          "timeEnd": 0.5454545454545454,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "switch-full-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_17",
+          "skillId": "3.106",
+          "timeStart": 0.5071428571428572,
+          "timeEnd": 0.6357142857142858,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_18",
+          "skillId": "3.107",
+          "timeStart": 0.6357142857142858,
+          "timeEnd": 0.7642857142857143,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_tinkler_skill_19",
+          "skillId": "5.402-pike",
+          "timeStart": 0.7642857142857143,
+          "timeEnd": 0.9785714285714286,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "rio2016_tinkler_route_1",
+        "trackId": "rio2016_tinkler_route_1",
+        "trackIndex": 0,
+        "name": "立转360 + 劈叉360",
+        "startTime": 0,
+        "endTime": 8
+      },
+      {
+        "id": "rio2016_tinkler_route_2",
+        "trackId": "rio2016_tinkler_route_2",
+        "trackIndex": 1,
+        "name": "移动路线",
+        "startTime": 8,
+        "endTime": 10
+      },
+      {
+        "id": "rio2016_tinkler_route_3",
+        "trackId": "rio2016_tinkler_route_3",
+        "trackIndex": 2,
+        "name": "踺子 + 小翻 + 直炫",
+        "startTime": 10,
+        "endTime": 17
+      },
+      {
+        "id": "rio2016_tinkler_route_4",
+        "trackId": "rio2016_tinkler_route_4",
+        "trackIndex": 3,
+        "name": "移动路线",
+        "startTime": 17,
+        "endTime": 20
+      },
+      {
+        "id": "rio2016_tinkler_route_5",
+        "trackId": "rio2016_tinkler_route_5",
+        "trackIndex": 4,
+        "name": "踺子 + 小翻 + 水炫",
+        "startTime": 20,
+        "endTime": 27
+      },
+      {
+        "id": "rio2016_tinkler_route_6",
+        "trackId": "rio2016_tinkler_route_6",
+        "trackIndex": 5,
+        "name": "交换腿跳 + 跨跳转体540°（split 1½，映射待复核）",
+        "startTime": 27,
+        "endTime": 43
+      },
+      {
+        "id": "rio2016_tinkler_route_7",
+        "trackId": "rio2016_tinkler_route_7",
+        "trackIndex": 6,
+        "name": "移动路线",
+        "startTime": 43,
+        "endTime": 47
+      },
+      {
+        "id": "rio2016_tinkler_route_8",
+        "trackId": "rio2016_tinkler_route_8",
+        "trackIndex": 7,
+        "name": "踺子 + 后直540 + 踺子 + 小翻 + 后团两周",
+        "startTime": 47,
+        "endTime": 58
+      },
+      {
+        "id": "rio2016_tinkler_route_9",
+        "trackId": "rio2016_tinkler_route_9",
+        "trackIndex": 8,
+        "name": "交换腿360",
+        "startTime": 58,
+        "endTime": 69
+      },
+      {
+        "id": "rio2016_tinkler_route_10",
+        "trackId": "rio2016_tinkler_route_10",
+        "trackIndex": 9,
+        "name": "移动路线",
+        "startTime": 69,
+        "endTime": 73
+      },
+      {
+        "id": "rio2016_tinkler_route_11",
+        "trackId": "rio2016_tinkler_route_11",
+        "trackIndex": 10,
+        "name": "踺子 + 小翻 + 后屈两周",
+        "startTime": 73,
+        "endTime": 80
+      },
+      {
+        "id": "rio2016_tinkler_route_12",
+        "trackId": "rio2016_tinkler_route_12",
+        "trackIndex": 11,
+        "name": "移动路线",
+        "startTime": 80,
+        "endTime": 86
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "rio2016_tinkler_route_1",
+      "type": "curve",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 180,
+          "y": 630
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.101",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "1/1 turn (360°) on one leg - free leg optional below horizontal",
+          "nameZh": [
+            "立转360",
+            "自由腿低于水平立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_101.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "rio2016_tinkler_skill_1",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.307",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Straddle pike or side split jump with 1/1 turn (360°)",
+          "namedAfter": "Popa 坡帕",
+          "nameZh": [
+            "劈叉360",
+            "分腿屈体跳转体360°",
+            "横劈叉跳转体360°",
+            "Popa",
+            "坡帕"
+          ],
+          "image": "./cards/cardimages/group01/1_307.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "rio2016_tinkler_skill_2",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "indirect"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 8
+      },
+      "referenceBlock": {
+        "name": "开场立转360°、分腿跳360°",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_2",
+      "type": "transit",
+      "points": [
+        {
+          "x": 180,
+          "y": 630
+        },
+        {
+          "x": 125,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 8,
+        "endTime": 10
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_3",
+      "type": "line",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 675,
+          "y": 125
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_3",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_4",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.803",
+          "difficulty": "H",
+          "value": "0.80",
+          "nameEn": "Double salto bwd stretched with 1/1 twist (360°)",
+          "namedAfter": "Chusovitina / Tuzhikova 丘索维金娜/图吉科娃",
+          "nameZh": [
+            "直炫",
+            "直体旋",
+            "后直360旋",
+            "后直360炫",
+            "直体后空翻两周转体360°",
+            "Chusovitina",
+            "Tuzhikova",
+            "丘索维金娜",
+            "图吉科娃"
+          ],
+          "image": "./cards/cardimages/group05/5_803.png",
+          "video": {
+            "src": "./cards/cardvideos/5_803_Sae_Miyakawa_JPN.mp4",
+            "athlete": "Sae Miyakawa",
+            "country": "JPN"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_tinkler_skill_5",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 10,
+        "endTime": 17
+      },
+      "referenceBlock": {
+        "name": "技巧线1：直体两周转体360°",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_4",
+      "type": "transit",
+      "points": [
+        {
+          "x": 675,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 17,
+        "endTime": 20
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_5",
+      "type": "line",
+      "points": [
+        {
+          "x": 675,
+          "y": 125
+        },
+        {
+          "x": 125,
+          "y": 675
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_6",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_7",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.802",
+          "difficulty": "H",
+          "value": "0.80",
+          "nameEn": "Double salto bwd tucked with 2/1 twist (720°)",
+          "namedAfter": "Silivas 希里瓦斯",
+          "nameZh": [
+            "水炫",
+            "后团720旋",
+            "后团720炫",
+            "团身后空翻两周转体720°",
+            "Silivas",
+            "希里瓦斯"
+          ],
+          "image": "./cards/cardimages/group05/5_802.png",
+          "video": {
+            "src": "./cards/cardvideos/5_802_Simone_Biles_USA.mp4",
+            "athlete": "Simone Biles",
+            "country": "USA"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_tinkler_skill_8",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 20,
+        "endTime": 27
+      },
+      "referenceBlock": {
+        "name": "技巧线2：团身两周转体720°",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_6",
+      "type": "curve",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 250,
+          "y": 520
+        },
+        {
+          "x": 600,
+          "y": 620
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.301-switch",
+          "legacyId": "1.301",
+          "catalogNumber": "1.301",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+          "nameZh": [
+            "交换腿跳",
+            "交换腿纵劈叉单脚(跨)跳"
+          ],
+          "image": "./cards/cardimages/group01/1_202.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "rio2016_tinkler_skill_9",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.402-tour",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Tour jeté with additional 1/1 turn (360°), landing on one or both feet (Gogean)",
+          "namedAfter": "Gogean 高吉安",
+          "nameZh": [
+            "跨跳转体540°（split 1½，映射待复核）",
+            "剪交360",
+            "剪交跳转体360°(成单脚/双脚落)",
+            "高吉安"
+          ],
+          "image": "./cards/cardimages/group01/1_402.png",
+          "video": {
+            "src": "./cards/cardvideos/1_402_tour_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_tinkler_skill_10",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "当日实录记作 split 1½；当前动作表将 Gogean 项归于此内部ID，正式动作分类和编号仍待核验。",
+            "mapping": "provisional",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "indirect"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 27,
+        "endTime": 43
+      },
+      "referenceBlock": {
+        "name": "交换腿跳 → 跨跳540°",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_7",
+      "type": "transit",
+      "points": [
+        {
+          "x": 600,
+          "y": 620
+        },
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 43,
+        "endTime": 47
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_8",
+      "type": "line",
+      "points": [
+        {
+          "x": 675,
+          "y": 675
+        },
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_11",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.301-540",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto bwd stretched with 1½ twist (540°)",
+          "nameZh": [
+            "后直540",
+            "直体后空翻转体540°"
+          ],
+          "image": "./cards/cardimages/group05/5_301_540.png",
+          "video": {
+            "src": "./cards/cardvideos/5_301_540_Shang_Chunsong_CHN.mp4",
+            "athlete": "Shang Chunsong",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_tinkler_skill_12",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_13",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_14",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.402-tuck",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Double salto bwd tucked",
+          "namedAfter": "Kim 金淑琼",
+          "nameZh": [
+            "后团两周",
+            "团身后空翻两周",
+            "Kim",
+            "金淑琼"
+          ],
+          "image": "./cards/cardimages/group05/5_402_tuck.png",
+          "video": {
+            "src": "./cards/cardvideos/5_402_tuck_Zhou_Yaqin_CHN.mp4",
+            "athlete": "Zhou Yaqin",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_tinkler_skill_15",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "indirect",
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 47,
+        "endTime": 58
+      },
+      "referenceBlock": {
+        "name": "技巧线3：后直540° → 后团两周",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_9",
+      "type": "curve",
+      "points": [
+        {
+          "x": 125,
+          "y": 125
+        },
+        {
+          "x": 220,
+          "y": 210
+        },
+        {
+          "x": 170,
+          "y": 180
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.402",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Switch leap with 1/1 turn (360°)",
+          "nameZh": [
+            "交换腿360",
+            "交换腿跨跳转体 360°"
+          ],
+          "image": "./cards/cardimages/group01/1_402.png",
+          "video": {
+            "src": "./cards/cardvideos/1_402_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_tinkler_skill_16",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 58,
+        "endTime": 69
+      },
+      "referenceBlock": {
+        "name": "交换腿360°",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_10",
+      "type": "transit",
+      "points": [
+        {
+          "x": 170,
+          "y": 180
+        },
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 69,
+        "endTime": 73
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_11",
+      "type": "line",
+      "points": [
+        {
+          "x": 125,
+          "y": 125
+        },
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_17",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_tinkler_skill_18",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.402-pike",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Double salto bwd piked",
+          "namedAfter": "Kim 金淑琼",
+          "nameZh": [
+            "后屈两周",
+            "屈体后空翻两周",
+            "Kim",
+            "金淑琼"
+          ],
+          "image": "./cards/cardimages/group05/5_402_tuck.png",
+          "video": {
+            "src": "./cards/cardvideos/5_402_pike_Qin_Xinyi_CHN.mp4",
+            "athlete": "Qin Xinyi",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_tinkler_skill_19",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 73,
+        "endTime": 80
+      },
+      "referenceBlock": {
+        "name": "技巧线4：屈体后空翻两周",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_tinkler_route_12",
+      "type": "transit",
+      "points": [
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 80,
+        "endTime": 86
+      },
+      "referenceBlock": {
+        "name": "收尾造型（示意）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

@@ -1,0 +1,162 @@
+{
+  "baseline": "D12 / v2.4.0",
+  "target": "D13 / v2.5.0",
+  "date": "2026-12-03 Asia/Shanghai",
+  "baselineVerification": {
+    "d12ManifestEntriesMatched": 33,
+    "frozenBaselineFiles": 294
+  },
+  "code": {
+    "existingCodeChecks": 412,
+    "newCodeChecks": 25,
+    "totalPassed": 437,
+    "failed": 0
+  },
+  "demoSelfChecks": 28,
+  "browser": {
+    "review": {
+      "file": "demo/verification/d13-review-browser.json",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "file-ready": {
+      "file": "demo/verification/d13-file-ready-browser.json",
+      "summary": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "file-pending": {
+      "file": "demo/verification/d13-file-pending-browser.json",
+      "summary": {
+        "passed": 8,
+        "failed": 0,
+        "skipped": 1,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "route-walking-flow": {
+      "file": "demo/verification/d13-route-walking-flow-browser.json",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "continuity-flow": {
+      "file": "demo/verification/d13-continuity-flow-browser.json",
+      "summary": {
+        "passed": 34,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "editor-audit": {
+      "file": "demo/verification/d13-editor-audit-browser.json",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "release-audit": {
+      "file": "demo/verification/d13-release-audit-browser.json",
+      "summary": {
+        "passed": 11,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "creative-flow": {
+      "file": "demo/verification/d13-creative-flow-browser.json",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "performance-flow": {
+      "file": "demo/verification/d13-performance-flow-browser.json",
+      "summary": {
+        "passed": 19,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    },
+    "full-flow": {
+      "file": "demo/verification/d13-full-flow-browser.json",
+      "summary": {
+        "passed": 27,
+        "failed": 0,
+        "skipped": 0,
+        "stopped": 0,
+        "pageErrors": 0
+      },
+      "sourceHashesMatchFinal": true
+    }
+  },
+  "browserTotalPassed": 203,
+  "browserFailed": 0,
+  "browserPageErrors": 0,
+  "browserSkipped": 1,
+  "skippedReason": "The pending indirect fixture intentionally lacks confirmed presentation timing/variants; no automatic confirmation or rejudging.",
+  "userRoutineReceived": false,
+  "fileAuditFixtures": [
+    "examples/d13/d13-ripple-routine.json",
+    "examples/d11/d11-indirect-routine.json"
+  ],
+  "builtInAssets": {
+    "techniqueRepresentativeMappings": 132,
+    "transitions": 64,
+    "newBuiltInCount": 0,
+    "allTechniqueVariantsComplete": false
+  },
+  "video": {
+    "file": "gym_floor_D13_file_and_handoff_demo.mp4",
+    "durationSeconds": 127.28,
+    "bytes": 6947581,
+    "sha256": "3ffdea527b9b567802c0a09814fc0fdc79ba4ed73adc78d0689825de19d1adcb",
+    "capture": "Real local Chromium131/Playwright;1440x1000,25fps,original speed,silent; two clearly identified fixture sessions with 4s opening,3s part divider,4s closing title cards. No real remote writes."
+  },
+  "limitations": [
+    "No user-authored fixture received yet; bundled fixtures only.",
+    "Read-only geometry comparison is not FIG connection verification or professional review.",
+    "No contact lock does not mean airborne; independently centered views hide root offset visually, so use numeric world distance.",
+    "Generic file script does not cover every judging interaction; other suites cover separate fixtures.",
+    "Only schematic v3 gait; full variants, aerial/inverted/arbitrary-space automatic transitions, whole-body collision/dynamics remain incomplete.",
+    "No live production cloud, real mobile hardware or multi-engine validation.",
+    "Audio binary needs reselecting; delivered recording has no audio."
+  ],
+  "sourceHashes": {
+    "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+    "motion_handoffs.js": "5744f9b6da71fde2b0283d5a7e4ca7ec889211dc9f743de59015b2daa69fb985",
+    "travel_motion.js": "b906c67b8d2e251680ede6927829beb7d7c75ca4a8c3ad6b546a67192c41fdc2",
+    "choreography_editor.js": "2059a093a410e7472a41167e2956ee1cbdbcbe89c33f3b944916fab4bbeea1a9",
+    "routine_view.js": "049ddf2be399a201bec6fa722c091a4048b7c246658e75288e26c2f1881b2928",
+    "handoff_review.js": "98a40fc7c63957bc0a5dfc7332ea7145398faae770bae17211515187d6fc6756",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "pose_studio.css": "936bc730aec446cd7d3618baa2c3c5ce124f980a5cca352cbe865b2a69d9338b",
+    "motion_workbench.js": "82924523f9b1c64eef4241783ce3618bfe7eb9b6987703c6c9ee4d38d73d6a69",
+    "pose_studio.js": "179c00ad08b628981bda0fd860014bf3938712f04b312b17af0e530353976bce",
+    "index.html": "a1e7a041accbb3fb9d3a4dbd620315989faaa22690566ecc80c2cded7e003a95",
+    "handoff_review.css": "9ad0234d2b7330b75664756f74f78ea1308320d1b8085fe85c85639bf8b4b718",
+    "scripts/build-d13-examples.cjs": "4be5052b1743a847626ab334798efd4050fbf25fb3f7dfc4774427cdddf7cad9",
+    "demo/routine-file-audit.cjs": "39afc162cf385e71d78e9a795bbb5eeb859aeb9e9c3cf85d8ad10d319e8e112f",
+    "demo/handoff-review-flow.cjs": "236e6fe3ead6c3a79235c66b44416da55a200eb0b825496452337e7c921c93e6",
+    "tests/d13_features.cjs": "29691489252c3acae799abc2108ff970ca721768ad6451bc6f9b3bbde8041e8d"
+  }
+}

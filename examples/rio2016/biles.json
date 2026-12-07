@@ -1,0 +1,1484 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "reference_rio2016-fx-final-biles",
+  "revision": 0,
+  "metadata": {
+    "name": "西蒙·拜尔斯 · 里约2016自由操决赛（重建示例）",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "Simone Biles",
+    "initialized": true,
+    "referenceCompetition": {
+      "id": "rio2016-fx-final-biles",
+      "event": "2016里约奥运会 · 女子自由操决赛",
+      "date": "2016-08-16",
+      "athlete": "Simone Biles",
+      "athleteZh": "西蒙·拜尔斯",
+      "country": "USA",
+      "rank": 1,
+      "ruleCycle": "2013–2016",
+      "officialScore": {
+        "d": 6.9,
+        "e": 9.066,
+        "neutralDeduction": 0,
+        "total": 15.966
+      },
+      "sourceIds": [
+        "results",
+        "usag",
+        "live",
+        "bbs"
+      ],
+      "notes": [
+        "主干技巧顺序取自当日比赛实录；舞蹈细节与手撑进入仍有复核项。",
+        "路线、动作位置和86秒时间轴为编辑示意，未与比赛录像逐帧同步。",
+        "官方成绩为2016历史记录，当前项目试算使用现有规则；二者独立。",
+        "未附比赛原曲；可自行选择音频并重新对齐。",
+        "最后一项转体跳：当日实录写 split 1/1，赛季对照写 switch 1/1；本示例暂按前者，保留替代项。",
+        "前挺来自2016赛季对照，当日实录未列出，单独标记为待复核。"
+      ],
+      "completeness": "main-elements-with-explicit-review-gaps",
+      "timing": "editorial-estimate-not-broadcast-synchronized",
+      "geometry": "illustrative-not-video-traced"
+    },
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "documentId": "reference_rio2016-fx-final-biles",
+    "motionPlan": {
+      "schemaVersion": 1,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "rio2016_biles_route_1",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "trackId": "rio2016_biles_route_2",
+          "start": 4,
+          "end": 10
+        },
+        {
+          "trackId": "rio2016_biles_route_3",
+          "start": 10,
+          "end": 16
+        },
+        {
+          "trackId": "rio2016_biles_route_4",
+          "start": 16,
+          "end": 19
+        },
+        {
+          "trackId": "rio2016_biles_route_5",
+          "start": 19,
+          "end": 26
+        },
+        {
+          "trackId": "rio2016_biles_route_6",
+          "start": 26,
+          "end": 30
+        },
+        {
+          "trackId": "rio2016_biles_route_7",
+          "start": 30,
+          "end": 36
+        },
+        {
+          "trackId": "rio2016_biles_route_8",
+          "start": 36,
+          "end": 47
+        },
+        {
+          "trackId": "rio2016_biles_route_9",
+          "start": 47,
+          "end": 50
+        },
+        {
+          "trackId": "rio2016_biles_route_10",
+          "start": 50,
+          "end": 57
+        },
+        {
+          "trackId": "rio2016_biles_route_11",
+          "start": 57,
+          "end": 67
+        },
+        {
+          "trackId": "rio2016_biles_route_12",
+          "start": 67,
+          "end": 71
+        },
+        {
+          "trackId": "rio2016_biles_route_13",
+          "start": 71,
+          "end": 79
+        },
+        {
+          "trackId": "rio2016_biles_route_14",
+          "start": 79,
+          "end": 86
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "rio2016_biles_skill_1",
+          "skillId": "3.106",
+          "timeStart": 0.42500000000000004,
+          "timeEnd": 0.5750000000000001,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_2",
+          "skillId": "3.107",
+          "timeStart": 0.5750000000000001,
+          "timeEnd": 0.7250000000000001,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_3",
+          "skillId": "5.803",
+          "timeStart": 0.7250000000000001,
+          "timeEnd": 0.9750000000000001,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "full-out-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_4",
+          "skillId": "1.307",
+          "timeStart": 0.375,
+          "timeEnd": 0.5083333333333334,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "straddle-full-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_5",
+          "skillId": "1.109",
+          "timeStart": 0.5083333333333334,
+          "timeEnd": 0.625,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "stag-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_6",
+          "skillId": "3.106",
+          "timeStart": 0.40714285714285714,
+          "timeEnd": 0.5357142857142857,
+          "pathStart": 0.42,
+          "pathEnd": 0.565,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_7",
+          "skillId": "3.107",
+          "timeStart": 0.5357142857142857,
+          "timeEnd": 0.6642857142857144,
+          "pathStart": 0.565,
+          "pathEnd": 0.71,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_8",
+          "skillId": "5.703",
+          "timeStart": 0.6642857142857144,
+          "timeEnd": 0.8785714285714287,
+          "pathStart": 0.71,
+          "pathEnd": 0.855,
+          "facing": "auto",
+          "variantId": "half-out-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_9",
+          "skillId": "1.109c",
+          "timeStart": 0.8785714285714287,
+          "timeEnd": 0.9785714285714286,
+          "pathStart": 0.855,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "sissone-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_10",
+          "skillId": "4.103",
+          "timeStart": 0.3625,
+          "timeEnd": 0.6375,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "unavailable",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_11",
+          "skillId": "2.407",
+          "timeStart": 0.3333333333333333,
+          "timeEnd": 0.6666666666666666,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "facing": "auto",
+          "variantId": "wolf-double-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_12",
+          "skillId": "1.301-switch",
+          "timeStart": 0.41818181818181815,
+          "timeEnd": 0.49090909090909085,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "switch-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_13",
+          "skillId": "1.402-tour",
+          "timeStart": 0.49090909090909085,
+          "timeEnd": 0.5818181818181818,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "leap-540-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_14",
+          "skillId": "3.106",
+          "timeStart": 0.5071428571428572,
+          "timeEnd": 0.6357142857142858,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_15",
+          "skillId": "3.107",
+          "timeStart": 0.6357142857142858,
+          "timeEnd": 0.7642857142857143,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_16",
+          "skillId": "5.802",
+          "timeStart": 0.7642857142857143,
+          "timeEnd": 0.9785714285714286,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "double-double-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_17",
+          "skillId": "1.301",
+          "timeStart": 0.45999999999999996,
+          "timeEnd": 0.5399999999999999,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "split-full-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_18",
+          "skillId": "3.106",
+          "timeStart": 0.56875,
+          "timeEnd": 0.68125,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_19",
+          "skillId": "3.107",
+          "timeStart": 0.68125,
+          "timeEnd": 0.7937500000000001,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_biles_skill_20",
+          "skillId": "5.502-tuck360",
+          "timeStart": 0.7937500000000001,
+          "timeEnd": 0.9812500000000001,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "full-in-schematic",
+          "confirmed": false
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "rio2016_biles_route_1",
+        "trackId": "rio2016_biles_route_1",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 4
+      },
+      {
+        "id": "rio2016_biles_route_2",
+        "trackId": "rio2016_biles_route_2",
+        "trackIndex": 1,
+        "name": "踺子 + 小翻 + 直炫",
+        "startTime": 4,
+        "endTime": 10
+      },
+      {
+        "id": "rio2016_biles_route_3",
+        "trackId": "rio2016_biles_route_3",
+        "trackIndex": 2,
+        "name": "劈叉360 + 鹿跳",
+        "startTime": 10,
+        "endTime": 16
+      },
+      {
+        "id": "rio2016_biles_route_4",
+        "trackId": "rio2016_biles_route_4",
+        "trackIndex": 3,
+        "name": "移动路线",
+        "startTime": 16,
+        "endTime": 19
+      },
+      {
+        "id": "rio2016_biles_route_5",
+        "trackId": "rio2016_biles_route_5",
+        "trackIndex": 4,
+        "name": "踺子 + 小翻 + 后直两周180 + 西松跳",
+        "startTime": 19,
+        "endTime": 26
+      },
+      {
+        "id": "rio2016_biles_route_6",
+        "trackId": "rio2016_biles_route_6",
+        "trackIndex": 5,
+        "name": "前挺",
+        "startTime": 26,
+        "endTime": 30
+      },
+      {
+        "id": "rio2016_biles_route_7",
+        "trackId": "rio2016_biles_route_7",
+        "trackIndex": 6,
+        "name": "蹲转720",
+        "startTime": 30,
+        "endTime": 36
+      },
+      {
+        "id": "rio2016_biles_route_8",
+        "trackId": "rio2016_biles_route_8",
+        "trackIndex": 7,
+        "name": "交换腿跳 + 跨跳转体540°（split 1½，映射待复核）",
+        "startTime": 36,
+        "endTime": 47
+      },
+      {
+        "id": "rio2016_biles_route_9",
+        "trackId": "rio2016_biles_route_9",
+        "trackIndex": 8,
+        "name": "移动路线",
+        "startTime": 47,
+        "endTime": 50
+      },
+      {
+        "id": "rio2016_biles_route_10",
+        "trackId": "rio2016_biles_route_10",
+        "trackIndex": 9,
+        "name": "踺子 + 小翻 + 水炫",
+        "startTime": 50,
+        "endTime": 57
+      },
+      {
+        "id": "rio2016_biles_route_11",
+        "trackId": "rio2016_biles_route_11",
+        "trackIndex": 10,
+        "name": "跨跳360",
+        "startTime": 57,
+        "endTime": 67
+      },
+      {
+        "id": "rio2016_biles_route_12",
+        "trackId": "rio2016_biles_route_12",
+        "trackIndex": 11,
+        "name": "移动路线",
+        "startTime": 67,
+        "endTime": 71
+      },
+      {
+        "id": "rio2016_biles_route_13",
+        "trackId": "rio2016_biles_route_13",
+        "trackIndex": 12,
+        "name": "踺子 + 小翻 + 团身旋",
+        "startTime": 71,
+        "endTime": 79
+      },
+      {
+        "id": "rio2016_biles_route_14",
+        "trackId": "rio2016_biles_route_14",
+        "trackIndex": 13,
+        "name": "移动路线",
+        "startTime": 79,
+        "endTime": 86
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "rio2016_biles_route_1",
+      "type": "transit",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 4
+      },
+      "referenceBlock": {
+        "name": "开场造型／舞蹈（示意）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_2",
+      "type": "line",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 675,
+          "y": 125
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_1",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_2",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.803",
+          "difficulty": "H",
+          "value": "0.80",
+          "nameEn": "Double salto bwd stretched with 1/1 twist (360°)",
+          "namedAfter": "Chusovitina / Tuzhikova 丘索维金娜/图吉科娃",
+          "nameZh": [
+            "直炫",
+            "直体旋",
+            "后直360旋",
+            "后直360炫",
+            "直体后空翻两周转体360°",
+            "Chusovitina",
+            "Tuzhikova",
+            "丘索维金娜",
+            "图吉科娃"
+          ],
+          "image": "./cards/cardimages/group05/5_803.png",
+          "video": {
+            "src": "./cards/cardvideos/5_803_Sae_Miyakawa_JPN.mp4",
+            "athlete": "Sae Miyakawa",
+            "country": "JPN"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_biles_skill_3",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 4,
+        "endTime": 10
+      },
+      "referenceBlock": {
+        "name": "技巧线1：直体两周转体360°",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_3",
+      "type": "curve",
+      "points": [
+        {
+          "x": 675,
+          "y": 125
+        },
+        {
+          "x": 600,
+          "y": 210
+        },
+        {
+          "x": 560,
+          "y": 230
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.307",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Straddle pike or side split jump with 1/1 turn (360°)",
+          "namedAfter": "Popa 坡帕",
+          "nameZh": [
+            "劈叉360",
+            "分腿屈体跳转体360°",
+            "横劈叉跳转体360°",
+            "Popa",
+            "坡帕"
+          ],
+          "image": "./cards/cardimages/group01/1_307.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "rio2016_biles_skill_4",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.109",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stag jump",
+          "nameZh": [
+            "鹿跳"
+          ],
+          "image": "./cards/cardimages/group01/1_109.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_biles_skill_5",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 10,
+        "endTime": 16
+      },
+      "referenceBlock": {
+        "name": "分腿跳360° + 鹿跳",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_4",
+      "type": "transit",
+      "points": [
+        {
+          "x": 560,
+          "y": 230
+        },
+        {
+          "x": 675,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 16,
+        "endTime": 19
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_5",
+      "type": "line",
+      "points": [
+        {
+          "x": 675,
+          "y": 125
+        },
+        {
+          "x": 125,
+          "y": 675
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_6",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_7",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.703",
+          "difficulty": "G",
+          "value": "0.70",
+          "nameEn": "Double salto bwd stretched with ½ twist (180°)",
+          "namedAfter": "Biles 拜尔斯",
+          "nameZh": [
+            "后直两周180",
+            "直体后空翻两周转体180°",
+            "Biles",
+            "拜尔斯"
+          ],
+          "image": "./cards/cardimages/group05/5_703.png",
+          "video": {
+            "src": "./cards/cardvideos/5_703_Simone_Biles_USA.mp4",
+            "athlete": "Simone Biles",
+            "country": "USA"
+          },
+          "tags": [
+            "bwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_biles_skill_8",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.109c",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Sissone (leg separation 180° on the diagonal/45° to the floor) take off two feet, land on one foot",
+          "nameZh": [
+            "西松跳",
+            "西松跳(劈叉180°、倾斜45°)"
+          ],
+          "image": "./cards/cardimages/group01/1_109c.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "rio2016_biles_skill_9",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 19,
+        "endTime": 26
+      },
+      "referenceBlock": {
+        "name": "技巧线2：Biles I + 西松跳",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_6",
+      "type": "curve",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 205,
+          "y": 610
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.103",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Free (aerial) walkover fwd",
+          "nameZh": [
+            "前挺",
+            "挺身前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_103.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "rio2016_biles_skill_10",
+          "referenceEvidence": {
+            "status": "season-reference",
+            "sources": [
+              "season"
+            ],
+            "note": "赛季对照包含；未由本场文字实录证实。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 26,
+        "endTime": 30
+      },
+      "referenceBlock": {
+        "name": "前挺（赛季参考，待同场核验）",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_7",
+      "type": "point",
+      "points": [
+        {
+          "x": 205,
+          "y": 610
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.407",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 (720°) pirouette starting with free leg at horizontal, lowering to complete the turn in wolf position",
+          "nameZh": [
+            "蹲转720",
+            "开始水平平腿，完成落下成蹲转720°"
+          ],
+          "image": "./cards/cardimages/group02/2_307.png",
+          "video": {
+            "src": "./cards/cardvideos/2_407_Vladislava_Urazova_RUS.mp4",
+            "athlete": "Vladislava Urazova",
+            "country": "RUS"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "rio2016_biles_skill_11",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 30,
+        "endTime": 36
+      },
+      "referenceBlock": {
+        "name": "蹲转720°",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_8",
+      "type": "curve",
+      "points": [
+        {
+          "x": 205,
+          "y": 610
+        },
+        {
+          "x": 400,
+          "y": 480
+        },
+        {
+          "x": 610,
+          "y": 625
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.301-switch",
+          "legacyId": "1.301",
+          "catalogNumber": "1.301",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+          "nameZh": [
+            "交换腿跳",
+            "交换腿纵劈叉单脚(跨)跳"
+          ],
+          "image": "./cards/cardimages/group01/1_202.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "rio2016_biles_skill_12",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.402-tour",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Tour jeté with additional 1/1 turn (360°), landing on one or both feet (Gogean)",
+          "namedAfter": "Gogean 高吉安",
+          "nameZh": [
+            "跨跳转体540°（split 1½，映射待复核）",
+            "剪交360",
+            "剪交跳转体360°(成单脚/双脚落)",
+            "高吉安"
+          ],
+          "image": "./cards/cardimages/group01/1_402.png",
+          "video": {
+            "src": "./cards/cardvideos/1_402_tour_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_biles_skill_13",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "当日实录记作 split 1½；当前动作表将 Gogean 项归于此内部ID，正式动作分类和编号仍待核验。",
+            "mapping": "provisional",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "indirect"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 36,
+        "endTime": 47
+      },
+      "referenceBlock": {
+        "name": "交换腿跳 → 跨跳540°",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_9",
+      "type": "transit",
+      "points": [
+        {
+          "x": 610,
+          "y": 625
+        },
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 47,
+        "endTime": 50
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_10",
+      "type": "line",
+      "points": [
+        {
+          "x": 675,
+          "y": 675
+        },
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_14",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_15",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.802",
+          "difficulty": "H",
+          "value": "0.80",
+          "nameEn": "Double salto bwd tucked with 2/1 twist (720°)",
+          "namedAfter": "Silivas 希里瓦斯",
+          "nameZh": [
+            "水炫",
+            "后团720旋",
+            "后团720炫",
+            "团身后空翻两周转体720°",
+            "Silivas",
+            "希里瓦斯"
+          ],
+          "image": "./cards/cardimages/group05/5_802.png",
+          "video": {
+            "src": "./cards/cardvideos/5_802_Simone_Biles_USA.mp4",
+            "athlete": "Simone Biles",
+            "country": "USA"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_biles_skill_16",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 50,
+        "endTime": 57
+      },
+      "referenceBlock": {
+        "name": "技巧线3：团身两周转体720°",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_11",
+      "type": "curve",
+      "points": [
+        {
+          "x": 125,
+          "y": 125
+        },
+        {
+          "x": 215,
+          "y": 210
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.301",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Split leap with 1/1 turn (360°)",
+          "nameZh": [
+            "跨跳360",
+            "跨跳转体360度",
+            "跨跳转体一周"
+          ],
+          "image": "./cards/cardimages/group01/1_301.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_biles_skill_17",
+          "referenceEvidence": {
+            "status": "conflicting-accounts",
+            "sources": [
+              "live"
+            ],
+            "note": "本场实录写 split 1/1，赛季对照写 switch 1/1，暂不标记为最终确认。",
+            "mapping": "catalog",
+            "alternatives": [
+              {
+                "id": "1.402",
+                "name": "交换腿360"
+              }
+            ]
+          }
+        }
+      ],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 57,
+        "endTime": 67
+      },
+      "referenceBlock": {
+        "name": "转体跳360°（来源记述有分歧）",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_12",
+      "type": "transit",
+      "points": [
+        {
+          "x": 215,
+          "y": 210
+        },
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 67,
+        "endTime": 71
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_13",
+      "type": "line",
+      "points": [
+        {
+          "x": 125,
+          "y": 125
+        },
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_18",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_biles_skill_19",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.502-tuck360",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Double salto bwd tucked with 1/1 twist (360°)",
+          "namedAfter": "Mukhina 穆欣娜",
+          "nameZh": [
+            "团身旋",
+            "后团360旋",
+            "后团360炫",
+            "团身后空翻两周转体360°",
+            "Mukhina",
+            "穆欣娜"
+          ],
+          "image": "./cards/cardimages/group05/5_502_tuck360.png",
+          "video": {
+            "src": "./cards/cardvideos/5_502_tuck360_Flavia_Saraiva_BRA.mp4",
+            "athlete": "Flavia Saraiva",
+            "country": "BRA"
+          },
+          "tags": [
+            "bwd",
+            "cr2",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_biles_skill_20",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 71,
+        "endTime": 79
+      },
+      "referenceBlock": {
+        "name": "技巧线4：团身两周转体360°",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_biles_route_14",
+      "type": "transit",
+      "points": [
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 79,
+        "endTime": 86
+      },
+      "referenceBlock": {
+        "name": "收尾造型／舞蹈（示意）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

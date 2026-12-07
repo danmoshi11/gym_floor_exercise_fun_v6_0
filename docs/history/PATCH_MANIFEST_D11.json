@@ -1,0 +1,324 @@
+{
+  "base": "D10 / v2.2.0",
+  "target": "D11 / v2.3.0",
+  "format": "changed-files-only",
+  "requires": "A complete D10 project, not original GitHub baseline",
+  "removedFiles": [],
+  "files": [
+    {
+      "path": "ASSET_COVERAGE.md",
+      "operation": "modified",
+      "d10Sha256": "6fc33f56553fdc2a102549b82e7647e305c97069584c1a9a9075ff4813f4a4f6",
+      "sha256": "4bb88c5ac5a7eb2f49fe4e1bd723c56fcfcdaa8854d339c96e589b1fa1b18dc2",
+      "bytes": 17418
+    },
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "operation": "modified",
+      "d10Sha256": "8b552b9e6c7ec0b0e41a98af540cd0ce4e068b53999f1891245f3f4154b34a29",
+      "sha256": "906965cc01fa4693d916a97112d48e828734413d5d378c28d0e6c7d0aa3d88ad",
+      "bytes": 11121
+    },
+    {
+      "path": "UPDATE_D11_VERSIONS_AND_HANDOFFS.md",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "13a66e1503dfa7f56fcadfb61292eef0ae66624af804f0a01adafe7a4e5ecd01",
+      "bytes": 10014
+    },
+    {
+      "path": "choreography_editor.js",
+      "operation": "modified",
+      "d10Sha256": "995cab21032427a91b8def7d185cbcac33cacb48a13029549a3906711efb2629",
+      "sha256": "6285aac09ad1d49b515e3679b55165d0d1619713fef415ea486fcfc9d9deaf10",
+      "bytes": 16704
+    },
+    {
+      "path": "demo/README.md",
+      "operation": "modified",
+      "d10Sha256": "40cc3b211ce90748c6ed8af9468a14dca775d8ac323071f6307857a71902ae1b",
+      "sha256": "77a1b4f442b1a1a4bdd0085fd21b03b463b9db4adcdea19effbeec345f0b8fe1",
+      "bytes": 19281
+    },
+    {
+      "path": "demo/continuity-flow.cjs",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "b91a87a9734a47ec2e6335ec26fdfe415fdd26b82574eae1e02cb8ac4d84903b",
+      "bytes": 28987
+    },
+    {
+      "path": "demo/package.json",
+      "operation": "modified",
+      "d10Sha256": "dc054f9501f2ec053af71217de92f5f75fb863a4099d96a4d9edd4d546fed489",
+      "sha256": "56b0fed7dd15165d7ff82a3702998e282e037de6f3d1e1ef57a47aff7429cdf2",
+      "bytes": 2094
+    },
+    {
+      "path": "demo/release-audit.cjs",
+      "operation": "modified",
+      "d10Sha256": "41e5b602e0a8a475f4d3471f81ebeab5adcea06169d5aa1e9b2b84026e879bd5",
+      "sha256": "7fc39eed812cff8765fd99d1613be5a2bf9ab700b2c85dccf39c445699133289",
+      "bytes": 16109
+    },
+    {
+      "path": "demo/run-continuity.cmd",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "98376ae4e1a2e7a5e68d30757ebcae5c66ad8a75abb8d9e6f5a3eec34d4c5d2d",
+      "bytes": 86
+    },
+    {
+      "path": "demo/verification/d11-continuity-browser.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "e9699fbcb6ba0cf0dc2edaf50b24da09f999dc2c186266bb0c8156acd98b60e2",
+      "bytes": 5920
+    },
+    {
+      "path": "demo/verification/d11-creative-browser.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "736ca8f722869e110f0682229e66f9360917cbac33aea2f680a06ef46aa5528a",
+      "bytes": 4580
+    },
+    {
+      "path": "demo/verification/d11-editor-browser.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "1998f53b90e1803a139a21c0fceda5de3c5af2cff7e222b9511b60e8493afcff",
+      "bytes": 8358
+    },
+    {
+      "path": "demo/verification/d11-full-browser.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "40a44167c9ef77c10800f8f8add80108a86ad9d2a8ff4fc140c0c7b2bb9e5902",
+      "bytes": 8649
+    },
+    {
+      "path": "demo/verification/d11-logic-results.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "78cdaf78f0a8d0f60d1404009233e29d8dc5ba014f3a82b1a15c5207db2df61d",
+      "bytes": 1308
+    },
+    {
+      "path": "demo/verification/d11-performance-browser.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "79e00a768610b440fd94daa31837361ba68171a06ba0329cb008d61ffb14df49",
+      "bytes": 3828
+    },
+    {
+      "path": "demo/verification/d11-pose-compatibility.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "2115e786b1f04a71267af1d81aeceb2aa5cd7bc80cc5468b3e75352782bc0ffd",
+      "bytes": 272
+    },
+    {
+      "path": "demo/verification/d11-release-browser.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "a1845d906f3306f026606e80305813ae7e84a33cc51151245f7568e8c9f7dc6c",
+      "bytes": 2309
+    },
+    {
+      "path": "demo/verification/d11-self-check.txt",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "00583dc07984be17acaa752131dc1daf234d47f7b843d5a79e80b782e0e056af",
+      "bytes": 1213
+    },
+    {
+      "path": "demo/verification/d11-validation-summary.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "8221174832647fda83bfa22979f956afb5f672b41359d3f5cb980d99bd15073a",
+      "bytes": 3597
+    },
+    {
+      "path": "editor_policy.js",
+      "operation": "modified",
+      "d10Sha256": "c851ec4abdee3bb7c8711b776a5f73c9d4ae03a5dc53c2fe3caf9d658d59e640",
+      "sha256": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+      "bytes": 4818
+    },
+    {
+      "path": "examples/d11/d11-bridge-routine.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "f9f2bbf0c17bf9cec612c8ffbd6043374a69a80346f94cf2e3cce9995cfa3835",
+      "bytes": 32739
+    },
+    {
+      "path": "examples/d11/d11-edit-versions.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "b186f9b733b42f229a0cbc6b817805b52b5d4c23fa11df705af210e0ce819f02",
+      "bytes": 93535
+    },
+    {
+      "path": "examples/d11/d11-grounded-bridge.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "df333f0b3b4dea0eb91adad2b40b2c0fc553d75217bf83e6a4b16af1a0885385",
+      "bytes": 9346
+    },
+    {
+      "path": "examples/d11/d11-indirect-routine.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "420d0ed5ca79272b4ebe7b48a52b08ccaadeef9f097cdf397230514e38c97e70",
+      "bytes": 13515
+    },
+    {
+      "path": "examples/d11/d11-torso-motion.json",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "44ad1770ca5fe0752e7f7376f066b9bbc421f2f41c5d1b83ac604009fb2b5900",
+      "bytes": 8344
+    },
+    {
+      "path": "index.html",
+      "operation": "modified",
+      "d10Sha256": "84caf36c9b10e9d0a880a33d4766e62e3043dfc7ab844dc112768037187bcb05",
+      "sha256": "55bcc66d900ae6b41b052106269e27033a7d9978e691d8a4b20fd3a9691ea41d",
+      "bytes": 126018
+    },
+    {
+      "path": "indirect_editor.css",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "a7f88adc3ad801d540ae45f5db0d35885fdaca4078a614987e0f3822cbf07169",
+      "bytes": 1008
+    },
+    {
+      "path": "indirect_editor.js",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+      "bytes": 6169
+    },
+    {
+      "path": "motion_handoffs.js",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "4d0a98d3ae0d8ffbe3a764a6fdf24d3bd15a6807850fa8eec70301f02f1bf832",
+      "bytes": 5562
+    },
+    {
+      "path": "motion_renderer.js",
+      "operation": "modified",
+      "d10Sha256": "196ff80303e5dce13927172ac6e0c7221fb56b9c9e3af9a71b57cd036bbcdd6f",
+      "sha256": "4ea941be08add8ef2a16de5aec5c6f5c83e62543161db7eac9a2ecacd9a58f7b",
+      "bytes": 13390
+    },
+    {
+      "path": "motion_rig.js",
+      "operation": "modified",
+      "d10Sha256": "f142cd49815c0ec74aaf47ac1f42bafec66a65a0a834b3d0358519b58028d5e7",
+      "sha256": "b7bb39dead4c0172d18c516c19caef2794148a763225280fa8620d6eab13554e",
+      "bytes": 11961
+    },
+    {
+      "path": "motion_workbench.css",
+      "operation": "modified",
+      "d10Sha256": "07d170a2e8810e3ec1caa85da06f90f6aeabe64ef23e54114c545a718b589321",
+      "sha256": "53f4366f8bf1839dd4145f83ec3091e639ceede59258255ee30652410943cd39",
+      "bytes": 7642
+    },
+    {
+      "path": "motion_workbench.js",
+      "operation": "modified",
+      "d10Sha256": "b1e9eb10a1e6ae5ba25d7f0b6ca2d27b47664855209c968de835c7fc828acc37",
+      "sha256": "db1d3fd5105927ef1e0d92eb70c8e8177b61e5de4408c582c74b66d0ec5a0b1e",
+      "bytes": 24946
+    },
+    {
+      "path": "performance_stage.js",
+      "operation": "modified",
+      "d10Sha256": "8c0145bddcff4ef36bbac2b73152dcc0eeafd1f720d8ad10caea7d4e00566bfd",
+      "sha256": "25a16d4715904280ab94e7624a9a65375cce88b2e5ce14ab8f5ca9e477021b57",
+      "bytes": 23675
+    },
+    {
+      "path": "pose_studio.css",
+      "operation": "modified",
+      "d10Sha256": "aa22c6678eb65729362dba5a7f1f36931227852d660f88dc488e22b964b910ad",
+      "sha256": "76bd8f54225c7a0bf32f157adc346bbe2f041aa6f48d89f21da9ab926c73193b",
+      "bytes": 2576
+    },
+    {
+      "path": "pose_studio.js",
+      "operation": "modified",
+      "d10Sha256": "031cd9fc52ce37929d96453d1b69209f7ce6a82b37c638c31d4010a0a40643bb",
+      "sha256": "dfe65d00d0b743b605ced77692d331a653a84de78408c2104574465ae3f46586",
+      "bytes": 23885
+    },
+    {
+      "path": "routine_connectors.js",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+      "bytes": 3656
+    },
+    {
+      "path": "routine_controller.js",
+      "operation": "modified",
+      "d10Sha256": "f0a95dd54082e4d0a5f18d2351addaf683896e13f0cc29ddcd8f417749592bcd",
+      "sha256": "f6c15f666941899827c7611e2108438a442b6fc9463e7b9f4d843ca0770d71ea",
+      "bytes": 26350
+    },
+    {
+      "path": "routine_versions.js",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+      "bytes": 6012
+    },
+    {
+      "path": "routine_view.js",
+      "operation": "modified",
+      "d10Sha256": "259c436cbcd14b243619ce8c6c7453a00a9fd4a16773af672f561ad7fa527536",
+      "sha256": "c4810cee487d16fd9c23288af7501479f84ad931927957647cfd777bb744682b",
+      "bytes": 15217
+    },
+    {
+      "path": "scripts/build-d11-examples.cjs",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "4a79d12fe58be58cc17f3523ddeb53217b3fcfbc7ce4dac59fc3f6e3fe0f61cb",
+      "bytes": 3141
+    },
+    {
+      "path": "tests/d11_features.cjs",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "36ea8816c8bc3a69dfe17b37ec43b635226c08f2dcd7d8ba12fe5c0570dfc6d8",
+      "bytes": 15761
+    },
+    {
+      "path": "tests/routine_regression.cjs",
+      "operation": "modified",
+      "d10Sha256": "f20107500143c11994f26c33237c5f9910a01ec5da8bbf7b9218bfacf9a21e84",
+      "sha256": "b1ffd21c6f40b8ca6ff1960abcaf21ff2e645d2fc5b60d91b947834ca2a88793",
+      "bytes": 30848
+    },
+    {
+      "path": "version_timeline.css",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "edd35c0dc1302cc12cb6a373edd3632c55e57cef5fafe27d788c45f576c396cc",
+      "bytes": 1744
+    },
+    {
+      "path": "version_timeline.js",
+      "operation": "added",
+      "d10Sha256": null,
+      "sha256": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+      "bytes": 9372
+    }
+  ]
+}

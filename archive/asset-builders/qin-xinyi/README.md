@@ -1,0 +1,5 @@
+# 已归档的D33资产构建脚本
+
+这些是D33的14个有效资产构建模块原样副本，保留用于来源、身份和几何生成方式的历史核对。D34正式页面不加载它们，资产数据以assets/reference/qin-xinyi/catalog.json及motions/JSON为准。
+
+不要重新执行这些旧脚本覆盖新JSON资产，也不要重新启用D23错误粗拼接。这里不同于archive/maintenance：maintenance由用户按清理说明保存旧调试页，本目录保存本次停用的资产构建源码。

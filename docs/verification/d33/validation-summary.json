@@ -1,0 +1,50 @@
+{
+  "release": "D33-part1",
+  "baseRepository": "danmoshi11/gym_floor_exercise_fun_choreo_v_5_0",
+  "baseCommit": "22914238a03ec3291e878d0723d96dda8a3269ab",
+  "d15ManifestExactMatch": true,
+  "logicSuites": 9,
+  "logicChecks": 297,
+  "installerChecks": 5,
+  "totalUniqueLogicAndInstallerChecks": 302,
+  "browserChecks": 16,
+  "browserErrors": [],
+  "fullPlayback": {
+    "lagSamples": [],
+    "samples": 406,
+    "visibleDecodedFrames": 406,
+    "maxMusicClockLag": 0.04857300000000464,
+    "maxDecodedSourceLag": 0.0716259999999993,
+    "unresolvedSeen": true,
+    "fixedCamera": true,
+    "originalSpeed": true,
+    "duration": 96.25
+  },
+  "copiedWorkspaceAudioPreservedAndIsolated": true,
+  "wholeCameraEqualsD32At1500x1120": true,
+  "D32MasterBytesUnchanged": true,
+  "densePoseSamplesUnchanged": 1926,
+  "defaultDecorativeVersions": 69,
+  "recommendedDecorativeVersions": 38,
+  "activeTechnicalVersions": 2,
+  "experimentalDraftsShownByDefault": 0,
+  "oldEmbeddedTechnicalFixtureResolvesWithoutOldModule": true,
+  "singleEditableExampleSource": "examples/qin-xinyi-2025-aa/project.gymproject",
+  "unresolvedTechniqueIntervals": 1,
+  "scoreReportsComplete": false,
+  "worldFootLocksComplete": false,
+  "sourceFidelityApproved": false,
+  "professionalReview": false,
+  "remoteWrites": false,
+  "v5OnlyFilesRetained": 33,
+  "automaticDeletion": false,
+  "initialFailuresRetained": [
+    "initial-server-mime-failure.json",
+    "copy-audio-before-fix.json"
+  ],
+  "testBoundaries": [
+    "Chromium131 Linux headless with local CDN fixtures",
+    "backend uploads, database writes and online deployment not exercised",
+    "full library pure-JSON migration deferred"
+  ]
+}

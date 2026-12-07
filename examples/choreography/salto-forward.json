@@ -1,0 +1,1324 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_salto-forward",
+  "revision": 0,
+  "metadata": {
+    "name": "D6 · 前空翻与侧空翻逐项示意",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "原创逐项资产展示，不是比赛成套；朝向和动作接续需编排者确认，不含音乐、自动D/E或运动员原版舞句。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_salto-forward",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "salto-forward-skill-0",
+          "start": 0,
+          "end": 2.4
+        },
+        {
+          "trackId": "salto-forward-skill-1",
+          "start": 2.4,
+          "end": 4.8
+        },
+        {
+          "trackId": "salto-forward-skill-2",
+          "start": 4.8,
+          "end": 7.2
+        },
+        {
+          "trackId": "salto-forward-skill-3",
+          "start": 7.2,
+          "end": 9.6
+        },
+        {
+          "trackId": "salto-forward-skill-4",
+          "start": 9.6,
+          "end": 12
+        },
+        {
+          "trackId": "salto-forward-skill-5",
+          "start": 12,
+          "end": 14.4
+        },
+        {
+          "trackId": "salto-forward-skill-6",
+          "start": 14.4,
+          "end": 16.8
+        },
+        {
+          "trackId": "salto-forward-skill-7",
+          "start": 16.8,
+          "end": 19.2
+        },
+        {
+          "trackId": "salto-forward-skill-8",
+          "start": 19.2,
+          "end": 21.6
+        },
+        {
+          "trackId": "salto-forward-skill-9",
+          "start": 21.6,
+          "end": 24
+        },
+        {
+          "trackId": "salto-forward-skill-10",
+          "start": 24,
+          "end": 26.4
+        },
+        {
+          "trackId": "salto-forward-skill-11",
+          "start": 26.4,
+          "end": 28.8
+        },
+        {
+          "trackId": "salto-forward-skill-12",
+          "start": 28.8,
+          "end": 31.2
+        },
+        {
+          "trackId": "salto-forward-skill-13",
+          "start": 31.2,
+          "end": 33.6
+        },
+        {
+          "trackId": "salto-forward-skill-14",
+          "start": 33.6,
+          "end": 36
+        },
+        {
+          "trackId": "salto-forward-skill-15",
+          "start": 36,
+          "end": 38.4
+        },
+        {
+          "trackId": "salto-forward-skill-16",
+          "start": 38.4,
+          "end": 40.8
+        },
+        {
+          "trackId": "salto-forward-skill-17",
+          "start": 40.8,
+          "end": 43.2
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "salto-forward-instance-4.201-360tuck",
+          "skillId": "4.201-360tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.201-360tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.201-180tuck",
+          "skillId": "4.201-180tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.201-180tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.201-180pike",
+          "skillId": "4.201-180pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.201-180pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.202-180",
+          "skillId": "4.202-180",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.202-180-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.302-360",
+          "skillId": "4.302-360",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.302-360-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.302-540",
+          "skillId": "4.302-540",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.302-540-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.402",
+          "skillId": "4.402",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.402-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.502",
+          "skillId": "4.502",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.502-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.602",
+          "skillId": "4.602",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.602-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.501",
+          "skillId": "4.501",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.501-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.601-180",
+          "skillId": "4.601-180",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.601-180-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.601-pike",
+          "skillId": "4.601-pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.601-pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.205-tuck",
+          "skillId": "4.205-tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.205-tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.205-pike",
+          "skillId": "4.205-pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.205-pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.805",
+          "skillId": "4.805",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.805-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.105-tuck",
+          "skillId": "4.105-tuck",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.105-tuck-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.105-pike",
+          "skillId": "4.105-pike",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-4.105-pike-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "salto-forward-instance-4.104",
+          "skillId": "4.104",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-side-aerial-schematic",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": []
+    },
+    "placedActions": [
+      {
+        "id": "salto-forward-skill-0",
+        "trackId": "salto-forward-skill-0",
+        "trackIndex": 0,
+        "name": "前团360",
+        "startTime": 0,
+        "endTime": 2.4
+      },
+      {
+        "id": "salto-forward-skill-1",
+        "trackId": "salto-forward-skill-1",
+        "trackIndex": 1,
+        "name": "前团180",
+        "startTime": 2.4,
+        "endTime": 4.8
+      },
+      {
+        "id": "salto-forward-skill-2",
+        "trackId": "salto-forward-skill-2",
+        "trackIndex": 2,
+        "name": "前屈180",
+        "startTime": 4.8,
+        "endTime": 7.2
+      },
+      {
+        "id": "salto-forward-skill-3",
+        "trackId": "salto-forward-skill-3",
+        "trackIndex": 3,
+        "name": "前直180",
+        "startTime": 7.2,
+        "endTime": 9.6
+      },
+      {
+        "id": "salto-forward-skill-4",
+        "trackId": "salto-forward-skill-4",
+        "trackIndex": 4,
+        "name": "前直360",
+        "startTime": 9.6,
+        "endTime": 12
+      },
+      {
+        "id": "salto-forward-skill-5",
+        "trackId": "salto-forward-skill-5",
+        "trackIndex": 5,
+        "name": "前直540",
+        "startTime": 12,
+        "endTime": 14.4
+      },
+      {
+        "id": "salto-forward-skill-6",
+        "trackId": "salto-forward-skill-6",
+        "trackIndex": 6,
+        "name": "前直720",
+        "startTime": 14.4,
+        "endTime": 16.8
+      },
+      {
+        "id": "salto-forward-skill-7",
+        "trackId": "salto-forward-skill-7",
+        "trackIndex": 7,
+        "name": "前直900",
+        "startTime": 16.8,
+        "endTime": 19.2
+      },
+      {
+        "id": "salto-forward-skill-8",
+        "trackId": "salto-forward-skill-8",
+        "trackIndex": 8,
+        "name": "前直1080",
+        "startTime": 19.2,
+        "endTime": 21.6
+      },
+      {
+        "id": "salto-forward-skill-9",
+        "trackId": "salto-forward-skill-9",
+        "trackIndex": 9,
+        "name": "前团两周",
+        "startTime": 21.6,
+        "endTime": 24
+      },
+      {
+        "id": "salto-forward-skill-10",
+        "trackId": "salto-forward-skill-10",
+        "trackIndex": 10,
+        "name": "前团两周180",
+        "startTime": 24,
+        "endTime": 26.4
+      },
+      {
+        "id": "salto-forward-skill-11",
+        "trackId": "salto-forward-skill-11",
+        "trackIndex": 11,
+        "name": "前屈两周",
+        "startTime": 26.4,
+        "endTime": 28.8
+      },
+      {
+        "id": "salto-forward-skill-12",
+        "trackId": "salto-forward-skill-12",
+        "trackIndex": 12,
+        "name": "阿团",
+        "startTime": 28.8,
+        "endTime": 31.2
+      },
+      {
+        "id": "salto-forward-skill-13",
+        "trackId": "salto-forward-skill-13",
+        "trackIndex": 13,
+        "name": "阿屈",
+        "startTime": 31.2,
+        "endTime": 33.6
+      },
+      {
+        "id": "salto-forward-skill-14",
+        "trackId": "salto-forward-skill-14",
+        "trackIndex": 14,
+        "name": "阿直两周",
+        "startTime": 33.6,
+        "endTime": 36
+      },
+      {
+        "id": "salto-forward-skill-15",
+        "trackId": "salto-forward-skill-15",
+        "trackIndex": 15,
+        "name": "侧团",
+        "startTime": 36,
+        "endTime": 38.4
+      },
+      {
+        "id": "salto-forward-skill-16",
+        "trackId": "salto-forward-skill-16",
+        "trackIndex": 16,
+        "name": "侧屈",
+        "startTime": 38.4,
+        "endTime": 40.8
+      },
+      {
+        "id": "salto-forward-skill-17",
+        "trackId": "salto-forward-skill-17",
+        "trackIndex": 17,
+        "name": "侧挺",
+        "startTime": 40.8,
+        "endTime": 43.2
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "salto-forward-skill-0",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.201-360tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd tucked with 1/1 twist (360°)",
+          "nameZh": [
+            "前团360",
+            "团身前空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group04/4_201_360tuck.png",
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.201-360tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 2.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-1",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.201-180tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd tucked with ½ twist (180°)",
+          "nameZh": [
+            "前团180",
+            "团身前空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group04/4_201_360tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.201-180tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 2.4,
+        "endTime": 4.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-2",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 360,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.201-180pike",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd piked with ½ twist (180°)",
+          "nameZh": [
+            "前屈180",
+            "屈体前空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group04/4_201_360tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.201-180pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 4.8,
+        "endTime": 7.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前屈180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-3",
+      "type": "line",
+      "points": [
+        {
+          "x": 360,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.202-180",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd stretched, also with ½ twist (180°)",
+          "nameZh": [
+            "前直180",
+            "直体前空翻转体180°"
+          ],
+          "image": "./cards/cardimages/group04/4_202.png",
+          "video": {
+            "src": "./cards/cardvideos/4_202_Wang_Yan_CHN.mp4",
+            "athlete": "Wang Yan",
+            "country": "CHN"
+          },
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.202-180"
+        }
+      ],
+      "audioSync": {
+        "startTime": 7.2,
+        "endTime": 9.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-4",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 440,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.302-360",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto fwd stretched with 1/1 twist (360°)",
+          "nameZh": [
+            "前直360",
+            "直体前空翻转体360°"
+          ],
+          "image": "./cards/cardimages/group04/4_302_540.png",
+          "video": {
+            "src": "./cards/cardvideos/4_302_360_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.302-360"
+        }
+      ],
+      "audioSync": {
+        "startTime": 9.6,
+        "endTime": 12
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-5",
+      "type": "line",
+      "points": [
+        {
+          "x": 440,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.302-540",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto fwd stretched with 1½ twist (540°)",
+          "nameZh": [
+            "前直540",
+            "直体前空翻转体540°"
+          ],
+          "image": "./cards/cardimages/group04/4_302_540.png",
+          "video": {
+            "src": "./cards/cardvideos/4_302_540_Qiu_Qiyuan_CHN.mp4",
+            "athlete": "Qiu Qiyuan",
+            "country": "CHN"
+          },
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.302-540"
+        }
+      ],
+      "audioSync": {
+        "startTime": 12,
+        "endTime": 14.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直540°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-6",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.402",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Salto fwd stretched with 2/1 twist (720°)",
+          "namedAfter": "Tarasevich 塔拉塞维奇",
+          "nameZh": [
+            "前直720",
+            "直体前空翻转体720°",
+            "Tarasevich",
+            "塔拉塞维奇"
+          ],
+          "image": "./cards/cardimages/group04/4_402.png",
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.402"
+        }
+      ],
+      "audioSync": {
+        "startTime": 14.4,
+        "endTime": 16.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-7",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 560,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.502",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Salto fwd stretched with 2 ½ twist (900°)",
+          "namedAfter": "Cojocar 科诺卡鲁",
+          "nameZh": [
+            "前直900",
+            "直体前空翻转体900°",
+            "Cojocar",
+            "科诺卡鲁"
+          ],
+          "image": "./cards/cardimages/group04/4_502.png",
+          "video": {
+            "src": "./cards/cardvideos/4_502_Ruby_Evans_GBR.mp4",
+            "athlete": "Ruby Evans",
+            "country": "GBR"
+          },
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.502"
+        }
+      ],
+      "audioSync": {
+        "startTime": 16.8,
+        "endTime": 19.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直900°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-8",
+      "type": "line",
+      "points": [
+        {
+          "x": 560,
+          "y": 400
+        },
+        {
+          "x": 520,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.602",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Salto fwd stretched with 3/1 twist (1080°)",
+          "namedAfter": "Maldonado 马尔多纳多",
+          "nameZh": [
+            "前直1080",
+            "直体前空翻转体1080°",
+            "Maldonado",
+            "马尔多纳多"
+          ],
+          "image": "./cards/cardimages/group04/4_602.png",
+          "tags": [
+            "fwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.602"
+        }
+      ],
+      "audioSync": {
+        "startTime": 19.2,
+        "endTime": 21.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前直1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-9",
+      "type": "line",
+      "points": [
+        {
+          "x": 520,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.501",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Double salto fwd tucked",
+          "namedAfter": "Podkopayeva 波德科帕耶娃",
+          "nameZh": [
+            "前团两周",
+            "团身前空翻两周",
+            "Podkopayeva",
+            "波德科帕耶娃"
+          ],
+          "image": "./cards/cardimages/group04/4_501.png",
+          "video": {
+            "src": "./cards/cardvideos/4_501_Emma_Fioravanti_ITA.mp4",
+            "athlete": "Emma Fioravanti",
+            "country": "ITA"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.501"
+        }
+      ],
+      "audioSync": {
+        "startTime": 21.6,
+        "endTime": 24
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团两周",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-10",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 440,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.601-180",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Double salto fwd tucked with ½ twist (180°)",
+          "namedAfter": "Podkopayeva 波德科帕耶娃",
+          "nameZh": [
+            "前团两周180",
+            "前团180旋",
+            "团身前空翻两周转体180°",
+            "Podkopayeva",
+            "波德科帕耶娃"
+          ],
+          "image": "./cards/cardimages/group04/4_601_pike.png",
+          "video": {
+            "src": "./cards/cardvideos/4_601_180_Brooklyn_Moors_CAN.mp4",
+            "athlete": "Brooklyn Moors",
+            "country": "CAN"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.601-180"
+        }
+      ],
+      "audioSync": {
+        "startTime": 24,
+        "endTime": 26.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前团两周180°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-11",
+      "type": "line",
+      "points": [
+        {
+          "x": 440,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.601-pike",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Double salto fwd piked",
+          "namedAfter": "Dowell 道威尔",
+          "nameZh": [
+            "前屈两周",
+            "屈体前空翻两周",
+            "Dowell",
+            "道威尔"
+          ],
+          "image": "./cards/cardimages/group04/4_601_180.png",
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.601-pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 26.4,
+        "endTime": 28.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 前屈两周",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-12",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 360,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.205-tuck",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Arabian salto tucked",
+          "nameZh": [
+            "阿团",
+            "阿拉伯前团",
+            "阿拉伯团身前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_205_tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "video": {
+            "src": "./cards/cardvideos/4_205_tuck_Amalia_Ghigoarta_ROU.mp4",
+            "athlete": "Amalia Ghigoarta",
+            "country": "ROU"
+          },
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.205-tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 28.8,
+        "endTime": 31.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿拉伯前团",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-13",
+      "type": "line",
+      "points": [
+        {
+          "x": 360,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.205-pike",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Arabian salto piked",
+          "nameZh": [
+            "阿屈",
+            "阿拉伯前屈",
+            "阿拉伯屈体前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_205_tuck.png",
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.205-pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 31.2,
+        "endTime": 33.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿拉伯前屈",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-14",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.805",
+          "difficulty": "H",
+          "value": "0.80",
+          "nameEn": "Arabian double salto stretched",
+          "namedAfter": "Dos Santos 道斯 桑托斯",
+          "nameZh": [
+            "阿直两周",
+            "阿拉伯前直两周",
+            "阿拉伯直体前空翻两周",
+            "Dos Santos",
+            "道斯 桑托斯"
+          ],
+          "image": "./cards/cardimages/group04/4_805.png",
+          "video": {
+            "src": "./cards/cardvideos/4_805_Daiane_Dos_Santos_BRA.mp4",
+            "athlete": "Daiane Dos Santos",
+            "country": "BRA"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.805"
+        }
+      ],
+      "audioSync": {
+        "startTime": 33.6,
+        "endTime": 36
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿拉伯前直两周",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-15",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.105-tuck",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto swd tucked",
+          "nameZh": [
+            "侧团",
+            "单脚/双脚起跳的团身侧空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_105_tuck.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.105-tuck"
+        }
+      ],
+      "audioSync": {
+        "startTime": 36,
+        "endTime": 38.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 侧团（双脚起落示意）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-16",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 280,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.105-pike",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Salto swd piked",
+          "nameZh": [
+            "侧屈",
+            "单脚/双脚起跳的屈体侧空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_105_tuck.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.105-pike"
+        }
+      ],
+      "audioSync": {
+        "startTime": 38.4,
+        "endTime": 40.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 侧屈（双脚起落示意）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "salto-forward-skill-17",
+      "type": "line",
+      "points": [
+        {
+          "x": 280,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "4.104",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Free (aerial) cartwheel or free (aerial) round-off",
+          "nameZh": [
+            "侧挺",
+            "挺身侧空翻",
+            "无手撑的踺子"
+          ],
+          "image": "./cards/cardimages/group04/4_104.png",
+          "tags": [],
+          "isStandalone": true,
+          "type": "acro",
+          "instanceId": "salto-forward-instance-4.104"
+        }
+      ],
+      "audioSync": {
+        "startTime": 40.8,
+        "endTime": 43.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 侧挺（无手侧手翻代表变体）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

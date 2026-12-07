@@ -1,0 +1,85 @@
+{
+  "purpose": "demo-only dependency cache; production resource URLs unchanged",
+  "files": [
+    {
+      "name": "GLTFLoader.js",
+      "bytes": 96550,
+      "sha256": "5c15967ba830918a9caea6338712c994c354bccd4edc4569bde411c3ec06a3e6"
+    },
+    {
+      "name": "gsap.js",
+      "bytes": 71520,
+      "sha256": "efc85c7eb141819717cda0033484a84b1c890d13b02e355a2fec79d424b20e7a"
+    },
+    {
+      "name": "html2canvas.js",
+      "bytes": 198689,
+      "sha256": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb"
+    },
+    {
+      "name": "licenses/gsap-README.md",
+      "bytes": 7966,
+      "sha256": "d6f734514de4ac856ce9cb10609855f9bf185d3ddd54331ce945d0783d01aae9"
+    },
+    {
+      "name": "licenses/html2canvas.txt",
+      "bytes": 1061,
+      "sha256": "86200ce4e92d9a22c41c8647a55f7a5fddff304ff89b4d36ecc699ed8c123d2c"
+    },
+    {
+      "name": "licenses/supabase.txt",
+      "bytes": 1065,
+      "sha256": "334dd6820e2eaeab2064e7c59001b810566728a28a41a7c1dbf69bbee17d0936"
+    },
+    {
+      "name": "licenses/tailwindcss.txt",
+      "bytes": 1071,
+      "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    },
+    {
+      "name": "licenses/three.txt",
+      "bytes": 1081,
+      "sha256": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f"
+    },
+    {
+      "name": "licenses/wavesurfer.txt",
+      "bytes": 1531,
+      "sha256": "0fc992dc27cc34dde78bfeb024b4cadff6320f0dcbee2f1228efaeb533ca1364"
+    },
+    {
+      "name": "placeholder.mp4",
+      "bytes": 2051,
+      "sha256": "8366caee3007e18a10dff3a2ee515dcd899d390034e58ada1945768218a3f2d6"
+    },
+    {
+      "name": "regions.js",
+      "bytes": 16032,
+      "sha256": "175468b540dfbe4d88ca2560b197881648ea41bc509568a5aca2331a19e86145"
+    },
+    {
+      "name": "supabase.js",
+      "bytes": 116087,
+      "sha256": "522e844a8554c84631063fa630d0b824b8042f346a0222da04460f81d942dcf8"
+    },
+    {
+      "name": "tailwind.css",
+      "bytes": 76978,
+      "sha256": "b78f81d6222dde4caa13c5f5ea75d71d42d88b77f5642c59c445bda1509c396d"
+    },
+    {
+      "name": "three.js",
+      "bytes": 603445,
+      "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2"
+    },
+    {
+      "name": "timeline.js",
+      "bytes": 5960,
+      "sha256": "ca5b7378b323e5caab85e8041db2d93c4b556964a3b67ad5b005a2fd1dae52fa"
+    },
+    {
+      "name": "wavesurfer.js",
+      "bytes": 40421,
+      "sha256": "a0c2a557da11e8aa5bf912d037da0bfa93b6892ffeb44610d2d1a21c1fb5282f"
+    }
+  ]
+}

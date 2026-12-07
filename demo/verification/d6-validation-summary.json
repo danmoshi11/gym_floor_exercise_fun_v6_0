@@ -1,0 +1,31 @@
+{
+  "release": "D6 / v1.8",
+  "logicChecks": 192,
+  "demoSupportChecks": 28,
+  "newBrowserChecks": 9,
+  "legacyBrowserChapters": 27,
+  "pageErrors": 0,
+  "playback": {
+    "durationSeconds": 145.3,
+    "rate": 1,
+    "expectedInstances": 56,
+    "visitedInstances": 56,
+    "maxSampledClockLagSeconds": 0.11426900000000006
+  },
+  "limitations": [
+    "representative procedural presets, no professional technique review",
+    "45 catalog skills missing",
+    "26 more transitions required for 64-item target",
+    "no strict physical contact or arbitrary skill-to-skill blending",
+    "no mobile or weak-device performance acceptance"
+  ],
+  "sourceHashes": {
+    "motion_plan.js": "ca70634bbb39bba566fe828745d146871c44f8dc36a4a18c166c18cec353e689",
+    "motion_renderer.js": "4294a0ef08c71181e18af76d7c76e56bb0502cc8434519e57b432c18385a0305",
+    "choreography_assets.js": "c005807bc710124a08d901be60c6535429e4c684ed9484c00890a4e5b725e3fd",
+    "choreography_editor.js": "239013bb05f2324b7601903d66a3e0e70ba03a2218371e6750829d2ff4331d8d",
+    "choreography_plan.js": "0014df70c4674e4209fed0bc2b529975a578b06404510c28d1270924df19cb2a",
+    "motion_workbench.js": "c255eb9acc14376d6581caa6272ed951528db070cc16b9c735e507669d73b0f1",
+    "data.js": "656de81a59ffca72a77f4fc853f4eea2dfa73d7488f79090a3effcee82d971de"
+  }
+}

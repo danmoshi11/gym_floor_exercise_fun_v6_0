@@ -1,0 +1,43 @@
+PASS all shipped JavaScript and HTML inline scripts parse
+PASS main entry loads exactly one judge and no overriding app/audio controller
+PASS D score does not mutate source actions, flags or points
+PASS D cards apply to the selected action and survive card confirmation
+PASS removing a D fault restores difficulty without residual invalid flags
+PASS no-CR card does not remove difficulty value
+PASS invalid actions cannot satisfy dance CR1
+PASS invalid member prevents connection value
+PASS legacy connections fall back to track connection type
+PASS all out-of-bounds acro lines and empty routine do not crash
+PASS missing-dismount penalty is separate and included once
+PASS three valid lines grant one dismount bonus
+PASS unknown difficulty is rejected instead of producing NaN
+PASS empty manual E returns a consistent result
+PASS manual E excludes D card numbers and ignores stale display totals
+PASS first judging round includes execution and artistry once
+PASS the same automatic artistry rule is not deducted twice
+PASS falls retain full 1.0 and are identified independently of D cards
+PASS automatic simulation is deterministic for the saved seed
+PASS animation preparation and opening scoreboard twice roll E only once
+PASS manual scoreboard recomputes after card confirmation
+PASS custom E is preserved and seeded automatic engine is never called
+PASS D-only report never receives simulated E
+PASS D=4, E=8, legacy ND=-.3 gives total 11.7
+PASS new end-OOB flags and propagated double-out are not double-counted
+PASS an explicit new performance can roll again
+PASS replaying a saved result neither rerolls nor resaves it
+PASS deleting an action removes its faults and shifts surviving indices
+PASS editing completed composition invalidates the cached result
+PASS a scoring failure does not create a full-mark report
+PASS cancel manual judging restores the previous result and action data
+PASS optional .8 execution cap excludes falls and zero-valued D cards
+PASS invalid card value and wrong action target are refused
+PASS judge flow exit does not recursively call itself
+PASS ordinary animation skip clears animation state and completes once
+PASS cache initialization never schedules deletion of formal history
+PASS the window and lexical audio object resolve to the same instance
+PASS manual result cannot finish before all tracks and artistry are confirmed
+PASS opening a saved result after another invalidated session preserves its own score
+PASS blank custom E input is refused
+PASS music showcase owns and removes only its own event listeners
+PASS stopping a music showcase detaches its callbacks without emitting completion
+{"passed":42,"failed":0}

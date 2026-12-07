@@ -1,0 +1,725 @@
+{
+  "format": "gymchoreo/custom-motion",
+  "schemaVersion": 4,
+  "rigId": "schematic-15-floor-v1",
+  "assetId": "ref_qin2025_opening-release-material",
+  "assetVersion": 2,
+  "name": "秦·开场复核 展臂转向接快速舞句",
+  "duration": 0.4,
+  "nonScoring": true,
+  "source": "D27-source-event-opening-revision-not-motion-capture",
+  "frames": [
+    {
+      "time": 0,
+      "pose": {
+        "joints": {
+          "hip": [
+            0.38,
+            0.89,
+            0
+          ],
+          "neck": [
+            0.3639371559785498,
+            1.3896193074777412,
+            -0.011069446120054083
+          ],
+          "head": [
+            0.3552632202069667,
+            1.6594137335157217,
+            -0.017046947024883286
+          ],
+          "hipL": [
+            0.2612402210971711,
+            0.8858120603956999,
+            -0.01669059845607504
+          ],
+          "kneeL": [
+            0.17406231431529612,
+            0.48412968704953535,
+            0.26800447265005267
+          ],
+          "footL": [
+            0.26,
+            0.04999999999999993,
+            0.030000000000000013
+          ],
+          "shoulderL": [
+            0.16761047554264666,
+            1.332677477389467,
+            -0.0377801656015071
+          ],
+          "elbowL": [
+            -0.04840531478822954,
+            1.3989028498986196,
+            0.30478570888652606
+          ],
+          "handL": [
+            0.13824560133295527,
+            1.2069624834219335,
+            0.20270568523881163
+          ],
+          "hipR": [
+            0.4987597789028289,
+            0.8941879396043001,
+            0.01669059845607504
+          ],
+          "kneeR": [
+            0.5284685072852143,
+            0.4720859564579594,
+            0.28304995586975384
+          ],
+          "footR": [
+            0.6699999999999999,
+            0.050000000000000044,
+            0.04999999999999998
+          ],
+          "shoulderR": [
+            0.563476405218743,
+            1.3466372760704672,
+            0.0178551625854097
+          ],
+          "elbowR": [
+            0.9381050633704205,
+            1.2202124856002439,
+            -0.09200903015286896
+          ],
+          "handR": [
+            0.7365031115911315,
+            1.0203792801502503,
+            -0.05297900275905443
+          ]
+        },
+        "contacts": {
+          "footR": [
+            0.6699999999999999,
+            0.050000000000000044,
+            0.04999999999999998
+          ]
+        },
+        "orientation": [
+          0.004864375984070561,
+          -0.7546658188098435,
+          0.018895247247504313,
+          0.6558191895620391
+        ]
+      }
+    },
+    {
+      "time": 0.15,
+      "pose": {
+        "joints": {
+          "hip": [
+            0.38,
+            0.91,
+            0
+          ],
+          "neck": [
+            0.38,
+            1.4100000000000001,
+            0
+          ],
+          "head": [
+            0.38,
+            1.6800000000000002,
+            0
+          ],
+          "hipL": [
+            0.26408890084531184,
+            0.91,
+            0.03105828541230249
+          ],
+          "kneeL": [
+            0.292122640600868,
+            0.4902908873276021,
+            0.30135140440549135
+          ],
+          "footL": [
+            0.2718534721983874,
+            0.050000000000000044,
+            0.06003606020097453
+          ],
+          "shoulderL": [
+            0.18681483474218635,
+            1.3599999999999999,
+            0.05176380902050415
+          ],
+          "elbowL": [
+            -0.11253778921834784,
+            1.4063107488449904,
+            0.3286091107132706
+          ],
+          "handL": [
+            -0.37790502186631353,
+            1.38,
+            0.22378556215677273
+          ],
+          "hipR": [
+            0.4959110991546882,
+            0.91,
+            -0.03105828541230249
+          ],
+          "kneeR": [
+            0.6284588397148498,
+            0.5125671753198036,
+            0.24184874333396528
+          ],
+          "footR": [
+            0.6699999999999999,
+            0.050000000000000044,
+            0.04999999999999999
+          ],
+          "shoulderR": [
+            0.5731851652578137,
+            1.3599999999999999,
+            -0.05176380902050415
+          ],
+          "elbowR": [
+            0.9723311917745999,
+            1.383416565022118,
+            0.04061645942696035
+          ],
+          "handR": [
+            1.1482577836704144,
+            1.37,
+            -0.18514852910521007
+          ]
+        },
+        "contacts": {
+          "footR": [
+            0.6699999999999999,
+            0.050000000000000044,
+            0.04999999999999999
+          ]
+        },
+        "orientation": [
+          0,
+          -0.6087614290087207,
+          0,
+          0.7933533402912352
+        ]
+      }
+    },
+    {
+      "time": 0.28,
+      "pose": {
+        "joints": {
+          "hip": [
+            0.38,
+            0.93,
+            0
+          ],
+          "neck": [
+            0.38,
+            1.4300000000000002,
+            0
+          ],
+          "head": [
+            0.38,
+            1.7000000000000002,
+            0
+          ],
+          "hipL": [
+            0.32928580859111606,
+            0.93,
+            0.10875693444439799
+          ],
+          "kneeL": [
+            0.5820429934758071,
+            0.5247298968030467,
+            0.2566418523498316
+          ],
+          "footL": [
+            0.592066261000284,
+            0.05999999999999994,
+            0.06578678397185438
+          ],
+          "shoulderL": [
+            0.2954763476518601,
+            1.38,
+            0.18126155740733
+          ],
+          "elbowL": [
+            0.3691263070601094,
+            1.5997859288390333,
+            0.5198908960115423
+          ],
+          "handL": [
+            0.22184791108074425,
+            1.83,
+            0.43380631250648694
+          ],
+          "hipR": [
+            0.43071419140888395,
+            0.93,
+            -0.10875693444439799
+          ],
+          "kneeR": [
+            0.7349369389417842,
+            0.5434684016649569,
+            -0.01908060885012481
+          ],
+          "footR": [
+            0.6699999999999999,
+            0.050000000000000044,
+            0.04999999999999996
+          ],
+          "shoulderR": [
+            0.4645236523481399,
+            1.38,
+            -0.18126155740733
+          ],
+          "elbowR": [
+            0.8127610872893104,
+            1.5421269375688258,
+            -0.3256414210315485
+          ],
+          "handR": [
+            0.6499137807099558,
+            1.75,
+            -0.43685987568424955
+          ]
+        },
+        "contacts": {},
+        "orientation": [
+          0,
+          -0.21643961393810288,
+          0,
+          0.9762960071199334
+        ]
+      }
+    },
+    {
+      "time": 0.4,
+      "pose": {
+        "joints": {
+          "hip": [
+            0.38,
+            0.92,
+            0
+          ],
+          "neck": [
+            0.38,
+            1.42,
+            0
+          ],
+          "head": [
+            0.38,
+            1.69,
+            0
+          ],
+          "hipL": [
+            0.42104241719908025,
+            0.92,
+            0.11276311449430901
+          ],
+          "kneeL": [
+            0.7379097193954509,
+            0.544602296982177,
+            0.019641272976133717
+          ],
+          "footL": [
+            0.6764867809950975,
+            0.050000000000000044,
+            0.08363963591004632
+          ],
+          "shoulderL": [
+            0.44840402866513374,
+            1.37,
+            0.18793852415718168
+          ],
+          "elbowL": [
+            0.5871097724160355,
+            1.748444100360162,
+            0.2650149768071123
+          ],
+          "handL": [
+            0.5355673988115984,
+            2.0300000000000002,
+            0.2519896514283733
+          ],
+          "hipR": [
+            0.33895758280091975,
+            0.92,
+            -0.11276311449430901
+          ],
+          "kneeR": [
+            0.41181287114801857,
+            0.42890712696067834,
+            -0.17209183443537798
+          ],
+          "footR": [
+            0.09291014521276164,
+            0.050000000000000044,
+            -0.08705983734330301
+          ],
+          "shoulderR": [
+            0.3115959713348663,
+            1.37,
+            -0.18793852415718168
+          ],
+          "elbowR": [
+            0.36830694680196285,
+            1.7484441003601618,
+            -0.33614084588041976
+          ],
+          "handR": [
+            0.33719571568271056,
+            2.0300000000000002,
+            -0.2930320686274535
+          ]
+        },
+        "contacts": {
+          "footR": [
+            0.09291014521276164,
+            0.050000000000000044,
+            -0.08705983734330301
+          ]
+        },
+        "orientation": [
+          0,
+          0.17364817766693033,
+          0,
+          0.984807753012208
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "fileName": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+    "duration": 101.517642,
+    "sha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+    "event": "2025全国体操锦标赛女子全能决赛",
+    "athlete": "秦心怡",
+    "timebase": "seconds-from-uploaded-file-start",
+    "method": "manual-frame-observation-and-authored-schematic-keyframes",
+    "reviewed": false,
+    "start": 8.6,
+    "end": 9,
+    "status": "source-rechecked-opening-awaiting-human-fidelity-review",
+    "observed": "双臂由低到侧展再上绕，转向接9秒既有快速舞句；末端对齐同源独立素材副本。",
+    "adaptation": "局部肢体与根轨迹的手工示意；无全场路线，无原版/专业审核声明。身体左右及遮挡支点仍可能推断。"
+  },
+  "motionStudy": {
+    "schemaVersion": 1,
+    "role": "decorative-reference",
+    "materialStage": "asset-first",
+    "rootSpace": "local-unplaced-material",
+    "metricDistanceMeasured": false,
+    "fullFloorPlacementAssigned": false,
+    "sourceFidelityApproved": false,
+    "intent": "双臂由低到侧展再上绕，转向接9秒既有快速舞句；末端对齐同源独立素材副本。",
+    "observations": [
+      {
+        "sourceTime": 8.6,
+        "observed": "手先从横胸定势向低位释放；原片8.45秒已开始动，脚位遮挡推断",
+        "inferred": {
+          "headingDegrees": 98,
+          "hip": [
+            0.38,
+            0.89,
+            0
+          ],
+          "leanDegrees": -1,
+          "sideDegrees": 2,
+          "handTargets": [
+            [
+              0.24,
+              0.32,
+              0.20000000000000004
+            ],
+            [
+              -0.1,
+              0.12,
+              -0.35
+            ]
+          ],
+          "elbowPoles": [
+            [
+              0.3,
+              0.45,
+              0.3
+            ],
+            [
+              -0.08,
+              0.3,
+              -0.35
+            ]
+          ],
+          "footTargets": [
+            [
+              0,
+              0.05,
+              0.34
+            ],
+            [
+              0.05,
+              0.05,
+              -0.29
+            ]
+          ],
+          "supportCandidates": [
+            "footL",
+            "footR"
+          ]
+        },
+        "confidence": {
+          "sourceTiming": "manual-source-event-review-about-0.1s",
+          "metricGeometry": "authored-not-calibrated",
+          "anatomicalSides": "inferred-visible-side-labels-not-professionally-verified",
+          "feet": "closeup-occluded-reuse-last-visible-stance"
+        }
+      },
+      {
+        "sourceTime": 8.6,
+        "observed": "双手已从定势落下，进入展臂与转向",
+        "inferred": {
+          "headingDegrees": 98,
+          "hip": [
+            0.38,
+            0.89,
+            0
+          ],
+          "leanDegrees": -1,
+          "sideDegrees": 2,
+          "handTargets": [
+            [
+              0.24,
+              0.32,
+              0.2
+            ],
+            [
+              -0.1,
+              0.12,
+              -0.35
+            ]
+          ],
+          "elbowPoles": [
+            [
+              0.3,
+              0.45,
+              0.3
+            ],
+            [
+              -0.08,
+              0.3,
+              -0.35
+            ]
+          ],
+          "footTargets": [
+            [
+              0,
+              0.05,
+              0.34
+            ],
+            [
+              0.05,
+              0.05,
+              -0.29
+            ]
+          ],
+          "supportCandidates": [
+            "footL",
+            "footR"
+          ]
+        },
+        "confidence": {
+          "sourceTiming": "manual-source-event-review-about-0.1s",
+          "metricGeometry": "authored-not-calibrated",
+          "anatomicalSides": "inferred-visible-side-labels-not-professionally-verified",
+          "feet": "closeup-occluded-reuse-last-visible-stance"
+        }
+      },
+      {
+        "sourceTime": 8.75,
+        "observed": "双臂从低位打开；近景只见上身，脚位为推断",
+        "inferred": {
+          "headingDegrees": 75,
+          "hip": [
+            0.38,
+            0.91,
+            0
+          ],
+          "leanDegrees": 0,
+          "sideDegrees": 0,
+          "handTargets": [
+            [
+              0.02,
+              0.47,
+              0.79
+            ],
+            [
+              0.02,
+              0.46,
+              -0.79
+            ]
+          ],
+          "elbowPoles": [
+            [
+              0.06,
+              0.47,
+              0.51
+            ],
+            [
+              0.06,
+              0.46,
+              -0.51
+            ]
+          ],
+          "footTargets": [
+            [
+              0.03,
+              0.05,
+              0.12
+            ],
+            [
+              0.01,
+              0.05,
+              -0.12
+            ]
+          ],
+          "supportCandidates": [
+            "footR"
+          ]
+        },
+        "confidence": {
+          "sourceTiming": "manual-source-event-review-about-0.1s",
+          "metricGeometry": "authored-not-calibrated",
+          "anatomicalSides": "inferred-visible-side-labels-not-professionally-verified",
+          "feet": "closeup-occluded-reuse-last-visible-stance"
+        }
+      },
+      {
+        "sourceTime": 8.88,
+        "observed": "转肩转髋，双臂由两侧上绕，接全景交叉步",
+        "inferred": {
+          "headingDegrees": 25,
+          "hip": [
+            0.38,
+            0.93,
+            0
+          ],
+          "leanDegrees": 0,
+          "sideDegrees": 0,
+          "handTargets": [
+            [
+              0.04,
+              0.9,
+              0.46
+            ],
+            [
+              0.06,
+              0.82,
+              -0.51
+            ]
+          ],
+          "elbowPoles": [
+            [
+              0.1,
+              0.67,
+              0.39
+            ],
+            [
+              0.12,
+              0.62,
+              -0.4
+            ]
+          ],
+          "footTargets": [
+            [
+              0.22,
+              0.06,
+              -0.03
+            ],
+            [
+              0,
+              0.05,
+              -0.12
+            ]
+          ],
+          "supportCandidates": [
+            "footR"
+          ]
+        },
+        "confidence": {
+          "sourceTiming": "manual-source-event-review-about-0.1s",
+          "metricGeometry": "authored-not-calibrated",
+          "anatomicalSides": "inferred-visible-side-labels-not-professionally-verified",
+          "feet": "closeup-occluded-reuse-last-visible-stance"
+        }
+      },
+      {
+        "sourceTime": 9,
+        "observed": "9秒全景可见交叉步与环臂；末姿与既有下一素材同源端点对齐",
+        "inferred": {
+          "headingDegrees": -20,
+          "hip": [
+            0.38,
+            0.92,
+            0
+          ],
+          "leanDegrees": 0,
+          "sideDegrees": 0,
+          "handTargets": [
+            [
+              0.06,
+              1.08,
+              0.12
+            ],
+            [
+              0.09,
+              1.07,
+              -0.1
+            ]
+          ],
+          "elbowPoles": [
+            [
+              0.03,
+              0.84,
+              0.38
+            ],
+            [
+              0.04,
+              0.85,
+              -0.38
+            ]
+          ],
+          "footTargets": [
+            [
+              0,
+              0.05,
+              0.34
+            ],
+            [
+              0.05,
+              0.05,
+              -0.29
+            ]
+          ],
+          "supportCandidates": [
+            "footR"
+          ]
+        },
+        "confidence": {
+          "sourceTiming": "manual-source-event-review-about-0.1s",
+          "metricGeometry": "authored-not-calibrated",
+          "anatomicalSides": "inferred-visible-side-labels-not-professionally-verified",
+          "feet": "closeup-occluded-reuse-last-visible-stance"
+        }
+      }
+    ],
+    "supersedes": {
+      "assetId": "ref_qin2025_opening-release-material",
+      "assetVersion": 1
+    },
+    "rigLimitations": [
+      "rigid-torso-no-independent-shoulder-hip-twist",
+      "no-palms-fingers-toe-mechanics",
+      "closeup-and-score-overlay-occlude-foot-placement"
+    ],
+    "endpointCopy": {
+      "sourceAssetId": "ref_qin2025_turn-knee-study",
+      "sourceTime": 9,
+      "reason": "same-source-time-geometric-alignment-not-extra-observation"
+    }
+  }
+}

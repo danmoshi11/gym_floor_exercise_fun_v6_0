@@ -1,0 +1,2421 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_d7-leaps-rings",
+  "revision": 0,
+  "metadata": {
+    "name": "D7 · 35项跳步、结环与俯撑落地示意",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "原创独立资产检视：非比赛成套；相邻技巧不构成已核验连接；俯撑退出/特殊朝向请按提示人工补编；无音乐和评分。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_d7-leaps-rings",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "d7-leaps-rings-tech-0",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-1",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-2",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-3",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-4",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-5",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-6",
+          "start": 12,
+          "end": 14
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-7",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-8",
+          "start": 16,
+          "end": 18
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-9",
+          "start": 18,
+          "end": 20
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-10",
+          "start": 20,
+          "end": 22
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-11",
+          "start": 22,
+          "end": 24
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-12",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-13",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-14",
+          "start": 28,
+          "end": 30
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-15",
+          "start": 30,
+          "end": 32
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-16",
+          "start": 32,
+          "end": 34
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-17",
+          "start": 34,
+          "end": 36
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-18",
+          "start": 36,
+          "end": 38
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-19",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-20",
+          "start": 40,
+          "end": 42
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-21",
+          "start": 42,
+          "end": 44
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-22",
+          "start": 44,
+          "end": 46
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-23",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-24",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-25",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-26",
+          "start": 52,
+          "end": 54
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-27",
+          "start": 54,
+          "end": 56
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-28",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-29",
+          "start": 58,
+          "end": 60
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-30",
+          "start": 60,
+          "end": 62
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-31",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-32",
+          "start": 64,
+          "end": 66
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-33",
+          "start": 66,
+          "end": 68
+        },
+        {
+          "trackId": "d7-leaps-rings-tech-34",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "d7-leaps-rings-instance-1.202",
+          "skillId": "1.202",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.202-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.302",
+          "skillId": "1.302",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.302-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.204",
+          "skillId": "1.204",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.204-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.105",
+          "skillId": "1.105",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.105-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.305",
+          "skillId": "1.305",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.305-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.405",
+          "skillId": "1.405",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.405-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.206",
+          "skillId": "1.206",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.206-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.306",
+          "skillId": "1.306",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.306-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.407",
+          "skillId": "1.407",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.407-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.108",
+          "skillId": "1.108",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.108-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.108b",
+          "skillId": "1.108b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.108b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.208",
+          "skillId": "1.208",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.208-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.208b",
+          "skillId": "1.208b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.208b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.109b",
+          "skillId": "1.109b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.109b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.209",
+          "skillId": "1.209",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.209b",
+          "skillId": "1.209b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.209c",
+          "skillId": "1.209c",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209c-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.209d",
+          "skillId": "1.209d",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209d-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.309",
+          "skillId": "1.309",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.309-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.309b",
+          "skillId": "1.309b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.309b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.409",
+          "skillId": "1.409",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.409-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.409b",
+          "skillId": "1.409b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.409b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.310",
+          "skillId": "1.310",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.310-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.111b",
+          "skillId": "1.111b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.111b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.211",
+          "skillId": "1.211",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.211-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.311",
+          "skillId": "1.311",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.311-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.112",
+          "skillId": "1.112",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.112-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.112b",
+          "skillId": "1.112b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.112b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.212",
+          "skillId": "1.212",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.212-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.213",
+          "skillId": "1.213",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.213-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.313",
+          "skillId": "1.313",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.313-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.313b",
+          "skillId": "1.313b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.313b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.214",
+          "skillId": "1.214",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.214-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.214b",
+          "skillId": "1.214b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.214b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-leaps-rings-instance-1.514",
+          "skillId": "1.514",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.514-representative",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": []
+    },
+    "placedActions": [
+      {
+        "id": "d7-leaps-rings-tech-0",
+        "trackId": "d7-leaps-rings-tech-0",
+        "trackIndex": 0,
+        "name": "剪交跳",
+        "startTime": 0,
+        "endTime": 2
+      },
+      {
+        "id": "d7-leaps-rings-tech-1",
+        "trackId": "d7-leaps-rings-tech-1",
+        "trackIndex": 1,
+        "name": "剪交180",
+        "startTime": 2,
+        "endTime": 4
+      },
+      {
+        "id": "d7-leaps-rings-tech-2",
+        "trackId": "d7-leaps-rings-tech-2",
+        "trackIndex": 2,
+        "name": "交换腿90",
+        "startTime": 4,
+        "endTime": 6
+      },
+      {
+        "id": "d7-leaps-rings-tech-3",
+        "trackId": "d7-leaps-rings-tech-3",
+        "trackIndex": 3,
+        "name": "交换腿狼跳",
+        "startTime": 6,
+        "endTime": 8
+      },
+      {
+        "id": "d7-leaps-rings-tech-4",
+        "trackId": "d7-leaps-rings-tech-4",
+        "trackIndex": 4,
+        "name": "交换腿结环",
+        "startTime": 8,
+        "endTime": 10
+      },
+      {
+        "id": "d7-leaps-rings-tech-5",
+        "trackId": "d7-leaps-rings-tech-5",
+        "trackIndex": 5,
+        "name": "交换腿结环180",
+        "startTime": 10,
+        "endTime": 12
+      },
+      {
+        "id": "d7-leaps-rings-tech-6",
+        "trackId": "d7-leaps-rings-tech-6",
+        "trackIndex": 6,
+        "name": "羊跳",
+        "startTime": 12,
+        "endTime": 14
+      },
+      {
+        "id": "d7-leaps-rings-tech-7",
+        "trackId": "d7-leaps-rings-tech-7",
+        "trackIndex": 7,
+        "name": "屈体跳360",
+        "startTime": 14,
+        "endTime": 16
+      },
+      {
+        "id": "d7-leaps-rings-tech-8",
+        "trackId": "d7-leaps-rings-tech-8",
+        "trackIndex": 8,
+        "name": "劈叉540",
+        "startTime": 16,
+        "endTime": 18
+      },
+      {
+        "id": "d7-leaps-rings-tech-9",
+        "trackId": "d7-leaps-rings-tech-9",
+        "trackIndex": 9,
+        "name": "分腿屈体成俯撑",
+        "startTime": 18,
+        "endTime": 20
+      },
+      {
+        "id": "d7-leaps-rings-tech-10",
+        "trackId": "d7-leaps-rings-tech-10",
+        "trackIndex": 10,
+        "name": "小跳转体360成俯撑",
+        "startTime": 20,
+        "endTime": 22
+      },
+      {
+        "id": "d7-leaps-rings-tech-11",
+        "trackId": "d7-leaps-rings-tech-11",
+        "trackIndex": 11,
+        "name": "分腿屈体360成俯撑",
+        "startTime": 22,
+        "endTime": 24
+      },
+      {
+        "id": "d7-leaps-rings-tech-12",
+        "trackId": "d7-leaps-rings-tech-12",
+        "trackIndex": 12,
+        "name": "小跳转体540成俯撑",
+        "startTime": 24,
+        "endTime": 26
+      },
+      {
+        "id": "d7-leaps-rings-tech-13",
+        "trackId": "d7-leaps-rings-tech-13",
+        "trackIndex": 13,
+        "name": "鹿跳180",
+        "startTime": 26,
+        "endTime": 28
+      },
+      {
+        "id": "d7-leaps-rings-tech-14",
+        "trackId": "d7-leaps-rings-tech-14",
+        "trackIndex": 14,
+        "name": "西松结环",
+        "startTime": 28,
+        "endTime": 30
+      },
+      {
+        "id": "d7-leaps-rings-tech-15",
+        "trackId": "d7-leaps-rings-tech-15",
+        "trackIndex": 15,
+        "name": "鹿结环",
+        "startTime": 30,
+        "endTime": 32
+      },
+      {
+        "id": "d7-leaps-rings-tech-16",
+        "trackId": "d7-leaps-rings-tech-16",
+        "trackIndex": 16,
+        "name": "劈叉结环",
+        "startTime": 32,
+        "endTime": 34
+      },
+      {
+        "id": "d7-leaps-rings-tech-17",
+        "trackId": "d7-leaps-rings-tech-17",
+        "trackIndex": 17,
+        "name": "劈叉结环180",
+        "startTime": 34,
+        "endTime": 36
+      },
+      {
+        "id": "d7-leaps-rings-tech-18",
+        "trackId": "d7-leaps-rings-tech-18",
+        "trackIndex": 18,
+        "name": "跨结环",
+        "startTime": 36,
+        "endTime": 38
+      },
+      {
+        "id": "d7-leaps-rings-tech-19",
+        "trackId": "d7-leaps-rings-tech-19",
+        "trackIndex": 19,
+        "name": "劈叉结环360",
+        "startTime": 38,
+        "endTime": 40
+      },
+      {
+        "id": "d7-leaps-rings-tech-20",
+        "trackId": "d7-leaps-rings-tech-20",
+        "trackIndex": 20,
+        "name": "剪交结环180",
+        "startTime": 40,
+        "endTime": 42
+      },
+      {
+        "id": "d7-leaps-rings-tech-21",
+        "trackId": "d7-leaps-rings-tech-21",
+        "trackIndex": 21,
+        "name": "跨结环180",
+        "startTime": 42,
+        "endTime": 44
+      },
+      {
+        "id": "d7-leaps-rings-tech-22",
+        "trackId": "d7-leaps-rings-tech-22",
+        "trackIndex": 22,
+        "name": "冰棍720",
+        "startTime": 44,
+        "endTime": 46
+      },
+      {
+        "id": "d7-leaps-rings-tech-23",
+        "trackId": "d7-leaps-rings-tech-23",
+        "trackIndex": 23,
+        "name": "剪刀跳",
+        "startTime": 46,
+        "endTime": 48
+      },
+      {
+        "id": "d7-leaps-rings-tech-24",
+        "trackId": "d7-leaps-rings-tech-24",
+        "trackIndex": 24,
+        "name": "猫跳360",
+        "startTime": 48,
+        "endTime": 50
+      },
+      {
+        "id": "d7-leaps-rings-tech-25",
+        "trackId": "d7-leaps-rings-tech-25",
+        "trackIndex": 25,
+        "name": "猫跳720",
+        "startTime": 50,
+        "endTime": 52
+      },
+      {
+        "id": "d7-leaps-rings-tech-26",
+        "trackId": "d7-leaps-rings-tech-26",
+        "trackIndex": 26,
+        "name": "弗沃泰跳转180",
+        "startTime": 52,
+        "endTime": 54
+      },
+      {
+        "id": "d7-leaps-rings-tech-27",
+        "trackId": "d7-leaps-rings-tech-27",
+        "trackIndex": 27,
+        "name": "直角跳180",
+        "startTime": 54,
+        "endTime": 56
+      },
+      {
+        "id": "d7-leaps-rings-tech-28",
+        "trackId": "d7-leaps-rings-tech-28",
+        "trackIndex": 28,
+        "name": "直角跳360",
+        "startTime": 56,
+        "endTime": 58
+      },
+      {
+        "id": "d7-leaps-rings-tech-29",
+        "trackId": "d7-leaps-rings-tech-29",
+        "trackIndex": 29,
+        "name": "团跳360",
+        "startTime": 58,
+        "endTime": 60
+      },
+      {
+        "id": "d7-leaps-rings-tech-30",
+        "trackId": "d7-leaps-rings-tech-30",
+        "trackIndex": 30,
+        "name": "团跳720",
+        "startTime": 60,
+        "endTime": 62
+      },
+      {
+        "id": "d7-leaps-rings-tech-31",
+        "trackId": "d7-leaps-rings-tech-31",
+        "trackIndex": 31,
+        "name": "团跳720成俯撑",
+        "startTime": 62,
+        "endTime": 64
+      },
+      {
+        "id": "d7-leaps-rings-tech-32",
+        "trackId": "d7-leaps-rings-tech-32",
+        "trackIndex": 32,
+        "name": "狼跳360",
+        "startTime": 64,
+        "endTime": 66
+      },
+      {
+        "id": "d7-leaps-rings-tech-33",
+        "trackId": "d7-leaps-rings-tech-33",
+        "trackIndex": 33,
+        "name": "狼跳360成俯撑",
+        "startTime": 66,
+        "endTime": 68
+      },
+      {
+        "id": "d7-leaps-rings-tech-34",
+        "trackId": "d7-leaps-rings-tech-34",
+        "trackIndex": 34,
+        "name": "狼跳720",
+        "startTime": 68,
+        "endTime": 70
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "d7-leaps-rings-tech-0",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 272,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.202",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Fouetté hop with leg change to cross split (leg separation 180°), also to ring position (tour jeté)",
+          "nameZh": [
+            "剪交跳",
+            "弗沃泰成纵劈叉(剪交)跳(劈叉180°)",
+            "Tour jeté"
+          ],
+          "image": "./cards/cardimages/group01/1_202.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.202"
+        }
+      ],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪交跳（tour jeté代表变体）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-1",
+      "type": "line",
+      "points": [
+        {
+          "x": 272,
+          "y": 400
+        },
+        {
+          "x": 304,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.302",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Tour jeté with additional ½ turn (180°) ... (Produnova) / Leap fwd, through tour jeté technique ... (Csillag)",
+          "namedAfter": "Produnova 普罗杜诺娃 / Csillag 克西拉",
+          "nameZh": [
+            "剪交180",
+            "剪交跳转体180°(成单脚/双脚/纵劈叉落)",
+            "普罗杜诺娃",
+            "向前单脚跳经剪交技术、转体270°成分腿屈体跳转体90°",
+            "克西拉"
+          ],
+          "image": "./cards/cardimages/group01/1_302.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.302"
+        }
+      ],
+      "audioSync": {
+        "startTime": 2,
+        "endTime": 4
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪交跳加转180°（总转360°代表变体）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-2",
+      "type": "line",
+      "points": [
+        {
+          "x": 304,
+          "y": 400
+        },
+        {
+          "x": 336,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.204",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Switch leap with ¼ turn (90°) to side split or straddle pike position (both legs above horizontal)",
+          "namedAfter": "Johnson 强森",
+          "nameZh": [
+            "交换腿90",
+            "交换腿侧跨(强森)跳",
+            "交换腿跳转体90°成横劈叉(强森)跳",
+            "Johnson",
+            "强森"
+          ],
+          "image": "./cards/cardimages/group01/1_204.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.204"
+        }
+      ],
+      "audioSync": {
+        "startTime": 4,
+        "endTime": 6
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿90°至侧分腿",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-3",
+      "type": "line",
+      "points": [
+        {
+          "x": 336,
+          "y": 400
+        },
+        {
+          "x": 368,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.105",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stride leap fwd with change of legs to wolf position",
+          "nameZh": [
+            "交换腿狼跳",
+            "向前交换腿成狼跳"
+          ],
+          "image": "./cards/cardimages/group01/1_105.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.105"
+        }
+      ],
+      "audioSync": {
+        "startTime": 6,
+        "endTime": 8
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿狼跳",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-4",
+      "type": "line",
+      "points": [
+        {
+          "x": 368,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.305",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Switch leap to ring position (180° separation of legs)",
+          "nameZh": [
+            "交换腿结环",
+            "SR",
+            "sr",
+            "交换腿结环(劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_305.png",
+          "video": {
+            "src": "./cards/cardvideos/1_305_Ke_Qinqin_CHN.mp4",
+            "athlete": "Ke Qinqin",
+            "country": "CHN"
+          },
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.305"
+        }
+      ],
+      "audioSync": {
+        "startTime": 8,
+        "endTime": 10
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿结环",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-5",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 432,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.405",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Switch leap to ring position with ½ turn (180°)",
+          "namedAfter": "Sankova 桑科娃",
+          "nameZh": [
+            "交换腿结环180",
+            "SR180",
+            "sr180",
+            "交换腿结环转体180°",
+            "Sankova",
+            "桑科娃"
+          ],
+          "image": "./cards/cardimages/group01/1_405.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.405"
+        }
+      ],
+      "audioSync": {
+        "startTime": 10,
+        "endTime": 12
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿结环180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-6",
+      "type": "line",
+      "points": [
+        {
+          "x": 432,
+          "y": 400
+        },
+        {
+          "x": 464,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.206",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Jump with upper back arch and head release with feet almost touching head (sheep jump)",
+          "nameZh": [
+            "羊跳",
+            "上体后屈、头后仰，脚几乎触碰头(羊)跳"
+          ],
+          "image": "./cards/cardimages/group01/1_206.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.206"
+        }
+      ],
+      "audioSync": {
+        "startTime": 12,
+        "endTime": 14
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 羊跳（双腿后屈后弓示意）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-7",
+      "type": "line",
+      "points": [
+        {
+          "x": 464,
+          "y": 400
+        },
+        {
+          "x": 496,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.306",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Pike jump (hip < 90°) with 1/1 turn (360°), also landing in front lying support",
+          "namedAfter": "Moerz 莫尔兹",
+          "nameZh": [
+            "屈体跳360",
+            "屈体跳转体360°(髋角<90°)",
+            "屈体跳转体360°成俯撑落",
+            "Moerz",
+            "莫尔兹"
+          ],
+          "image": "./cards/cardimages/group01/1_306.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.306"
+        }
+      ],
+      "audioSync": {
+        "startTime": 14,
+        "endTime": 16
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 屈体跳360°（双脚落地代表变体）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-8",
+      "type": "line",
+      "points": [
+        {
+          "x": 496,
+          "y": 400
+        },
+        {
+          "x": 528,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.407",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Straddle pike or side split jump with 1½ turn (540°)",
+          "nameZh": [
+            "劈叉540",
+            "分腿屈体跳转体540°",
+            "横劈叉跳转体540°"
+          ],
+          "image": "./cards/cardimages/group01/1_407.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.407"
+        }
+      ],
+      "audioSync": {
+        "startTime": 16,
+        "endTime": 18
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 侧分腿屈体跳540°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-9",
+      "type": "line",
+      "points": [
+        {
+          "x": 528,
+          "y": 400
+        },
+        {
+          "x": 560,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.108",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Straddle pike (both legs above horizontal), or side split jump landing in front lying support (also with ½ turn (180°))",
+          "nameZh": [
+            "分腿屈体成俯撑",
+            "分腿屈体跳(双腿高于水平)成俯撑落",
+            "横劈叉跳成俯撑落",
+            "分腿屈体跳转体180°成俯撑落",
+            "横劈叉跳转体180°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_108.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.108"
+        }
+      ],
+      "audioSync": {
+        "startTime": 18,
+        "endTime": 20
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 侧分腿屈体跳落俯撑（不转体代表）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-10",
+      "type": "line",
+      "points": [
+        {
+          "x": 560,
+          "y": 400
+        },
+        {
+          "x": 528,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.108b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop with 1/1 turn (360°) to straddle and land in front lying support",
+          "nameZh": [
+            "小跳转体360成俯撑",
+            "小跳转体360°成分腿屈体平行成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_108b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.108b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 20,
+        "endTime": 22
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 小跳360°至分腿俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-11",
+      "type": "line",
+      "points": [
+        {
+          "x": 528,
+          "y": 400
+        },
+        {
+          "x": 496,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.208",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Straddle pike (both legs above horizontal), or side split jump with 1/1 turn (360°) landing in front lying support",
+          "nameZh": [
+            "分腿屈体360成俯撑",
+            "分腿屈体跳(双腿高于水平)转体360°成俯撑落",
+            "横劈叉跳转体360°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_208b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.208"
+        }
+      ],
+      "audioSync": {
+        "startTime": 22,
+        "endTime": 24
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 侧分腿屈体跳360°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-12",
+      "type": "line",
+      "points": [
+        {
+          "x": 496,
+          "y": 400
+        },
+        {
+          "x": 464,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.208b",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Hop with 1½ turn (540°) in horizontal plane to land in front lying support",
+          "nameZh": [
+            "小跳转体540成俯撑",
+            "小跳转体540°平行成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_208b.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.208b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 24,
+        "endTime": 26
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 水平小跳540°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-13",
+      "type": "line",
+      "points": [
+        {
+          "x": 464,
+          "y": 400
+        },
+        {
+          "x": 432,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.109b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stag jump with ½ turn (180°)",
+          "nameZh": [
+            "鹿跳180",
+            "鹿跳转体180°"
+          ],
+          "image": "./cards/cardimages/group01/1_109b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.109b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 26,
+        "endTime": 28
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 鹿跳180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-14",
+      "type": "line",
+      "points": [
+        {
+          "x": 432,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Sissone to ring position (rear foot at head height, body arched and head dropped bwd, 180° separation of legs), to land on one foot",
+          "nameZh": [
+            "西松结环",
+            "西松结环(后脚位于头高，身体背弓，头向后仰，劈叉180°)成单脚落"
+          ],
+          "image": "./cards/cardimages/group01/1_209b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.209"
+        }
+      ],
+      "audioSync": {
+        "startTime": 28,
+        "endTime": 30
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 西松结环",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-15",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 368,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209b",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Stag ring jump (rear foot at head height, body arched and head dropped bwd)",
+          "nameZh": [
+            "鹿结环",
+            "鹿结环(后脚位于头高、身体后屈且头后仰、劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_209c.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.209b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 30,
+        "endTime": 32
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 鹿结环",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-16",
+      "type": "line",
+      "points": [
+        {
+          "x": 368,
+          "y": 400
+        },
+        {
+          "x": 336,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209c",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Split jump to ring position (180° separation of legs) to land on both feet",
+          "nameZh": [
+            "劈叉结环",
+            "劈叉结环(劈叉180°)成双脚落"
+          ],
+          "image": "./cards/cardimages/group01/1_209c.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.209c"
+        }
+      ],
+      "audioSync": {
+        "startTime": 32,
+        "endTime": 34
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 劈叉结环（双脚起落）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-17",
+      "type": "line",
+      "points": [
+        {
+          "x": 336,
+          "y": 400
+        },
+        {
+          "x": 304,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209d",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Split jump to ring position with ½ turn (180°) to land on both feet",
+          "nameZh": [
+            "劈叉结环180",
+            "劈叉结环转体180°成双脚落"
+          ],
+          "image": "./cards/cardimages/group01/1_209d.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.209d"
+        }
+      ],
+      "audioSync": {
+        "startTime": 34,
+        "endTime": 36
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 劈叉结环180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-18",
+      "type": "line",
+      "points": [
+        {
+          "x": 304,
+          "y": 400
+        },
+        {
+          "x": 272,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.309",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Split ring leap (180° separation of legs)",
+          "nameZh": [
+            "跨结环",
+            "跨结环(劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_309b.png",
+          "video": {
+            "src": "./cards/cardvideos/1_309_Maiana_Prat_FRA.mp4",
+            "athlete": "Maiana Prat",
+            "country": "FRA"
+          },
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.309"
+        }
+      ],
+      "audioSync": {
+        "startTime": 36,
+        "endTime": 38
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 跨结环（单脚起落）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-19",
+      "type": "line",
+      "points": [
+        {
+          "x": 272,
+          "y": 400
+        },
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.309b",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Split jump to ring position with 1/1 turn (360°)",
+          "namedAfter": "Jurkowska-Kowalska 尤尔科夫斯卡-科瓦尔斯卡",
+          "nameZh": [
+            "劈叉结环360",
+            "劈叉结环转体360°",
+            "Jurkowska-Kowalska",
+            "尤尔科夫斯卡-科瓦尔斯卡"
+          ],
+          "image": "./cards/cardimages/group01/1_309b.png",
+          "video": {
+            "src": "./cards/cardvideos/1_309b_Ke_Qinqin_CHN.mp4",
+            "athlete": "Ke Qinqin",
+            "country": "CHN"
+          },
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.309b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 38,
+        "endTime": 40
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 劈叉结环360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-20",
+      "type": "line",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 272,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.409",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Tour jeté, to ring position with additional ½ turn (180°)",
+          "namedAfter": "Ferrari 费拉里",
+          "nameZh": [
+            "剪交结环180",
+            "剪交结环转体180°",
+            "Ferrari",
+            "费拉里"
+          ],
+          "image": "./cards/cardimages/group01/1_409.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.409"
+        }
+      ],
+      "audioSync": {
+        "startTime": 40,
+        "endTime": 42
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪交结环加转180°（总转360°）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-21",
+      "type": "line",
+      "points": [
+        {
+          "x": 272,
+          "y": 400
+        },
+        {
+          "x": 304,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.409b",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Split leap to ring position with ½ turn (180°)",
+          "namedAfter": "Ting 丁华恬",
+          "nameZh": [
+            "跨结环180",
+            "跨结环转体180°",
+            "Ting",
+            "丁华恬"
+          ],
+          "image": "./cards/cardimages/group01/1_409b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.409b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 42,
+        "endTime": 44
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 跨结环180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-22",
+      "type": "line",
+      "points": [
+        {
+          "x": 304,
+          "y": 400
+        },
+        {
+          "x": 336,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.310",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Stretched hop or jump with 2/1 turn (720°)",
+          "nameZh": [
+            "冰棍720",
+            "直体跳转体720°",
+            "直体双脚跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_310.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.310"
+        }
+      ],
+      "audioSync": {
+        "startTime": 44,
+        "endTime": 46
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 直体小跳720°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-23",
+      "type": "line",
+      "points": [
+        {
+          "x": 336,
+          "y": 400
+        },
+        {
+          "x": 368,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.111b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Scissors leap forward (legs above horizontal)",
+          "nameZh": [
+            "剪刀跳",
+            "向前剪刀跳(双腿依次高于水平)"
+          ],
+          "image": "./cards/cardimages/group01/1_111b.png",
+          "video": {
+            "src": "./cards/cardvideos/1_111b_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.111b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 46,
+        "endTime": 48
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪刀跳（前方交替直腿）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-24",
+      "type": "line",
+      "points": [
+        {
+          "x": 368,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.211",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Cat leap with 1/1 turn (360°)",
+          "nameZh": [
+            "猫跳360",
+            "猫跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_211.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.211"
+        }
+      ],
+      "audioSync": {
+        "startTime": 48,
+        "endTime": 50
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 猫跳360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-25",
+      "type": "line",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 432,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.311",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Cat leap with 2/1 turn (720°)",
+          "nameZh": [
+            "猫跳720",
+            "猫跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_311.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.311"
+        }
+      ],
+      "audioSync": {
+        "startTime": 50,
+        "endTime": 52
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 猫跳720°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-26",
+      "type": "line",
+      "points": [
+        {
+          "x": 432,
+          "y": 400
+        },
+        {
+          "x": 464,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.112",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop with ½ turn (180°) to land in arabesque with free leg above horizontal (Fouetté hop)",
+          "nameZh": [
+            "弗沃泰跳转180",
+            "弗沃泰跳转体180°成阿拉贝斯落(自由腿高于水平)"
+          ],
+          "image": "./cards/cardimages/group01/1_112.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.112"
+        }
+      ],
+      "audioSync": {
+        "startTime": 52,
+        "endTime": 54
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 弗沃泰半转接后举腿",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-27",
+      "type": "line",
+      "points": [
+        {
+          "x": 464,
+          "y": 400
+        },
+        {
+          "x": 496,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.112b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop with ½ turn (180°) free leg extended at horizontal throughout",
+          "nameZh": [
+            "直角跳180",
+            "自由腿全程伸展高于水平小(直角)跳转体180°"
+          ],
+          "image": "./cards/cardimages/group01/1_112b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.112b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 54,
+        "endTime": 56
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 直角单腿跳180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-28",
+      "type": "line",
+      "points": [
+        {
+          "x": 496,
+          "y": 400
+        },
+        {
+          "x": 528,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.212",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Hop with 1/1 turn (360°), free leg extended at horizontal throughout",
+          "nameZh": [
+            "直角跳360",
+            "直角跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_212.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.212"
+        }
+      ],
+      "audioSync": {
+        "startTime": 56,
+        "endTime": 58
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 直角单腿跳360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-29",
+      "type": "line",
+      "points": [
+        {
+          "x": 528,
+          "y": 400
+        },
+        {
+          "x": 560,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.213",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Tuck hop or jump with 1/1 turn (360°)",
+          "nameZh": [
+            "团跳360",
+            "团身小跳转体360°",
+            "团身双脚跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_213.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.213"
+        }
+      ],
+      "audioSync": {
+        "startTime": 58,
+        "endTime": 60
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 团身跳360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-30",
+      "type": "line",
+      "points": [
+        {
+          "x": 560,
+          "y": 400
+        },
+        {
+          "x": 528,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.313",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Tuck hop or jump with 2/1 turn (720°)",
+          "nameZh": [
+            "团跳720",
+            "团身小跳转体720°",
+            "团身双脚跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_313.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.313"
+        }
+      ],
+      "audioSync": {
+        "startTime": 60,
+        "endTime": 62
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 团身跳720°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-31",
+      "type": "line",
+      "points": [
+        {
+          "x": 528,
+          "y": 400
+        },
+        {
+          "x": 496,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.313b",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Tuck hop or jump with 2/1 turn (720°) also landing in front lying support",
+          "nameZh": [
+            "团跳720成俯撑",
+            "团身小跳转体720°成俯撑落",
+            "团身双脚跳转体720°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_313b.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.313b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 62,
+        "endTime": 64
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 团身跳720°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-32",
+      "type": "line",
+      "points": [
+        {
+          "x": 496,
+          "y": 400
+        },
+        {
+          "x": 464,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.214",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Wolf hop or jump with 1/1 turn (360°)",
+          "nameZh": [
+            "狼跳360",
+            "狼小跳转体360°",
+            "狼双脚跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_214.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.214"
+        }
+      ],
+      "audioSync": {
+        "startTime": 64,
+        "endTime": 66
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 狼跳360°（双脚代表）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-33",
+      "type": "line",
+      "points": [
+        {
+          "x": 464,
+          "y": 400
+        },
+        {
+          "x": 432,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.214b",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Wolf hop or jump with 1/1 turn (360°) landing in front lying support",
+          "nameZh": [
+            "狼跳360成俯撑",
+            "狼小跳转体360°成俯撑落",
+            "狼双脚跳转体360°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_214b.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.214b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 66,
+        "endTime": 68
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 狼跳360°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-leaps-rings-tech-34",
+      "type": "line",
+      "points": [
+        {
+          "x": 432,
+          "y": 400
+        },
+        {
+          "x": 400,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.514",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Wolf hop or jump with 2/1 turn (720°)",
+          "nameZh": [
+            "狼跳720",
+            "狼小跳转体720°",
+            "狼双脚跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_514.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-leaps-rings-instance-1.514"
+        }
+      ],
+      "audioSync": {
+        "startTime": 68,
+        "endTime": 70
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 狼跳720°（双脚代表）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

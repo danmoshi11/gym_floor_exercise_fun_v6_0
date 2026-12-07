@@ -1,0 +1,98 @@
+{
+  "baseline": "D10 / v2.2.0",
+  "target": "D11 / v2.3.0",
+  "date": "2026-12-03 Asia/Shanghai",
+  "logic": {
+    "existing": 313,
+    "new": 51,
+    "passed": 364,
+    "failed": 0
+  },
+  "demoSelfChecks": 28,
+  "browser": {
+    "continuity": {
+      "path": "demo/verification/d11-continuity-browser.json",
+      "summary": {
+        "passed": 34,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "creative": {
+      "path": "demo/verification/d11-creative-browser.json",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "editor": {
+      "path": "demo/verification/d11-editor-browser.json",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "release": {
+      "path": "demo/verification/d11-release-browser.json",
+      "summary": {
+        "passed": 11,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "performance": {
+      "path": "demo/verification/d11-performance-browser.json",
+      "summary": {
+        "passed": 19,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "full": {
+      "path": "demo/verification/d11-full-browser.json",
+      "summary": {
+        "passed": 27,
+        "failed": 0,
+        "skipped": 0,
+        "stopped": 0,
+        "pageErrors": 0
+      }
+    }
+  },
+  "browserTotal": 138,
+  "pageErrors": 0,
+  "reportedSourceHashesChecked": true,
+  "poseCompatibility": {
+    "scope": "D10 vs D11 representative procedural geometries; not every variant or professional review.",
+    "comparisons": 8232,
+    "passed": true,
+    "poseFingerprint": "e500942a930652a752c968d5cc4ea0013303400d69afb4267ee64006396cd8d8",
+    "v1CustomJointComparisons": 401
+  },
+  "environment": "Local isolated Chromium, desktop1440x1000 and390x844, cached static assets and placeholder images, synthetic audio, remote real writes blocked. Not production or multi-browser/real mobile certification.",
+  "boundaries": [
+    "saved document versions, not every keystroke or unlimited history; bounded retention with explicit omissions",
+    "v2 torso is constrained fixed-bone schematic rig, not full anatomy or arbitrary inverted motion",
+    "grounded handoff is inferred retargeting; example max joint difference about0.268m, needs manual correction",
+    "intermediate skills are explicit user-selected auxiliary instances; current frozen score invalidated on insertion",
+    "no complete FIG/professional motion audit, automatic cinematography or audio video export"
+  ],
+  "testSourceHashes": {
+    "tests/d11_features.cjs": "36ea8816c8bc3a69dfe17b37ec43b635226c08f2dcd7d8ba12fe5c0570dfc6d8",
+    "tests/routine_regression.cjs": "b1ffd21c6f40b8ca6ff1960abcaf21ff2e645d2fc5b60d91b947834ca2a88793",
+    "demo/continuity-flow.cjs": "b91a87a9734a47ec2e6335ec26fdfe415fdd26b82574eae1e02cb8ac4d84903b",
+    "demo/creative-flow.cjs": "b3b942bc6d452fb9b3fa4e421512a3b7fa82371a8483f66249a697337ad7d1b4",
+    "demo/editor-audit.cjs": "631fdadc7250cd94f37e3d5d007bd8413b40267d1b7580deaa0879b9e2e5d2e5",
+    "demo/release-audit.cjs": "7fc39eed812cff8765fd99d1613be5a2bf9ab700b2c85dccf39c445699133289",
+    "demo/performance-flow.cjs": "d4c65da8059b176cb0dcedac1622aec3f302a0ac3c6598ac01bf22b5e857c683",
+    "demo/full-flow.cjs": "2bca0b3878d5a365a0a134e8cf4828a4e1f1e7f20773356c83e815ff6d63429e"
+  },
+  "video": {
+    "file": "gym_floor_D11_versions_and_handoffs_demo.mp4",
+    "durationSeconds": 101.32,
+    "bytes": 7636583,
+    "capture": "real Chromium, original speed,1440x1000,25fps,silent; explicit fixture and injected failures"
+  }
+}

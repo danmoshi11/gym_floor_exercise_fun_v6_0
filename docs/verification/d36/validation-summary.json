@@ -1,0 +1,254 @@
+{
+  "release": "D36-v6-recovery",
+  "auditedRepository": "danmoshi11/gym_floor_exercise_fun_v6_0",
+  "auditedCommit": "6d51e3b8fec31c3d835c8cd54b2a57539e6fa3da",
+  "originalRepositoryFiles": 189,
+  "originalFilesMatchingD35": 187,
+  "originalMissingFilesComparedWithCompleteD35": 762,
+  "originalContentDifferences": 0,
+  "restorationSource": "v5@02082c5ade16d6eb127b2ec43654b0223bd7b185 plus verified D35 patch",
+  "logicSuites": 23,
+  "logicSuitesPassed": 23,
+  "logic": [
+    {
+      "test": "asset_expansion.cjs",
+      "exitCode": 0,
+      "seconds": 0.24,
+      "passLines": 14
+    },
+    {
+      "test": "basic_skills.cjs",
+      "exitCode": 0,
+      "seconds": 0.47,
+      "passLines": 16
+    },
+    {
+      "test": "choreography.cjs",
+      "exitCode": 0,
+      "seconds": 0.13,
+      "passLines": 19
+    },
+    {
+      "test": "creative_tools.cjs",
+      "exitCode": 0,
+      "seconds": 0.17,
+      "passLines": 41
+    },
+    {
+      "test": "d11_features.cjs",
+      "exitCode": 0,
+      "seconds": 0.32,
+      "passLines": 51
+    },
+    {
+      "test": "d12_features.cjs",
+      "exitCode": 0,
+      "seconds": 0.78,
+      "passLines": 26
+    },
+    {
+      "test": "d13_features.cjs",
+      "exitCode": 0,
+      "seconds": 0.55,
+      "passLines": 25
+    },
+    {
+      "test": "d14_features.cjs",
+      "exitCode": 0,
+      "seconds": 1.59,
+      "passLines": 35
+    },
+    {
+      "test": "d15_features.cjs",
+      "exitCode": 0,
+      "seconds": 1.06,
+      "passLines": 30
+    },
+    {
+      "test": "d33_release.cjs",
+      "exitCode": 0,
+      "seconds": 3.86,
+      "passLines": 10
+    },
+    {
+      "test": "d34_json_assets.cjs",
+      "exitCode": 0,
+      "seconds": 6.21,
+      "passLines": 11
+    },
+    {
+      "test": "d35_layout.cjs",
+      "exitCode": 0,
+      "seconds": 0.95,
+      "passLines": 7
+    },
+    {
+      "test": "d36_recovery.cjs",
+      "exitCode": 0,
+      "seconds": 0.07,
+      "passLines": 6
+    },
+    {
+      "test": "final_assets.cjs",
+      "exitCode": 0,
+      "seconds": 0.26,
+      "passLines": 30
+    },
+    {
+      "test": "motion_plan.cjs",
+      "exitCode": 0,
+      "seconds": 0.07,
+      "passLines": 17
+    },
+    {
+      "test": "performance_replay.cjs",
+      "exitCode": 0,
+      "seconds": 0.08,
+      "passLines": 31
+    },
+    {
+      "test": "preview3d.cjs",
+      "exitCode": 0,
+      "seconds": 0.05,
+      "passLines": 13
+    },
+    {
+      "test": "preview3d_viewer.cjs",
+      "exitCode": 0,
+      "seconds": 0.05,
+      "passLines": 9
+    },
+    {
+      "test": "real_routines.cjs",
+      "exitCode": 0,
+      "seconds": 0.16,
+      "passLines": 12
+    },
+    {
+      "test": "release_readiness.cjs",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "passLines": 4
+    },
+    {
+      "test": "routine_regression.cjs",
+      "exitCode": 0,
+      "seconds": 0.33,
+      "passLines": 62
+    },
+    {
+      "test": "salto_turn_assets.cjs",
+      "exitCode": 0,
+      "seconds": 0.3,
+      "passLines": 25
+    },
+    {
+      "test": "scoring_regression.cjs",
+      "exitCode": 0,
+      "seconds": 0.2,
+      "passLines": 42
+    }
+  ],
+  "assetCounts": {
+    "hero-video": 13,
+    "hero-classic-image": 5,
+    "hero-gallery-image": 25,
+    "skill-card-image": 132,
+    "skill-card-video": 42,
+    "builtin-music": 15
+  },
+  "assetReferencesChecked": 232,
+  "missingAssetReferencesAfterRecovery": 0,
+  "densePoseSamplesUnchanged": 1926,
+  "localHTTP": {
+    "passed": 8,
+    "results": [
+      {
+        "name": "root HTML is served locally without stale caching",
+        "passed": true
+      },
+      {
+        "name": "formal HTML entries resolve every local script and stylesheet",
+        "passed": true
+      },
+      {
+        "name": "restored card, hero, music and reference JSON files are HTTP-readable",
+        "passed": true
+      },
+      {
+        "name": "audio byte ranges retain seek support",
+        "passed": true
+      },
+      {
+        "name": "suffix byte ranges are correct",
+        "passed": true
+      },
+      {
+        "name": "unsatisfiable ranges reject cleanly",
+        "passed": true
+      },
+      {
+        "name": "versioned reference library can be read over HTTP rather than file protocol",
+        "passed": true
+      },
+      {
+        "name": "repository metadata is not served",
+        "passed": true
+      }
+    ],
+    "localScriptStyleReferences": 102,
+    "realBrowserVerified": false,
+    "scope": "Python HTTP server and media range requests; not a GUI/browser test"
+  },
+  "installer": {
+    "passed": 9,
+    "results": [
+      {
+        "name": "preflight is read-only for the incomplete V6",
+        "passed": true
+      },
+      {
+        "name": "missing files restore, targeted fixes back up, unrelated user data stays",
+        "passed": true
+      },
+      {
+        "name": "repeat recovery makes no further changes",
+        "passed": true
+      },
+      {
+        "name": "CRLF baseline and context are accepted",
+        "passed": true
+      },
+      {
+        "name": "local source modifications stop the entire repair",
+        "passed": true
+      },
+      {
+        "name": "existing user configuration is never overwritten as a new file",
+        "passed": true
+      },
+      {
+        "name": "wrong project selection fails before writing",
+        "passed": true
+      },
+      {
+        "name": "corrupted recovery payload is rejected",
+        "passed": true
+      },
+      {
+        "name": "failed writes roll back newly installed files",
+        "passed": true
+      }
+    ],
+    "folderPickerNativeGUIVerified": false,
+    "remoteWrites": false
+  },
+  "realBrowserVerified": false,
+  "nativeFolderPickerVerified": false,
+  "boundaries": [
+    "No real browser or screenshot/video verification in this environment.",
+    "Light rollback removes the global dark skin; it is not a finished visual redesign.",
+    "Source restore does not migrate browser drafts across file:// and HTTP origins.",
+    "No GitHub push or website deployment."
+  ]
+}

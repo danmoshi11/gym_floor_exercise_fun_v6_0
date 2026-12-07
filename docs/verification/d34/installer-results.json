@@ -1,0 +1,30 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "dry run changes no files and creates no backup",
+      "passed": true
+    },
+    {
+      "name": "apply verifies all payloads, saves old files and preserves v5-only media/scripts",
+      "passed": true
+    },
+    {
+      "name": "repeat apply is idempotent",
+      "passed": true
+    },
+    {
+      "name": "unexpected user edits stop the whole write",
+      "passed": true
+    },
+    {
+      "name": "LF-to-CRLF checkout differences are accepted",
+      "passed": true
+    },
+    {
+      "name": "reapplying after CRLF checkout is still idempotent",
+      "passed": true
+    }
+  ],
+  "automaticCleanup": false
+}

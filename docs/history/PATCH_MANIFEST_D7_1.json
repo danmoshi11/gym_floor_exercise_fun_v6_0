@@ -1,0 +1,92 @@
+{
+  "base": "D7 / v1.9",
+  "target": "D7.1 / v1.9.1",
+  "scope": "Delta only; requires the complete D7 project; manifest excludes itself",
+  "deleted": [],
+  "files": [
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "change": "added",
+      "sha256": "66451eea3aba5960d4c11fa20825f1dbebad933e070757d50ba5cafbb7d8311b",
+      "d7Sha256": null
+    },
+    {
+      "path": "UPDATE_D7_1_RELIABILITY.md",
+      "change": "added",
+      "sha256": "f3e8d53ff407c9a5b6be65c96dc712d95bb684315ee6958df6f7fc8e0a2b31c5",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/README.md",
+      "change": "modified",
+      "sha256": "009305ebda36c1f6efa0cf436a256eddca1dd3ab5e6d4e348d263a44413e5ffb",
+      "d7Sha256": "2c3cfa6f7828ab1ccc6a8bf19822f6187bbe1cdf230983a99d6ba4a7152a46c3"
+    },
+    {
+      "path": "demo/package.json",
+      "change": "modified",
+      "sha256": "a49f820b4bc3308122e36afdfee14a77e5264ebdb687ee755573a8a230ce6335",
+      "d7Sha256": "8598be9a048dd22a66b256f36a298ce25aa568c871b7b148494baedaf5d35525"
+    },
+    {
+      "path": "demo/release-audit.cjs",
+      "change": "added",
+      "sha256": "41e5b602e0a8a475f4d3471f81ebeab5adcea06169d5aa1e9b2b84026e879bd5",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/run-release-audit.cmd",
+      "change": "added",
+      "sha256": "b137a40e1de811104174c1126114a4b6aaf20508fd11049643ab6aa0392dcc6e",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/verification/d7_1-full-regression.json",
+      "change": "added",
+      "sha256": "9cb5bb39ea55c61ccee9d1f2c9aafe2b017d98aa2159ee261f93ffeb1db692db",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/verification/d7_1-logic-report.json",
+      "change": "added",
+      "sha256": "31aaf47ab33dd95baf1af0a43e6cbb237e3403775d2ecaab8e3ed9b7f80acba0",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/verification/d7_1-release-after.json",
+      "change": "added",
+      "sha256": "5f6ae789f5d1a3a417118fba88ca024f526b3921387746688de8ee1bf899361a",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/verification/d7_1-release-before.json",
+      "change": "added",
+      "sha256": "d046ab42a85c82835a91591f765cea90665e386038d4dd5685d4fc7f7d24a31e",
+      "d7Sha256": null
+    },
+    {
+      "path": "demo/verification/d7_1-validation-summary.json",
+      "change": "added",
+      "sha256": "1f74876be1b2f40cebc9cb52019b47583f5bbe369cb0bdaa61db9703eb4e5f6e",
+      "d7Sha256": null
+    },
+    {
+      "path": "motion_plan.js",
+      "change": "modified",
+      "sha256": "fef911ad371e13bc4e7c1c1d5c539f354384598faaf4512309e14c26d9b2898a",
+      "d7Sha256": "36f6ef97c1adec46a69b46deb34f2b638599bfa59aa15ac9b6b99ae8b56192af"
+    },
+    {
+      "path": "motion_workbench.js",
+      "change": "modified",
+      "sha256": "65c6cb64f61140996ea009ca576c0625c40c617c59f2c9a4a6e11630f6ef89e5",
+      "d7Sha256": "c255eb9acc14376d6581caa6272ed951528db070cc16b9c735e507669d73b0f1"
+    },
+    {
+      "path": "tests/release_readiness.cjs",
+      "change": "added",
+      "sha256": "b3503dde60901348ea07cb62fc69f185a78a444fabf11ae96b9cd3a5ef492372",
+      "d7Sha256": null
+    }
+  ]
+}

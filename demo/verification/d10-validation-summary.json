@@ -1,0 +1,87 @@
+{
+  "baseline": "D9 / v2.1.0",
+  "target": "D10 / v2.2.0",
+  "date": "2026-12-03 Asia/Shanghai",
+  "logicChecks": {
+    "existing": 272,
+    "new": 41,
+    "total": 313,
+    "failed": 0
+  },
+  "demoSelfChecks": 28,
+  "browserScenarios": {
+    "creative": {
+      "report": "demo/verification/d10-creative-browser.json",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "performance": {
+      "report": "demo/verification/d10-performance-browser.json",
+      "summary": {
+        "passed": 19,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "editor": {
+      "report": "demo/verification/d10-editor-browser.json",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "release": {
+      "report": "demo/verification/d10-release-browser.json",
+      "summary": {
+        "passed": 11,
+        "failed": 0,
+        "pageErrors": 0
+      }
+    },
+    "full": {
+      "report": "demo/verification/d10-full-browser.json",
+      "summary": {
+        "passed": 27,
+        "failed": 0,
+        "skipped": 0,
+        "stopped": 0,
+        "pageErrors": 0
+      }
+    }
+  },
+  "browserTotal": 104,
+  "pageErrors": 0,
+  "sourceHashesChecked": true,
+  "originalPoseComparisons": {
+    "scope": "D9 vs D10 original 132 technique and 64 transition representative pose samples; 21 times and mirror on/off. Does not imply all variants or professional review.",
+    "comparisons": 8232,
+    "passed": true,
+    "poseFingerprint": "e500942a930652a752c968d5cc4ea0013303400d69afb4267ee64006396cd8d8"
+  },
+  "environment": "Local Chromium headless shell, isolated context, cached scripts/images, synthetic music, no real remote writes, 1440x1000 and 390x844. Not multi-browser or real mobile touch validation.",
+  "limits": [
+    "schematic layout-only visual modifiers; no biomechanical severity inference",
+    "upright custom 15-joint rig with fixed anchors; not all existing skills migrated",
+    "per-span sampled constraint validation, not continuous physics proof",
+    "camera presets and rule suggestions, not professional cinematography",
+    "full edit revision timeline, asset bulk management and score-linked custom techniques not implemented"
+  ],
+  "testSourceHashes": {
+    "tests/creative_tools.cjs": "c11fd525fcc6c4ae539c2c612c8bc80bf443d56049060edc79f16ebdda8cda8c",
+    "demo/creative-flow.cjs": "b3b942bc6d452fb9b3fa4e421512a3b7fa82371a8483f66249a697337ad7d1b4",
+    "demo/performance-flow.cjs": "d4c65da8059b176cb0dcedac1622aec3f302a0ac3c6598ac01bf22b5e857c683",
+    "demo/editor-audit.cjs": "631fdadc7250cd94f37e3d5d007bd8413b40267d1b7580deaa0879b9e2e5d2e5",
+    "demo/release-audit.cjs": "41e5b602e0a8a475f4d3471f81ebeab5adcea06169d5aa1e9b2b84026e879bd5",
+    "demo/full-flow.cjs": "2bca0b3878d5a365a0a134e8cf4828a4e1f1e7f20773356c83e815ff6d63429e"
+  },
+  "video": {
+    "file": "gym_floor_D10_creative_tools_demo.mp4",
+    "durationSeconds": 95.44,
+    "bytes": 9294288,
+    "capture": "real Chromium at original speed, 1440x1000,25fps, no audio track"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "projectId": "d32-qin-targeted-fixes",
+  "derived": true,
+  "status": "incomplete-preview",
+  "D": null,
+  "E": null,
+  "result": null,
+  "unresolvedTrackIds": [
+    "d26-qin-assembly-review-qin2025-late-jump"
+  ],
+  "note": "该示例仍有动作正式分类待确认；不存在完整D/E成绩。难度标称值不等于已计入最终D分。装饰舞句不自动增加D/E。"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "suite": "scoring_regression",
+    "exitCode": 0,
+    "summary": "{\"passed\":42,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "routine_regression",
+    "exitCode": 0,
+    "summary": "{\"passed\":62,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "motion_plan",
+    "exitCode": 0,
+    "summary": "17 motion tests passed",
+    "errors": ""
+  },
+  {
+    "suite": "real_routines",
+    "exitCode": 0,
+    "summary": "12 reference-routine checks passed",
+    "errors": ""
+  },
+  {
+    "suite": "choreography",
+    "exitCode": 0,
+    "summary": "{\"passed\":19,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "asset_expansion",
+    "exitCode": 0,
+    "summary": "{\"passed\":14,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "basic_skills",
+    "exitCode": 0,
+    "summary": "{\"passed\":16,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "salto_turn_assets",
+    "exitCode": 0,
+    "summary": "{\"passed\":25,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "final_assets",
+    "exitCode": 0,
+    "summary": "{\"passed\":30,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "release_readiness",
+    "exitCode": 0,
+    "summary": "{\"passed\":4,\"failed\":0}",
+    "errors": ""
+  },
+  {
+    "suite": "demo/self-check",
+    "exitCode": 0,
+    "summary": "28 项脚本自检通过。未执行真实浏览器演示。",
+    "errors": ""
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "scope": "three Rio 2016 floor-final reference reconstructions; editorial geometry/timing",
+  "sourceIds": [
+    "results",
+    "usag",
+    "live",
+    "bbs",
+    "season",
+    "bilesVideo"
+  ],
+  "startedAt": "2026-11-28T03:51:50.871Z",
+  "steps": [
+    {
+      "id": "biles",
+      "athlete": "Simone Biles",
+      "startedAt": "2026-11-28T03:51:54.736Z",
+      "status": "passed",
+      "visitedActions": 20,
+      "maximumClockError": 0.052485000000004334,
+      "runtimeDocumentId": "routine_mwzvizt8_3_9oq0das",
+      "officialScore": {
+        "d": 6.9,
+        "e": 9.066,
+        "neutralDeduction": 0,
+        "total": 15.966
+      },
+      "finishedAt": "2026-11-28T03:52:43.737Z"
+    },
+    {
+      "id": "raisman",
+      "athlete": "Aly Raisman",
+      "startedAt": "2026-11-28T03:52:43.737Z",
+      "status": "passed",
+      "visitedActions": 20,
+      "maximumClockError": 0.07534400000000119,
+      "runtimeDocumentId": "routine_mwzvk1ly_6_tvrm3mg",
+      "officialScore": {
+        "d": 6.6,
+        "e": 8.9,
+        "neutralDeduction": 0,
+        "total": 15.5
+      },
+      "finishedAt": "2026-11-28T03:53:32.865Z"
+    },
+    {
+      "id": "tinkler",
+      "athlete": "Amy Tinkler",
+      "startedAt": "2026-11-28T03:53:32.865Z",
+      "status": "passed",
+      "visitedActions": 19,
+      "maximumClockError": 0.045802000000009,
+      "runtimeDocumentId": "routine_mwzvl3j7_9_ar4tvge",
+      "officialScore": {
+        "d": 6.4,
+        "e": 8.533,
+        "neutralDeduction": 0,
+        "total": 14.933
+      },
+      "finishedAt": "2026-11-28T03:54:21.965Z"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Route and 86-second timelines are editorial, not frame-synchronized.",
+    "Some support entries and dance identifications remain unverified.",
+    "Historical scores are reference-only.",
+    "Audio is a generated demo tone, not competition music.",
+    "3D poses are procedural schematics, not athlete motion capture."
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-11-28T03:54:22.624Z"
+}

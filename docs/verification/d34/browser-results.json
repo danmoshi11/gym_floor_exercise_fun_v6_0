@@ -1,0 +1,79 @@
+{
+  "scope": "D33 full original animations on frozen D30 route; foot sliding not certified",
+  "steps": [
+    {
+      "name": "01 main app imports exact frozen-route project and music",
+      "status": "passed",
+      "ms": 3090
+    },
+    {
+      "name": "01a reselecting original-animation mode leaves exact route mapping and draft intact",
+      "status": "passed",
+      "ms": 2803
+    },
+    {
+      "name": "02 independent hover previews preserve current draft, reports and music time",
+      "status": "passed",
+      "ms": 642
+    },
+    {
+      "name": "03 native drag, undo/redo and save/export/reopen retain D30 routes and source mode",
+      "status": "passed",
+      "ms": 18306
+    },
+    {
+      "name": "04 2D and3D use one music clock without routine mutation",
+      "status": "passed",
+      "ms": 1321
+    },
+    {
+      "name": "05 source validation rejects a substitute and accepts the original video",
+      "status": "passed",
+      "ms": 137
+    },
+    {
+      "name": "06 saved D30 coordinates stay exact at source observation times in the browser",
+      "status": "passed",
+      "ms": 1093
+    },
+    {
+      "name": "07 unresolved interval and physical-contact caveat remain visible",
+      "status": "passed",
+      "ms": 109
+    },
+    {
+      "name": "07a independent leap hover previews do not edit draft or seek audio",
+      "status": "passed",
+      "ms": 900
+    },
+    {
+      "name": "08 exact original project export retains all38 motions and embedded audio",
+      "status": "passed",
+      "ms": 89
+    },
+    {
+      "name": "09 original-speed full96.25 second 3D routine follows music with fixed camera",
+      "status": "passed",
+      "ms": 96607
+    }
+  ],
+  "errors": [],
+  "professionalReview": false,
+  "metricRouteCalibrated": false,
+  "sourceFidelityApproved": false,
+  "sourceProvided": true,
+  "browser": "131.0.6778.204",
+  "playback": {
+    "lagSamples": [],
+    "samples": 408,
+    "visibleDecodedFrames": 408,
+    "maxMusicClockLag": 0.041987999999999914,
+    "maxDecodedSourceLag": 0.07757600000000053,
+    "unresolvedSeen": true,
+    "fixedCamera": true,
+    "originalSpeed": true,
+    "duration": 96.25
+  },
+  "passed": 11,
+  "video": "/workspace/scratch/470f00522f7e/outputs_d34/full-flow/video/page@7dd6b70afd54a386e2290f330ff80a7e.webm"
+}

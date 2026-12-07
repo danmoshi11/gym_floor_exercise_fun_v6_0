@@ -1,0 +1,307 @@
+{
+  "scope": "D8 editor/workspace isolation, transactional persistence, capability locks and shared window presentation",
+  "startedAt": "2026-12-03T05:32:31.492Z",
+  "steps": [
+    {
+      "name": "01 两个工作草稿与各自历史保持独立",
+      "status": "passed"
+    },
+    {
+      "name": "02 草稿往返切换保留音乐与动作实例，撤销栈不串套",
+      "status": "passed"
+    },
+    {
+      "name": "03 刷新后恢复所有草稿及当前页签",
+      "status": "passed"
+    },
+    {
+      "name": "04 保存失败后保留当前画板和原工作区缓存",
+      "status": "passed"
+    },
+    {
+      "name": "05 切换保存失败不会把另一套画板留在当前草稿",
+      "status": "passed"
+    },
+    {
+      "name": "06 复制失败不会遗留空白草稿或中间存档",
+      "status": "passed"
+    },
+    {
+      "name": "07 历史只读，复制后独立编辑且不覆盖原记录",
+      "status": "passed"
+    },
+    {
+      "name": "08 动作弹窗删去第一项后，第二项扣分仍属于原动作实例",
+      "status": "passed"
+    },
+    {
+      "name": "09 相同流程重入保留最初取消快照",
+      "status": "passed"
+    },
+    {
+      "name": "10 重入流程只响应一次快捷键，输入框保留本地撤销",
+      "status": "passed"
+    },
+    {
+      "name": "11 执裁期间禁止切换与编辑，取消后解除限制",
+      "status": "passed"
+    },
+    {
+      "name": "12 3D 草稿独占自己的编辑，关闭后恢复主编辑器",
+      "status": "passed"
+    },
+    {
+      "name": "13 有音乐也能选择画线工具，关闭面板不删除音乐编排",
+      "status": "passed"
+    },
+    {
+      "name": "14 失效的异步试听不能把音乐载入另一套成套",
+      "status": "passed"
+    },
+    {
+      "name": "15 重新选曲保持槽位数组形状，不会出现 filter 非函数错误",
+      "status": "passed"
+    },
+    {
+      "name": "16 查看每个静态窗口的共同外观与滚动边界",
+      "status": "passed"
+    },
+    {
+      "name": "17 成绩和历史动态窗口使用同一套窗口样式",
+      "status": "passed"
+    },
+    {
+      "name": "18 小屏的动作、成绩、历史与编排窗口都能滚动到操作区",
+      "status": "passed"
+    },
+    {
+      "name": "19 关闭音乐模式不清空标记与路线绑定，收起试听后恢复编辑",
+      "status": "passed"
+    },
+    {
+      "name": "20 比赛示例导入在最终保存失败时整体回滚",
+      "status": "passed"
+    },
+    {
+      "name": "21 动态窗口与原生弹窗采用共同面板，不触发上传或远端写入",
+      "status": "passed"
+    },
+    {
+      "name": "22 音频尚在读取或读取失败时不能误绑定上一首音频",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Isolated local browser; all remote writes blocked.",
+    "Fault-injected storage failures, fixture routines and synthesized music.",
+    "Window inventory checks appearance/layout; not every remote business transaction.",
+    "Desktop and 390px viewport, not real mobile touch or all browser engines."
+  ],
+  "sourceHashes": {
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+    "studio_ui.css": "4be1d14cff3bedffaca1b936e32dc1a18e48385b0153d5da2601e8013a9868a0",
+    "flow_state_manager.js": "d33b868db283c2946a0e4a37f9518cf0d4dbd7d96c3432d835b05e0d4e5f6c8b",
+    "app.js": "290e7f0671d77e280d28048d252a89b7c5a57d62fb3267e839f335181e518873",
+    "canvas.js": "1c6ab721dbbdada8d68f90fda509fb27ec8ed6ad0c8a1161bc6b46ab74c104b5",
+    "music_flow_controller.js": "623fc2d8fb3314a1821ec64b0e0005493a7f88ebf7cb9d31e38749960921dfc7"
+  },
+  "videoClockOrigin": 1796275951798,
+  "windows": [
+    {
+      "id": "setupModal",
+      "width": 896,
+      "height": 731.6875,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "skillModal",
+      "width": 672,
+      "height": 850,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "oobSettingsModal",
+      "width": 672,
+      "height": 191.6875,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "gymnastModal",
+      "width": 896,
+      "height": 800,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "customScoreModal",
+      "width": 384,
+      "height": 307.6875,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "coinCodeModal",
+      "width": 384,
+      "height": 355.6875,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "uploadPasswordModal",
+      "width": 384,
+      "height": 355.6875,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "playbackOptionsModal",
+      "width": 448,
+      "height": 387.75,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "saveConfirmModal",
+      "width": 448,
+      "height": 402.5625,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "oobModal",
+      "width": 384,
+      "height": 233.375,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "changelogModal",
+      "width": 576,
+      "height": 920,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "uploadModal",
+      "width": 512,
+      "height": 583,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "musicTutorialModal",
+      "width": 512,
+      "height": 920,
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "bg": "rgb(17, 27, 43)",
+      "overflow": "auto",
+      "status": "passed",
+      "scope": "presentation only"
+    }
+  ],
+  "dynamicWindows": [
+    {
+      "id": "uploadMusicModal",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "skillDetailModal",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "escoreDetailsModal",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "flowStateUnsavedModal",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "flowStateInterceptionModal",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "newRoutineOptions",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "emptyCanvasPrompt",
+      "status": "passed",
+      "scope": "presentation only"
+    },
+    {
+      "id": "customPromptModal",
+      "status": "passed"
+    },
+    {
+      "id": "artistryScoreModal",
+      "status": "passed"
+    }
+  ],
+  "summary": {
+    "passed": 22,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T05:32:55.718Z"
+}

@@ -1,0 +1,1352 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "reference_rio2016-fx-final-raisman",
+  "revision": 0,
+  "metadata": {
+    "name": "阿莉·莱斯曼 · 里约2016自由操决赛（重建示例）",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "Aly Raisman",
+    "initialized": true,
+    "referenceCompetition": {
+      "id": "rio2016-fx-final-raisman",
+      "event": "2016里约奥运会 · 女子自由操决赛",
+      "date": "2016-08-16",
+      "athlete": "Aly Raisman",
+      "athleteZh": "阿莉·莱斯曼",
+      "country": "USA",
+      "rank": 2,
+      "ruleCycle": "2013–2016",
+      "officialScore": {
+        "d": 6.6,
+        "e": 8.9,
+        "neutralDeduction": 0,
+        "total": 15.5
+      },
+      "sourceIds": [
+        "results",
+        "usag",
+        "live",
+        "bbs"
+      ],
+      "notes": [
+        "主干技巧顺序取自当日比赛实录；舞蹈细节与手撑进入仍有复核项。",
+        "路线、动作位置和86秒时间轴为编辑示意，未与比赛录像逐帧同步。",
+        "官方成绩为2016历史记录，当前项目试算使用现有规则；二者独立。",
+        "未附比赛原曲；可自行选择音频并重新对齐。",
+        "首串的间接连接包含进入与步出，手撑和起落点未逐帧标定。",
+        "仅录入同场实录明确列出的舞蹈动作，其他舞蹈以过渡区保留。"
+      ],
+      "completeness": "main-elements-with-explicit-review-gaps",
+      "timing": "editorial-estimate-not-broadcast-synchronized",
+      "geometry": "illustrative-not-video-traced"
+    },
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "documentId": "reference_rio2016-fx-final-raisman",
+    "motionPlan": {
+      "schemaVersion": 1,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "rio2016_raisman_route_1",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "trackId": "rio2016_raisman_route_2",
+          "start": 3,
+          "end": 14
+        },
+        {
+          "trackId": "rio2016_raisman_route_3",
+          "start": 14,
+          "end": 24
+        },
+        {
+          "trackId": "rio2016_raisman_route_4",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "trackId": "rio2016_raisman_route_5",
+          "start": 28,
+          "end": 36
+        },
+        {
+          "trackId": "rio2016_raisman_route_6",
+          "start": 36,
+          "end": 44
+        },
+        {
+          "trackId": "rio2016_raisman_route_7",
+          "start": 44,
+          "end": 52
+        },
+        {
+          "trackId": "rio2016_raisman_route_8",
+          "start": 52,
+          "end": 65
+        },
+        {
+          "trackId": "rio2016_raisman_route_9",
+          "start": 65,
+          "end": 70
+        },
+        {
+          "trackId": "rio2016_raisman_route_10",
+          "start": 70,
+          "end": 79
+        },
+        {
+          "trackId": "rio2016_raisman_route_11",
+          "start": 79,
+          "end": 86
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "rio2016_raisman_skill_1",
+          "skillId": "3.106",
+          "timeStart": 0.3863636363636363,
+          "timeEnd": 0.46818181818181814,
+          "pathStart": 0.42,
+          "pathEnd": 0.5166666666666666,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_2",
+          "skillId": "5.301-540",
+          "timeStart": 0.46818181818181814,
+          "timeEnd": 0.5772727272727273,
+          "pathStart": 0.5166666666666666,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "step-out-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_3",
+          "skillId": "3.106",
+          "timeStart": 0.5772727272727273,
+          "timeEnd": 0.6590909090909091,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.71,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_4",
+          "skillId": "3.107",
+          "timeStart": 0.6590909090909091,
+          "timeEnd": 0.740909090909091,
+          "pathStart": 0.71,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_5",
+          "skillId": "4.505",
+          "timeStart": 0.740909090909091,
+          "timeEnd": 0.8772727272727273,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 0.9033333333333333,
+          "facing": "auto",
+          "variantId": "arabian-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_6",
+          "skillId": "4.202",
+          "timeStart": 0.8772727272727273,
+          "timeEnd": 0.9863636363636363,
+          "pathStart": 0.9033333333333333,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_7",
+          "skillId": "1.402-tour",
+          "timeStart": 0.35,
+          "timeEnd": 0.45,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "leap-540-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_8",
+          "skillId": "2.402",
+          "timeStart": 0.45,
+          "timeEnd": 0.65,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "L-double-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_9",
+          "skillId": "3.106",
+          "timeStart": 0.48125,
+          "timeEnd": 0.59375,
+          "pathStart": 0.42,
+          "pathEnd": 0.565,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_10",
+          "skillId": "3.107",
+          "timeStart": 0.59375,
+          "timeEnd": 0.70625,
+          "pathStart": 0.565,
+          "pathEnd": 0.71,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_11",
+          "skillId": "4.605",
+          "timeStart": 0.70625,
+          "timeEnd": 0.89375,
+          "pathStart": 0.71,
+          "pathEnd": 0.855,
+          "facing": "auto",
+          "variantId": "arabian-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_12",
+          "skillId": "1.109",
+          "timeStart": 0.89375,
+          "timeEnd": 0.9812500000000001,
+          "pathStart": 0.855,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "stag-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_13",
+          "skillId": "3.106",
+          "timeStart": 0.56875,
+          "timeEnd": 0.68125,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_14",
+          "skillId": "3.107",
+          "timeStart": 0.68125,
+          "timeEnd": 0.7937500000000001,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_15",
+          "skillId": "5.603",
+          "timeStart": 0.7937500000000001,
+          "timeEnd": 0.9812500000000001,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_16",
+          "skillId": "1.402",
+          "timeStart": 0.4346153846153846,
+          "timeEnd": 0.5115384615384616,
+          "pathStart": 0,
+          "pathEnd": 0.5,
+          "facing": "auto",
+          "variantId": "switch-full-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_17",
+          "skillId": "1.107",
+          "timeStart": 0.5115384615384616,
+          "timeEnd": 0.5653846153846154,
+          "pathStart": 0.5,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "split-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_18",
+          "skillId": "3.106",
+          "timeStart": 0.6166666666666667,
+          "timeEnd": 0.7166666666666667,
+          "pathStart": 0.42,
+          "pathEnd": 0.6133333333333333,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_19",
+          "skillId": "3.107",
+          "timeStart": 0.7166666666666667,
+          "timeEnd": 0.8166666666666668,
+          "pathStart": 0.6133333333333333,
+          "pathEnd": 0.8066666666666666,
+          "facing": "auto",
+          "variantId": "two-arm",
+          "confirmed": false
+        },
+        {
+          "instanceId": "rio2016_raisman_skill_20",
+          "skillId": "5.402-pike",
+          "timeStart": 0.8166666666666668,
+          "timeEnd": 0.9833333333333333,
+          "pathStart": 0.8066666666666666,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "standard",
+          "confirmed": false
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "rio2016_raisman_route_1",
+        "trackId": "rio2016_raisman_route_1",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 3
+      },
+      {
+        "id": "rio2016_raisman_route_2",
+        "trackId": "rio2016_raisman_route_2",
+        "trackIndex": 1,
+        "name": "踺子 + 后直540 + 踺子 + 小翻 + 阿团两周 + 前直",
+        "startTime": 3,
+        "endTime": 14
+      },
+      {
+        "id": "rio2016_raisman_route_3",
+        "trackId": "rio2016_raisman_route_3",
+        "trackIndex": 2,
+        "name": "跨跳转体540°（split 1½，映射待复核） + 水平720",
+        "startTime": 14,
+        "endTime": 24
+      },
+      {
+        "id": "rio2016_raisman_route_4",
+        "trackId": "rio2016_raisman_route_4",
+        "trackIndex": 3,
+        "name": "移动路线",
+        "startTime": 24,
+        "endTime": 28
+      },
+      {
+        "id": "rio2016_raisman_route_5",
+        "trackId": "rio2016_raisman_route_5",
+        "trackIndex": 4,
+        "name": "踺子 + 小翻 + 阿屈两周 + 鹿跳",
+        "startTime": 28,
+        "endTime": 36
+      },
+      {
+        "id": "rio2016_raisman_route_6",
+        "trackId": "rio2016_raisman_route_6",
+        "trackIndex": 5,
+        "name": "移动路线",
+        "startTime": 36,
+        "endTime": 44
+      },
+      {
+        "id": "rio2016_raisman_route_7",
+        "trackId": "rio2016_raisman_route_7",
+        "trackIndex": 6,
+        "name": "踺子 + 小翻 + 后直两周",
+        "startTime": 44,
+        "endTime": 52
+      },
+      {
+        "id": "rio2016_raisman_route_8",
+        "trackId": "rio2016_raisman_route_8",
+        "trackIndex": 7,
+        "name": "交换腿360 + 劈叉跳",
+        "startTime": 52,
+        "endTime": 65
+      },
+      {
+        "id": "rio2016_raisman_route_9",
+        "trackId": "rio2016_raisman_route_9",
+        "trackIndex": 8,
+        "name": "移动路线",
+        "startTime": 65,
+        "endTime": 70
+      },
+      {
+        "id": "rio2016_raisman_route_10",
+        "trackId": "rio2016_raisman_route_10",
+        "trackIndex": 9,
+        "name": "踺子 + 小翻 + 后屈两周",
+        "startTime": 70,
+        "endTime": 79
+      },
+      {
+        "id": "rio2016_raisman_route_11",
+        "trackId": "rio2016_raisman_route_11",
+        "trackIndex": 10,
+        "name": "移动路线",
+        "startTime": 79,
+        "endTime": 86
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "rio2016_raisman_route_1",
+      "type": "transit",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 3
+      },
+      "referenceBlock": {
+        "name": "开场造型（示意）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_2",
+      "type": "line",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 675,
+          "y": 125
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_1",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.301-540",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Salto bwd stretched with 1½ twist (540°)",
+          "nameZh": [
+            "后直540",
+            "直体后空翻转体540°"
+          ],
+          "image": "./cards/cardimages/group05/5_301_540.png",
+          "video": {
+            "src": "./cards/cardvideos/5_301_540_Shang_Chunsong_CHN.mp4",
+            "athlete": "Shang Chunsong",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr2"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_raisman_skill_2",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_3",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_4",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "4.505",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Arabian double salto tucked",
+          "namedAfter": "Andreasen / Jentsch 安德列亚森/詹奇",
+          "nameZh": [
+            "阿团两周",
+            "阿拉伯前团两周",
+            "阿拉伯团身前空翻两周",
+            "Andreasen",
+            "Jentsch",
+            "安德列亚森",
+            "詹奇"
+          ],
+          "image": "./cards/cardimages/group04/4_505.png",
+          "video": {
+            "src": "./cards/cardvideos/4_505_Julia_Soares_BRA.mp4",
+            "athlete": "Julia Soares",
+            "country": "BRA"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_raisman_skill_5",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "4.202",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Salto fwd stretched",
+          "nameZh": [
+            "前直",
+            "直体前空翻"
+          ],
+          "image": "./cards/cardimages/group04/4_601_180.png",
+          "video": {
+            "src": "./cards/cardvideos/4_202_Aiko_Sugihara_JPN.mp4",
+            "athlete": "Aiko Sugihara",
+            "country": "JPN"
+          },
+          "tags": [
+            "fwd"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_raisman_skill_6",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "indirect",
+        "direct",
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 3,
+        "endTime": 14
+      },
+      "referenceBlock": {
+        "name": "技巧线1：后直540° → 阿团两周 + 前直",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_3",
+      "type": "curve",
+      "points": [
+        {
+          "x": 675,
+          "y": 125
+        },
+        {
+          "x": 620,
+          "y": 205
+        },
+        {
+          "x": 580,
+          "y": 260
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.402-tour",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Tour jeté with additional 1/1 turn (360°), landing on one or both feet (Gogean)",
+          "namedAfter": "Gogean 高吉安",
+          "nameZh": [
+            "跨跳转体540°（split 1½，映射待复核）",
+            "剪交360",
+            "剪交跳转体360°(成单脚/双脚落)",
+            "高吉安"
+          ],
+          "image": "./cards/cardimages/group01/1_402.png",
+          "video": {
+            "src": "./cards/cardvideos/1_402_tour_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_raisman_skill_7",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "当日实录记作 split 1½；当前动作表将 Gogean 项归于此内部ID，正式动作分类和编号仍待核验。",
+            "mapping": "provisional",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "2.402",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) with heel of extended free leg fwd at horizontal throughout turn (support leg may be straight or bent)",
+          "nameZh": [
+            "水平720",
+            "水平腿立转720°(支撑腿可直可屈)"
+          ],
+          "image": "./cards/cardimages/group02/2_402.png",
+          "video": {
+            "src": "./cards/cardvideos/2_402_Eythora_Thorsdottir_NED.mp4",
+            "athlete": "Eythora Thorsdottir",
+            "country": "NED"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "rio2016_raisman_skill_8",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "indirect"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 14,
+        "endTime": 24
+      },
+      "referenceBlock": {
+        "name": "跨跳540°、水平720°",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_4",
+      "type": "transit",
+      "points": [
+        {
+          "x": 580,
+          "y": 260
+        },
+        {
+          "x": 675,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 24,
+        "endTime": 28
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_5",
+      "type": "line",
+      "points": [
+        {
+          "x": 675,
+          "y": 125
+        },
+        {
+          "x": 125,
+          "y": 675
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_9",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_10",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "4.605",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Arabian double salto piked",
+          "namedAfter": "Dos Santos 道斯 桑托斯",
+          "nameZh": [
+            "阿屈两周",
+            "阿拉伯前屈两周",
+            "阿拉伯屈体前空翻两周",
+            "Dos Santos",
+            "道斯 桑托斯"
+          ],
+          "image": "./cards/cardimages/group04/4_605.png",
+          "video": {
+            "src": "./cards/cardvideos/4_605_Alexandra_Raisman_USA.mp4",
+            "athlete": "Alexandra Raisman",
+            "country": "USA"
+          },
+          "tags": [
+            "fwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_raisman_skill_11",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.109",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stag jump",
+          "nameZh": [
+            "鹿跳"
+          ],
+          "image": "./cards/cardimages/group01/1_109.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_raisman_skill_12",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 28,
+        "endTime": 36
+      },
+      "referenceBlock": {
+        "name": "技巧线2：阿拉伯屈体两周 + 鹿跳",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_6",
+      "type": "transit",
+      "points": [
+        {
+          "x": 125,
+          "y": 675
+        },
+        {
+          "x": 230,
+          "y": 560
+        },
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 36,
+        "endTime": 44
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_7",
+      "type": "line",
+      "points": [
+        {
+          "x": 125,
+          "y": 125
+        },
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_13",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_14",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.603",
+          "difficulty": "F",
+          "value": "0.60",
+          "nameEn": "Double salto bwd stretched",
+          "nameZh": [
+            "后直两周",
+            "直体后空翻两周"
+          ],
+          "image": "./cards/cardimages/group05/5_603.png",
+          "video": {
+            "src": "./cards/cardvideos/5_603_Anna_Ppavlova_RUS.mp4",
+            "athlete": "Anna Pavlova",
+            "country": "RUS"
+          },
+          "tags": [
+            "bwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_raisman_skill_15",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 44,
+        "endTime": 52
+      },
+      "referenceBlock": {
+        "name": "技巧线3：直体后空翻两周",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_8",
+      "type": "curve",
+      "points": [
+        {
+          "x": 675,
+          "y": 675
+        },
+        {
+          "x": 590,
+          "y": 585
+        },
+        {
+          "x": 440,
+          "y": 610
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.402",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Switch leap with 1/1 turn (360°)",
+          "nameZh": [
+            "交换腿360",
+            "交换腿跨跳转体 360°"
+          ],
+          "image": "./cards/cardimages/group01/1_402.png",
+          "video": {
+            "src": "./cards/cardvideos/1_402_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "rio2016_raisman_skill_16",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "1.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Straddle pike jump (both legs above horizontal), or side split jump (leg separation 180°)",
+          "nameZh": [
+            "劈叉跳",
+            "分腿屈体跳(双腿高于水平)",
+            "横劈叉跳(劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_107.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "rio2016_raisman_skill_17",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#9c7b86",
+      "audioSync": {
+        "startTime": 52,
+        "endTime": 65
+      },
+      "referenceBlock": {
+        "name": "交换腿360° + 劈叉跳",
+        "kind": "dance",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_9",
+      "type": "transit",
+      "points": [
+        {
+          "x": 440,
+          "y": 610
+        },
+        {
+          "x": 675,
+          "y": 675
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#547966",
+      "audioSync": {
+        "startTime": 65,
+        "endTime": 70
+      },
+      "referenceBlock": {
+        "name": "舞蹈／走步过渡（细节待复核）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_10",
+      "type": "line",
+      "points": [
+        {
+          "x": 675,
+          "y": 675
+        },
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.106",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Round-off",
+          "nameZh": [
+            "踺子",
+            "毽子"
+          ],
+          "image": "./cards/cardimages/group03/3_106.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_18",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "手撑进入按常见技巧结构补入，未逐帧核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "3.107",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+          "nameZh": [
+            "小翻",
+            "后手翻",
+            "单臂后手翻",
+            "踢腿后手翻",
+            "单臂踢腿后手翻"
+          ],
+          "image": "./cards/cardimages/group03/3_107.png",
+          "tags": [],
+          "isGhostable": true,
+          "type": "hand_support",
+          "instanceId": "rio2016_raisman_skill_19",
+          "referenceEvidence": {
+            "status": "inferred-entry",
+            "sources": [],
+            "note": "暂按双臂后手翻表示，实际做法待录像复核。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        },
+        {
+          "id": "5.402-pike",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Double salto bwd piked",
+          "namedAfter": "Kim 金淑琼",
+          "nameZh": [
+            "后屈两周",
+            "屈体后空翻两周",
+            "Kim",
+            "金淑琼"
+          ],
+          "image": "./cards/cardimages/group05/5_402_tuck.png",
+          "video": {
+            "src": "./cards/cardvideos/5_402_pike_Qin_Xinyi_CHN.mp4",
+            "athlete": "Qin Xinyi",
+            "country": "CHN"
+          },
+          "tags": [
+            "bwd",
+            "cr3"
+          ],
+          "type": "acro",
+          "instanceId": "rio2016_raisman_skill_20",
+          "referenceEvidence": {
+            "status": "live-report",
+            "sources": [
+              "live"
+            ],
+            "note": "同场文字实录列出该动作；不表示技术执行质量已核验。",
+            "mapping": "catalog",
+            "alternatives": []
+          }
+        }
+      ],
+      "connections": [
+        "direct",
+        "direct"
+      ],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#8b7864",
+      "audioSync": {
+        "startTime": 70,
+        "endTime": 79
+      },
+      "referenceBlock": {
+        "name": "技巧线4：屈体后空翻两周",
+        "kind": "pass",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    },
+    {
+      "id": "rio2016_raisman_route_11",
+      "type": "transit",
+      "points": [
+        {
+          "x": 125,
+          "y": 125
+        }
+      ],
+      "skills": [],
+      "connections": [],
+      "connectionType": "direct",
+      "nd": 0,
+      "manualDeductions": [],
+      "color": "#728a96",
+      "audioSync": {
+        "startTime": 79,
+        "endTime": 86
+      },
+      "referenceBlock": {
+        "name": "收尾舞蹈／造型（示意）",
+        "kind": "transit",
+        "geometry": "illustrative",
+        "timing": "editorial-estimate",
+        "fullyTranscribed": false
+      }
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

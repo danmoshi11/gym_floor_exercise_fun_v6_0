@@ -1,0 +1,322 @@
+{
+  "target": "D15 / v2.7.0",
+  "base": "D14 / v2.6.0",
+  "verifiedD14Payloads": 49,
+  "logicChecksPassed": 480,
+  "logicSuites": 17,
+  "demoSelfChecks": 28,
+  "browserChecksPassed": 202,
+  "failed": 0,
+  "pageErrors": 0,
+  "browserSuites": [
+    {
+      "suite": "main",
+      "summary": {
+        "passed": 21,
+        "failed": 0,
+        "pageErrors": 0,
+        "skipped": 0
+      },
+      "sourceHashes": {
+        "reference_video.js": "07ee90d45099b543276156dce3e4176353481eae83bccc3cd499393825900967",
+        "floor_motion.js": "fe8630ec650232fa36f7ae7117aa902db225612d142d9f4a1c3c5a89ee408f30",
+        "floor_motion_assets.js": "99cee8d0b89d143be784ce1c586615faa07f45a967a7187b7543129b7ee3692f",
+        "floor_studio.js": "9505465a3a750866df20cadab74e3e3a5ca55d46609e087f10442e03654b4b95",
+        "routine_actions.js": "4c68c9adf234cdc3e3faa59cfb40099170fa5e81d8ba17e854ecec3c54636905",
+        "performance_replay.js": "29728b24287eac09d791c09fccadb1e654aef46b54622fc4c76ddbfddb0b64cf",
+        "performance_stage.js": "282e839f26dd5e67ad5e897b601528748664ad0ccf53beea2fd283e336e3cfe3",
+        "reference_motion_assets.js": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+        "project_archive.js": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+        "project_session.js": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+        "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+        "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+        "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+        "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+        "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+        "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+        "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+        "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+        "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+        "motion_workbench.js": "3818eceb8ecfa8501ff2277bd93d5b00657b683871995b78c6a04505fedaf207",
+        "choreography_editor.js": "f8f4ccefcab41ec31a1df9372d8aaf8888208b026d11f8feb64579d2fb082df5",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+      },
+      "changedSinceLaunch": []
+    },
+    {
+      "suite": "project",
+      "summary": {
+        "passed": 23,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "reference_motion_assets.js": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+        "project_archive.js": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+        "project_session.js": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+        "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+        "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+        "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+        "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+        "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+        "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+        "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+        "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+        "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+        "motion_workbench.js": "e6b035e5643ab84b0fe23aadca669558663d55f6713a6371fa249da5df4e77b0",
+        "choreography_editor.js": "ed958852d21f8236f75c8882366060c905e9f1403338ccc1596c41600f2a04e3",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+      },
+      "changedSinceLaunch": [
+        "motion_workbench.js",
+        "choreography_editor.js"
+      ]
+    },
+    {
+      "suite": "performance",
+      "summary": {
+        "passed": 19,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "performance_replay.js": "29728b24287eac09d791c09fccadb1e654aef46b54622fc4c76ddbfddb0b64cf",
+        "performance_stage.js": "282e839f26dd5e67ad5e897b601528748664ad0ccf53beea2fd283e336e3cfe3",
+        "performance_stage.css": "8df8f600c85cbabbf7470055c929d9700a252146095a5a94c2e5334f944c3f6d",
+        "scoring_session.js": "39dacb838f6e86067abccae9d64a8c67076312a836f827069e114aa22a72f739",
+        "motion_renderer.js": "b592090b635326ef7ff493e33057b0154f4379066ba229a15e9196b91cbd7ce1",
+        "motion_workbench.js": "e6b035e5643ab84b0fe23aadca669558663d55f6713a6371fa249da5df4e77b0",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "e_score.js": "f8a2a43c9c4722a16e5b0a3f984bb3484a65d016ba352bcb33bfd009736c2a82",
+        "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+      },
+      "changedSinceLaunch": [
+        "motion_workbench.js"
+      ]
+    },
+    {
+      "suite": "creative",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+        "visual_effects.js": "b6ab26016046b6a9ae1b8051900387b24afaf554e86257182a3b4bfe792a88a8",
+        "camera_track.js": "2d3f302467dc2bc4e526836de610acd2f75ef654ac78b6a76154fd96591771b4",
+        "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+        "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+        "choreography_editor.js": "623a58a24eb1e6359f272ef36a5efa7bcbe0c951a3d42bd1458065ec2cd2f398",
+        "performance_replay.js": "29728b24287eac09d791c09fccadb1e654aef46b54622fc4c76ddbfddb0b64cf",
+        "performance_stage.js": "282e839f26dd5e67ad5e897b601528748664ad0ccf53beea2fd283e336e3cfe3",
+        "motion_renderer.js": "b592090b635326ef7ff493e33057b0154f4379066ba229a15e9196b91cbd7ce1",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b"
+      },
+      "changedSinceLaunch": [
+        "choreography_editor.js"
+      ]
+    },
+    {
+      "suite": "continuity",
+      "summary": {
+        "passed": 34,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+        "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+        "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+        "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+        "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+        "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+        "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+        "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+        "motion_workbench.js": "e6b035e5643ab84b0fe23aadca669558663d55f6713a6371fa249da5df4e77b0",
+        "choreography_editor.js": "623a58a24eb1e6359f272ef36a5efa7bcbe0c951a3d42bd1458065ec2cd2f398",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+      },
+      "changedSinceLaunch": [
+        "motion_workbench.js",
+        "choreography_editor.js"
+      ]
+    },
+    {
+      "suite": "walking",
+      "summary": {
+        "passed": 25,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+        "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+        "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+        "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+        "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+        "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+        "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+        "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+        "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+        "motion_workbench.js": "e6b035e5643ab84b0fe23aadca669558663d55f6713a6371fa249da5df4e77b0",
+        "choreography_editor.js": "623a58a24eb1e6359f272ef36a5efa7bcbe0c951a3d42bd1458065ec2cd2f398",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+      },
+      "changedSinceLaunch": [
+        "motion_workbench.js",
+        "choreography_editor.js"
+      ]
+    },
+    {
+      "suite": "editor",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "studio_ui.css": "4be1d14cff3bedffaca1b936e32dc1a18e48385b0153d5da2601e8013a9868a0",
+        "flow_state_manager.js": "d33b868db283c2946a0e4a37f9518cf0d4dbd7d96c3432d835b05e0d4e5f6c8b",
+        "app.js": "290e7f0671d77e280d28048d252a89b7c5a57d62fb3267e839f335181e518873",
+        "canvas.js": "1c6ab721dbbdada8d68f90fda509fb27ec8ed6ad0c8a1161bc6b46ab74c104b5",
+        "music_flow_controller.js": "623fc2d8fb3314a1821ec64b0e0005493a7f88ebf7cb9d31e38749960921dfc7"
+      },
+      "changedSinceLaunch": []
+    },
+    {
+      "suite": "release",
+      "summary": {
+        "passed": 11,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "motion_plan.js": "509d7d8b4bbea22935b60ff851bff69610ca938938758ca399b5c09c175b3ef3",
+        "motion_workbench.js": "e6b035e5643ab84b0fe23aadca669558663d55f6713a6371fa249da5df4e77b0"
+      },
+      "changedSinceLaunch": [
+        "motion_workbench.js"
+      ]
+    },
+    {
+      "suite": "review",
+      "summary": {
+        "passed": 22,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "sourceHashes": {
+        "handoff_review.js": "98a40fc7c63957bc0a5dfc7332ea7145398faae770bae17211515187d6fc6756",
+        "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+        "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+        "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+        "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+        "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+        "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+        "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+        "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+        "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+        "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+        "motion_workbench.js": "3818eceb8ecfa8501ff2277bd93d5b00657b683871995b78c6a04505fedaf207",
+        "choreography_editor.js": "f8f4ccefcab41ec31a1df9372d8aaf8888208b026d11f8feb64579d2fb082df5",
+        "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+        "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+      },
+      "changedSinceLaunch": []
+    }
+  ],
+  "sourceEvidenceNotes": "Final main, editor and endpoint review ran after the reentry fix. Other legacy suites passed on preceding D15 sources; repeated executions are not counted again. All 17 logic suites reran on final code. H264 comparison used full Chrome131 legacy headless; compact Chromium decoding failure is recorded, not counted as success.",
+  "assets": {
+    "representativeSkills": 132,
+    "builtInTransitions": 64,
+    "newFloorVersions": 7,
+    "newFloorIDs": 4,
+    "upgradedExistingIDs": 3,
+    "referenceVersionsTotal": 22,
+    "referenceUniqueIDs": 19,
+    "professionalReview": false,
+    "allTechnicalVariantsComplete": false
+  },
+  "mainWorkflow": "Actual mouse drawing and two skill selections → calculate D without E session → select local synthetic audio → explicitly confirm timings → full D-only performance with 2D/3D switching → project export/import. Corrected 6-second binding asserted at every stage.",
+  "sourceVideoSha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+  "video": {
+    "name": "D15_floor_and_D_music_workflow_demo.mp4",
+    "durationSeconds": 86.708333,
+    "bytes": 4536686,
+    "sha256": "394445b3b68fc943326180dd4635605e7d4de915eb25e8ad6d898dd2465adadf",
+    "description": "Real local browser recording, original-speed chapter cuts with enlarged floor previews and a clearly marked source comparison still, no audio."
+  },
+  "boundaries": [
+    "Not a complete athlete-original routine reconstruction or arbitrary-video AI inference service.",
+    "Rigid torso, no realistic spinal arch, foot/toe articulation, self collision or full dynamics.",
+    "Ground contacts/times and single-view depth/rotation are authored approximations; no professional review.",
+    "Source video is page-local and not included in project; requires native codec support.",
+    "Audio/camera attachments still require project reopening after page refresh.",
+    "No current multi-engine/real-phone/production-cloud validation; old two preview mock suites excluded."
+  ],
+  "runtimeSourceHashes": {
+    "app.js": "290e7f0671d77e280d28048d252a89b7c5a57d62fb3267e839f335181e518873",
+    "camera_track.js": "2d3f302467dc2bc4e526836de610acd2f75ef654ac78b6a76154fd96591771b4",
+    "canvas.js": "1c6ab721dbbdada8d68f90fda509fb27ec8ed6ad0c8a1161bc6b46ab74c104b5",
+    "choreography_assets.js": "25d6acf4b35e442198e91dc47a95cea5b1854d9e1791b0593610b40fb0165f89",
+    "choreography_editor.js": "f8f4ccefcab41ec31a1df9372d8aaf8888208b026d11f8feb64579d2fb082df5",
+    "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+    "choreography_studies.js": "6b5a3c960d75e9438314d1499818cf9a9c3596a3564020be8af7bbc69ae9ef4d",
+    "config.js": "17ff662f028e79eff0135a13e4c1e18ac8b89610dfce3f92bad921ef52017425",
+    "d_jury_deductions.js": "cf2aaaaefea7e06478ff6f7e0adff5811eea697e8ef493b535ac9fb1a1ab136a",
+    "d_score.js": "fc2461f7ca1998bc32e0fedd7cc45d000f9d05f54cbe47f5ede142ee0346b0b4",
+    "data.js": "656de81a59ffca72a77f4fc853f4eea2dfa73d7488f79090a3effcee82d971de",
+    "e_jury_deductions.js": "328f857f972b35e60c1c0aabfd95fb3cefc903551a50526bdeef8d35f9d9e6fc",
+    "e_score.js": "f8a2a43c9c4722a16e5b0a3f984bb3484a65d016ba352bcb33bfd009736c2a82",
+    "e_score_data.js": "347fcfe4331a47de8df3ac6d3be01bce3019e765b68ed3f6229c62adcfdc884a",
+    "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+    "floor_motion.js": "fe8630ec650232fa36f7ae7117aa902db225612d142d9f4a1c3c5a89ee408f30",
+    "floor_motion_assets.js": "99cee8d0b89d143be784ce1c586615faa07f45a967a7187b7543129b7ee3692f",
+    "floor_studio.js": "9505465a3a750866df20cadab74e3e3a5ca55d46609e087f10442e03654b4b95",
+    "flow_state_manager.js": "d33b868db283c2946a0e4a37f9518cf0d4dbd7d96c3432d835b05e0d4e5f6c8b",
+    "handoff_review.js": "98a40fc7c63957bc0a5dfc7332ea7145398faae770bae17211515187d6fc6756",
+    "hero_engine.js": "6d07a4ab81d372ab811a6700e9c5abd88ef7a394638e095e70b7d14daa043078",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "media_upload.js": "9bca111975ec3637734bcf233e2f3ad95acdfdb42b13380f851b822955ae83b6",
+    "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+    "motion_plan.js": "509d7d8b4bbea22935b60ff851bff69610ca938938758ca399b5c09c175b3ef3",
+    "motion_renderer.js": "b592090b635326ef7ff493e33057b0154f4379066ba229a15e9196b91cbd7ce1",
+    "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+    "motion_workbench.js": "3818eceb8ecfa8501ff2277bd93d5b00657b683871995b78c6a04505fedaf207",
+    "music_flow_controller.js": "623fc2d8fb3314a1821ec64b0e0005493a7f88ebf7cb9d31e38749960921dfc7",
+    "music_library.js": "1af8451d6ab7095170d4172da31a54379f6833b4a31b21d6445ac0b59a6c0d2e",
+    "music_manager.js": "2399890536223611fc0d888fc74adbb471647c28169213d565930e495a37e448",
+    "music_uploads.js": "46e6fac8c12c421b09db245944421e30579470cbc08af408c50c4d68332abbb7",
+    "performance_replay.js": "29728b24287eac09d791c09fccadb1e654aef46b54622fc4c76ddbfddb0b64cf",
+    "performance_stage.js": "282e839f26dd5e67ad5e897b601528748664ad0ccf53beea2fd283e336e3cfe3",
+    "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+    "project_archive.js": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+    "project_session.js": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+    "reference_motion_assets.js": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+    "reference_routines.js": "c6208262a9d393a487a5d4de225abbc22ad30c2286346e81950008daa46daa1d",
+    "reference_routines_data.js": "ed9245ef0f86c8fd0d902ebfed9a0a20399b28e48e97db498e8621c964b55917",
+    "reference_video.js": "07ee90d45099b543276156dce3e4176353481eae83bccc3cd499393825900967",
+    "routine_actions.js": "4c68c9adf234cdc3e3faa59cfb40099170fa5e81d8ba17e854ecec3c54636905",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "routine_document.js": "dceb626e47b575c85a13ccae91a1a048d92d698cf2d1e297f243b05f5a8e0911",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712",
+    "rules_engine.js": "a5d8ce0c8b9667cf6f178c12fcba8459ec150bf13959d808d20fdcf3cfb51353",
+    "scoring_session.js": "39dacb838f6e86067abccae9d64a8c67076312a836f827069e114aa22a72f739",
+    "share_engine.js": "fa08a1d5a8e31386231e4a7d98446105d50582ee42e0f10f443c8ea76363c3cd",
+    "studio_ui.js": "f8e51fd91b3673cac083754000d0307f6acb6a661c26b5fcb19c3336bd5e260f",
+    "supabase.js": "b7705602d6623628a1102236cf12b44d1d809e05aecb36a6c56113ec585d1549",
+    "technical_poses.js": "4b204e368c64cc9f1780f577a8c72d3c2e0a5e3e037aadd3d1e220ece60f4f23",
+    "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "visual_effects.js": "b6ab26016046b6a9ae1b8051900387b24afaf554e86257182a3b4bfe792a88a8"
+  }
+}

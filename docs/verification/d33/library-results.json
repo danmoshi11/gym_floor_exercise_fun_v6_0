@@ -1,0 +1,23 @@
+{
+  "steps": [
+    {
+      "name": "01 examples popup and downloadable views do not alter current routine",
+      "passed": true
+    },
+    {
+      "name": "02 project, report, arrangement and diagram URLs all serve successfully",
+      "passed": true
+    },
+    {
+      "name": "03 copying to another workspace retains independent source document and attachment",
+      "passed": true
+    },
+    {
+      "name": "04 old embedded technical variant remains selected without reintroducing bad default options",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "audioCopyIsolated": true,
+  "passed": 4
+}

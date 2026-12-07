@@ -1,0 +1,1935 @@
+{
+  "format": "gymchoreo/reference-pack",
+  "schemaVersion": 1,
+  "packId": "qin-xinyi-reference",
+  "packVersion": 1,
+  "source": {
+    "fileName": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+    "sha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+    "duration": 101.517642
+  },
+  "entries": [
+    {
+      "materialId": "qin2025-opening-movement",
+      "sourceRange": [
+        0.9,
+        5.7
+      ],
+      "role": "dance",
+      "name": "秦·开场复核 横胸手势—圆臂—侧抬腿",
+      "notes": "区分胸前手势与低位背臂，屈膝回升后不对称展臂、头顶交叠圆臂，侧抬直腿再落宽站；最后横胸伸臂与背后手势。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_opening-events-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "旧参考是粗拆；下肢部分被字幕遮挡，须逐事件补建",
+      "revision": "D27-opening-recheck"
+    },
+    {
+      "materialId": "qin2025-opening-hold",
+      "sourceRange": [
+        5.7,
+        8.6
+      ],
+      "role": "dance",
+      "name": "秦·开场复核 宽站横胸定势与释放",
+      "notes": "定势保留低重心、躯干侧倾和横胸/背后臂线；8.45秒起释放，不拖到8.6秒才开始。近景下肢遮挡推断。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_opening-hold-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "镜头近景遮挡足部；不把静止保持补成摇晃舞步",
+      "revision": "D27-opening-recheck"
+    },
+    {
+      "materialId": "qin2025-opening-release",
+      "sourceRange": [
+        8.6,
+        9
+      ],
+      "role": "dance",
+      "name": "秦·开场复核 展臂转向接快速舞句",
+      "notes": "双臂由低到侧展再上绕，转向接9秒既有快速舞句；末端对齐同源独立素材副本。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_opening-release-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "近景下肢不全，需要与9秒现有素材核对",
+      "revision": "D27-opening-recheck"
+    },
+    {
+      "materialId": "qin2025-turn-knee",
+      "sourceRange": [
+        9,
+        10.8
+      ],
+      "role": "dance",
+      "name": "转身、沉膝与提膝落步",
+      "notes": "既有D16局部试作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_turn-knee-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-turn-step",
+      "sourceRange": [
+        10.8,
+        13.4
+      ],
+      "role": "dance",
+      "name": "收臂转向与展臂侧步",
+      "notes": "既有D16局部试作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_turn-step-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-pulse-point",
+      "sourceRange": [
+        13.4,
+        16.4
+      ],
+      "role": "dance",
+      "name": "秦·俯身复核 后坐前送—斜前伸臂—收臂起跑",
+      "notes": "髋后坐与胸前送共同形成低位舞句，短暂延长后收臂提膝进入助跑",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_pulse-point-study",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "revision": "D28-bow-and-run-entry"
+    },
+    {
+      "materialId": "qin2025-first-run",
+      "sourceRange": [
+        16.4,
+        18.3
+      ],
+      "role": "preparation",
+      "name": "秦·衔接复核 收臂起跑与低摆臂趋步",
+      "notes": "从舞句最后一次下沉直接进入助跑，不插入直立站姿；其后技巧仍调用原库",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_first-source-run-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "D24为新作沿线模板，仍需按原片核对步数和摆臂",
+      "revision": "D28-bow-and-run-entry"
+    },
+    {
+      "materialId": "qin2025-first-acro",
+      "sourceRange": [
+        18.3,
+        20.7
+      ],
+      "role": "known-technique",
+      "name": "踺子、后手翻、后屈两周",
+      "notes": "按用户确认类型从原库匹配；不能改为舞句",
+      "assetRefs": [],
+      "status": "match-existing-skill-library",
+      "candidateSkillIds": [
+        "3.106",
+        "3.107",
+        "5.402-pike"
+      ],
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "skillIds": [
+        "3.106",
+        "3.107",
+        "5.402-pike"
+      ]
+    },
+    {
+      "materialId": "qin2025-first-recovery",
+      "sourceRange": [
+        20.7,
+        21.2
+      ],
+      "role": "transition",
+      "name": "秦·衔接适配 首串落地屈膝回升与展臂",
+      "notes": "统一骨架技巧落地端点的几何适配；后续姿态保留既有源试作，入口朝向在原时段内逐步回接。非新的运动员动作识别。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_first-landing-recovery-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "不要用定格收势占位当作已还原",
+      "revision": "D29-geometric-entry-adaptation"
+    },
+    {
+      "materialId": "qin2025-rebound-arch",
+      "sourceRange": [
+        21.2,
+        24
+      ],
+      "role": "dance",
+      "name": "轻弹、侧点、转身与后展回收",
+      "notes": "既有D17局部试作；轻弹不自动获难度",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_rebound-arch-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-side-kick",
+      "sourceRange": [
+        24,
+        27.9
+      ],
+      "role": "dance",
+      "name": "收放臂、宽站距与屈膝后摆腿",
+      "notes": "既有D17局部试作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_side-kick-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-forward-phrase",
+      "sourceRange": [
+        27.9,
+        31.55
+      ],
+      "role": "dance",
+      "name": "行进、绕臂与收势",
+      "notes": "既有D18局部试作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_forward-step-armline-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-held-turn-preparation",
+      "sourceRange": [
+        31.55,
+        32.48
+      ],
+      "role": "preparation",
+      "name": "高举腿转体前交叉步与提腿",
+      "notes": "该0.93秒为准备步和提腿，不摊进两周旋转时长；精确扶足从技巧库显示。",
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_held-turn-preparation-material",
+          "assetVersion": 1
+        }
+      ],
+      "priorInventoryNote": "32.48秒前仍在准备，不把整段当两周转",
+      "status": "local-source-study"
+    },
+    {
+      "materialId": "qin2025-held-turn",
+      "sourceRange": [
+        32.48,
+        33.65
+      ],
+      "role": "identified-technique",
+      "name": "高举腿720与落腿",
+      "notes": "32.73/33.11两次背向，32.92/33.30两次正向；手扶高腿，人工识别两周，承认质量未审核",
+      "skillIds": [
+        "2.403"
+      ],
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [],
+      "status": "match-existing-skill-library"
+    },
+    {
+      "materialId": "qin2025-turn-exit",
+      "sourceRange": [
+        33.65,
+        36.4
+      ],
+      "role": "dance",
+      "name": "退出立转后的轻步与后展",
+      "notes": "既有D19非计分素材",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_turn-exit-arch-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-point-overhead",
+      "sourceRange": [
+        36.4,
+        39.4
+      ],
+      "role": "dance",
+      "name": "点步展臂与头顶环臂",
+      "notes": "既有D20局部试作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_point-step-overhead-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-corner-pulse",
+      "sourceRange": [
+        39.4,
+        43.8
+      ],
+      "role": "dance",
+      "name": "转身小摆腿、环臂与沉起",
+      "notes": "既有D20局部试作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_corner-arc-pulse-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-front-run",
+      "sourceRange": [
+        43.8,
+        46.1
+      ],
+      "role": "preparation",
+      "name": "第二串前团前助跑准备",
+      "notes": "保留D21独立源试作，不用于替代踺子前摆臂",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_runup-hurdle-study",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-front-tuck",
+      "sourceRange": [
+        46.1,
+        46.9
+      ],
+      "role": "identified-technique",
+      "name": "前团分腿落候选类型匹配",
+      "notes": "保留原视频前空翻团身、分腿落的观察；按原库前团代表匹配，步出细节尚有示意",
+      "assetRefs": [],
+      "status": "match-existing-skill-library",
+      "candidateSkillIds": [
+        "4.101-tuck"
+      ],
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "skillIds": [
+        "4.101-tuck"
+      ]
+    },
+    {
+      "materialId": "qin2025-second-acro",
+      "sourceRange": [
+        46.9,
+        49.65
+      ],
+      "role": "known-technique",
+      "name": "踺子、后手翻、后直720",
+      "notes": "720由用户确认；旧900候选不自动迁移",
+      "assetRefs": [],
+      "status": "match-existing-skill-library",
+      "candidateSkillIds": [
+        "3.106",
+        "3.107",
+        "5.301-720"
+      ],
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "skillIds": [
+        "3.106",
+        "3.107",
+        "5.301-720"
+      ]
+    },
+    {
+      "materialId": "qin2025-post720-cross",
+      "sourceRange": [
+        49.65,
+        52.3
+      ],
+      "role": "dance",
+      "name": "秦·衔接适配 素材细拆 单臂送出、交叉步与胸前后展",
+      "notes": "统一骨架技巧落地端点的几何适配；后续姿态保留既有源试作，入口朝向在原时段内逐步回接。非新的运动员动作识别。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_post720_arm-cross-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "revision": "D29-geometric-entry-adaptation"
+    },
+    {
+      "materialId": "qin2025-post720-ring",
+      "sourceRange": [
+        52.3,
+        55.4
+      ],
+      "role": "dance",
+      "name": "点步沉起、转背环臂与侧点",
+      "notes": "D25按源事件新作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_post720_point-ring-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-jump-preparation",
+      "sourceRange": [
+        55.4,
+        55.8
+      ],
+      "role": "preparation",
+      "name": "直体跳转前的收脚抬臂",
+      "notes": "重新观察的普通抬臂提膝准备，不是直体360度跳跃。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_arm-step-preparation-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "与跳跃本身分开"
+    },
+    {
+      "materialId": "qin2025-straight-jump",
+      "sourceRange": [
+        55.8,
+        56.55
+      ],
+      "role": "dance",
+      "name": "环臂后展与收脚提踵",
+      "notes": "可见的是环臂后展、收脚与低幅提踵，身体未完成整圈腾空；按非计分舞句处理。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_overhead-portdebras-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "55.8—56.55没有看到完整转体；原先的跳转候选纠正为普通舞句，不增加难度"
+    },
+    {
+      "materialId": "qin2025-between-jumps",
+      "sourceRange": [
+        56.55,
+        57.75
+      ],
+      "role": "transition",
+      "name": "两次跳跃之间的步伐与摆臂",
+      "notes": "小步行进后单腿前踢，属于Popa跳之前的连接。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_between-jumps-walk-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "素材尚未按本阶段独立建模"
+    },
+    {
+      "materialId": "qin2025-popa-preparation",
+      "sourceRange": [
+        57.75,
+        58.38
+      ],
+      "role": "preparation",
+      "name": "分腿跳360前下蹲预转",
+      "notes": "先在地面屈膝转向，再起跳；不把地面预转角度重复加到空中周数。",
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_popa-preparation-material",
+          "assetVersion": 1
+        }
+      ],
+      "priorInventoryNote": "把地面预转与空中周数分开",
+      "status": "local-source-study"
+    },
+    {
+      "materialId": "qin2025-split-jump",
+      "sourceRange": [
+        58.38,
+        59.25
+      ],
+      "role": "identified-technique",
+      "name": "分腿屈体跳360（Popa类代表）",
+      "notes": "58.5背向→58.7前向侧分腿→59.1再背向，双脚起落；使用原库1.307，不把预转加进空中",
+      "skillIds": [
+        "1.307"
+      ],
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [],
+      "status": "match-existing-skill-library"
+    },
+    {
+      "materialId": "qin2025-jump-recovery",
+      "sourceRange": [
+        59.25,
+        60.2
+      ],
+      "role": "transition",
+      "name": "跳跃落地后的收臂站位",
+      "notes": "跳后回升、侧点、高举与屈肘收回，源时间独立于技巧腾空。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_popa-recovery-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "不能在未识别跳跃时合并进普通舞句"
+    },
+    {
+      "materialId": "qin2025-floor-entry",
+      "sourceRange": [
+        60.2,
+        63.2
+      ],
+      "role": "dance",
+      "name": "转向下沉、侧坐、收腿转跪",
+      "notes": "从肩前手势到单臂高举，随后前膝下沉、单手落地、侧坐收腿转跪；按支撑事件细拆。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_floor-entry-events-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "已重新观察，原7段地面模板不能替代此过程"
+    },
+    {
+      "materialId": "qin2025-backbend",
+      "sourceRange": [
+        63.2,
+        65.5
+      ],
+      "role": "dance",
+      "name": "跪姿后弯手撑与转侧回收",
+      "notes": "明确单手→双手承重→转侧单手→回跪。整个后弯独立编写支撑与角度；刚性躯干不能复刻脊柱曲率，形态精度仍待提升。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_kneeling-backbend-events-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "需处理腰背曲线/手撑顺序；现有刚性躯干有形态限制"
+    },
+    {
+      "materialId": "qin2025-kneeling-rise",
+      "sourceRange": [
+        65.5,
+        67.5
+      ],
+      "role": "dance",
+      "name": "跪坐起髋、转向收腰",
+      "notes": "D25新作，几何过渡帧与源观察分列",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_kneel-rise-waist-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-hand-side-extension",
+      "sourceRange": [
+        67.5,
+        69.7
+      ],
+      "role": "dance",
+      "name": "单手撑、侧伸腿与低侧弓步",
+      "notes": "D25新作；68秒附近主要单手承重，另一臂侧展",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_hand-support-side-extension-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-low-turn-preparation",
+      "sourceRange": [
+        69.7,
+        71.7
+      ],
+      "role": "preparation",
+      "name": "低位展臂与旋转前收臂",
+      "notes": "D25仅做到转体启动前，不包含后面的旋转",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_low-crouch-arm-preparation-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-low-turn",
+      "sourceRange": [
+        71.7,
+        73.55
+      ],
+      "role": "identified-technique",
+      "name": "低位单腿蹲转720",
+      "notes": "71.85前向→72.25背向→72.65前向→73.0背向→73.4前向，两周；承认范围/姿态扣分未审核",
+      "assetRefs": [],
+      "status": "match-existing-skill-library",
+      "candidateSkillIds": [
+        "2.207",
+        "2.407",
+        "2.507"
+      ],
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "skillIds": [
+        "2.407"
+      ]
+    },
+    {
+      "materialId": "qin2025-low-turn-exit",
+      "sourceRange": [
+        73.55,
+        75.3
+      ],
+      "role": "transition",
+      "name": "低位转体退出、侧坐与起身",
+      "notes": "蹲转本体不在此素材里。退出仍保持低位，随后侧坐、收腿、前脚承重起身，不凭空由蹲转直接站起。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_low-turn-exit-events-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "与旋转难度分开；本轮尚未按源细建"
+    },
+    {
+      "materialId": "qin2025-rise-crossing",
+      "sourceRange": [
+        75.3,
+        78.5
+      ],
+      "role": "dance",
+      "name": "高臂交叉步、转向与沉膝",
+      "notes": "D25新作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_rise-cross-step-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-corner-set",
+      "sourceRange": [
+        78.5,
+        81.1
+      ],
+      "role": "dance",
+      "name": "屈腿后摆、收脚与高位屈肘定势",
+      "notes": "D25新作，保持段不添加额外动作",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_corner-back-leg-set-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    },
+    {
+      "materialId": "qin2025-last-run",
+      "sourceRange": [
+        81.1,
+        83.75
+      ],
+      "role": "preparation",
+      "name": "末串踺子前助跑",
+      "notes": "末串有明显的原位释放再起跑，时序独立编写，不复用前团预备。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_last-source-run-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "待独立核对，不套用前团前模板"
+    },
+    {
+      "materialId": "qin2025-last-roundoff",
+      "sourceRange": [
+        83.75,
+        85.25
+      ],
+      "role": "known-technique",
+      "name": "末串踺子与后手翻",
+      "notes": "85.05秒仍在后手翻尾部，按源片延至85.25；原库踺子/后手翻",
+      "assetRefs": [],
+      "status": "match-existing-skill-library",
+      "candidateSkillIds": [
+        "3.106",
+        "3.107"
+      ],
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "skillIds": [
+        "3.106",
+        "3.107"
+      ]
+    },
+    {
+      "materialId": "qin2025-last-salto",
+      "sourceRange": [
+        85.25,
+        86.4
+      ],
+      "role": "identified-technique",
+      "name": "末串后屈两周",
+      "notes": "约85.5/86.0两次倒置，髋折叠而双膝接近伸直，未见额外纵轴整圈；与首串同ID的重复承认由评分规则处理，不擅改首串用户确认",
+      "assetRefs": [],
+      "status": "match-existing-skill-library",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "skillIds": [
+        "5.402-pike"
+      ]
+    },
+    {
+      "materialId": "qin2025-last-recovery",
+      "sourceRange": [
+        86.4,
+        88.9
+      ],
+      "role": "transition",
+      "name": "秦·衔接适配 末串落地伸膝、单臂上举与行进",
+      "notes": "统一骨架技巧落地端点的几何适配；后续姿态保留既有源试作，入口朝向在原时段内逐步回接。非新的运动员动作识别。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_last-landing-armline-material",
+          "assetVersion": 2
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "尚无独立源舞句",
+      "revision": "D29-geometric-entry-adaptation"
+    },
+    {
+      "materialId": "qin2025-late-jump",
+      "sourceRange": [
+        88.9,
+        89.9
+      ],
+      "role": "technique-candidate",
+      "name": "双屈腿后弓跳，羊跳/鹿结环待区分",
+      "notes": "89.51—89.70头后仰、双腿屈曲；起跳脚与前腿形态存在遮挡，保留候选，不自动选择或计分",
+      "assetRefs": [],
+      "status": "classification-unresolved",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "candidateSkillIds": [
+        "1.206",
+        "1.209b"
+      ]
+    },
+    {
+      "materialId": "qin2025-late-step",
+      "sourceRange": [
+        89.9,
+        91.2
+      ],
+      "role": "transition",
+      "name": "连续跳步前的连接步",
+      "notes": "后弓跳退出后走步、收脚和轻弹；91秒小弹跳不按交换腿结环计分。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_late-link-steps-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "仍需逐次观察与建模"
+    },
+    {
+      "materialId": "qin2025-switch-ring-approach",
+      "sourceRange": [
+        91.2,
+        92.55
+      ],
+      "role": "transition",
+      "name": "小弹跳落步与换腿结环准备",
+      "notes": "与92.6秒后真正的换腿结环分开，保留准备跑步与前摆腿。",
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_switch-ring-approach-material",
+          "assetVersion": 1
+        }
+      ],
+      "priorInventoryNote": "91.2附近是小弹跳落地和连接步，不从91.2就播放难度跳",
+      "status": "local-source-study"
+    },
+    {
+      "materialId": "qin2025-switch-ring",
+      "sourceRange": [
+        92.55,
+        93.1
+      ],
+      "role": "identified-technique",
+      "name": "交换腿结环跳",
+      "notes": "前腿先上摆、换腿劈开，头胸后仰、后腿屈向头侧；按原库1.305匹配，结环承认角度未专业审核",
+      "skillIds": [
+        "1.305"
+      ],
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [],
+      "status": "match-existing-skill-library"
+    },
+    {
+      "materialId": "qin2025-closing-hop",
+      "sourceRange": [
+        93.1,
+        94.05
+      ],
+      "role": "transition",
+      "name": "难度跳后屈膝轻跳落跪",
+      "notes": "与交换腿结环本体分开。落地后再次小跳并落跪，属于非计分地面衔接；中间髋高度和腿的收起为局部几何推断。",
+      "professionalReview": false,
+      "fidelityReview": "pending",
+      "metricRouteAssigned": false,
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_closing-hop-events-material",
+          "assetVersion": 1
+        }
+      ],
+      "priorInventoryNote": "93.5附近的小跳直接落跪，不单独增加D分",
+      "status": "local-source-study"
+    },
+    {
+      "materialId": "qin2025-closing-floor-entry",
+      "sourceRange": [
+        94.05,
+        95.4
+      ],
+      "role": "dance",
+      "name": "落地屈身、手撑与侧坐收腿",
+      "notes": "先跪地前俯，再单手侧撑转侧坐收腿，最后回跪；与最后高臂弓步分开制作。",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_closing-floor-entry-events-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false,
+      "priorInventoryNote": "待独立细建，不使用旧跪坐预设代替"
+    },
+    {
+      "materialId": "qin2025-final-pose",
+      "sourceRange": [
+        95.4,
+        97.15
+      ],
+      "role": "dance",
+      "name": "跪起伸臂与低弓步定势",
+      "notes": "D25独立素材；97.2秒后出姿另记",
+      "assetRefs": [
+        {
+          "assetId": "ref_qin2025_final-kneeling-lunge-material",
+          "assetVersion": 1
+        }
+      ],
+      "status": "local-source-study",
+      "metricRouteAssigned": false,
+      "fidelityReview": "pending",
+      "professionalReview": false
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "ref_qin2025_opening-fan",
+      "assetVersion": 1,
+      "name": "秦·参考 展臂环抱",
+      "duration": 3.9,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "c5e4387d2f28689dccd76d510edb768b1e87280aaf94287490dca7f90cf1787a",
+      "file": "motions/ref_qin2025_opening-fan/v1.json",
+      "fileSHA256": "9b0d4e258050ea36e533f93139a6d296143f41808e7e563efce5bdc39db431eb",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_point-and-gaze",
+      "assetVersion": 1,
+      "name": "秦·参考 前指回望",
+      "duration": 3.7,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "b4c33a0dcffc30c437133452d0f321fc3e0190396610982036b56b273737cc71",
+      "file": "motions/ref_qin2025_point-and-gaze/v1.json",
+      "fileSHA256": "039cfeb51ba679ecc56c9baca5cdf9a65cbba79ae3d5f0b218bd0499217acd51",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_knee-and-rise",
+      "assetVersion": 1,
+      "name": "秦·参考 提膝沉起",
+      "duration": 4.800000000000001,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "2a95141cd56c0e2db3a20e57825fa2781a408d5122b7a3e3a07e817e57dfd5f4",
+      "file": "motions/ref_qin2025_knee-and-rise/v1.json",
+      "fileSHA256": "d87783821def668d37d0f4e380a87741b1e47e6ab4edcdc2aab0f27201dc4bcc",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_pulse-walk",
+      "assetVersion": 1,
+      "name": "秦·参考 碎步与双臂脉冲",
+      "duration": 2.9999999999999982,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "5e38f0a60eccb64f6341e7ca8e41521d971b4f9a2c9f8ea36aa0bce7a4e01bf4",
+      "file": "motions/ref_qin2025_pulse-walk/v1.json",
+      "fileSHA256": "97d62d39474d9c8e9fb275ecf7f6b158e6f375fdebaa18520fc7d692d3ba8f64",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_lift-and-open",
+      "assetVersion": 1,
+      "name": "秦·参考 上举后展",
+      "duration": 2.5,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "30b56e6cfffc780db0ef28ed2d701fa5d4cdf7301b4d0c9414bc91fe28ee109c",
+      "file": "motions/ref_qin2025_lift-and-open/v1.json",
+      "fileSHA256": "58ae2e9fe8488117f88d3837e14194015b2bc517830c12504065357b6bd50fe5",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_side-touch",
+      "assetVersion": 1,
+      "name": "秦·参考 侧点地与开臂",
+      "duration": 3.8999999999999986,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "04bad45441e34d0ab728eab1ccb98bc404109071c800b09e09bcf8ade901afa0",
+      "file": "motions/ref_qin2025_side-touch/v1.json",
+      "fileSHA256": "18fa7b99b91557c411afbdf1cd32507db966900858018bb0e7fefa8272ecbab1",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_ribbon-walk",
+      "assetVersion": 1,
+      "name": "秦·参考 交替步与绕臂",
+      "duration": 3.6999999999999993,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "85ad0ade56d105428e5b7da838aec29765aecc6db651faa1da83c4a36c4ca495",
+      "file": "motions/ref_qin2025_ribbon-walk/v1.json",
+      "fileSHA256": "0d679194d668c9e9363cd68c503b95c8285b418beefcce18c97bcd98b0c229af",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_diagonal-walk",
+      "assetVersion": 1,
+      "name": "秦·参考 斜臂轻步",
+      "duration": 2.799999999999997,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "59f2d5dddd01be6a4e063d867f2d48e99fc682353498aa519fa89bda4d192da5",
+      "file": "motions/ref_qin2025_diagonal-walk/v1.json",
+      "fileSHA256": "029ec2a4d1613de953554ec834e60ac08ae1798ce14cb372a33613a11b660a05",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_arc-and-fold",
+      "assetVersion": 1,
+      "name": "秦·参考 弧臂屈伸",
+      "duration": 7.399999999999999,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "fba67113eb0507eea72f83ea74e756824efbeac5b47be0fd9c9101b404fd0c49",
+      "file": "motions/ref_qin2025_arc-and-fold/v1.json",
+      "fileSHA256": "b5e3322d5962ca10a62498c70cccfb177bc07b551fb006d4a8944ea24170ac63",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_reach-step",
+      "assetVersion": 1,
+      "name": "秦·参考 伸展交替步",
+      "duration": 5.299999999999997,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "e0011f9e20e03e44595d8c90f967460e10338d872ac44a8501b0a7cff292077a",
+      "file": "motions/ref_qin2025_reach-step/v1.json",
+      "fileSHA256": "4918dba0c2a09bfa401492d6218ba408ac4592f3c5f2df0e0d3f503a0ebb7bc5",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_gather-before-leap",
+      "assetVersion": 1,
+      "name": "秦·参考 收步上举",
+      "duration": 2.6000000000000014,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "b497c0f4aa257a55ef22d72ac60f879ad0d1801dc918bab3c2f5e34d93908c06",
+      "file": "motions/ref_qin2025_gather-before-leap/v1.json",
+      "fileSHA256": "5c0e3b6539c3d399a329ffe7c442ba530f84262e3a4fd9c9a7f8c1211da422e7",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_low-side-reach",
+      "assetVersion": 1,
+      "name": "秦·参考 低位侧展（简化）",
+      "duration": 4.200000000000003,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "513081b1421b54daaab469ad70a67a33034a88cb1b89d55d6b1e7ab8f9012445",
+      "file": "motions/ref_qin2025_low-side-reach/v1.json",
+      "fileSHA256": "5d9fcee52411bca6f55cba28add0b611c5c901c9969e13851ab7d56b460a10a1",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_low-turn-reach",
+      "assetVersion": 1,
+      "name": "秦·参考 低位转向展臂（简化）",
+      "duration": 2.299999999999997,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "cd6a6207542b122a9e12747e6e911bc56a5820a5d47df3f69394fb198164ed57",
+      "file": "motions/ref_qin2025_low-turn-reach/v1.json",
+      "fileSHA256": "0c98945eb4bbec3843a008e8e1a81b1ef487850726caa366662c4ebac58e1a45",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_rise-and-flourish",
+      "assetVersion": 1,
+      "name": "秦·参考 起身小步展臂",
+      "duration": 5.099999999999994,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "bda6f17a8599adcb208c7d7b1033bfb2ba1c5e9180fb05d0bb9475cb970a10ff",
+      "file": "motions/ref_qin2025_rise-and-flourish/v1.json",
+      "fileSHA256": "21ec30682f7dd2464173ad764d8a1d5f7a95211829aafb11ac6a10f4d48cb4f0",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_final-lunge",
+      "assetVersion": 1,
+      "name": "秦·参考 弓步结束造型（简化）",
+      "duration": 2.200000000000003,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "4335c2e1d5db9a878ad6f7f29b1d4bb0d214beb85afeb5b3abb42b75f74954fa",
+      "file": "motions/ref_qin2025_final-lunge/v1.json",
+      "fileSHA256": "a7e38565ada5f1e56c4a69c49f32260ed87177147c28635f32187663e8c3911e",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_seated-to-kneel",
+      "assetVersion": 1,
+      "name": "秦·参考 坐姿收腿与跪起",
+      "duration": 1.4,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "a3001c576c1f105b5c2fad5194ed8fb099b5ef5e0a075d21eaa99a28054b5f91",
+      "file": "motions/ref_qin2025_seated-to-kneel/v1.json",
+      "fileSHA256": "416f0e2127d049030af927418a705ae2a98008e16bc84f6c7f14c6df5e73ef70",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_floor-bridge",
+      "assetVersion": 1,
+      "name": "秦·参考 跪姿后弯手足支撑（直躯干示意）",
+      "duration": 2.2,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "e12fb230bac18c730cfc856c9a50578504148787059da399db03b961033e55a4",
+      "file": "motions/ref_qin2025_floor-bridge/v1.json",
+      "fileSHA256": "1ce4c993fecd1454496d61ee8d816014be69d90e7fec916e215c77ac9bb55a1b",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_kneeling-arms",
+      "assetVersion": 1,
+      "name": "秦·参考 跪坐展臂回收",
+      "duration": 2.1,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "425b01ffb097a9c71bd43a4f446164fd723ef21a206a4c39e73acc6f09a780a8",
+      "file": "motions/ref_qin2025_kneeling-arms/v1.json",
+      "fileSHA256": "ed8ef835022e22f69c15723bbf16f2d0bf16ae2f30f4716682235d5bd49ef426",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_low-side-reach",
+      "assetVersion": 2,
+      "name": "秦·参考 低位侧展（多支点版）",
+      "duration": 4.2,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "085999198367117a18c3fe829d19b1fbf6ab95def99814d2281a690e18b84b74",
+      "file": "motions/ref_qin2025_low-side-reach/v2.json",
+      "fileSHA256": "72743a2dd7b37076a71ce4e10fbb7dfa5885b4eac1b7d505a1a01601c32fa223",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_low-turn-reach",
+      "assetVersion": 2,
+      "name": "秦·参考 低位坐转展臂（多支点版）",
+      "duration": 2.3,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "1727d70276d714caae15e8fc9c59ad1d26dedf982393038257db30626e2bb7ce",
+      "file": "motions/ref_qin2025_low-turn-reach/v2.json",
+      "fileSHA256": "cc7cfe612411d8398ec57bda98a0927bc2b689628922db91dde7779ebae0a912",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_seated-return",
+      "assetVersion": 1,
+      "name": "秦·参考 地面转姿与跪起",
+      "duration": 1.5,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "52f955a06a5fcf90673513e52d4b65ef29d43c105e3125e3208ef62e4b115097",
+      "file": "motions/ref_qin2025_seated-return/v1.json",
+      "fileSHA256": "5c8579eeef696aa83473eb3b2336cee284acf14888b8870ae1ab3f252ff407ce",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_final-lunge",
+      "assetVersion": 2,
+      "name": "秦·参考 跪起弓步结束（膝支撑版）",
+      "duration": 2.2,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "fb536e4418da92f0b0dfa58aa118a0bdba28fae055fbd1703f2f3757aea553a4",
+      "file": "motions/ref_qin2025_final-lunge/v2.json",
+      "fileSHA256": "aa847e234a0f21af5fbc4172c8fefc286574e63bc9332e2759e06c9d22921086",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_turn-knee-study",
+      "assetVersion": 1,
+      "name": "秦·细拆试作 转身—沉膝—提膝落步",
+      "duration": 1.8,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "426d5511c3dfaced8016a34d5e6333f6a4247f13909e0061991cc54a3875a622",
+      "file": "motions/ref_qin2025_turn-knee-study/v1.json",
+      "fileSHA256": "7a504d690168520cee86ab98e8b453025a77f8451f6bce3c10e090b1e572d74b",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_turn-step-study",
+      "assetVersion": 1,
+      "name": "秦·细拆试作 收臂转向—展臂侧步",
+      "duration": 2.6,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "043b400127dd064a0fc46442eb98e5fe37d64edf63ad75084267a837427d3c0b",
+      "file": "motions/ref_qin2025_turn-step-study/v1.json",
+      "fileSHA256": "3669584b400f1d17e953b60518de9c6ad3ba9176b31f6bcf952ee9cf27c62bca",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_pulse-point-study",
+      "assetVersion": 1,
+      "name": "秦·细拆续作 摆臂脉冲与前点步",
+      "duration": 3,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "d8962f1becdd4a6d604ba0ad0ed79ca9d599bd04b3635b05f224837be1472747",
+      "file": "motions/ref_qin2025_pulse-point-study/v1.json",
+      "fileSHA256": "6c29c97477d69313f42ba7443dc7b7971622c490647dbb0750907ee3d55792ca",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_rebound-arch-study",
+      "assetVersion": 1,
+      "name": "秦·细拆续作 轻弹交叉步与后展回收",
+      "duration": 2.8,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "e4558435fa9a652929cd43643ae1648a58f11b32c04b2f2eaae817c12bbbd282",
+      "file": "motions/ref_qin2025_rebound-arch-study/v1.json",
+      "fileSHA256": "25176667c36c472568790ab73d08f2b3879a4becffddb72651e02d5e8ea58453",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_side-kick-study",
+      "assetVersion": 1,
+      "name": "秦·细拆续作 收放臂侧步与屈膝后摆腿",
+      "duration": 3.9,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "96fd37b0460329f98600ea45059a954cacac65c95d8fdb4578c4c049556ae466",
+      "file": "motions/ref_qin2025_side-kick-study/v1.json",
+      "fileSHA256": "e0557eab3f6ce98e17645ed082e97803cdd6065d1a5e5240d2472ecf189e3fe5",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_forward-step-armline-study",
+      "assetVersion": 1,
+      "name": "秦·向右行进与前后分臂收势",
+      "duration": 3.65,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "7f2b630b1fadeae09269b1c85c35f392172cccc73cbe2f63f8cd9d0eb62f8635",
+      "file": "motions/ref_qin2025_forward-step-armline-study/v1.json",
+      "fileSHA256": "7a02c84f7b9ec67467a6de9aaa5755c630b8f8f4ca0a22ef211bead17a8e7fc0",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_turn-exit-arch-study",
+      "assetVersion": 1,
+      "name": "秦·落腿转身轻步与后展沉起",
+      "duration": 2.75,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "440c25be4179f0a1e1dfd3265ef57b335b7e4c95007a9eeaa33853ba799594c6",
+      "file": "motions/ref_qin2025_turn-exit-arch-study/v1.json",
+      "fileSHA256": "78029e75208c8416bf48a5a064fba5512d654532c21aa63e5ca28ae1503dffa3",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_point-step-overhead-study",
+      "assetVersion": 1,
+      "name": "秦·点步展臂与头顶环臂",
+      "duration": 3,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "469dd8b14a131c8305cfb11e4c53be59dbadb4af950409d240b0fc903987b793",
+      "file": "motions/ref_qin2025_point-step-overhead-study/v1.json",
+      "fileSHA256": "05d3efd109dadf87b790d3f72089f9d789471c89b05a39fa35a9c801c59f5211",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_corner-arc-pulse-study",
+      "assetVersion": 1,
+      "name": "秦·转身小摆腿与角区环臂沉起",
+      "duration": 4.4,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "457f09e9d2653d8303c05293c565584a58b8d10a432e95f006bdd13f7fb0dec0",
+      "file": "motions/ref_qin2025_corner-arc-pulse-study/v1.json",
+      "fileSHA256": "a2f621e39dac3155137bf4d4d57e6335e7d6fb9d8e3275993ad1c48f353f3a34",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_runup-hurdle-study",
+      "assetVersion": 1,
+      "name": "秦·助跑趋步与前空翻预压",
+      "duration": 2.3,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "c67975d8574cde09eeda62f5820b16faa2de66288e7ea2b2377fb36fb4d050ae",
+      "file": "motions/ref_qin2025_runup-hurdle-study/v1.json",
+      "fileSHA256": "27ef5b838a3cd6f3abe7ca703e2c49d82335f5b4c0a5f3ffe64bcdd4431a1169",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "prep_roundoff_alternating_run",
+      "assetVersion": 1,
+      "name": "踺子前助跑 · 低位交替摆臂（示意）",
+      "duration": 1.9,
+      "role": "run-up-reference",
+      "recommended": false,
+      "payloadSHA256": "433f0413db006f66ecab760f6111a2179a9964d6b2cabba4254295a24bbee165",
+      "file": "motions/prep_roundoff_alternating_run/v1.json",
+      "fileSHA256": "9f56013cb7c79ea1418b5386c23da9659085309b834d2324d699950c82271e0c",
+      "quality": "reference-template",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_post720_arm-cross-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 单臂送出、交叉步与胸前后展",
+      "duration": 2.65,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "b221be4d3cb72d7cb30038faf35b7fae0530d567d0aa0bc655788de2afbcc05b",
+      "file": "motions/ref_qin2025_post720_arm-cross-material/v1.json",
+      "fileSHA256": "f4b8d6bce97be747a497f93567bbbef2d131650fb6c215cbdbe530114bc68659",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_post720_point-ring-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 点步沉起、转背环臂与侧点",
+      "duration": 3.1,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "af60af60a3f8d19bafe1a073b78bcc21d6135d2781c750654a60dea748493a9c",
+      "file": "motions/ref_qin2025_post720_point-ring-material/v1.json",
+      "fileSHA256": "dd6eda7b1142250563c108cfb6018c62e1e033b8b01ddb78ea249f403b375f41",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_kneel-rise-waist-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 跪坐起髋、转向收腰",
+      "duration": 2,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "6993198624b7aee47d32621f99a64071c764b03c9b6761824d2f9b0534af402e",
+      "file": "motions/ref_qin2025_kneel-rise-waist-material/v1.json",
+      "fileSHA256": "86272b98c26e08f766f40a3d9193e12e0c026c6d770e601ace402223ec2817de",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_hand-support-side-extension-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 前置踏脚、手撑与低侧弓步",
+      "duration": 2.2,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "d316f945f02db6372183f28482a4a56e6244c227c79f636bb5f227acdb3fa517",
+      "file": "motions/ref_qin2025_hand-support-side-extension-material/v1.json",
+      "fileSHA256": "03ae2bde926ea83ee3f98e535b00304b130cc169d5c4e346c879f7d5f9b14b63",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_low-crouch-arm-preparation-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 低侧弓步展臂与转前收臂",
+      "duration": 2,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "606b636359cebfee08d7f36348200d0d36ed5d6e3fecc76c84ffca38a2703889",
+      "file": "motions/ref_qin2025_low-crouch-arm-preparation-material/v1.json",
+      "fileSHA256": "be7d614af918e0eb112e69f60091ca59765b753da6f6dab9c20762c5a1a743da",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_rise-cross-step-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 高臂交叉步、展臂转向与沉膝",
+      "duration": 3.2,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "8fabb6c4fab66a36d20ce900ae74dfe80d76c4bd13b41af409bbe84ef7540ffc",
+      "file": "motions/ref_qin2025_rise-cross-step-material/v1.json",
+      "fileSHA256": "6b77178d008e7d5a65017a7e5b5b7c22c1697b0dae70fe67ea1d26a1b694603e",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_corner-back-leg-set-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 屈腿后摆、收脚与高臂定势",
+      "duration": 2.6,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "9aa961d32635bdd3feda3cc71fc6300bfc8e3bd2e9f4930fcfe5a3a0fe4fc347",
+      "file": "motions/ref_qin2025_corner-back-leg-set-material/v1.json",
+      "fileSHA256": "d4b2fb504d76c1c1dacd7e87786bb4a88a5691f6f526722fe4a44186be1a4495",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_final-kneeling-lunge-material",
+      "assetVersion": 1,
+      "name": "秦·素材细拆 跪起伸臂与低弓步定势",
+      "duration": 1.75,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "ad71646f61e113e1f11edd93eb40ccdbc21466277a78372f8e5e33f233a33dc5",
+      "file": "motions/ref_qin2025_final-kneeling-lunge-material/v1.json",
+      "fileSHA256": "c840537439bfb6250b17219fd839c9c4baac8cc54a26d5998e125309f9f90bcf",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_opening-events-material",
+      "assetVersion": 1,
+      "name": "秦·续补 开场交叉行进、展臂环绕与前指",
+      "duration": 4.8,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "5bab245c056cddda9341e8df3e99c201cc296974974b8b2649214e5cbf753c26",
+      "file": "motions/ref_qin2025_opening-events-material/v1.json",
+      "fileSHA256": "1c23ccbfa74887dc7e12a6420a876b2da768ae27a32ecbdf114a3cc4e7f7816f",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_opening-hold-material",
+      "assetVersion": 1,
+      "name": "秦·续补 前指与侧后臂造型保持",
+      "duration": 2.9,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "17c515db7e3b01604b37990857ee0cd8d2a086c76ba9ad7866f029c106f8ec9b",
+      "file": "motions/ref_qin2025_opening-hold-material/v1.json",
+      "fileSHA256": "000a61df95b12308175a0a5f3c4d7674cc27d6e9159dacf73cc1eff43a163282",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_opening-release-material",
+      "assetVersion": 1,
+      "name": "秦·续补 出前指造型、侧展与收臂转身",
+      "duration": 0.4,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "007426e9cb9a3a80a94011f318ba5c7e8b421d61873db38db561438b288619e6",
+      "file": "motions/ref_qin2025_opening-release-material/v1.json",
+      "fileSHA256": "53b00ef38f03b18e0000852adb2828307d48163ee6daf4fd431b9d79bf1e1d1b",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_first-source-run-material",
+      "assetVersion": 1,
+      "name": "秦·续补 首串低摆臂交替助跑与趋步",
+      "duration": 1.9,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "481fd0531538080f1ee2431bb1a86813765752860e94feb223bba00ba8194c94",
+      "file": "motions/ref_qin2025_first-source-run-material/v1.json",
+      "fileSHA256": "92bcf983fb048aeb7a12968b99bb2def1f28ddba1eb86864f81a5c06208e0d6b",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_first-landing-recovery-material",
+      "assetVersion": 1,
+      "name": "秦·续补 首串落地屈膝回升与展臂",
+      "duration": 0.5,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "3ccf4c4a5d40edee0b6f0401491e077c63438fd0e158ffe9f94fc4fefcd1cad7",
+      "file": "motions/ref_qin2025_first-landing-recovery-material/v1.json",
+      "fileSHA256": "33b60dc08c05542027f9d7e95cd68aeb1146f593b606611d8d68687006c4bf07",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_held-turn-preparation-material",
+      "assetVersion": 1,
+      "name": "秦·续补 高举腿转体前的交叉步与提腿",
+      "duration": 0.93,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "83501eee8af0ea548b855591a7e1f38b4e0f9955eed381084448d94c63286c9c",
+      "file": "motions/ref_qin2025_held-turn-preparation-material/v1.json",
+      "fileSHA256": "af0c5883dd158e7854d8c764c72987a6e91fe6bdb306187e1cf59d4847cafd4a",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_arm-step-preparation-material",
+      "assetVersion": 1,
+      "name": "秦·续补 提膝落步与高臂胸前绕手",
+      "duration": 0.4,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "20380f0468b94779f2ccf90fa39213b39f89fff624f736cbae64c2b9835fd99f",
+      "file": "motions/ref_qin2025_arm-step-preparation-material/v1.json",
+      "fileSHA256": "c7a48d281709c8432662d8d8f73ce2388d1b2167b022515870a2f8e8d057e09b",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_overhead-portdebras-material",
+      "assetVersion": 1,
+      "name": "秦·续补 环臂后展、收脚提踵与向前落步",
+      "duration": 0.75,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "61bb3011983e2dcfcf3f9d85a4556c08853184e909a6cda77d74337c517bd21c",
+      "file": "motions/ref_qin2025_overhead-portdebras-material/v1.json",
+      "fileSHA256": "80aa4b658b35701131be1beaacb82d1bb029b5a36cca0e1a9307258704662ab6",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_between-jumps-walk-material",
+      "assetVersion": 1,
+      "name": "秦·续补 低臂交替行进与前踢开臂",
+      "duration": 1.2,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "5395d9c8ec6b714b65c2de0c7cc5b67c8dbeb9d7258969ff78d2d85dbcd1ec94",
+      "file": "motions/ref_qin2025_between-jumps-walk-material/v1.json",
+      "fileSHA256": "f327781d169aa535d85d68cb5b755046203a4dfaf70e084d164bd7c46d5bdd60",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_popa-preparation-material",
+      "assetVersion": 1,
+      "name": "秦·续补 分腿跳360前的下蹲转向与摆臂",
+      "duration": 0.63,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "999a2f4efb95b702e1896ce8ef26008d079000e67366a827647ad5f3e1371e60",
+      "file": "motions/ref_qin2025_popa-preparation-material/v1.json",
+      "fileSHA256": "13f05b90517d9e54fc890e9d3dea25999d640176067929530e5aa9a2e612b742",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_popa-recovery-material",
+      "assetVersion": 1,
+      "name": "秦·续补 分腿跳落地后的展臂上举与屈肘",
+      "duration": 0.95,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "60746b7f973e8e14fe260837eb03f65e14945130d08c6e821b660e81a35ac6e8",
+      "file": "motions/ref_qin2025_popa-recovery-material/v1.json",
+      "fileSHA256": "4abcd22c1890a53ed60a77d45ada7d0955404e72087cd336507a69c36876d657",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_last-source-run-material",
+      "assetVersion": 1,
+      "name": "秦·续补 末串收脚起跑、加速与趋步前送",
+      "duration": 2.65,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "606a872d678f0cf05f90f694045ee88957da108f0deeb5d78f70d4b06de14732",
+      "file": "motions/ref_qin2025_last-source-run-material/v1.json",
+      "fileSHA256": "d65a35162a2cc611135c4c159456b1bc9e6c192c286ebe8b6a63459dbca16de9",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_last-landing-armline-material",
+      "assetVersion": 1,
+      "name": "秦·续补 末串落地伸膝、单臂上举与行进",
+      "duration": 2.5,
+      "role": "decorative-reference",
+      "recommended": false,
+      "payloadSHA256": "4ad5ae21550882ee4d121a262cdd77fbbe06b349dbc674ebc83cae7dcc03b947",
+      "file": "motions/ref_qin2025_last-landing-armline-material/v1.json",
+      "fileSHA256": "765c9e37f215546580d3c420ef1d20c8e92312fa3dc430ed4eaaa029b3853bfd",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_late-link-steps-material",
+      "assetVersion": 1,
+      "name": "秦·续补 后弓跳后轻步、屈膝与高臂小弹跳",
+      "duration": 1.3,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "e377423197c7c83415fc5c98c66d14c67f2240202afad3cbe67558fc5456c98e",
+      "file": "motions/ref_qin2025_late-link-steps-material/v1.json",
+      "fileSHA256": "259b61b64e720589835804f75bf6f79bc2d80c1a8cbb8ea23cf5b8fd8127efd4",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_switch-ring-approach-material",
+      "assetVersion": 1,
+      "name": "秦·续补 轻弹落步与交换腿结环前连接跑步",
+      "duration": 1.35,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "ecb73f5a94724c6d3de31786fe2fd105d1494dfcba5365bec95f57c25b40e0e2",
+      "file": "motions/ref_qin2025_switch-ring-approach-material/v1.json",
+      "fileSHA256": "91a3c36cc42d76029183df6200f6d296796303cd96d31e07b0215ca225dd3bf3",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_floor-entry-events-material",
+      "assetVersion": 1,
+      "name": "秦·续补 收臂转向、单手下地与侧坐转跪",
+      "duration": 3,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "e3e106adcd0ecc30b6240531ad805b3ad86aa6a8c2ab7ac706bbc66641c5fc41",
+      "file": "motions/ref_qin2025_floor-entry-events-material/v1.json",
+      "fileSHA256": "805e6df49afafe8c9eb1765bd73b9416997d72c204a9219d1ea626d6ee118fd2",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_kneeling-backbend-events-material",
+      "assetVersion": 1,
+      "name": "秦·续补 跪姿后弯、双手支撑转侧与回跪",
+      "duration": 2.3,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "d7990854f2cdbe5c3ca95afd87ecaa944d3bf5a5e1d9a3fd6102344663f7fb39",
+      "file": "motions/ref_qin2025_kneeling-backbend-events-material/v1.json",
+      "fileSHA256": "a82bdf002724d08cf1ea38244b6a0ab568ff7835633de8f24880050144089adb",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_low-turn-exit-events-material",
+      "assetVersion": 1,
+      "name": "秦·续补 蹲转后的高臂、侧坐收腿与起身",
+      "duration": 1.75,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "f740c3a56f742641a751cc2ebc5d8781d7a2d11c6acde0162d51367c2785a20f",
+      "file": "motions/ref_qin2025_low-turn-exit-events-material/v1.json",
+      "fileSHA256": "9b53f5f9ae87208566a037bdd3cf2d368247e087ad41e94c42f689c4f9b79540",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_closing-hop-events-material",
+      "assetVersion": 1,
+      "name": "秦·续补 交换腿结环落地后的轻跳落跪",
+      "duration": 0.95,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "f959644bc841d9343696fa59c6a3e4bea5aaa3b9cb385f2daca9d5941ce02e74",
+      "file": "motions/ref_qin2025_closing-hop-events-material/v1.json",
+      "fileSHA256": "958a855bfd42ac3e6586b89594b5ad82852d8bf7cfac965aae15c028843bcf96",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_closing-floor-entry-events-material",
+      "assetVersion": 1,
+      "name": "秦·续补 跪地前俯、单手侧撑与侧坐回跪",
+      "duration": 1.35,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "ae53f32f5f48843920d25110d6401c8bded084f53ccbb7d0c02a7e0a0cf7720a",
+      "file": "motions/ref_qin2025_closing-floor-entry-events-material/v1.json",
+      "fileSHA256": "faa35d5dc32fdfe64d58b9e51117de6ba81b3ebf33bb4a8b8ee6904f319d9643",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_opening-events-material",
+      "assetVersion": 2,
+      "name": "秦·开场复核 横胸手势—圆臂—侧抬腿",
+      "duration": 4.8,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "3c4949abc97c8a758d80568aac56e72e841bbb87cd51c135eea07490fcfb2841",
+      "file": "motions/ref_qin2025_opening-events-material/v2.json",
+      "fileSHA256": "fd1213f944bb95ea1242955a73cfcca6b5179ebe78cedbabef94beb26e346bf4",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_opening-hold-material",
+      "assetVersion": 2,
+      "name": "秦·开场复核 宽站横胸定势与释放",
+      "duration": 2.9,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "cd998e820d5fc712a850a86779394c24739fb1829713c67b9c586bbdd802480b",
+      "file": "motions/ref_qin2025_opening-hold-material/v2.json",
+      "fileSHA256": "5d797ea32088199b96bc55d7c5bd47b69d238073398e2443a2bd61949cccbaa0",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_opening-release-material",
+      "assetVersion": 2,
+      "name": "秦·开场复核 展臂转向接快速舞句",
+      "duration": 0.4,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "ae56b3019ce378b672200b8caad7f6294266672446a302aaa44eb1cc2a19210f",
+      "file": "motions/ref_qin2025_opening-release-material/v2.json",
+      "fileSHA256": "d22edbdc5d8a18709f309ba881b74ac16d104b1e605fdb8f48347e255dd59dcd",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_pulse-point-study",
+      "assetVersion": 2,
+      "name": "秦·俯身复核 后坐前送—斜前伸臂—收臂起跑",
+      "duration": 3,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "9d642aa61e364a1c3378ebd273f2f290561087c32ba70c6344cc1512feaf2b4c",
+      "file": "motions/ref_qin2025_pulse-point-study/v2.json",
+      "fileSHA256": "09ff37e85cec2a9beaff6233bd6dbc019954876663edf7bb9a35ca15915509bd",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_first-source-run-material",
+      "assetVersion": 2,
+      "name": "秦·衔接复核 收臂起跑与低摆臂趋步",
+      "duration": 1.9,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "246b8333da93775972f9a266008326b079ba5f306d455f66f099c08498ca25a3",
+      "file": "motions/ref_qin2025_first-source-run-material/v2.json",
+      "fileSHA256": "284767843e33aa73da4fd6509aa7f5fceefd60d4d0c2a600c189c5e2640500c2",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_first-landing-recovery-material",
+      "assetVersion": 2,
+      "name": "秦·衔接适配 首串落地屈膝回升与展臂",
+      "duration": 0.5,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "1aaae833683882107720d1de0461d0420d3e9887a151693773052a58f80187aa",
+      "file": "motions/ref_qin2025_first-landing-recovery-material/v2.json",
+      "fileSHA256": "4035a6eec0425e6af76f7d0f7eededcb8a986bc44fd4201a32bb36a801836714",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_post720_arm-cross-material",
+      "assetVersion": 2,
+      "name": "秦·衔接适配 素材细拆 单臂送出、交叉步与胸前后展",
+      "duration": 2.65,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "dc88853c848f3cabc16776bc6e8b117bcd4fa9f40ec44e7d11349f266d55776d",
+      "file": "motions/ref_qin2025_post720_arm-cross-material/v2.json",
+      "fileSHA256": "776cb529ee5de00dc90c4b22d24a289bf2277d803e8b5515980e9e2bfba1c7b8",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_last-landing-armline-material",
+      "assetVersion": 2,
+      "name": "秦·衔接适配 末串落地伸膝、单臂上举与行进",
+      "duration": 2.5,
+      "role": "decorative-reference",
+      "recommended": true,
+      "payloadSHA256": "4d29efa2439c0895e615a181411df8d118a6d591d41aab24620bc3f6af6aa430",
+      "file": "motions/ref_qin2025_last-landing-armline-material/v2.json",
+      "fileSHA256": "32de2d630302290c14a1b2047990cc42bb1857c4fa1ea7cc32b0b6d51da11207",
+      "quality": "source-study",
+      "kind": "decorative"
+    },
+    {
+      "assetId": "ref_qin2025_late-jump-d32",
+      "assetVersion": 1,
+      "name": "秦·尾跳 双屈腿后弓转向（编号待确认）",
+      "duration": 1,
+      "role": "technical-reference",
+      "recommended": true,
+      "payloadSHA256": "f254e74f6595c5510b3ea6696958e7074933add4ebb88fad2518926dd279e4c4",
+      "file": "motions/ref_qin2025_late-jump-d32/v1.json",
+      "fileSHA256": "e6aa9b06c2b6156fc6eb2377aa5e9ac85e091299fa6ebf71fb10a4f1e9da6f4b",
+      "quality": "reference-template",
+      "kind": "technical"
+    },
+    {
+      "assetId": "ref_qin2025_switch-ring-d32",
+      "assetVersion": 1,
+      "name": "秦·尾跳 交换腿结环（源时序试作）",
+      "duration": 0.55,
+      "role": "technical-reference",
+      "recommended": true,
+      "payloadSHA256": "ed87cceb49f9348fbeb8c611197938323ce0c75b1198adffddafb615132f1105",
+      "file": "motions/ref_qin2025_switch-ring-d32/v1.json",
+      "fileSHA256": "a58d766ef1e352bcb1886facfc9f4d6abc33b4f12cc1d761decc433b25c4cc93",
+      "quality": "reference-template",
+      "kind": "technical"
+    }
+  ],
+  "fileHashNormalization": "lf"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "scoring_regression",
+    "code": 0,
+    "summary": "{\"passed\":42,\"failed\":0}"
+  },
+  {
+    "name": "routine_regression",
+    "code": 0,
+    "summary": "{\"passed\":62,\"failed\":0}"
+  },
+  {
+    "name": "motion_plan",
+    "code": 0,
+    "summary": "17 motion tests passed"
+  },
+  {
+    "name": "real_routines",
+    "code": 0,
+    "summary": "12 reference-routine checks passed"
+  },
+  {
+    "name": "choreography",
+    "code": 0,
+    "summary": "{\"passed\":19,\"failed\":0}"
+  },
+  {
+    "name": "asset_expansion",
+    "code": 0,
+    "summary": "{\"passed\":14,\"failed\":0}"
+  },
+  {
+    "name": "basic_skills",
+    "code": 0,
+    "summary": "{\"passed\":16,\"failed\":0}"
+  },
+  {
+    "name": "salto_turn_assets",
+    "code": 0,
+    "summary": "{\"passed\":25,\"failed\":0}"
+  },
+  {
+    "name": "final_assets",
+    "code": 0,
+    "summary": "{\"passed\":30,\"failed\":0}"
+  },
+  {
+    "name": "release_readiness",
+    "code": 0,
+    "summary": "{\"passed\":4,\"failed\":0}"
+  },
+  {
+    "name": "performance_replay",
+    "code": 0,
+    "summary": "{\"passed\":31,\"failed\":0}"
+  },
+  {
+    "name": "creative_tools",
+    "code": 0,
+    "summary": "{\"passed\":41,\"failed\":0}"
+  }
+]

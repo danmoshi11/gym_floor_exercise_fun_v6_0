@@ -1,0 +1,152 @@
+{
+  "source": {
+    "fileName": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+    "sha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+    "duration": 101.517642,
+    "start": 88.9,
+    "end": 89.9,
+    "method": "manual-source-frame-review-and-authored-FK-keyframes",
+    "professionalReview": false,
+    "sourceFidelityApproved": false,
+    "observed": "观察到提膝起跳、双屈腿后弓、腾空转向和伸腿落地；不将原片短暂的前侧屈腿直接认定为鹿结环。",
+    "inferred": "单机位存在腿部遮挡与运动模糊；髋高、左右分配、轴向转角及后弓幅度为3D示意推断。羊跳/鹿结环编号仍待确认；刚性胸腹不能复现脊柱曲线。"
+  },
+  "assets": [
+    {
+      "assetId": "ref_qin2025_late-jump-d32",
+      "sourceRange": [
+        88.9,
+        89.9
+      ],
+      "observed": "观察到提膝起跳、双屈腿后弓、腾空转向和伸腿落地；不将原片短暂的前侧屈腿直接认定为鹿结环。",
+      "inferred": "单机位存在腿部遮挡与运动模糊；髋高、左右分配、轴向转角及后弓幅度为3D示意推断。羊跳/鹿结环编号仍待确认；刚性胸腹不能复现脊柱曲线。",
+      "frames": [
+        {
+          "time": 0,
+          "sourceTime": 88.9,
+          "status": "adapted-existing-neighbor-endpoint",
+          "label": "保持既有邻接姿态"
+        },
+        {
+          "time": 0.17,
+          "sourceTime": 89.07,
+          "status": "source-observation-with-depth-inference",
+          "label": "落步、沉膝蓄力"
+        },
+        {
+          "time": 0.32,
+          "sourceTime": 89.22,
+          "status": "source-observation-with-depth-inference",
+          "label": "单侧提膝、两臂上摆"
+        },
+        {
+          "time": 0.45,
+          "sourceTime": 89.35,
+          "status": "source-observation-with-depth-inference",
+          "label": "起跳伸髋并开始转向"
+        },
+        {
+          "time": 0.58,
+          "sourceTime": 89.48,
+          "status": "source-observation-with-depth-inference",
+          "label": "前侧屈腿与后侧收腿、头胸后展"
+        },
+        {
+          "time": 0.67,
+          "sourceTime": 89.57,
+          "status": "source-observation-with-depth-inference",
+          "label": "双腿后屈、后弓与转背峰值"
+        },
+        {
+          "time": 0.76,
+          "sourceTime": 89.66,
+          "status": "source-observation-with-depth-inference",
+          "label": "转背后开始开髋伸腿"
+        },
+        {
+          "time": 0.88,
+          "sourceTime": 89.78,
+          "status": "source-observation-with-depth-inference",
+          "label": "下降伸腿、两臂侧开"
+        },
+        {
+          "time": 0.96,
+          "sourceTime": 89.86,
+          "status": "source-observation-with-depth-inference",
+          "label": "屈膝落地回收"
+        },
+        {
+          "time": 1,
+          "sourceTime": 89.9,
+          "status": "adapted-existing-neighbor-endpoint",
+          "label": "保持既有邻接姿态"
+        }
+      ]
+    },
+    {
+      "assetId": "ref_qin2025_switch-ring-d32",
+      "sourceRange": [
+        92.55,
+        93.1
+      ],
+      "observed": "前摆腿和真正的结环峰值分开；交换腿后出现前腿伸展、后膝屈曲、头胸后仰，再打开落地。",
+      "inferred": "保留已有1.305实例，不认定180度劈叉或结环承认质量；刚性躯干的后仰是曲线替代示意，深度和左右分配来自人工推断。",
+      "frames": [
+        {
+          "time": 0,
+          "sourceTime": 92.55,
+          "status": "adapted-existing-neighbor-endpoint",
+          "label": "保持既有邻接姿态"
+        },
+        {
+          "time": 0.035,
+          "sourceTime": 92.585,
+          "status": "source-observation-with-depth-inference",
+          "label": "前摆腿结束、腾空交换启动"
+        },
+        {
+          "time": 0.09,
+          "sourceTime": 92.64,
+          "status": "source-observation-with-depth-inference",
+          "label": "两腿前后交换"
+        },
+        {
+          "time": 0.165,
+          "sourceTime": 92.715,
+          "status": "source-observation-with-depth-inference",
+          "label": "交换后前腿伸展、后膝屈向头侧"
+        },
+        {
+          "time": 0.24,
+          "sourceTime": 92.79,
+          "status": "source-observation-with-depth-inference",
+          "label": "结环峰值：前后劈开、后腿屈曲与头胸后展"
+        },
+        {
+          "time": 0.305,
+          "sourceTime": 92.855,
+          "status": "source-observation-with-depth-inference",
+          "label": "解除结环、后腿伸出"
+        },
+        {
+          "time": 0.375,
+          "sourceTime": 92.925,
+          "status": "source-observation-with-depth-inference",
+          "label": "前腿先下落、两臂回收"
+        },
+        {
+          "time": 0.465,
+          "sourceTime": 93.015,
+          "status": "source-observation-with-depth-inference",
+          "label": "屈膝缓冲并接后续落跪舞句"
+        },
+        {
+          "time": 0.55,
+          "sourceTime": 93.1,
+          "status": "adapted-existing-neighbor-endpoint",
+          "label": "保持既有邻接姿态"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "steps": [
+    {
+      "name": "01 delayed JSON pack never publishes partial cards or invalidates embedded playback",
+      "passed": true
+    },
+    {
+      "name": "02 404 pack exposes retry while old draft, score reports and music remain usable",
+      "passed": true
+    },
+    {
+      "name": "03 retry commits a complete pack and leaves the current project unchanged",
+      "passed": true
+    },
+    {
+      "name": "04 checksum failure stays atomic and never replaces saved animation",
+      "passed": true
+    },
+    {
+      "name": "05 formal example and its own hover previews work without reference pack requests",
+      "passed": true
+    },
+    {
+      "name": "06 CRLF JSON responses pass integrity checks without changing existing drafts",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "browser": "131.0.6778.204",
+  "passed": 6
+}

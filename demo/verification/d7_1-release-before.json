@@ -1,0 +1,77 @@
+{
+  "scope": "D7 release audit: transport, boundaries, metadata, identity and malformed-plan recovery",
+  "sourceIds": [
+    "chiles2024",
+    "chilesShoulders",
+    "hernandez2016",
+    "carey2024"
+  ],
+  "startedAt": "2026-12-02T12:42:22.228Z",
+  "steps": [
+    {
+      "name": "actual handspring profile names appear in the variant selector",
+      "status": "failed",
+      "message": "3.105b"
+    },
+    {
+      "name": "unknown saved variants remain visibly selected and export unchanged",
+      "status": "failed",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'unavailable'\n- 'custom-variant/<retained>'\n"
+    },
+    {
+      "name": "remove music then export does not resurrect the previous metadata",
+      "status": "failed",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "an invalid replacement music file clears the active-loaded status",
+      "status": "failed",
+      "message": "The expression evaluated to a falsy value:\n\n  assert(/未加载|未载入|请重新选择/.test(await page.locator('#motionAudioStatus').textContent()))\n"
+    },
+    {
+      "name": "closing at the end of a tail gap cannot jump back to the previous skill",
+      "status": "failed",
+      "message": "The expression evaluated to a falsy value:\n\n  assert(Math.hypot(near.position.x-end.position.x,near.position.z-end.position.z)<.01)\n"
+    },
+    {
+      "name": "malformed plan open failure leaves no modal or changed document",
+      "status": "failed",
+      "message": "Expected values to be strictly equal:\n\n1 !== 0\n"
+    },
+    {
+      "name": "play pause seek view changes and rate use one audio clock",
+      "status": "passed"
+    },
+    {
+      "name": "3D editing preserves E reports, fault instances and stored history",
+      "status": "passed"
+    },
+    {
+      "name": "history mode keeps editor controls read-only",
+      "status": "passed"
+    },
+    {
+      "name": "narrow-screen layout can reach and play the stage",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Original procedural choreography, not athlete motion capture.",
+    "64 assets implemented; individual variants and professional review are incomplete.",
+    "Existing skill mapping is 132 of 132.",
+    "Step contact is schematic, not physically solved foot locking.",
+    "Test audio is synthesized; video is silent."
+  ],
+  "sourceHashes": {
+    "motion_plan.js": "36f6ef97c1adec46a69b46deb34f2b638599bfa59aa15ac9b6b99ae8b56192af",
+    "motion_workbench.js": "c255eb9acc14376d6581caa6272ed951528db070cc16b9c735e507669d73b0f1"
+  },
+  "videoClockOrigin": 1796215342671,
+  "summary": {
+    "passed": 4,
+    "failed": 6,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-02T12:42:33.492Z"
+}

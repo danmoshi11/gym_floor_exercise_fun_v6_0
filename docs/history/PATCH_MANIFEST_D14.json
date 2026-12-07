@@ -1,0 +1,352 @@
+{
+  "base": "D13 / v2.5.0",
+  "target": "D14 / v2.6.0",
+  "format": "changed-files-only",
+  "requires": "Complete D13 project, not original GitHub version",
+  "removedFiles": [],
+  "files": [
+    {
+      "path": "ASSET_COVERAGE.md",
+      "operation": "modified",
+      "d13Sha256": "be9713d05ec2477d45238f715d87a9b96759bd96c71493eaae8d8f5cb2645995",
+      "sha256": "0f8af90566d2695e236dea74cd88330591567b6300f6a1c64c445ef95e1bd9af",
+      "bytes": 24639
+    },
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "operation": "modified",
+      "d13Sha256": "b4ab54fdbbae095b26fe43658a7e2629507f95ef91183e918695d5739ff6743f",
+      "sha256": "9e880f8e25013894818bf7c5a7df02fffee36c62e23e5759986c5ab9a673f46b",
+      "bytes": 22429
+    },
+    {
+      "path": "QIN_XINYI_2025_VIDEO_BREAKDOWN.md",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "9e086f9de229d0f257a15461f37572424d716973842261a5db6f58cc72baf6ae",
+      "bytes": 7831
+    },
+    {
+      "path": "UPDATE_D14_REFERENCE_PROJECT.md",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "2d61c8196c29e32edc27e3f83d2874438504ea226e5c25080e32b5e258587f62",
+      "bytes": 8471
+    },
+    {
+      "path": "choreography_editor.js",
+      "operation": "modified",
+      "d13Sha256": "2059a093a410e7472a41167e2956ee1cbdbcbe89c33f3b944916fab4bbeea1a9",
+      "sha256": "a7e95ef596a38dd9527636108a0232ce56bdb19764dd27346c3b50c80e793142",
+      "bytes": 19652
+    },
+    {
+      "path": "demo/README.md",
+      "operation": "modified",
+      "d13Sha256": "71bdcccfdfc4fca6acb8d11eb1dccb8bb6bbfc1213954e8ac5d91531d954ee91",
+      "sha256": "ce3c092d45a31eb5912deaed734f375eaa28677c8d511187eb336dc7e2cb122e",
+      "bytes": 23833
+    },
+    {
+      "path": "demo/continuity-flow.cjs",
+      "operation": "modified",
+      "d13Sha256": "b91a87a9734a47ec2e6335ec26fdfe415fdd26b82574eae1e02cb8ac4d84903b",
+      "sha256": "36aea272668fbed7172897f5b4bec09897e82c4e6630b5239698fc250bf8fd3f",
+      "bytes": 29186
+    },
+    {
+      "path": "demo/creative-flow.cjs",
+      "operation": "modified",
+      "d13Sha256": "b3b942bc6d452fb9b3fa4e421512a3b7fa82371a8483f66249a697337ad7d1b4",
+      "sha256": "da4de75997719bdee4d26a2b428c04524a98fd992f131db9cd039e0c13759073",
+      "bytes": 26428
+    },
+    {
+      "path": "demo/package.json",
+      "operation": "modified",
+      "d13Sha256": "1e9eff9486c7cf67366669ddde973ad9f9b6c6a632a0e319730d9e12b7cb3333",
+      "sha256": "933f0107815d698e9edbd4019c4992b0f44660f351c13a0f6005923efbb43700",
+      "bytes": 2687
+    },
+    {
+      "path": "demo/project-assets-flow.cjs",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "ff49fa1d821f275a5f4170fb97444ec3bac33d6f8d3093290395cf4146b8755d",
+      "bytes": 24517
+    },
+    {
+      "path": "demo/qin-reference-preview.cjs",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "41d7a63ebed54cbd0725657fe87032784a3ee4df48cd8294db58b803c9d0d64d",
+      "bytes": 7228
+    },
+    {
+      "path": "demo/verification/d14-baseline-recovery.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "90b54dfe316937e15f99e3ea08903eba8f7d9c95d5ad0377117ea0b952237373",
+      "bytes": 2053
+    },
+    {
+      "path": "demo/verification/d14-continuity-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "31f0f93d5e85984d1172b08d4729c7aa042d1712a92fac4ffcf59bd7ddc00055",
+      "bytes": 5919
+    },
+    {
+      "path": "demo/verification/d14-coverage-audit-regression.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "6e5d591876df600120157207bedf131b87b5efd53a5d6d6033042613b9cbed4c",
+      "bytes": 166
+    },
+    {
+      "path": "demo/verification/d14-creative-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "3e3400f7b0401da53c889b7c66975760c67a55a7fe7ea17b3f3b7a5f1f53cb69",
+      "bytes": 4579
+    },
+    {
+      "path": "demo/verification/d14-editor-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "eb52c28d5116d450e5095c332e363781889fa7a0d7c43950d129a873d672b975",
+      "bytes": 8357
+    },
+    {
+      "path": "demo/verification/d14-full-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "45abcf8c9facd4565dba0400fc6a37f9f428c46db5afaa41421b143538bfc50b",
+      "bytes": 8647
+    },
+    {
+      "path": "demo/verification/d14-logic-results.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "ce22609d54d83dd5b419063ccf06a57048c9d8f06cbaec00ada76ba2e6811202",
+      "bytes": 4142
+    },
+    {
+      "path": "demo/verification/d14-main-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "ceeb94f229627808343a390e069e167aaa8f7a2f0ab0c990786e45129e110230",
+      "bytes": 6366
+    },
+    {
+      "path": "demo/verification/d14-motion-audit.txt",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "fd9325cfa946a9ff14083c3a46ea34d79a2a34b3b8124b6f2c3fc06bc05d91fb",
+      "bytes": 57
+    },
+    {
+      "path": "demo/verification/d14-performance-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "1c0f29cb64b2a5daef178a67b633f2d6e4f936cf1b468181cc6a43798fd5a0fa",
+      "bytes": 3827
+    },
+    {
+      "path": "demo/verification/d14-reference-preview-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "e8b77cb99c713316ac7e5f3bf8d4329f22206a27afc44613d711e0550e6df9b8",
+      "bytes": 4384
+    },
+    {
+      "path": "demo/verification/d14-release-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "b514cbb69edbb0fe1f968bbb195b3141bfb5fe4875154b6831cd1e18e6f6db2b",
+      "bytes": 2308
+    },
+    {
+      "path": "demo/verification/d14-resolved-test-failures.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "d08208995e730999a5a2594121399c410de2339d5526a739e395f303b6990c11",
+      "bytes": 3188
+    },
+    {
+      "path": "demo/verification/d14-review-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "34bbca976cc0bc20fe6de59b76407e9685e16118e6796c3b58d96b3f2bdb3747",
+      "bytes": 4847
+    },
+    {
+      "path": "demo/verification/d14-self-check.txt",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "00583dc07984be17acaa752131dc1daf234d47f7b843d5a79e80b782e0e056af",
+      "bytes": 1213
+    },
+    {
+      "path": "demo/verification/d14-validation-summary.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "23e71efa0ad3525d547264abacca03a9f6b22fdb4f67752e9129c07049917977",
+      "bytes": 18361
+    },
+    {
+      "path": "demo/verification/d14-walking-browser.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "2d6beadc17952b7d0555ccdcedda02c0a9c093454cb4ae8c729e2eab3ef51e23",
+      "bytes": 4989
+    },
+    {
+      "path": "examples/d14/README.md",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "6689920dfc5551cb600658601a1cc9e4ff9d3659224efee91b076da9206affaa",
+      "bytes": 1267
+    },
+    {
+      "path": "examples/d14/d14-portable-demo.gymproject",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "27ea6ad814f86231744cb3ffb3ad5f3465765f12e315f3b8567d868fa107aefb",
+      "bytes": 2596894
+    },
+    {
+      "path": "examples/d14/qin-reference-library.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "80d5daa95916fd6831e74612cce15399511820c57688953044cd14dfcadde06c",
+      "bytes": 246439
+    },
+    {
+      "path": "examples/d14/qin-reference-study-routine.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "a3023143c45a4f4b0959320d5d5e9541cc1ec3e9eb73a85d8ada5a37a982e440",
+      "bytes": 325139
+    },
+    {
+      "path": "examples/d14/qin-source-timeline.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "4a0a6afe748c06588a2ced28624b694529a9c8a24b5dafb75a5e1354b974febf",
+      "bytes": 9633
+    },
+    {
+      "path": "examples/d14/walk-cross.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "fdc1e6144a73a065ceead450164335f9fe93fda5577152bc967ea0ac6d566ec5",
+      "bytes": 23777
+    },
+    {
+      "path": "examples/d14/walk-prance.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "f46cd220cec1d3ff56b0a8caa2d575e801c9103d2ce39fccd062a8746f1a737d",
+      "bytes": 23213
+    },
+    {
+      "path": "examples/d14/walk-soft.json",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "8386100493cc1227b7aaab58193d447de1ae359dec405e96184d01a7995ecb7a",
+      "bytes": 23170
+    },
+    {
+      "path": "index.html",
+      "operation": "modified",
+      "d13Sha256": "a1e7a041accbb3fb9d3a4dbd620315989faaa22690566ecc80c2cded7e003a95",
+      "sha256": "c6627d85072ee2c0e14d47abc36f8d436be6b98019d490de855c2d8c6600242a",
+      "bytes": 126312
+    },
+    {
+      "path": "motion_rig.js",
+      "operation": "modified",
+      "d13Sha256": "2ef99bb3880fc7f5ce4bfc40591be5190fc42dbad8322a2cf8b995168ee48966",
+      "sha256": "f6cd3dd3d18977cbff32a2b8771471a4bf00d70afc6e9880917a7f3ed489fa21",
+      "bytes": 15085
+    },
+    {
+      "path": "motion_workbench.js",
+      "operation": "modified",
+      "d13Sha256": "82924523f9b1c64eef4241783ce3618bfe7eb9b6987703c6c9ee4d38d73d6a69",
+      "sha256": "4644eb1a65fe791e8764aa90c06d57508902e4d2eb9bcf99d74fa432e59b8504",
+      "bytes": 26972
+    },
+    {
+      "path": "performance_stage.js",
+      "operation": "modified",
+      "d13Sha256": "25a16d4715904280ab94e7624a9a65375cce88b2e5ce14ab8f5ca9e477021b57",
+      "sha256": "7d7ed7c1bd793ce813bb83ea24ce5dcda7186f647e2eb918f4ea8cdca8dccd6c",
+      "bytes": 24722
+    },
+    {
+      "path": "pose_studio.js",
+      "operation": "modified",
+      "d13Sha256": "179c00ad08b628981bda0fd860014bf3938712f04b312b17af0e530353976bce",
+      "sha256": "888df94628ddf2f29052da3cd14c454635f7eafde3fdb081b9961b370fb9182c",
+      "bytes": 33079
+    },
+    {
+      "path": "project_archive.js",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "f4ecbee1b13b275f17499b9ab564f444e10f623d56c6e152b11c0e55cce921a6",
+      "bytes": 3852
+    },
+    {
+      "path": "project_session.js",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "535f206424fde289dfaa5e464cec239b5fe466f0c0f1aca7e0bd88aa3097db44",
+      "bytes": 3133
+    },
+    {
+      "path": "reference_motion_assets.js",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "92970ad9d579a60fc2cc4b6e50245dceafc32456a041c9ad63e603d30a000ab3",
+      "bytes": 8350
+    },
+    {
+      "path": "routine_view.js",
+      "operation": "modified",
+      "d13Sha256": "049ddf2be399a201bec6fa722c091a4048b7c246658e75288e26c2f1881b2928",
+      "sha256": "088e5f9cb8229b17b1f6489ce170e30f5873fba326c56f2bfa37b96c30b052e4",
+      "bytes": 16556
+    },
+    {
+      "path": "scripts/audit-motion-assets.cjs",
+      "operation": "modified",
+      "d13Sha256": "26966b26848d591196c69f63912196649dcbb5eba4e3305f1f7b2b9dc31c89bf",
+      "sha256": "db05983c9c4fb29fddfcd3567835062fb55b41fae8be9a68b93c9438eb67db21",
+      "bytes": 3825
+    },
+    {
+      "path": "scripts/build-d14-examples.cjs",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "a72994d8392504783eeb6c2a86309e3014689245b8a18e0b38189db7be2b7a7c",
+      "bytes": 3997
+    },
+    {
+      "path": "tests/d14_features.cjs",
+      "operation": "added",
+      "d13Sha256": null,
+      "sha256": "210f87083f9046627a4695a48664abe70959b240ee239b11bedefc8e67bf7f95",
+      "bytes": 7079
+    },
+    {
+      "path": "travel_motion.js",
+      "operation": "modified",
+      "d13Sha256": "b906c67b8d2e251680ede6927829beb7d7c75ca4a8c3ad6b546a67192c41fdc2",
+      "sha256": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+      "bytes": 9341
+    }
+  ]
+}

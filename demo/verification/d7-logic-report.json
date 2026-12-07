@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "file": "scoring_regression.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":42,\"failed\":0}"
+    },
+    {
+      "file": "routine_regression.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":47,\"failed\":0}"
+    },
+    {
+      "file": "motion_plan.cjs",
+      "exitCode": 0,
+      "summary": "17 motion tests passed"
+    },
+    {
+      "file": "real_routines.cjs",
+      "exitCode": 0,
+      "summary": "12 reference-routine checks passed"
+    },
+    {
+      "file": "choreography.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":19,\"failed\":0}"
+    },
+    {
+      "file": "asset_expansion.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":14,\"failed\":0}"
+    },
+    {
+      "file": "basic_skills.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":16,\"failed\":0}"
+    },
+    {
+      "file": "salto_turn_assets.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":25,\"failed\":0}"
+    },
+    {
+      "file": "final_assets.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":30,\"failed\":0}"
+    }
+  ],
+  "demoSelfCheck": "28 项脚本自检通过。未执行真实浏览器演示。"
+}

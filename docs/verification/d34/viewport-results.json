@@ -1,0 +1,99 @@
+{
+  "passed": 1,
+  "independentMaterials": 2,
+  "wholeAssembly": true,
+  "rows": [
+    {
+      "id": "whole",
+      "total": 6015,
+      "outside": 0,
+      "camera": {
+        "target": [
+          0,
+          0.8,
+          0
+        ],
+        "yaw": -0.65,
+        "pitch": 0.64,
+        "zoom": 0.9041630254687498
+      }
+    },
+    {
+      "id": "d32-facing-one",
+      "total": 1515,
+      "outside": 0,
+      "camera": {
+        "target": [
+          0.5088651230143117,
+          0.95,
+          4.894285384827326
+        ],
+        "yaw": -0.65,
+        "pitch": 0.64,
+        "zoom": 2.81406361442038
+      }
+    },
+    {
+      "id": "d32-facing-two",
+      "total": 1515,
+      "outside": 0,
+      "camera": {
+        "target": [
+          -5.196917319704946,
+          0.95,
+          4.7996779316129565
+        ],
+        "yaw": -0.65,
+        "pitch": 0.64,
+        "zoom": 4.7
+      }
+    },
+    {
+      "id": "d32-last-two-leaps",
+      "total": 1515,
+      "outside": 0,
+      "camera": {
+        "target": [
+          1.3887891014535114,
+          0.95,
+          0.20719846196365133
+        ],
+        "yaw": 0.4679075649,
+        "pitch": 0.25,
+        "zoom": 2.81406361442038
+      }
+    },
+    {
+      "id": "qin2025-late-jump",
+      "total": 1500,
+      "outside": 0,
+      "camera": {
+        "target": [
+          4.052077474118027,
+          0.95,
+          -1.2143699909035632
+        ],
+        "yaw": 0.4679075649,
+        "pitch": 0.25,
+        "zoom": 4.7
+      }
+    },
+    {
+      "id": "qin2025-switch-ring",
+      "total": 1500,
+      "outside": 0,
+      "camera": {
+        "target": [
+          -1.7464816539880843,
+          0.95,
+          1.777874859508407
+        ],
+        "yaw": 0.4679075649,
+        "pitch": 0.25,
+        "zoom": 4.7
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "projection samples at 1500x1120 only; not motion fidelity"
+}

@@ -1,0 +1,1155 @@
+{
+  "format": "changed-files-only",
+  "release": "D34",
+  "repository": "danmoshi11/gym_floor_exercise_fun_choreo_v_5_0",
+  "repositoryBase": "D33-part1 / v5@22914238a03ec3291e878d0723d96dda8a3269ab",
+  "baseStage": "D33-part1",
+  "includesEffectiveUpdates": "D34 JSON reference assets and loading isolation",
+  "files": [
+    {
+      "path": "ASSET_COVERAGE.md",
+      "operation": "modified",
+      "bytes": 53870,
+      "sha256": "67ec2cdb01e9af0ca1b374bff73f014e8ac21818ebe7dbdeb1e5f661bb738ea4",
+      "text": true,
+      "baselineSHA256": "2bd281f8a9dce6f984431d4eb749c64658ec0b393f76ca7bb1c413ce065450a8",
+      "baselineNormalizedSHA256": "2bd281f8a9dce6f984431d4eb749c64658ec0b393f76ca7bb1c413ce065450a8"
+    },
+    {
+      "path": "CLEANUP_GUIDE_D34.md",
+      "operation": "new",
+      "bytes": 2263,
+      "sha256": "874d46cf15c94553972c13742506afe0299e9a8e11a87eaf7f1354925de224ca",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "operation": "modified",
+      "bytes": 58905,
+      "sha256": "110f33b9c1adb2ab7d94332642f3636665dba8190d7fedd6ba027b4181d089f0",
+      "text": true,
+      "baselineSHA256": "09bddaeec2f0732e7a49267347655b427d1f7e9a55a8f1ec436d8354e41b1f75",
+      "baselineNormalizedSHA256": "09bddaeec2f0732e7a49267347655b427d1f7e9a55a8f1ec436d8354e41b1f75"
+    },
+    {
+      "path": "ROADMAP_QIN_FULL_RESTORE.md",
+      "operation": "modified",
+      "bytes": 21522,
+      "sha256": "529d31a1fc03465abda321384ce1f75db86c12b142a8da5d9980cff6af56530f",
+      "text": true,
+      "baselineSHA256": "89591f33f65de9e123cfd7b2929db3ea5519af07bb3a6c5068419063bbce6c01",
+      "baselineNormalizedSHA256": "89591f33f65de9e123cfd7b2929db3ea5519af07bb3a6c5068419063bbce6c01"
+    },
+    {
+      "path": "UPDATE_D34_JSON_ASSETS.md",
+      "operation": "new",
+      "bytes": 3323,
+      "sha256": "a42802c13295af62a166bdbbb33c1677f147f6cd4621193e16acf83df1d5a551",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "apply_update.py",
+      "operation": "modified",
+      "bytes": 3898,
+      "sha256": "26e03415a0e58f237530d0677925287c394adcd2daf26817c46776094f949b59",
+      "text": true,
+      "baselineSHA256": "d7f4a591f25c82ceb1aa0892f708cba0db68882e69c4f8f3177148852b89e8ff",
+      "baselineNormalizedSHA256": "d7f4a591f25c82ceb1aa0892f708cba0db68882e69c4f8f3177148852b89e8ff"
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/README.md",
+      "operation": "new",
+      "bytes": 517,
+      "sha256": "8c0a758d0371f424303b358866033d0e1ed68f167234504c7cbcef871afe92d0",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_bow_d28.js",
+      "operation": "new",
+      "bytes": 8673,
+      "sha256": "9385c3f65ee2e5d4e7ad80227515292a02bac77f5b8d51802dbf10f35559af03",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_handoffs_d29.js",
+      "operation": "new",
+      "bytes": 106149,
+      "sha256": "018903bd65365baae65fb321e6046cf0a75ad17917a8646a0359506fecc5c828",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_leaps_d32.js",
+      "operation": "new",
+      "bytes": 24176,
+      "sha256": "0c95b34996bf940d026e4259d347c2d66943fef9ec765fe11cbc90072cbfe1e0",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_material_catalog.js",
+      "operation": "new",
+      "bytes": 8928,
+      "sha256": "5257049d975542cf8c4a1aac7d5d83d9afb66420869d386c8d142d37e17f7433",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_materials_d25.js",
+      "operation": "new",
+      "bytes": 23347,
+      "sha256": "0444c2962390eccc05d31516abaea6e8134affd637a0ae43088da2b861a31b41",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_materials_d26.js",
+      "operation": "new",
+      "bytes": 29133,
+      "sha256": "db5bd99cad7d6c090b9dc0315db4d69e32f81abfa402220740dfe42e5722916c",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_motion_acro_entry.js",
+      "operation": "new",
+      "bytes": 9171,
+      "sha256": "98728ed43eb358ba8b509d88f420232a98c9d81966a46b5928e33c2e52af1b62",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_motion_continuation.js",
+      "operation": "new",
+      "bytes": 12660,
+      "sha256": "2fe13e7a85dbf3fcfdb95dc6f32dfda8fb5c67cebfa19667d3f4592797e73c70",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_motion_corner_phrase.js",
+      "operation": "new",
+      "bytes": 10653,
+      "sha256": "d93091c11a4443c3c90e6802949daace4006a8d012b3ac8af53459b421a5999c",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_motion_followthrough.js",
+      "operation": "new",
+      "bytes": 7484,
+      "sha256": "61d1f9b0190c56bd4e8d34a96ec771de116b375ab0f334d09b40af54ed1949f7",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_motion_study.js",
+      "operation": "new",
+      "bytes": 8369,
+      "sha256": "bda80c6f12dcbec99e05ff12a39cdc88a1d4a8f2365beaf4d0465d9f17dceb68",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_motion_turn_exit.js",
+      "operation": "new",
+      "bytes": 10476,
+      "sha256": "800d76337e9f826f350ee98ce157bd16ee312a408f1eccd9cda9b83a5728b499",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_opening_d27.js",
+      "operation": "new",
+      "bytes": 10263,
+      "sha256": "2d9c8a3fba34dab59efa31ea5678abe6cb9ab97c8988b17ae98fcee7b7f653e1",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "archive/asset-builders/qin-xinyi/qin_source_assembly.js",
+      "operation": "new",
+      "bytes": 6335,
+      "sha256": "9148de036d1a5ea18a423b05cef93200797e3cf17844947804a1698d149d294d",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/README.md",
+      "operation": "modified",
+      "bytes": 1990,
+      "sha256": "18da2babccd959d80aaeb0142fd6f430e8a2204906cdd4c641d906b3a854e6ba",
+      "text": true,
+      "baselineSHA256": "e16763a1485aae0b441d10433812c11d849a2e54952f26b6b6e251dfe994587f",
+      "baselineNormalizedSHA256": "e16763a1485aae0b441d10433812c11d849a2e54952f26b6b6e251dfe994587f"
+    },
+    {
+      "path": "assets/reference/qin-xinyi/catalog.js",
+      "operation": "modified",
+      "bytes": 540,
+      "sha256": "03bb568bd168448b6c106e77cc8b27f7917bf6e0889266e8a9f3ae962e74593c",
+      "text": true,
+      "baselineSHA256": "bda1f9687fa7e220d68d4a597e013948af443e8a20e6999351123d317a08f8b2",
+      "baselineNormalizedSHA256": "bda1f9687fa7e220d68d4a597e013948af443e8a20e6999351123d317a08f8b2"
+    },
+    {
+      "path": "assets/reference/qin-xinyi/catalog.json",
+      "operation": "modified",
+      "bytes": 69592,
+      "sha256": "26f5f61dcbb148e6864b50980585f5ab24c36a5ba73ea1fa2c56e2b760327fbd",
+      "text": true,
+      "baselineSHA256": "a6b22a5358926e7789ef0b9845e5d4646c3845084acfd12946fdda80310372d9",
+      "baselineNormalizedSHA256": "a6b22a5358926e7789ef0b9845e5d4646c3845084acfd12946fdda80310372d9"
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/prep_roundoff_alternating_run/v1.json",
+      "operation": "new",
+      "bytes": 33546,
+      "sha256": "9f56013cb7c79ea1418b5386c23da9659085309b834d2324d699950c82271e0c",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_arc-and-fold/v1.json",
+      "operation": "new",
+      "bytes": 9829,
+      "sha256": "b5e3322d5962ca10a62498c70cccfb177bc07b551fb006d4a8944ea24170ac63",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_arm-step-preparation-material/v1.json",
+      "operation": "new",
+      "bytes": 16766,
+      "sha256": "c7a48d281709c8432662d8d8f73ce2388d1b2167b022515870a2f8e8d057e09b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_between-jumps-walk-material/v1.json",
+      "operation": "new",
+      "bytes": 35709,
+      "sha256": "f327781d169aa535d85d68cb5b755046203a4dfaf70e084d164bd7c46d5bdd60",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_closing-floor-entry-events-material/v1.json",
+      "operation": "new",
+      "bytes": 55459,
+      "sha256": "faa35d5dc32fdfe64d58b9e51117de6ba81b3ebf33bb4a8b8ee6904f319d9643",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_closing-hop-events-material/v1.json",
+      "operation": "new",
+      "bytes": 31343,
+      "sha256": "958a855bfd42ac3e6586b89594b5ad82852d8bf7cfac965aae15c028843bcf96",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_corner-arc-pulse-study/v1.json",
+      "operation": "new",
+      "bytes": 85933,
+      "sha256": "a2f621e39dac3155137bf4d4d57e6335e7d6fb9d8e3275993ad1c48f353f3a34",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_corner-back-leg-set-material/v1.json",
+      "operation": "new",
+      "bytes": 80217,
+      "sha256": "d4b2fb504d76c1c1dacd7e87786bb4a88a5691f6f526722fe4a44186be1a4495",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_diagonal-walk/v1.json",
+      "operation": "new",
+      "bytes": 25076,
+      "sha256": "029ec2a4d1613de953554ec834e60ac08ae1798ce14cb372a33613a11b660a05",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_final-kneeling-lunge-material/v1.json",
+      "operation": "new",
+      "bytes": 107472,
+      "sha256": "c840537439bfb6250b17219fd839c9c4baac8cc54a26d5998e125309f9f90bcf",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_final-lunge/v1.json",
+      "operation": "new",
+      "bytes": 8502,
+      "sha256": "a7e38565ada5f1e56c4a69c49f32260ed87177147c28635f32187663e8c3911e",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_final-lunge/v2.json",
+      "operation": "new",
+      "bytes": 10929,
+      "sha256": "aa847e234a0f21af5fbc4172c8fefc286574e63bc9332e2759e06c9d22921086",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_first-landing-recovery-material/v1.json",
+      "operation": "new",
+      "bytes": 27203,
+      "sha256": "33b60dc08c05542027f9d7e95cd68aeb1146f593b606611d8d68687006c4bf07",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_first-landing-recovery-material/v2.json",
+      "operation": "new",
+      "bytes": 27235,
+      "sha256": "4035a6eec0425e6af76f7d0f7eededcb8a986bc44fd4201a32bb36a801836714",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_first-source-run-material/v1.json",
+      "operation": "new",
+      "bytes": 53341,
+      "sha256": "92bcf983fb048aeb7a12968b99bb2def1f28ddba1eb86864f81a5c06208e0d6b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_first-source-run-material/v2.json",
+      "operation": "new",
+      "bytes": 54537,
+      "sha256": "284767843e33aa73da4fd6509aa7f5fceefd60d4d0c2a600c189c5e2640500c2",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_floor-bridge/v1.json",
+      "operation": "new",
+      "bytes": 11481,
+      "sha256": "1ce4c993fecd1454496d61ee8d816014be69d90e7fec916e215c77ac9bb55a1b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_floor-entry-events-material/v1.json",
+      "operation": "new",
+      "bytes": 93963,
+      "sha256": "805e6df49afafe8c9eb1765bd73b9416997d72c204a9219d1ea626d6ee118fd2",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_forward-step-armline-study/v1.json",
+      "operation": "new",
+      "bytes": 72227,
+      "sha256": "7a02c84f7b9ec67467a6de9aaa5755c630b8f8f4ca0a22ef211bead17a8e7fc0",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_gather-before-leap/v1.json",
+      "operation": "new",
+      "bytes": 8166,
+      "sha256": "5c0e3b6539c3d399a329ffe7c442ba530f84262e3a4fd9c9a7f8c1211da422e7",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_hand-support-side-extension-material/v1.json",
+      "operation": "new",
+      "bytes": 74419,
+      "sha256": "03ae2bde926ea83ee3f98e535b00304b130cc169d5c4e346c879f7d5f9b14b63",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_held-turn-preparation-material/v1.json",
+      "operation": "new",
+      "bytes": 28872,
+      "sha256": "af0c5883dd158e7854d8c764c72987a6e91fe6bdb306187e1cf59d4847cafd4a",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_knee-and-rise/v1.json",
+      "operation": "new",
+      "bytes": 8183,
+      "sha256": "d87783821def668d37d0f4e380a87741b1e47e6ab4edcdc2aab0f27201dc4bcc",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_kneel-rise-waist-material/v1.json",
+      "operation": "new",
+      "bytes": 97082,
+      "sha256": "86272b98c26e08f766f40a3d9193e12e0c026c6d770e601ace402223ec2817de",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_kneeling-arms/v1.json",
+      "operation": "new",
+      "bytes": 7722,
+      "sha256": "ed8ef835022e22f69c15723bbf16f2d0bf16ae2f30f4716682235d5bd49ef426",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_kneeling-backbend-events-material/v1.json",
+      "operation": "new",
+      "bytes": 76867,
+      "sha256": "a82bdf002724d08cf1ea38244b6a0ab568ff7835633de8f24880050144089adb",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_last-landing-armline-material/v1.json",
+      "operation": "new",
+      "bytes": 56071,
+      "sha256": "765c9e37f215546580d3c420ef1d20c8e92312fa3dc430ed4eaaa029b3853bfd",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_last-landing-armline-material/v2.json",
+      "operation": "new",
+      "bytes": 56069,
+      "sha256": "32de2d630302290c14a1b2047990cc42bb1857c4fa1ea7cc32b0b6d51da11207",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_last-source-run-material/v1.json",
+      "operation": "new",
+      "bytes": 57792,
+      "sha256": "d65a35162a2cc611135c4c159456b1bc9e6c192c286ebe8b6a63459dbca16de9",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_late-jump-d32/v1.json",
+      "operation": "new",
+      "bytes": 24271,
+      "sha256": "e6aa9b06c2b6156fc6eb2377aa5e9ac85e091299fa6ebf71fb10a4f1e9da6f4b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_late-link-steps-material/v1.json",
+      "operation": "new",
+      "bytes": 38564,
+      "sha256": "259b61b64e720589835804f75bf6f79bc2d80c1a8cbb8ea23cf5b8fd8127efd4",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_lift-and-open/v1.json",
+      "operation": "new",
+      "bytes": 7837,
+      "sha256": "58ae2e9fe8488117f88d3837e14194015b2bc517830c12504065357b6bd50fe5",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_low-crouch-arm-preparation-material/v1.json",
+      "operation": "new",
+      "bytes": 50553,
+      "sha256": "be7d614af918e0eb112e69f60091ca59765b753da6f6dab9c20762c5a1a743da",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_low-side-reach/v1.json",
+      "operation": "new",
+      "bytes": 8488,
+      "sha256": "5d9fcee52411bca6f55cba28add0b611c5c901c9969e13851ab7d56b460a10a1",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_low-side-reach/v2.json",
+      "operation": "new",
+      "bytes": 12681,
+      "sha256": "72743a2dd7b37076a71ce4e10fbb7dfa5885b4eac1b7d505a1a01601c32fa223",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_low-turn-exit-events-material/v1.json",
+      "operation": "new",
+      "bytes": 46228,
+      "sha256": "9b53f5f9ae87208566a037bdd3cf2d368247e087ad41e94c42f689c4f9b79540",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_low-turn-reach/v1.json",
+      "operation": "new",
+      "bytes": 8501,
+      "sha256": "0c98945eb4bbec3843a008e8e1a81b1ef487850726caa366662c4ebac58e1a45",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_low-turn-reach/v2.json",
+      "operation": "new",
+      "bytes": 11227,
+      "sha256": "cc7cfe612411d8398ec57bda98a0927bc2b689628922db91dde7779ebae0a912",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-events-material/v1.json",
+      "operation": "new",
+      "bytes": 96197,
+      "sha256": "1c23ccbfa74887dc7e12a6420a876b2da768ae27a32ecbdf114a3cc4e7f7816f",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-events-material/v2.json",
+      "operation": "new",
+      "bytes": 87600,
+      "sha256": "fd1213f944bb95ea1242955a73cfcca6b5179ebe78cedbabef94beb26e346bf4",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-fan/v1.json",
+      "operation": "new",
+      "bytes": 7785,
+      "sha256": "9b0d4e258050ea36e533f93139a6d296143f41808e7e563efce5bdc39db431eb",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-hold-material/v1.json",
+      "operation": "new",
+      "bytes": 20472,
+      "sha256": "000a61df95b12308175a0a5f3c4d7674cc27d6e9159dacf73cc1eff43a163282",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-hold-material/v2.json",
+      "operation": "new",
+      "bytes": 24090,
+      "sha256": "5d797ea32088199b96bc55d7c5bd47b69d238073398e2443a2bd61949cccbaa0",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-release-material/v1.json",
+      "operation": "new",
+      "bytes": 20642,
+      "sha256": "53b00ef38f03b18e0000852adb2828307d48163ee6daf4fd431b9d79bf1e1d1b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_opening-release-material/v2.json",
+      "operation": "new",
+      "bytes": 17531,
+      "sha256": "d22edbdc5d8a18709f309ba881b74ac16d104b1e605fdb8f48347e255dd59dcd",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_overhead-portdebras-material/v1.json",
+      "operation": "new",
+      "bytes": 31818,
+      "sha256": "80aa4b658b35701131be1beaacb82d1bb029b5a36cca0e1a9307258704662ab6",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_point-and-gaze/v1.json",
+      "operation": "new",
+      "bytes": 7023,
+      "sha256": "039cfeb51ba679ecc56c9baca5cdf9a65cbba79ae3d5f0b218bd0499217acd51",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_point-step-overhead-study/v1.json",
+      "operation": "new",
+      "bytes": 70910,
+      "sha256": "05d3efd109dadf87b790d3f72089f9d789471c89b05a39fa35a9c801c59f5211",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_popa-preparation-material/v1.json",
+      "operation": "new",
+      "bytes": 32147,
+      "sha256": "13f05b90517d9e54fc890e9d3dea25999d640176067929530e5aa9a2e612b742",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_popa-recovery-material/v1.json",
+      "operation": "new",
+      "bytes": 30924,
+      "sha256": "4abcd22c1890a53ed60a77d45ada7d0955404e72087cd336507a69c36876d657",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_post720_arm-cross-material/v1.json",
+      "operation": "new",
+      "bytes": 81504,
+      "sha256": "f4b8d6bce97be747a497f93567bbbef2d131650fb6c215cbdbe530114bc68659",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_post720_arm-cross-material/v2.json",
+      "operation": "new",
+      "bytes": 81496,
+      "sha256": "776cb529ee5de00dc90c4b22d24a289bf2277d803e8b5515980e9e2bfba1c7b8",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_post720_point-ring-material/v1.json",
+      "operation": "new",
+      "bytes": 95856,
+      "sha256": "dd6eda7b1142250563c108cfb6018c62e1e033b8b01ddb78ea249f403b375f41",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_pulse-point-study/v1.json",
+      "operation": "new",
+      "bytes": 58575,
+      "sha256": "6c29c97477d69313f42ba7443dc7b7971622c490647dbb0750907ee3d55792ca",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_pulse-point-study/v2.json",
+      "operation": "new",
+      "bytes": 72733,
+      "sha256": "09ff37e85cec2a9beaff6233bd6dbc019954876663edf7bb9a35ca15915509bd",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_pulse-walk/v1.json",
+      "operation": "new",
+      "bytes": 23839,
+      "sha256": "97d62d39474d9c8e9fb275ecf7f6b158e6f375fdebaa18520fc7d692d3ba8f64",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_reach-step/v1.json",
+      "operation": "new",
+      "bytes": 24927,
+      "sha256": "4918dba0c2a09bfa401492d6218ba408ac4592f3c5f2df0e0d3f503a0ebb7bc5",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_rebound-arch-study/v1.json",
+      "operation": "new",
+      "bytes": 59132,
+      "sha256": "25176667c36c472568790ab73d08f2b3879a4becffddb72651e02d5e8ea58453",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_ribbon-walk/v1.json",
+      "operation": "new",
+      "bytes": 24861,
+      "sha256": "0d679194d668c9e9363cd68c503b95c8285b418beefcce18c97bcd98b0c229af",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_rise-and-flourish/v1.json",
+      "operation": "new",
+      "bytes": 24726,
+      "sha256": "21ec30682f7dd2464173ad764d8a1d5f7a95211829aafb11ac6a10f4d48cb4f0",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_rise-cross-step-material/v1.json",
+      "operation": "new",
+      "bytes": 94566,
+      "sha256": "6b77178d008e7d5a65017a7e5b5b7c22c1697b0dae70fe67ea1d26a1b694603e",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_runup-hurdle-study/v1.json",
+      "operation": "new",
+      "bytes": 46208,
+      "sha256": "27ef5b838a3cd6f3abe7ca703e2c49d82335f5b4c0a5f3ffe64bcdd4431a1169",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_seated-return/v1.json",
+      "operation": "new",
+      "bytes": 6991,
+      "sha256": "5c8579eeef696aa83473eb3b2336cee284acf14888b8870ae1ab3f252ff407ce",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_seated-to-kneel/v1.json",
+      "operation": "new",
+      "bytes": 6995,
+      "sha256": "416f0e2127d049030af927418a705ae2a98008e16bc84f6c7f14c6df5e73ef70",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_side-kick-study/v1.json",
+      "operation": "new",
+      "bytes": 66841,
+      "sha256": "e0557eab3f6ce98e17645ed082e97803cdd6065d1a5e5240d2472ecf189e3fe5",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_side-touch/v1.json",
+      "operation": "new",
+      "bytes": 8085,
+      "sha256": "18fa7b99b91557c411afbdf1cd32507db966900858018bb0e7fefa8272ecbab1",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_switch-ring-approach-material/v1.json",
+      "operation": "new",
+      "bytes": 39984,
+      "sha256": "91a3c36cc42d76029183df6200f6d296796303cd96d31e07b0215ca225dd3bf3",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_switch-ring-d32/v1.json",
+      "operation": "new",
+      "bytes": 20557,
+      "sha256": "a58d766ef1e352bcb1886facfc9f4d6abc33b4f12cc1d761decc433b25c4cc93",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_turn-exit-arch-study/v1.json",
+      "operation": "new",
+      "bytes": 61857,
+      "sha256": "78029e75208c8416bf48a5a064fba5512d654532c21aa63e5ca28ae1503dffa3",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_turn-knee-study/v1.json",
+      "operation": "new",
+      "bytes": 54048,
+      "sha256": "7a504d690168520cee86ab98e8b453025a77f8451f6bce3c10e090b1e572d74b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "assets/reference/qin-xinyi/motions/ref_qin2025_turn-step-study/v1.json",
+      "operation": "new",
+      "bytes": 56188,
+      "sha256": "3669584b400f1d17e953b60518de9c6ad3ba9176b31f6bcf952ee9cf27c62bca",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "choreography_editor.js",
+      "operation": "modified",
+      "bytes": 23988,
+      "sha256": "8d8f76d6d86a564b3c48a6d4e6aa781f6ddacb0293a535ce6997ca65b1c2bd40",
+      "text": true,
+      "baselineSHA256": "d4ccd7d6e660523602bf39ca72d537f64c8a1b0272e8f54806f53c2fe5ca5f35",
+      "baselineNormalizedSHA256": "d4ccd7d6e660523602bf39ca72d537f64c8a1b0272e8f54806f53c2fe5ca5f35"
+    },
+    {
+      "path": "demo/README.md",
+      "operation": "modified",
+      "bytes": 25982,
+      "sha256": "be37ca401fd9b8d38d9e8f8cefa56153e8b132d3add1ae05aa876dd1db76b215",
+      "text": true,
+      "baselineSHA256": "a4fd7dc2ab2a948b3b9f00a1a11db0c3956e1bda9e0d1c61efb9ed9496720af3",
+      "baselineNormalizedSHA256": "a4fd7dc2ab2a948b3b9f00a1a11db0c3956e1bda9e0d1c61efb9ed9496720af3"
+    },
+    {
+      "path": "demo/d33-release-closeups.cjs",
+      "operation": "modified",
+      "bytes": 6437,
+      "sha256": "f150a54b6ce749aad7aac947a878dd6294b9ab510ef1fadcac2e2e40e7e94640",
+      "text": true,
+      "baselineSHA256": "7392f000c31460cb3031efa2ede91a148d5f623b0bd2171ff07ced9c72af1aaf",
+      "baselineNormalizedSHA256": "7392f000c31460cb3031efa2ede91a148d5f623b0bd2171ff07ced9c72af1aaf"
+    },
+    {
+      "path": "demo/d33-release-flow.cjs",
+      "operation": "modified",
+      "bytes": 14081,
+      "sha256": "3f982839f01c9ba50d4e5239814d142982460f4d9d37c18dd5999a859c82be2a",
+      "text": true,
+      "baselineSHA256": "f4ea1e497a4213e98714cc951a60f40b548522b60a32aceae2e4028f506235a3",
+      "baselineNormalizedSHA256": "f4ea1e497a4213e98714cc951a60f40b548522b60a32aceae2e4028f506235a3"
+    },
+    {
+      "path": "demo/json-assets-flow.cjs",
+      "operation": "new",
+      "bytes": 9718,
+      "sha256": "92e67baea3557249406ed6be866d1c50e086c3c95905f4151394aa6960e96e2b",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "demo/package.json",
+      "operation": "modified",
+      "bytes": 3247,
+      "sha256": "81f80a27ab931e51189967fde060a5df6545ebaa30d67107f3a2a0d966f1aae0",
+      "text": true,
+      "baselineSHA256": "5d25101b011ecb2d17ab7384d23921c709252a6a4a00412c6f14aeeecaf74341",
+      "baselineNormalizedSHA256": "5d25101b011ecb2d17ab7384d23921c709252a6a4a00412c6f14aeeecaf74341"
+    },
+    {
+      "path": "demo/qin-assembly-study.js",
+      "operation": "modified",
+      "bytes": 11196,
+      "sha256": "c55476b6ea1fc4f2ee1fc16a705685639d00dae3524e1e8d8ef66fbb94859c3e",
+      "text": true,
+      "baselineSHA256": "6af396e34df19efc66fa14752ecda7ee00f03a63c0c8f3b9f5d4f09e77691238",
+      "baselineNormalizedSHA256": "6af396e34df19efc66fa14752ecda7ee00f03a63c0c8f3b9f5d4f09e77691238"
+    },
+    {
+      "path": "demo/qin-leap-previews.js",
+      "operation": "modified",
+      "bytes": 2175,
+      "sha256": "9d9114ea8522a9266aaa504aa7c6cb3f70d88e5c0f182ee73cbcd2f92a5144f9",
+      "text": true,
+      "baselineSHA256": "e39ceef446b3857b6493695cebcfc3d5633454c667a091274495d109f1b9908f",
+      "baselineNormalizedSHA256": "e39ceef446b3857b6493695cebcfc3d5633454c667a091274495d109f1b9908f"
+    },
+    {
+      "path": "docs/d34-archive-map.json",
+      "operation": "new",
+      "bytes": 3735,
+      "sha256": "8e153fe70c88b4b90e8b8db8ca84937a36583a097f3d5724addb0b5f21d71f53",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/browser-results.json",
+      "operation": "new",
+      "bytes": 2304,
+      "sha256": "8dbe849c94e4c01dbc326777683ba4989f223cceca24e192677044e189706ff2",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/initial-fault-test-configuration.json",
+      "operation": "new",
+      "bytes": 446,
+      "sha256": "c3ea5d84b2035a274f2ec5062ec0ab5b171dac49a7346d722a0c3ca421a2e745",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/installer-results.json",
+      "operation": "new",
+      "bytes": 666,
+      "sha256": "19b465411e60405c61f375afdae147e5c6bef05502b9dca8233e6762cbed6f1e",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/json-browser-results.json",
+      "operation": "new",
+      "bytes": 855,
+      "sha256": "83c0e9401b4decaa433f413f2105db6e2c795adb731274f8b670c46bc5ba2c59",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/json-results.json",
+      "operation": "new",
+      "bytes": 122,
+      "sha256": "2525695ae70c3f19970ed9ed0aa3df95fd55fe584aa6d9108ccd3d05b293b1b5",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/library-results.json",
+      "operation": "new",
+      "bytes": 602,
+      "sha256": "1fcde3dd24cf0f4db171754d54d6af999a8b200b1240a915cb4d454b138ef4f6",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/logic-results.json",
+      "operation": "new",
+      "bytes": 3325,
+      "sha256": "8ce64486cf7fc04b215dd16d03cb586a9ff383bbe1767eb523982d8fa92f7cd6",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/test-notes.json",
+      "operation": "new",
+      "bytes": 502,
+      "sha256": "1ea9a737de924903801d51633a530522d30ee9abb6f951a84735211b210d8a9a",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/validation-summary.json",
+      "operation": "new",
+      "bytes": 1791,
+      "sha256": "a516e31da92f70f5b751d18a83c1fa554dac17c28a0acee0dab89c0263c50600",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/video-alignment.json",
+      "operation": "new",
+      "bytes": 583,
+      "sha256": "a8277ddfc7e43663b2ee98d20c4ae4b64472a949c0668a71068396d3b5b709a6",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "docs/verification/d34/viewport-results.json",
+      "operation": "new",
+      "bytes": 1892,
+      "sha256": "852048bb24d80e9ac424e9cbd318c04a98fca3b9512f862de4610177c17fea15",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "examples/qin-xinyi-2025-aa/index.html",
+      "operation": "modified",
+      "bytes": 7461,
+      "sha256": "b92d05148513167d79ebfeda4874c1c6a595796618de2366bf8e2ecd08a99edd",
+      "text": true,
+      "baselineSHA256": "c274c78ad0a52a7839492e459503f02d4ea07827729df60959cc126bca7464dc",
+      "baselineNormalizedSHA256": "c274c78ad0a52a7839492e459503f02d4ea07827729df60959cc126bca7464dc"
+    },
+    {
+      "path": "examples/qin-xinyi-2025-aa/manifest.json",
+      "operation": "modified",
+      "bytes": 3063,
+      "sha256": "9e5ac6e1d557c3688d961712e70459fe2f23a64703274ccb4378e33fd0f0d4b1",
+      "text": true,
+      "baselineSHA256": "fe3a77535dafcbb0b59edc8089c30fc60ca55c54ca050b44710ddb0391025ca4",
+      "baselineNormalizedSHA256": "fe3a77535dafcbb0b59edc8089c30fc60ca55c54ca050b44710ddb0391025ca4"
+    },
+    {
+      "path": "examples/qin-xinyi-2025-aa/source-inventory.json",
+      "operation": "new",
+      "bytes": 30299,
+      "sha256": "375f7c4f3aec6fbe3b40ce4629a1d061f000aa575fc1e7ab531206cbafa78a4e",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "floor_pose_presets.js",
+      "operation": "new",
+      "bytes": 1817,
+      "sha256": "003afa0867c2731a7e0d105e7a5dd548f36722c716cca908b87a8071a0470666",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "floor_studio.js",
+      "operation": "modified",
+      "bytes": 13684,
+      "sha256": "47b11f9e9d405caebdc1796af71be3e9a09672e8c74a1d9849ccff80be9079a5",
+      "text": true,
+      "baselineSHA256": "9505465a3a750866df20cadab74e3e3a5ca55d46609e087f10442e03654b4b95",
+      "baselineNormalizedSHA256": "9505465a3a750866df20cadab74e3e3a5ca55d46609e087f10442e03654b4b95"
+    },
+    {
+      "path": "index.html",
+      "operation": "modified",
+      "bytes": 127060,
+      "sha256": "4904e767b8e02b265d6cb9172f5fa8464c86d2e02a9f7c41fb12071a4b45a43c",
+      "text": true,
+      "baselineSHA256": "a3cae3ac6916679e461a0144dcc34bb8a3e403f28462fc9d7368e0cd7c07bcad",
+      "baselineNormalizedSHA256": "a3cae3ac6916679e461a0144dcc34bb8a3e403f28462fc9d7368e0cd7c07bcad"
+    },
+    {
+      "path": "motion_workbench.js",
+      "operation": "modified",
+      "bytes": 33053,
+      "sha256": "915cb5f5859d915bbbd9e41652c0fb853073b8e81b3b7de0f3baf1ee746e85eb",
+      "text": true,
+      "baselineSHA256": "76d98a8afec056eb4b96650ed4be3c9f992e6276e46cb80fee80f347d415fc16",
+      "baselineNormalizedSHA256": "76d98a8afec056eb4b96650ed4be3c9f992e6276e46cb80fee80f347d415fc16"
+    },
+    {
+      "path": "reference_asset_catalog.js",
+      "operation": "new",
+      "bytes": 6990,
+      "sha256": "5510064d406e20613665b5a3e692ff62de9acef24a8fc204b45acbe942ff3514",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "scripts/build-qin-example.cjs",
+      "operation": "modified",
+      "bytes": 6599,
+      "sha256": "956b2b22db508e2d56d7d6d9644caf1fba1c0fca1a792207a5e6e52ea92963b9",
+      "text": true,
+      "baselineSHA256": "de69bd99a32b3d0a6614675a2be9576cc1074ec3859ffe3a941cf730078ca855",
+      "baselineNormalizedSHA256": "de69bd99a32b3d0a6614675a2be9576cc1074ec3859ffe3a941cf730078ca855"
+    },
+    {
+      "path": "scripts/reindex-reference-pack.cjs",
+      "operation": "new",
+      "bytes": 2721,
+      "sha256": "a5dcfbe360479ad493cd5f9562ef09c1484c57c357d2262f49a5bdff00f6a444",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "tests/d34_json_assets.cjs",
+      "operation": "new",
+      "bytes": 5147,
+      "sha256": "9b7c2e662f8e2a7e37bad7ef19544daae90dcee764948c16a2524533a49263b6",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    },
+    {
+      "path": "tests/d34_update_installer.py",
+      "operation": "new",
+      "bytes": 3981,
+      "sha256": "7c052b203e4c75bd93e887f884aa0a6ea938385ca7eefc38e9f89e85a9bda0ec",
+      "text": true,
+      "baselineSHA256": null,
+      "baselineNormalizedSHA256": null
+    }
+  ],
+  "removedFiles": [],
+  "manualCleanupGuide": "CLEANUP_GUIDE_D34.md"
+}

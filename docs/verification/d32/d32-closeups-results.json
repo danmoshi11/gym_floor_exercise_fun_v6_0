@@ -1,0 +1,129 @@
+{
+  "scope": "D32 full authored animations; source-route assembly previews",
+  "steps": [
+    {
+      "name": "d32-facing-one plays native source interval with fixed camera, audio and library techniques",
+      "status": "passed",
+      "ms": 7309
+    },
+    {
+      "name": "d32-facing-two plays native source interval with fixed camera, audio and library techniques",
+      "status": "passed",
+      "ms": 3301
+    },
+    {
+      "name": "d32-last-two-leaps plays native source interval with fixed camera, audio and library techniques",
+      "status": "passed",
+      "ms": 4480
+    },
+    {
+      "name": "qin2025-late-jump plays native source interval with fixed camera, audio and library techniques",
+      "status": "passed",
+      "ms": 2333
+    },
+    {
+      "name": "qin2025-switch-ring plays native source interval with fixed camera, audio and library techniques",
+      "status": "passed",
+      "ms": 1440
+    }
+  ],
+  "errors": [],
+  "professionalReview": false,
+  "metricRouteCalibrated": false,
+  "sourceFidelityApproved": false,
+  "sourceProvided": true,
+  "browser": "131.0.6778.204",
+  "clips": [
+    {
+      "id": "d32-facing-one",
+      "playbackRate": 1,
+      "range": [
+        50,
+        57
+      ],
+      "sourceRange": [
+        50.9,
+        57.9
+      ],
+      "duration": 7,
+      "maxSampledClockLag": 0.027633999999999048,
+      "maxDecodedSourceLag": 0.05811299999999875,
+      "visibleFrames": 66,
+      "samples": 66,
+      "file": "D32-facing-one.webm"
+    },
+    {
+      "id": "d32-facing-two",
+      "playbackRate": 1,
+      "range": [
+        75,
+        78
+      ],
+      "sourceRange": [
+        75.9,
+        78.9
+      ],
+      "duration": 3,
+      "maxSampledClockLag": 0.060600999999991245,
+      "maxDecodedSourceLag": 0.0774239999999935,
+      "visibleFrames": 30,
+      "samples": 30,
+      "file": "D32-facing-two.webm"
+    },
+    {
+      "id": "d32-last-two-leaps",
+      "playbackRate": 1,
+      "range": [
+        88,
+        92.2
+      ],
+      "sourceRange": [
+        88.9,
+        93.1
+      ],
+      "duration": 4.2,
+      "maxSampledClockLag": 0.026633000000003904,
+      "maxDecodedSourceLag": 0.0642390000000006,
+      "visibleFrames": 41,
+      "samples": 41,
+      "file": "D32-last-two-leaps.webm"
+    },
+    {
+      "id": "qin2025-late-jump",
+      "playbackRate": 0.5,
+      "range": [
+        88,
+        89
+      ],
+      "sourceRange": [
+        88.9,
+        89.9
+      ],
+      "duration": 1,
+      "maxSampledClockLag": 0.01168200000000752,
+      "maxDecodedSourceLag": 0.025655999999997903,
+      "visibleFrames": 21,
+      "samples": 21,
+      "file": "D32-late-jump-half.webm"
+    },
+    {
+      "id": "qin2025-switch-ring",
+      "playbackRate": 0.5,
+      "range": [
+        91.65,
+        92.2
+      ],
+      "sourceRange": [
+        92.55,
+        93.1
+      ],
+      "duration": 0.55,
+      "maxSampledClockLag": 0.010486999999997693,
+      "maxDecodedSourceLag": 0.0241839999999911,
+      "visibleFrames": 12,
+      "samples": 12,
+      "file": "D32-switch-ring-half.webm"
+    }
+  ],
+  "passed": 5
+}

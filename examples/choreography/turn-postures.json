@@ -1,0 +1,886 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_turn-postures",
+  "revision": 0,
+  "metadata": {
+    "name": "D6 · 13项转体与支撑姿态",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "原创逐项资产展示，不是比赛成套；朝向和动作接续需编排者确认，不含音乐、自动D/E或运动员原版舞句。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_turn-postures",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "turn-postures-skill-0",
+          "start": 0,
+          "end": 3.6
+        },
+        {
+          "trackId": "turn-postures-skill-1",
+          "start": 3.6,
+          "end": 6.3
+        },
+        {
+          "trackId": "turn-postures-skill-2",
+          "start": 6.3,
+          "end": 8.7
+        },
+        {
+          "trackId": "turn-postures-skill-3",
+          "start": 8.7,
+          "end": 11.1
+        },
+        {
+          "trackId": "turn-postures-skill-4",
+          "start": 11.1,
+          "end": 13.8
+        },
+        {
+          "trackId": "turn-postures-skill-5",
+          "start": 13.8,
+          "end": 16.2
+        },
+        {
+          "trackId": "turn-postures-skill-6",
+          "start": 16.2,
+          "end": 18.6
+        },
+        {
+          "trackId": "turn-postures-skill-7",
+          "start": 18.6,
+          "end": 21
+        },
+        {
+          "trackId": "turn-postures-skill-8",
+          "start": 21,
+          "end": 23.4
+        },
+        {
+          "trackId": "turn-postures-skill-9",
+          "start": 23.4,
+          "end": 25.8
+        },
+        {
+          "trackId": "turn-postures-skill-10",
+          "start": 25.8,
+          "end": 28.2
+        },
+        {
+          "trackId": "turn-postures-skill-11",
+          "start": 28.2,
+          "end": 30.9
+        },
+        {
+          "trackId": "turn-postures-skill-12",
+          "start": 30.9,
+          "end": 33.3
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "turn-postures-instance-2.501",
+          "skillId": "2.501",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.501-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.502",
+          "skillId": "2.502",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.502-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.203",
+          "skillId": "2.203",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.203-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.403",
+          "skillId": "2.403",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.403-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.503",
+          "skillId": "2.503",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.503-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.204",
+          "skillId": "2.204",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.204-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.404",
+          "skillId": "2.404",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.404-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.404b",
+          "skillId": "2.404b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.404b-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.205",
+          "skillId": "2.205",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.205-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.206",
+          "skillId": "2.206",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.206-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.207",
+          "skillId": "2.207",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.207-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.507",
+          "skillId": "2.507",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.507-schematic",
+          "confirmed": false
+        },
+        {
+          "instanceId": "turn-postures-instance-2.208",
+          "skillId": "2.208",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d6-2.208-schematic",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": []
+    },
+    "placedActions": [
+      {
+        "id": "turn-postures-skill-0",
+        "trackId": "turn-postures-skill-0",
+        "trackIndex": 0,
+        "name": "立转1440",
+        "startTime": 0,
+        "endTime": 3.6
+      },
+      {
+        "id": "turn-postures-skill-1",
+        "trackId": "turn-postures-skill-1",
+        "trackIndex": 1,
+        "name": "水平1080",
+        "startTime": 3.6,
+        "endTime": 6.3
+      },
+      {
+        "id": "turn-postures-skill-2",
+        "trackId": "turn-postures-skill-2",
+        "trackIndex": 2,
+        "name": "高举腿360",
+        "startTime": 6.3,
+        "endTime": 8.7
+      },
+      {
+        "id": "turn-postures-skill-3",
+        "trackId": "turn-postures-skill-3",
+        "trackIndex": 3,
+        "name": "高举腿720",
+        "startTime": 8.7,
+        "endTime": 11.1
+      },
+      {
+        "id": "turn-postures-skill-4",
+        "trackId": "turn-postures-skill-4",
+        "trackIndex": 4,
+        "name": "高举腿1080",
+        "startTime": 11.1,
+        "endTime": 13.8
+      },
+      {
+        "id": "turn-postures-skill-5",
+        "trackId": "turn-postures-skill-5",
+        "trackIndex": 5,
+        "name": "阿提丢360",
+        "startTime": 13.8,
+        "endTime": 16.2
+      },
+      {
+        "id": "turn-postures-skill-6",
+        "trackId": "turn-postures-skill-6",
+        "trackIndex": 6,
+        "name": "阿提丢720",
+        "startTime": 16.2,
+        "endTime": 18.6
+      },
+      {
+        "id": "turn-postures-skill-7",
+        "trackId": "turn-postures-skill-7",
+        "trackIndex": 7,
+        "name": "后扳腿720",
+        "startTime": 18.6,
+        "endTime": 21
+      },
+      {
+        "id": "turn-postures-skill-8",
+        "trackId": "turn-postures-skill-8",
+        "trackIndex": 8,
+        "name": "俯平衡360",
+        "startTime": 21,
+        "endTime": 23.4
+      },
+      {
+        "id": "turn-postures-skill-9",
+        "trackId": "turn-postures-skill-9",
+        "trackIndex": 9,
+        "name": "依柳辛",
+        "startTime": 23.4,
+        "endTime": 25.8
+      },
+      {
+        "id": "turn-postures-skill-10",
+        "trackId": "turn-postures-skill-10",
+        "trackIndex": 10,
+        "name": "蹲转360",
+        "startTime": 25.8,
+        "endTime": 28.2
+      },
+      {
+        "id": "turn-postures-skill-11",
+        "trackId": "turn-postures-skill-11",
+        "trackIndex": 11,
+        "name": "蹲转1080",
+        "startTime": 28.2,
+        "endTime": 30.9
+      },
+      {
+        "id": "turn-postures-skill-12",
+        "trackId": "turn-postures-skill-12",
+        "trackIndex": 12,
+        "name": "背转720",
+        "startTime": 30.9,
+        "endTime": 33.3
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "turn-postures-skill-0",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.501",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "4/1 turn (1440°) on one leg - free leg optional below horizontal",
+          "namedAfter": "Gomez 戈麦兹",
+          "nameZh": [
+            "立转1440",
+            "自由腿低于水平立转1440°",
+            "Gomez",
+            "戈麦兹"
+          ],
+          "image": "./cards/cardimages/group02/2_501.png",
+          "video": {
+            "src": "./cards/cardvideos/2_501_Zhou_Yaqin_CHN.mp4",
+            "athlete": "Zhou Yaqin",
+            "country": "CHN"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.501"
+        }
+      ],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 3.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 立转1440°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-1",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.502",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "3/1 turn (1080°) with heel of extended free leg fwd at horizontal throughout turn (support leg may be straight or bent)",
+          "nameZh": [
+            "水平1080",
+            "水平腿立转1080°(支撑腿可直可屈)"
+          ],
+          "image": "./cards/cardimages/group02/2_502.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.502"
+        }
+      ],
+      "audioSync": {
+        "startTime": 3.6,
+        "endTime": 6.3
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 水平1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-2",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.203",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) with free leg held upward in 180° split position throughout turn",
+          "nameZh": [
+            "高举腿360",
+            "自由腿全程上举、纵劈叉分腿180°(高举腿)立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_203.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.203"
+        }
+      ],
+      "audioSync": {
+        "startTime": 6.3,
+        "endTime": 8.7
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 高举腿360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-3",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.403",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+          "namedAfter": "Memmel 梅梅尔",
+          "nameZh": [
+            "高举腿720",
+            "高举腿立转720°",
+            "Memmel",
+            "梅梅尔"
+          ],
+          "image": "./cards/cardimages/group02/2_403.png",
+          "video": {
+            "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+            "athlete": "Liu Tingting",
+            "country": "CHN"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.403"
+        }
+      ],
+      "audioSync": {
+        "startTime": 8.7,
+        "endTime": 11.1
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 高举腿720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-4",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.503",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "3/1 turn (1080°) with free leg held upward in 180° split position throughout turn",
+          "namedAfter": "Mustafina 穆斯塔芬娜",
+          "nameZh": [
+            "高举腿1080",
+            "高举腿立转1080°",
+            "Mustafina",
+            "穆斯塔芬娜"
+          ],
+          "image": "./cards/cardimages/group02/2_503.png",
+          "video": {
+            "src": "./cards/cardvideos/2_503_Manila_Esposito_ITA.mp4",
+            "athlete": "Manila Esposito",
+            "country": "ITA"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.503"
+        }
+      ],
+      "audioSync": {
+        "startTime": 11.1,
+        "endTime": 13.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 高举腿1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-5",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.204",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) in back attitude (thigh of free leg at horizontal throughout turn)",
+          "nameZh": [
+            "阿提丢360",
+            "一腿后阿提丢，自由腿大腿全程位于水平(阿提丢)立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_204.png",
+          "video": {
+            "src": "./cards/cardvideos/2_204_Ksenia_Afanaseva_RUS.mp4",
+            "athlete": "Ksenia Afanaseva",
+            "country": "RUS"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.204"
+        }
+      ],
+      "audioSync": {
+        "startTime": 13.8,
+        "endTime": 16.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿提丢360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-6",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.404",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) in back attitude (thigh of free leg at horizontal throughout turn)",
+          "namedAfter": "Semenova 塞梅诺娃",
+          "nameZh": [
+            "阿提丢720",
+            "阿提丢立转720°",
+            "Semenova",
+            "塞梅诺娃"
+          ],
+          "image": "./cards/cardimages/group02/2_404.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.404"
+        }
+      ],
+      "audioSync": {
+        "startTime": 16.2,
+        "endTime": 18.6
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 阿提丢720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-7",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.404b",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "2/1 turn (720°) with free leg held with both hands bwd/upward throughout turn",
+          "namedAfter": "Berar 贝拉尔",
+          "nameZh": [
+            "后扳腿720",
+            "自由腿全程后上举、手抱自由腿(后扳腿)立转360°",
+            "Berar",
+            "贝拉尔"
+          ],
+          "image": "./cards/cardimages/group02/2_404b.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.404b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 18.6,
+        "endTime": 21
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 后扳腿720°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-8",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.205",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) in scale fwd with free leg above horizontal throughout turn",
+          "nameZh": [
+            "俯平衡360",
+            "自由腿全程高于水平俯平衡立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_205.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.205"
+        }
+      ],
+      "audioSync": {
+        "startTime": 21,
+        "endTime": 23.4
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 俯平衡360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-9",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.206",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 illusion turn (360°) through standing split without touching floor with hand",
+          "nameZh": [
+            "依柳辛",
+            "无单手触地全程站立纵劈叉(分腿180°)(依柳辛)立转360°"
+          ],
+          "image": "./cards/cardimages/group02/2_206.png",
+          "video": {
+            "src": "./cards/cardvideos/2_206_Eythora_Thorsdottir_NED.mp4",
+            "athlete": "Eythora Thorsdottir",
+            "country": "NED"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.206"
+        }
+      ],
+      "audioSync": {
+        "startTime": 23.4,
+        "endTime": 25.8
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 依柳辛360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-10",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.207",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "1/1 turn (360°) in tuck stand on one leg - free leg straight throughout turn",
+          "nameZh": [
+            "蹲转360",
+            "单腿团身站，自由腿全程伸直立转(蹲转)360°"
+          ],
+          "image": "./cards/cardimages/group02/2_207.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.207"
+        }
+      ],
+      "audioSync": {
+        "startTime": 25.8,
+        "endTime": 28.2
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 蹲转360°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-11",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.507",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "3/1 turn (1080°) in tuck stand on one leg - free leg straight throughout turn (no turn initiation with a push from hands on floor)",
+          "namedAfter": "Mitchell 米切尔",
+          "nameZh": [
+            "蹲转1080",
+            "蹲转1080°(无立转开始手撑地面助力)",
+            "Mitchell",
+            "米切尔"
+          ],
+          "image": "./cards/cardimages/group02/2_507.png",
+          "video": {
+            "src": "./cards/cardvideos/2_507_Ou_Yushan_CHN.mp4",
+            "athlete": "Ou Yushan",
+            "country": "CHN"
+          },
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.507"
+        }
+      ],
+      "audioSync": {
+        "startTime": 28.2,
+        "endTime": 30.9
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 蹲转1080°",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "turn-postures-skill-12",
+      "type": "point",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "2.208",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "2/1 spin (720°) or more on back in kip position (hip-leg < closed)",
+          "nameZh": [
+            "背转720",
+            "屈髋(髋腿闭合)背立转720°或更多"
+          ],
+          "image": "./cards/cardimages/group02/2_208.png",
+          "tags": [],
+          "type": "turns",
+          "instanceId": "turn-postures-instance-2.208"
+        }
+      ],
+      "audioSync": {
+        "startTime": 30.9,
+        "endTime": 33.3
+      },
+      "referenceBlock": {
+        "name": "逐项资产样例 · 背转720°（代表周数）",
+        "evidence": "schematic-not-competition-routine"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

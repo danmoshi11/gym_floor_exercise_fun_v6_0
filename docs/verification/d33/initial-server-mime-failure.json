@@ -1,0 +1,37 @@
+{
+  "scope": "D33 full original animations on frozen D30 route; foot sliding not certified",
+  "steps": [
+    {
+      "name": "01 main app imports exact frozen-route project and music",
+      "status": "passed",
+      "ms": 3017
+    },
+    {
+      "name": "01a reselecting original-animation mode leaves exact route mapping and draft intact",
+      "status": "passed",
+      "ms": 2642
+    },
+    {
+      "name": "02 independent hover previews preserve current draft, reports and music time",
+      "status": "passed",
+      "ms": 583
+    },
+    {
+      "name": "03 native drag, undo/redo and save/export/reopen retain D30 routes and source mode",
+      "status": "passed",
+      "ms": 16878
+    },
+    {
+      "name": "04 2D and3D use one music clock without routine mutation",
+      "status": "passed",
+      "ms": 1320
+    }
+  ],
+  "errors": [],
+  "professionalReview": false,
+  "metricRouteCalibrated": false,
+  "sourceFidelityApproved": false,
+  "sourceProvided": true,
+  "browser": "131.0.6778.204",
+  "failed": "page.waitForFunction: Timeout 25000ms exceeded.\n    at /workspace/scratch/470f00522f7e/work/release_d33/demo/d33-release-flow.cjs:16:166"
+}

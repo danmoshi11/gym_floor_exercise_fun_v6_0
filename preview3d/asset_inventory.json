@@ -1,0 +1,1147 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "9502c179687f6fcb9bbd4d4fce2129509796cfa0",
+  "note": "工作清单；非已完成动画库。同一 skillId 可能需要多个 variantId。",
+  "skills": [
+    {
+      "skillId": "3.101",
+      "nameZh": "跳起踢腿成倒立",
+      "names": [
+        "跳起踢腿成倒立",
+        "跳起踢腿成倒立，落下成任意姿势",
+        "压上成倒立，落下成任意姿势",
+        "跳起踢腿成倒立，倒立转体180°，落下成任意姿势",
+        "踢腿成倒立，倒立转体180°，落下成任意姿势",
+        "跳起踢腿成倒立，倒立转体360°，落下成任意姿势",
+        "压上成倒立，倒立转体360°，落下成任意姿势"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.201",
+      "nameZh": "跳起踢腿成倒立转体540/720",
+      "names": [
+        "跳起踢腿成倒立转体540/720",
+        "跳起踢腿成倒立，倒立转体540°，落下成任意姿势",
+        "压上成倒立，倒立转体540°，落下成任意姿势",
+        "跳起踢腿成倒立，倒立转体720°，落下成任意姿势",
+        "压上成倒立，倒立转体720°，落下成任意姿势"
+      ],
+      "type": "hand_support",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.102",
+      "nameZh": "鱼跃前滚翻",
+      "names": [
+        "鱼跃前滚翻"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.103",
+      "nameZh": "后滚翻成倒立转体180/360",
+      "names": [
+        "后滚翻成倒立转体180/360",
+        "后滚翻成倒立，倒立转体180°",
+        "后滚翻成倒立，倒立转体360°"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.203",
+      "nameZh": "后滚翻成倒立转体540/720",
+      "names": [
+        "后滚翻成倒立转体540/720",
+        "后滚翻成倒立，倒立转体540°",
+        "后滚翻成倒立，倒立转体720°"
+      ],
+      "type": "hand_support",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.104",
+      "nameZh": "后软翻成倒立转体360",
+      "names": [
+        "后软翻成倒立转体360",
+        "从站立开始，后软翻成倒立，倒立转体360°，落下成任意姿势",
+        "从一腿前伸团身坐开始，后软翻成倒立，倒立转体360°，落下成任意姿势"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.105",
+      "nameZh": "前手翻",
+      "names": [
+        "前手翻",
+        "手撑前无鱼跃阶段单脚起跳前手翻，落下成任意姿势",
+        "手撑有无鱼跃阶段单脚起跳前手翻，落下成任意姿势",
+        "手撑前有鱼跃阶段双脚起跳前手翻，落下成任意姿势",
+        "手撑前有鱼跃阶段双脚起跳前手翻，落下成任意姿势"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.105b",
+      "nameZh": "后跳转体180成前手翻",
+      "names": [
+        "后跳转体180成前手翻",
+        "后跳转体180°成前手翻，落下成任意姿势"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.305",
+      "nameZh": "前手翻转体360",
+      "names": [
+        "前手翻转体360",
+        "前手翻转体360°(手撑后转体)",
+        "前跳转体360°前手翻(手撑前转体)",
+        "Mostepanova",
+        "莫斯特潘诺娃"
+      ],
+      "type": "hand_support",
+      "difficulty": "C",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.106",
+      "nameZh": "踺子",
+      "names": [
+        "踺子",
+        "毽子"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false,
+      "previewEntry": "主网页：音乐与3D演示"
+    },
+    {
+      "skillId": "3.107",
+      "nameZh": "小翻",
+      "names": [
+        "小翻",
+        "后手翻",
+        "单臂后手翻",
+        "踢腿后手翻",
+        "单臂踢腿后手翻"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false,
+      "previewEntry": "主网页：音乐与3D演示"
+    },
+    {
+      "skillId": "3.107b",
+      "nameZh": "阿拉伯手翻成俯撑",
+      "names": [
+        "阿拉伯手翻成俯撑",
+        "阿拉伯后手翻转体90成俯撑",
+        "阿拉伯(后跳)转体90°，挺身侧空翻转体90°成俯撑落",
+        "Tsavdaridou",
+        "查瓦里杜"
+      ],
+      "type": "hand_support",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "3.207",
+      "nameZh": "后手翻转体360",
+      "names": [
+        "后手翻转体360",
+        "后跳转体360°后手翻(手撑前转体)"
+      ],
+      "type": "hand_support",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.101-tuck",
+      "nameZh": "前团",
+      "names": [
+        "前团",
+        "团身前空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.101-pike",
+      "nameZh": "前屈",
+      "names": [
+        "前屈",
+        "屈体前空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.201-360tuck",
+      "nameZh": "前团360",
+      "names": [
+        "前团360",
+        "团身前空翻转体360°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.201-180tuck",
+      "nameZh": "前团180",
+      "names": [
+        "前团180",
+        "团身前空翻转体180°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.201-180pike",
+      "nameZh": "前屈180",
+      "names": [
+        "前屈180",
+        "屈体前空翻转体180°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.501",
+      "nameZh": "前团两周",
+      "names": [
+        "前团两周",
+        "团身前空翻两周",
+        "Podkopayeva",
+        "波德科帕耶娃"
+      ],
+      "type": "acro",
+      "difficulty": "E",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.601-180",
+      "nameZh": "前团两周180",
+      "names": [
+        "前团两周180",
+        "前团180旋",
+        "团身前空翻两周转体180°",
+        "Podkopayeva",
+        "波德科帕耶娃"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.601-pike",
+      "nameZh": "前屈两周",
+      "names": [
+        "前屈两周",
+        "屈体前空翻两周",
+        "Dowell",
+        "道威尔"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.202",
+      "nameZh": "前直",
+      "names": [
+        "前直",
+        "直体前空翻"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.202-180",
+      "nameZh": "前直180",
+      "names": [
+        "前直180",
+        "直体前空翻转体180°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.302-360",
+      "nameZh": "前直360",
+      "names": [
+        "前直360",
+        "直体前空翻转体360°"
+      ],
+      "type": "acro",
+      "difficulty": "C",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.302-540",
+      "nameZh": "前直540",
+      "names": [
+        "前直540",
+        "直体前空翻转体540°"
+      ],
+      "type": "acro",
+      "difficulty": "C",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.402",
+      "nameZh": "前直720",
+      "names": [
+        "前直720",
+        "直体前空翻转体720°",
+        "Tarasevich",
+        "塔拉塞维奇"
+      ],
+      "type": "acro",
+      "difficulty": "D",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.502",
+      "nameZh": "前直900",
+      "names": [
+        "前直900",
+        "直体前空翻转体900°",
+        "Cojocar",
+        "科诺卡鲁"
+      ],
+      "type": "acro",
+      "difficulty": "E",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.602",
+      "nameZh": "前直1080",
+      "names": [
+        "前直1080",
+        "直体前空翻转体1080°",
+        "Maldonado",
+        "马尔多纳多"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.103",
+      "nameZh": "前挺",
+      "names": [
+        "前挺",
+        "挺身前空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.104",
+      "nameZh": "侧挺",
+      "names": [
+        "侧挺",
+        "挺身侧空翻",
+        "无手撑的踺子"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.105-tuck",
+      "nameZh": "侧团",
+      "names": [
+        "侧团",
+        "单脚/双脚起跳的团身侧空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.105-pike",
+      "nameZh": "侧屈",
+      "names": [
+        "侧屈",
+        "单脚/双脚起跳的屈体侧空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.205-tuck",
+      "nameZh": "阿团",
+      "names": [
+        "阿团",
+        "阿拉伯前团",
+        "阿拉伯团身前空翻"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.205-pike",
+      "nameZh": "阿屈",
+      "names": [
+        "阿屈",
+        "阿拉伯前屈",
+        "阿拉伯屈体前空翻"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.505",
+      "nameZh": "阿团两周",
+      "names": [
+        "阿团两周",
+        "阿拉伯前团两周",
+        "阿拉伯团身前空翻两周",
+        "Andreasen",
+        "Jentsch",
+        "安德列亚森",
+        "詹奇"
+      ],
+      "type": "acro",
+      "difficulty": "E",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.605",
+      "nameZh": "阿屈两周",
+      "names": [
+        "阿屈两周",
+        "阿拉伯前屈两周",
+        "阿拉伯屈体前空翻两周",
+        "Dos Santos",
+        "道斯 桑托斯"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "4.805",
+      "nameZh": "阿直两周",
+      "names": [
+        "阿直两周",
+        "阿拉伯前直两周",
+        "阿拉伯直体前空翻两周",
+        "Dos Santos",
+        "道斯 桑托斯"
+      ],
+      "type": "acro",
+      "difficulty": "H",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.101-layout",
+      "nameZh": "后直",
+      "names": [
+        "后直",
+        "直体后空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.101-pike",
+      "nameZh": "后屈",
+      "names": [
+        "后屈",
+        "屈体后空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.101-tuck",
+      "nameZh": "后团",
+      "names": [
+        "后团",
+        "团身后空翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P0",
+      "status": "schematic_only",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.201-360layout",
+      "nameZh": "后直360",
+      "names": [
+        "后直360",
+        "直体后空翻转体360°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.201-360tuck",
+      "nameZh": "后团360",
+      "names": [
+        "后团360",
+        "团身后空翻转体360°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.201-180",
+      "nameZh": "后直180",
+      "names": [
+        "后直180",
+        "直体后空翻转体180°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.301-540",
+      "nameZh": "后直540",
+      "names": [
+        "后直540",
+        "直体后空翻转体540°"
+      ],
+      "type": "acro",
+      "difficulty": "C",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.301-720",
+      "nameZh": "后直720",
+      "names": [
+        "后直720",
+        "直体后空翻转体720°"
+      ],
+      "type": "acro",
+      "difficulty": "C",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.401",
+      "nameZh": "后直900",
+      "names": [
+        "后直900",
+        "直体后空翻转体900°"
+      ],
+      "type": "acro",
+      "difficulty": "D",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.501",
+      "nameZh": "后直1080",
+      "names": [
+        "后直1080",
+        "直体后空翻转体1080°"
+      ],
+      "type": "acro",
+      "difficulty": "E",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.601",
+      "nameZh": "后直1260",
+      "names": [
+        "后直1260",
+        "直体后空翻转体1260°"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.402-tuck",
+      "nameZh": "后团两周",
+      "names": [
+        "后团两周",
+        "团身后空翻两周",
+        "Kim",
+        "金淑琼"
+      ],
+      "type": "acro",
+      "difficulty": "D",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.402-pike",
+      "nameZh": "后屈两周",
+      "names": [
+        "后屈两周",
+        "屈体后空翻两周",
+        "Kim",
+        "金淑琼"
+      ],
+      "type": "acro",
+      "difficulty": "D",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.502-tuck360",
+      "nameZh": "团身旋",
+      "names": [
+        "团身旋",
+        "后团360旋",
+        "后团360炫",
+        "团身后空翻两周转体360°",
+        "Mukhina",
+        "穆欣娜"
+      ],
+      "type": "acro",
+      "difficulty": "E",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.502-pike360",
+      "nameZh": "屈体旋",
+      "names": [
+        "屈体旋",
+        "后屈360旋",
+        "后屈360炫",
+        "屈体后空翻两周转体360°",
+        "Oliveira",
+        "奥利维拉"
+      ],
+      "type": "acro",
+      "difficulty": "E",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.602",
+      "nameZh": "后团540旋",
+      "names": [
+        "后团540旋",
+        "后团540炫",
+        "团身后空翻两周转体540°",
+        "Heron",
+        "赫伦"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.802",
+      "nameZh": "水炫",
+      "names": [
+        "水炫",
+        "后团720旋",
+        "后团720炫",
+        "团身后空翻两周转体720°",
+        "Silivas",
+        "希里瓦斯"
+      ],
+      "type": "acro",
+      "difficulty": "H",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.1002",
+      "nameZh": "后团1080旋",
+      "names": [
+        "后团1080旋",
+        "后团1080炫",
+        "团身后空翻两周转体1080°",
+        "Biles",
+        "拜尔斯"
+      ],
+      "type": "acro",
+      "difficulty": "J",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.603",
+      "nameZh": "后直两周",
+      "names": [
+        "后直两周",
+        "直体后空翻两周"
+      ],
+      "type": "acro",
+      "difficulty": "F",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.703",
+      "nameZh": "后直两周180",
+      "names": [
+        "后直两周180",
+        "直体后空翻两周转体180°",
+        "Biles",
+        "拜尔斯"
+      ],
+      "type": "acro",
+      "difficulty": "G",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.803",
+      "nameZh": "直炫",
+      "names": [
+        "直炫",
+        "直体旋",
+        "后直360旋",
+        "后直360炫",
+        "直体后空翻两周转体360°",
+        "Chusovitina",
+        "Tuzhikova",
+        "丘索维金娜",
+        "图吉科娃"
+      ],
+      "type": "acro",
+      "difficulty": "H",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.903",
+      "nameZh": "后直720旋",
+      "names": [
+        "后直720旋",
+        "后直720炫",
+        "直体后空翻两周转体720°",
+        "Moors",
+        "莫尔斯"
+      ],
+      "type": "acro",
+      "difficulty": "I",
+      "priority": "P2",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.104",
+      "nameZh": "快速后空翻",
+      "names": [
+        "快速后空翻",
+        "快速",
+        "小翻"
+      ],
+      "type": "acro",
+      "difficulty": "A",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.204",
+      "nameZh": "快速180",
+      "names": [
+        "快速180",
+        "快速后空翻转体180°"
+      ],
+      "type": "acro",
+      "difficulty": "B",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    },
+    {
+      "skillId": "5.304",
+      "nameZh": "快速360",
+      "names": [
+        "快速360",
+        "快速后空翻转体360°"
+      ],
+      "type": "acro",
+      "difficulty": "C",
+      "priority": "P1",
+      "status": "missing",
+      "variantReviewRequired": true,
+      "assetId": null,
+      "rigVersion": null,
+      "license": null,
+      "reviewed": false
+    }
+  ]
+}

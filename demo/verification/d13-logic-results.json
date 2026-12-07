@@ -1,0 +1,114 @@
+{
+  "suites": [
+    {
+      "file": "tests/asset_expansion.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":14,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/basic_skills.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":16,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/choreography.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":19,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/creative_tools.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":41,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/d11_features.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":51,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/d12_features.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":26,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/d13_features.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":25,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/final_assets.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":30,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/motion_plan.cjs",
+      "exitCode": 0,
+      "summary": "17 motion tests passed",
+      "stderr": ""
+    },
+    {
+      "file": "tests/performance_replay.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":31,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/preview3d.cjs",
+      "exitCode": 0,
+      "summary": "13 tests passed",
+      "stderr": ""
+    },
+    {
+      "file": "tests/preview3d_viewer.cjs",
+      "exitCode": 0,
+      "summary": "9 UI smoke checks passed (mock DOM)",
+      "stderr": ""
+    },
+    {
+      "file": "tests/real_routines.cjs",
+      "exitCode": 0,
+      "summary": "12 reference-routine checks passed",
+      "stderr": ""
+    },
+    {
+      "file": "tests/release_readiness.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":4,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/routine_regression.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":62,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/salto_turn_assets.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":25,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "tests/scoring_regression.cjs",
+      "exitCode": 0,
+      "summary": "{\"passed\":42,\"failed\":0}",
+      "stderr": ""
+    },
+    {
+      "file": "demo/self-check.cjs",
+      "exitCode": 0,
+      "summary": "28 项脚本自检通过。未执行真实浏览器演示。",
+      "stderr": ""
+    }
+  ],
+  "totalCodeChecks": 437,
+  "demoSelfChecks": 28
+}

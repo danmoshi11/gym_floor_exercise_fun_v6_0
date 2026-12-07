@@ -5,6 +5,16 @@
 // 精选体操音乐列表（从 Config 读取）
 const BUILTIN_MUSIC = Config?.musicLibrary || [];
 
+// Config may store either a full site-relative music path or a path inside music/.
+function builtinMusicURL(file) {
+    if (typeof file !== 'string' || !file.trim()) return '';
+    const value = file.trim();
+    if (/^(?:https?:\/\/|blob:|data:|\/)/i.test(value)) return value;
+    const relative = value.replace(/^(?:\.\/)+/, '');
+    return relative.startsWith('music/') ? relative : 'music/' + relative;
+}
+
+
 // 音乐播放器
 window.MusicPlayer = {
     audio: null,
@@ -195,7 +205,7 @@ window.loadBuiltinMusic = function() {
     grid.innerHTML = '';
     
     BUILTIN_MUSIC.forEach((music, index) => {
-        const fileUrl = `music/${music.file}`;
+        const fileUrl = builtinMusicURL(music.file);
         const flagEmoji = getCountryFlag(music.country);
         
         grid.innerHTML += `
@@ -218,7 +228,7 @@ window.loadBuiltinMusic = function() {
     
     // 设置播放列表
     MusicPlayer.setPlaylist(BUILTIN_MUSIC.map(m => ({
-        url: `music/${m.file}`,
+        url: builtinMusicURL(m.file),
         title: m.name,
         artist: `${getCountryFlag(m.country)} ${m.artist}`
     })));

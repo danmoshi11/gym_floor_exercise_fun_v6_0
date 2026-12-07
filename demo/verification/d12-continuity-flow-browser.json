@@ -1,0 +1,170 @@
+{
+  "scope": "D11 persistent edit versions, torso pose, grounded handoffs and indirect auxiliary sequence",
+  "startedAt": "2026-12-03T05:06:03.719Z",
+  "steps": [
+    {
+      "name": "01 旧D10加载生成真实保存基线，不补造此前版本",
+      "status": "passed"
+    },
+    {
+      "name": "02 命名保存版可独立留存完整冻结评分和编排",
+      "status": "passed"
+    },
+    {
+      "name": "03 版本窗口阻止主编辑和另开播放/造型窗口",
+      "status": "passed"
+    },
+    {
+      "name": "04 修改后版本差异可见，按稳定ID选择旧版",
+      "status": "passed"
+    },
+    {
+      "name": "05 真实下载完整版本备份",
+      "status": "passed"
+    },
+    {
+      "name": "06 恢复旧版追加分支，当前版与历史评分保留",
+      "status": "passed"
+    },
+    {
+      "name": "07 恢复最终写入失败时，当前文档/分支头/存档整体回滚",
+      "status": "passed"
+    },
+    {
+      "name": "08 刷新后版本ID、父版和选用动作版本不丢失",
+      "status": "passed"
+    },
+    {
+      "name": "09 无效备份不替换窗口和原存档",
+      "status": "passed"
+    },
+    {
+      "name": "10 合法备份只读预览，未点击恢复前不写入",
+      "status": "passed"
+    },
+    {
+      "name": "11 复制旧版本成新成套，文档ID与草稿版本链独立",
+      "status": "passed"
+    },
+    {
+      "name": "12 明确升级v2后可调整躯干并保持锁定脚支点",
+      "status": "passed"
+    },
+    {
+      "name": "13 超界躯干操作被拒绝，撤销重做恢复角度",
+      "status": "passed"
+    },
+    {
+      "name": "14 导入多帧躯干动作，预览与保存独立v2骨架版本",
+      "status": "passed"
+    },
+    {
+      "name": "15 动作库完整导出，可移除独立版本再从备份恢复",
+      "status": "passed"
+    },
+    {
+      "name": "16 动作库同ID同版本内容冲突不覆盖已有版本",
+      "status": "passed"
+    },
+    {
+      "name": "17 库合并配额异常保留旧库，成套内嵌版本继续可用",
+      "status": "passed"
+    },
+    {
+      "name": "18 自定义尾帧到站立生成独立衔接，不改原动作库",
+      "status": "passed"
+    },
+    {
+      "name": "19 编排衔接面板定位交界并显示实际姿态差",
+      "status": "passed"
+    },
+    {
+      "name": "20 已有舞句不会被自动衔接覆盖",
+      "status": "passed"
+    },
+    {
+      "name": "21 预留空片段可从两侧地面姿态生成衔接并保存",
+      "status": "passed"
+    },
+    {
+      "name": "22 间接连接独立预览可取消，不改原文档评分",
+      "status": "passed"
+    },
+    {
+      "name": "23 确认补入后中间动作各有实例，判罚仍指向原第二动作",
+      "status": "passed"
+    },
+    {
+      "name": "24 间接动作按原音乐总时长逐个播放，重开仍保留身份",
+      "status": "passed"
+    },
+    {
+      "name": "25 间接连接提交写入失败，完整画板与版本档案回滚",
+      "status": "passed"
+    },
+    {
+      "name": "26 旧冻结版本可恢复，撤回新增中间动作并保留原E分",
+      "status": "passed"
+    },
+    {
+      "name": "27 小屏版本、躯干和间接连接窗口均可滚动到操作区",
+      "status": "passed"
+    },
+    {
+      "name": "28 新衔接成套与音乐共用时钟，1倍速完整播放16秒",
+      "status": "passed"
+    },
+    {
+      "name": "29 文档切换清理版本/连接窗口，解除主编辑锁",
+      "status": "passed"
+    },
+    {
+      "name": "30 过大成套仍保存当前草稿，并明确标记未记录的版本",
+      "status": "passed"
+    },
+    {
+      "name": "31 移除动作版本后再保存，版本号不会重复使用",
+      "status": "passed"
+    },
+    {
+      "name": "32 只读历史的版本只能复制，间接补动作入口被阻止",
+      "status": "passed"
+    },
+    {
+      "name": "33 画板未完成初始化时载入冻结成套，保留原D/E报告",
+      "status": "passed"
+    },
+    {
+      "name": "34 损坏版本档案不会作为半成品载入，也不覆盖原存档",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "f6c15f666941899827c7611e2108438a442b6fc9463e7b9f4d843ca0770d71ea",
+    "motion_rig.js": "2ef99bb3880fc7f5ce4bfc40591be5190fc42dbad8322a2cf8b995168ee48966",
+    "pose_studio.js": "28eb9a94e18ce97dca4c581fe0155bd9ea4d19c65792137bc84ffb2e4b1d4982",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "b8ae4052dc57650b8b98c1a2b47521c44340c533d8a0129dd2846fe383c8a63d",
+    "motion_workbench.js": "db1d3fd5105927ef1e0d92eb70c8e8177b61e5de4408c582c74b66d0ec5a0b1e",
+    "choreography_editor.js": "6fe0c5d31f484e51c92f01f21e7d15d595f21a740ae2d843639f7d230884e6f7",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+    "routine_view.js": "c4810cee487d16fd9c23288af7501479f84ad931927957647cfd777bb744682b"
+  },
+  "videoClockOrigin": 1796274364153,
+  "summary": {
+    "passed": 34,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T05:06:57.333Z"
+}

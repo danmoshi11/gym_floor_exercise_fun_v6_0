@@ -1,0 +1,10 @@
+{
+  "baseline": "D12 / v2.4.0",
+  "target": "D13 / v2.5.0",
+  "d12ManifestEntriesVerified": 33,
+  "baselineFileMapUnchanged": true,
+  "changedFileBytesVerified": true,
+  "appliedZipEqualsTargetFileMap": true,
+  "removedFiles": [],
+  "method": "Apply zip only to preserved D12 file hash map; compare every resulting entry against final target bytes. ZIP includes only modified/new payload plus its manifest."
+}

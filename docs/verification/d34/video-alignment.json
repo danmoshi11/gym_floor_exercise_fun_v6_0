@@ -1,0 +1,27 @@
+{
+  "source": "actual-browser-recording",
+  "trimmedSetupSeconds": 5.28,
+  "alignmentGridSeconds": 0.04,
+  "videoSpeedChanged": false,
+  "systemAudioDirectCapture": false,
+  "audio": "same embedded project MP3 muxed after recording",
+  "professionalAVCertification": false,
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1500,
+        "height": 1120
+      },
+      {
+        "codec_type": "audio"
+      }
+    ],
+    "format": {
+      "duration": "96.280000",
+      "size": "14914280"
+    }
+  }
+}

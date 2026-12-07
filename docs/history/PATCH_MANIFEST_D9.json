@@ -1,0 +1,212 @@
+{
+  "base": "D8 / v2.0.0",
+  "target": "D9 / v2.1.0",
+  "format": "changed-files-only",
+  "requires": "A complete D8 project",
+  "removedFiles": [],
+  "files": [
+    {
+      "path": "HANDOFF_3D_NEXT.md",
+      "operation": "modified",
+      "d8Sha256": "04c2cadd02da7f1f9cd9d66ba00e42d3a61292a26ee19d8fb51e2f6c71bd1fd6",
+      "sha256": "5d2abac17f5a8521e0a5f377b30e243b5bedad6f2de50d7f2053dfada9db4eaa",
+      "bytes": 14238
+    },
+    {
+      "path": "UPDATE_D9_FULL_PRESENTATION.md",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "2e72e49be7c48029bf138f2e6e8f7efd8eae7d51dee0b325fb88696f370055fb",
+      "bytes": 8148
+    },
+    {
+      "path": "demo/README.md",
+      "operation": "modified",
+      "d8Sha256": "14ec5bb239938a7b77db2f866da2a9e85c340a61535885f9b7f0730e7fd8e993",
+      "sha256": "fa6bd50394dcf53fbe3c2bd3b5b9db0b303a7c70dc77823bb803d5c15641c336",
+      "bytes": 16838
+    },
+    {
+      "path": "demo/package.json",
+      "operation": "modified",
+      "d8Sha256": "4c210715f9db15e8da9dc275d658419b65990f5614c1fbca2f187422b063776b",
+      "sha256": "225abf0c8ff9280240ffdb6110fe290a516461226b949499303175e99526dc40",
+      "bytes": 1755
+    },
+    {
+      "path": "demo/performance-flow.cjs",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "d4c65da8059b176cb0dcedac1622aec3f302a0ac3c6598ac01bf22b5e857c683",
+      "bytes": 21241
+    },
+    {
+      "path": "demo/run-performance.cmd",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "d348ea2dbb7592a8e5458f24666c1b449b35763fd686cca822972e1aae1ef3c1",
+      "bytes": 135
+    },
+    {
+      "path": "demo/verification/d9-editor-regression.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "6db65302a9e182a93adc68a6d27123306bb3d8ad6f2894ee510563f8b5fd259e",
+      "bytes": 8357
+    },
+    {
+      "path": "demo/verification/d9-full-regression.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "9e143b47c20e643bdf4ca6ed1f2279aad38651a584c915cb865c1e8123773745",
+      "bytes": 8636
+    },
+    {
+      "path": "demo/verification/d9-json-roundtrip.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "8c2200537a697002455c7fd584aad59c1b03ac49861efbf2cad8282fbd1a25d4",
+      "bytes": 3257
+    },
+    {
+      "path": "demo/verification/d9-logic-report.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "eddd52a45b31920380877a7ad90c4c2e87183d8fdf8b5796e91d751048e86dc4",
+      "bytes": 1519
+    },
+    {
+      "path": "demo/verification/d9-patch-validation.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "4165ca37cc80f07714da7ad5889f35384e2c1245e5ee82488e64d78bc7e9fe0f",
+      "bytes": 290
+    },
+    {
+      "path": "demo/verification/d9-performance-report.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "4b733d7dbbf8994f00bdfc776a3a6e862eecce234bfc2d40a0dcf27da4168ed8",
+      "bytes": 3827
+    },
+    {
+      "path": "demo/verification/d9-release-regression.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "6d6300125d093c34eba087b7932bc685be36b90e2e36fb3f175ce0bbeb856ede",
+      "bytes": 2308
+    },
+    {
+      "path": "demo/verification/d9-validation-summary.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "8789e13b75d0165a1f2b66ab4d0ee3b080eeff6eaa0c2d100064e2ceab85c748",
+      "bytes": 2396
+    },
+    {
+      "path": "e_score.js",
+      "operation": "modified",
+      "d8Sha256": "405067dcd42c5e65fbf6224071d242730009b452f9dbdd29bc549845ac8e0661",
+      "sha256": "f8a2a43c9c4722a16e5b0a3f984bb3484a65d016ba352bcb33bfd009736c2a82",
+      "bytes": 12256
+    },
+    {
+      "path": "editor_policy.js",
+      "operation": "modified",
+      "d8Sha256": "d789153f0a939ccda5b9cdb545f103e4d871f44331b99df7374132cf49351905",
+      "sha256": "ccf7d576ed06fad016984fdd1390c4afd355f97426778b8522a7d2c6d2f577f1",
+      "bytes": 4172
+    },
+    {
+      "path": "examples/performance/README.md",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "f3202d4b7ae0e36381afe08228180544367e1751d88630db3673728e9ec471ec",
+      "bytes": 1156
+    },
+    {
+      "path": "examples/performance/d9-replay-snapshot.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "99a99ddb1221af4c214a28fe9f1b4702c289be2a5c83215d69c99882a9ad6b3e",
+      "bytes": 25398
+    },
+    {
+      "path": "examples/performance/d9-scored-routine.json",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "33fa74a629af51cd18444c8c9663559f764e575fb8dbceff73854c5afbd6a718",
+      "bytes": 18358
+    },
+    {
+      "path": "index.html",
+      "operation": "modified",
+      "d8Sha256": "c3a81e8d6669d454f3badf04c2b4aa1ab2344491b8340f781317971ff3e3c1e1",
+      "sha256": "18ea675304142a2b11a91461046140076d91648e345cc406a35b127525c7e0db",
+      "bytes": 125441
+    },
+    {
+      "path": "motion_renderer.js",
+      "operation": "modified",
+      "d8Sha256": "d9bb76264ad22f404daaf1b4aabe2cdc02f0944c1e2c0c1517d14eee9bb8a013",
+      "sha256": "5b99ee0f0c0ec8d3e30dc74cc4b7d34f2c9bd9a38f69e2cf9e6b8346037c92ec",
+      "bytes": 13147
+    },
+    {
+      "path": "motion_workbench.js",
+      "operation": "modified",
+      "d8Sha256": "1288fb7647b0deded1f14bce792db4a7a39bce664343834983440d5659aec2fe",
+      "sha256": "a486b74abf6903580e8286c5b8be05246ab679cfa85f946215d77813feb14f79",
+      "bytes": 23328
+    },
+    {
+      "path": "performance_replay.js",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "dd39674a8d2ad32c1e227b054f5ac708460369068a02a2c698e03a894387c429",
+      "bytes": 7173
+    },
+    {
+      "path": "performance_stage.css",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "6acd53f2ccb37db9958935226171abe400afa828757f8fd00c5a66f66f2b6798",
+      "bytes": 4643
+    },
+    {
+      "path": "performance_stage.js",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "769a567285484b444ba44e6fbbbb8f60edddac97517a24d2778e6e744bca9cc4",
+      "bytes": 16423
+    },
+    {
+      "path": "routine_view.js",
+      "operation": "modified",
+      "d8Sha256": "bf26184ced4097467809b24f85d2a9ad0b1a348833b995494e690ff339cb1365",
+      "sha256": "c9519c0f1e5b9e749185d35104de772a36610bdcd2e8823907e9af7d8e6c032e",
+      "bytes": 14585
+    },
+    {
+      "path": "scoring_session.js",
+      "operation": "modified",
+      "d8Sha256": "1fbbc7cf446711b1ae81ad2e685873ed007fa19626b1f6f7472153afaf9c6fe8",
+      "sha256": "39dacb838f6e86067abccae9d64a8c67076312a836f827069e114aa22a72f739",
+      "bytes": 13863
+    },
+    {
+      "path": "scripts/build-performance-example.cjs",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "8cce6e1dbe72b75e910f4d18798bafd4a35fac1a826d2bb8a43a2c1b6ad6a441",
+      "bytes": 3418
+    },
+    {
+      "path": "tests/performance_replay.cjs",
+      "operation": "added",
+      "d8Sha256": null,
+      "sha256": "2129a38630b3cca942e93ae66751674496a2d6c502d7dc1655a7665ba397bf95",
+      "bytes": 8698
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "base": "D13 / v2.5.0",
+  "verifiedD13PayloadFiles": 38,
+  "unchangedPageDependencies": [
+    {
+      "path": "config.js",
+      "sha256": "17ff662f028e79eff0135a13e4c1e18ac8b89610dfce3f92bad921ef52017425"
+    },
+    {
+      "path": "e_jury_deductions.js",
+      "sha256": "328f857f972b35e60c1c0aabfd95fb3cefc903551a50526bdeef8d35f9d9e6fc"
+    },
+    {
+      "path": "d_jury_deductions.js",
+      "sha256": "cf2aaaaefea7e06478ff6f7e0adff5811eea697e8ef493b535ac9fb1a1ab136a"
+    },
+    {
+      "path": "e_score_data.js",
+      "sha256": "347fcfe4331a47de8df3ac6d3be01bce3019e765b68ed3f6229c62adcfdc884a"
+    },
+    {
+      "path": "music_manager.js",
+      "sha256": "2399890536223611fc0d888fc74adbb471647c28169213d565930e495a37e448"
+    },
+    {
+      "path": "controllers/performance_monitor.js",
+      "sha256": "dec13012f25e7a253f4e08e05ff2d3ce1116711fb81c19bfa03b9db077f337fc"
+    },
+    {
+      "path": "controllers/help_assistant.js",
+      "sha256": "d4e6950a5a0f56feba2c0664e3adc3e2e23cd0a394e6fba7e9d172b711425c00"
+    },
+    {
+      "path": "share_engine.js",
+      "sha256": "fa08a1d5a8e31386231e4a7d98446105d50582ee42e0f10f443c8ea76363c3cd"
+    },
+    {
+      "path": "supabase.js",
+      "sha256": "b7705602d6623628a1102236cf12b44d1d809e05aecb36a6c56113ec585d1549"
+    },
+    {
+      "path": "music_uploads.js",
+      "sha256": "46e6fac8c12c421b09db245944421e30579470cbc08af408c50c4d68332abbb7"
+    },
+    {
+      "path": "media_upload.js",
+      "sha256": "9bca111975ec3637734bcf233e2f3ad95acdfdb42b13380f851b822955ae83b6"
+    },
+    {
+      "path": "music_library.js",
+      "sha256": "1af8451d6ab7095170d4172da31a54379f6833b4a31b21d6445ac0b59a6c0d2e"
+    },
+    {
+      "path": "hero_engine.js",
+      "sha256": "6d07a4ab81d372ab811a6700e9c5abd88ef7a394638e095e70b7d14daa043078"
+    }
+  ],
+  "baselineBrowser": {
+    "passed": 22,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "boundary": "Recovered patch-owned sources and hash-matched unchanged page dependencies. Unchanged legacy mock preview tests were unavailable, not counted."
+}

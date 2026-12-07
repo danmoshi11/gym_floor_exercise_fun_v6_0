@@ -1,0 +1,8 @@
+{
+  "base": "D8 / v2.0.0",
+  "target": "D9 / v2.1.0",
+  "filesIncludingManifest": 30,
+  "removedFiles": [],
+  "unchangedFilesOmitted": 194,
+  "validation": "Applying the archive to the D8 source byte map reconstructs all current source bytes; every payload matches its manifest SHA-256."
+}

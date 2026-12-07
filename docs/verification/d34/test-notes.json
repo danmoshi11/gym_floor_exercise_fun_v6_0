@@ -1,0 +1,10 @@
+{
+  "faultHarnessCorrections": [
+    "404 injection targets JSON data, not the bootstrap JS configuration module",
+    "workbench export compares against the already-normalized live draft; app adds derived display caches on import, while audio/presentation are compared against the original package"
+  ],
+  "installerFixtureCorrections": [
+    "D34 does not modify app.js; minimal target seed explicitly includes it",
+    "conflict test modifies index.html, a file actually touched by the delta"
+  ]
+}

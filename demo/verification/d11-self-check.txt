@@ -1,0 +1,30 @@
+PASS 1: 默认与组合参数
+PASS 2: 无效参数不能静默吞掉
+PASS 3: 任意 HTTP 写入均被阻止
+PASS 4: 排行榜读取返回明确的样例
+PASS 5: 其他数据库读取没有访问远端
+PASS 6: 外部 XHR 采用空样例
+PASS 7: CDN脚本、音频与本地脚本可通过
+PASS 8: 本地敏感接口被阻止
+PASS 9: 生成的WAV头和长度正确
+PASS 10: run-demo.cjs语法
+PASS 11: demo-support.cjs语法
+PASS 12: self-check.cjs语法
+PASS 13: 所有静态页面选择器匹配A/B页面
+PASS 14: 评分会话入口已加载
+PASS 15: 演示调用的AppController接口存在
+PASS 16: 手动裁判接口存在
+PASS 17: 草稿工作区接口与现有名称一致
+PASS 18: 出界按钮参数精确匹配模板
+PASS 19: 音乐导入、播放与缓存入口存在
+PASS 20: 静态服务正确返回首页
+PASS 21: 媒体所需范围请求
+PASS 22: 非法范围返回416
+PASS 23: HEAD不返回文件内容
+PASS 24: 拒绝非展示文件 .env
+PASS 25: 拒绝非展示文件 %2e%2e%5csecret.html
+PASS 26: 拒绝非展示文件 node_modules/test.js
+PASS 27: 拒绝非展示文件 demo-results/report.json
+PASS 28: 本地静态服务拒绝写入
+
+28 项脚本自检通过。未执行真实浏览器演示。

@@ -1,0 +1,298 @@
+{
+  "coverage": {
+    "local": "真实浏览器交互与断言",
+    "remote": "模拟只读数据，真实写入被拦截",
+    "assets": "界面图片为占位素材；3D为程序化样片"
+  },
+  "startedAt": "2026-12-03T02:52:42.333Z",
+  "target": "http://127.0.0.1:44263/",
+  "baseline": "A/B + C + motion D1",
+  "mode": "isolated-fixture-demo",
+  "steps": [
+    {
+      "id": "dictionary",
+      "title": "01 动作字典、筛选与详情",
+      "startedAt": "2026-12-03T02:52:51.601Z",
+      "status": "passed",
+      "videoOffsetSeconds": 16.049,
+      "finishedAt": "2026-12-03T02:52:58.985Z"
+    },
+    {
+      "id": "setup",
+      "title": "02 设置成套、选手与场地",
+      "startedAt": "2026-12-03T02:52:58.985Z",
+      "status": "passed",
+      "videoOffsetSeconds": 22.002,
+      "finishedAt": "2026-12-03T02:53:04.938Z"
+    },
+    {
+      "id": "draw",
+      "title": "03 真实画线与动作连接",
+      "startedAt": "2026-12-03T02:53:04.938Z",
+      "status": "passed",
+      "videoOffsetSeconds": 28.339,
+      "finishedAt": "2026-12-03T02:53:11.275Z"
+    },
+    {
+      "id": "oob",
+      "title": "04 出界设置与 ND",
+      "startedAt": "2026-12-03T02:53:11.275Z",
+      "status": "passed",
+      "videoOffsetSeconds": 34.23,
+      "finishedAt": "2026-12-03T02:53:17.166Z"
+    },
+    {
+      "id": "quick",
+      "title": "05 快速自动评分",
+      "startedAt": "2026-12-03T02:53:17.166Z",
+      "status": "passed",
+      "videoOffsetSeconds": 36.419,
+      "finishedAt": "2026-12-03T02:53:19.355Z"
+    },
+    {
+      "id": "automatic",
+      "title": "06 播放成套并自动给 E",
+      "startedAt": "2026-12-03T02:53:19.355Z",
+      "status": "passed",
+      "videoOffsetSeconds": 44.809,
+      "finishedAt": "2026-12-03T02:53:27.745Z"
+    },
+    {
+      "id": "d-only",
+      "title": "07 只看 D 分",
+      "startedAt": "2026-12-03T02:53:27.745Z",
+      "status": "passed",
+      "videoOffsetSeconds": 53.213,
+      "finishedAt": "2026-12-03T02:53:36.149Z"
+    },
+    {
+      "id": "custom",
+      "title": "08 自定义选手与 E 分",
+      "startedAt": "2026-12-03T02:53:36.149Z",
+      "status": "passed",
+      "videoOffsetSeconds": 55.274,
+      "finishedAt": "2026-12-03T02:53:38.210Z"
+    },
+    {
+      "id": "manual",
+      "title": "09 亲自执裁、撤销判罚与艺术分",
+      "startedAt": "2026-12-03T02:53:38.210Z",
+      "status": "passed",
+      "videoOffsetSeconds": 68.064,
+      "finishedAt": "2026-12-03T02:53:51.001Z"
+    },
+    {
+      "id": "cancel",
+      "title": "10 取消执裁并恢复",
+      "startedAt": "2026-12-03T02:53:51.001Z",
+      "status": "passed",
+      "videoOffsetSeconds": 72.075,
+      "finishedAt": "2026-12-03T02:53:55.011Z"
+    },
+    {
+      "id": "history",
+      "title": "11 成绩历史、详情与恢复",
+      "startedAt": "2026-12-03T02:53:55.011Z",
+      "status": "passed",
+      "videoOffsetSeconds": 74.887,
+      "finishedAt": "2026-12-03T02:53:57.823Z"
+    },
+    {
+      "id": "share",
+      "title": "12 生成分享数据",
+      "startedAt": "2026-12-03T02:53:57.823Z",
+      "status": "passed",
+      "videoOffsetSeconds": 75.553,
+      "finishedAt": "2026-12-03T02:53:58.489Z"
+    },
+    {
+      "id": "music",
+      "title": "13 本地音乐导入与播放",
+      "startedAt": "2026-12-03T02:53:58.489Z",
+      "status": "passed",
+      "videoOffsetSeconds": 78.771,
+      "finishedAt": "2026-12-03T02:54:01.707Z"
+    },
+    {
+      "id": "motion-setup",
+      "title": "14 路线绑定与动作微调",
+      "startedAt": "2026-12-03T02:54:01.707Z",
+      "status": "passed",
+      "videoOffsetSeconds": 81.723,
+      "finishedAt": "2026-12-03T02:54:04.659Z"
+    },
+    {
+      "id": "motion-audio",
+      "title": "15 同一时钟播放音乐与动作",
+      "startedAt": "2026-12-03T02:54:04.659Z",
+      "status": "passed",
+      "videoOffsetSeconds": 87.485,
+      "finishedAt": "2026-12-03T02:54:10.421Z"
+    },
+    {
+      "id": "motion-chain",
+      "title": "16 踺子、后手翻与空翻连续演示",
+      "startedAt": "2026-12-03T02:54:10.421Z",
+      "status": "passed",
+      "videoOffsetSeconds": 94.678,
+      "finishedAt": "2026-12-03T02:54:17.614Z"
+    },
+    {
+      "id": "motion-missing",
+      "title": "17 缺少动画与时间错误提示",
+      "startedAt": "2026-12-03T02:54:17.614Z",
+      "status": "passed",
+      "videoOffsetSeconds": 96.643,
+      "finishedAt": "2026-12-03T02:54:19.579Z"
+    },
+    {
+      "id": "motion-roundtrip",
+      "title": "18 保存、刷新与编排恢复",
+      "startedAt": "2026-12-03T02:54:19.579Z",
+      "status": "passed",
+      "videoOffsetSeconds": 104.618,
+      "finishedAt": "2026-12-03T02:54:27.554Z"
+    },
+    {
+      "id": "motion-history",
+      "title": "19 撤销、重做与完整导出",
+      "startedAt": "2026-12-03T02:54:27.554Z",
+      "status": "passed",
+      "videoOffsetSeconds": 109.001,
+      "finishedAt": "2026-12-03T02:54:31.937Z"
+    },
+    {
+      "id": "motion-save-failure",
+      "title": "20 存储失败后可重试",
+      "startedAt": "2026-12-03T02:54:31.937Z",
+      "status": "passed",
+      "videoOffsetSeconds": 111.627,
+      "finishedAt": "2026-12-03T02:54:34.563Z"
+    },
+    {
+      "id": "motion-reorder",
+      "title": "21 路线重排仍按 ID 绑定",
+      "startedAt": "2026-12-03T02:54:34.563Z",
+      "status": "passed",
+      "videoOffsetSeconds": 114.565,
+      "finishedAt": "2026-12-03T02:54:37.501Z"
+    },
+    {
+      "id": "leaderboard",
+      "title": "22 奖牌榜界面（模拟数据）",
+      "startedAt": "2026-12-03T02:54:37.501Z",
+      "status": "passed",
+      "videoOffsetSeconds": 115.223,
+      "finishedAt": "2026-12-03T02:54:38.159Z"
+    },
+    {
+      "id": "workspace",
+      "title": "23 多草稿工作区切换",
+      "startedAt": "2026-12-03T02:54:38.160Z",
+      "status": "passed",
+      "videoOffsetSeconds": 116.042,
+      "finishedAt": "2026-12-03T02:54:38.978Z"
+    },
+    {
+      "id": "edit",
+      "title": "24 修改动作与评分失效",
+      "startedAt": "2026-12-03T02:54:38.978Z",
+      "status": "passed",
+      "videoOffsetSeconds": 117.676,
+      "finishedAt": "2026-12-03T02:54:40.612Z"
+    },
+    {
+      "id": "export",
+      "title": "25 下载成绩明细图",
+      "startedAt": "2026-12-03T02:54:40.612Z",
+      "status": "passed",
+      "videoOffsetSeconds": 120.297,
+      "finishedAt": "2026-12-03T02:54:43.233Z"
+    },
+    {
+      "id": "tools",
+      "title": "26 兑换、上传入口与缓存统计",
+      "startedAt": "2026-12-03T02:54:43.233Z",
+      "status": "passed",
+      "videoOffsetSeconds": 121.712,
+      "finishedAt": "2026-12-03T02:54:44.648Z"
+    },
+    {
+      "id": "json-import",
+      "title": "27 完整 JSON 导出后重新导入",
+      "startedAt": "2026-12-03T02:54:44.648Z",
+      "status": "passed",
+      "videoOffsetSeconds": 124.373,
+      "finishedAt": "2026-12-03T02:54:47.309Z"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_comments"
+    },
+    {
+      "kind": "expected-media-disposal"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/skill_videos"
+    },
+    {
+      "kind": "fixture",
+      "method": "GET",
+      "path": "/rest/v1/global_leaderboard"
+    }
+  ],
+  "limitations": [
+    "不是生产环境全功能验收；演示样例由脚本预置。",
+    "排行榜为模拟读取，所有 HTTP 写入被拦截；不验证真实上传、支付、审核、认证、数据库策略。",
+    "音乐与3D章节使用合成音频；动作仍是未经专业审核的程序化样片。",
+    "真实第三方动作资产、手机触摸、打印机、管理员页面、兑换成功及全部异常分支未自动覆盖。"
+  ],
+  "videoStartedAt": 1796266362936,
+  "summary": {
+    "passed": 27,
+    "failed": 0,
+    "skipped": 0,
+    "stopped": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T02:54:47.343Z",
+  "video": [
+    "video/44888c93ac477f2104b534def5184d98.webm"
+  ]
+}

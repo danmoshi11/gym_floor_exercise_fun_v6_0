@@ -1,0 +1,38 @@
+{
+  "baseCommit": "22914238a03ec3291e878d0723d96dda8a3269ab",
+  "automaticDeletion": false,
+  "candidates": [
+    {
+      "path": "data.js.backup",
+      "sha256": "96e38f53dadcb23a046cbae2f9256985fdea7935dd8767add39059869fc9567e",
+      "bytes": 63406,
+      "action": "manual-archive-or-delete-after-review",
+      "activeMainPageReference": false,
+      "notProofOfNoIndependentUse": true
+    },
+    {
+      "path": "log.txt",
+      "sha256": "fe09a2854fdb820db933a803d6d691202c16b6662f908420a06fb2463583dc96",
+      "bytes": 1745,
+      "action": "manual-archive-or-delete-after-review",
+      "activeMainPageReference": false,
+      "notProofOfNoIndependentUse": true
+    },
+    {
+      "path": "debug_canvas.html",
+      "sha256": "39c3fe147bcf5254efbc6065cd79476253f82f2a829fab07a22a691dd8b50114",
+      "bytes": 11830,
+      "action": "manual-archive-or-delete-after-review",
+      "activeMainPageReference": false,
+      "notProofOfNoIndependentUse": true
+    },
+    {
+      "path": "music_debug.html",
+      "sha256": "cb6183bde3a19a77e1844ce3af2e21ff17ca652db9d7d66fb2b4e5d06444b100",
+      "bytes": 58778,
+      "action": "manual-archive-or-delete-after-review",
+      "activeMainPageReference": false,
+      "notProofOfNoIndependentUse": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "format": "gymchoreo/example",
+  "schemaVersion": 1,
+  "id": "qin-xinyi-2025-aa",
+  "name": "秦心怡 · 2025全国锦标赛全能决赛自由操",
+  "release": "D34-JSON-assets / D32-motion",
+  "project": {
+    "path": "project.gymproject",
+    "sha256": "e71a6f74824eea040fe472aeeed217151c6897aafc44dedf6c53bfd318e07c6b",
+    "id": "d32-qin-targeted-fixes",
+    "revision": 0
+  },
+  "singleEditableAuthority": "project.gymproject",
+  "derivedFiles": [
+    {
+      "path": "source-inventory.json",
+      "sha256": "375f7c4f3aec6fbe3b40ce4629a1d061f000aa575fc1e7ab531206cbafa78a4e",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "routine.json",
+      "sha256": "5d52bcc0ce762752d64064e5558dad3913f894871699cc510ab6caa9b2c6c9bb",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "playback.json",
+      "sha256": "d83b3595961c7f87e80fa56528b9670d5e00c42a9699197a1cf3c6390e0cb2ca",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "asset-refs.json",
+      "sha256": "1c1a5ed5045eb1be8a68887eab374eb3bbd58f90e7223293de87a8a3fae00bac",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "reports/arrangement.csv",
+      "sha256": "0e0d9e75a2f904adec9d498f505f1ce0ca12065212ad4734c83236752a2ac8fc",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "reports/skills.json",
+      "sha256": "921cb6bd575b199f17acfb2a28077129dad5ebdf6a9c61e36c52f83100e2ec3f",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "reports/score-status.json",
+      "sha256": "fedf2f027fe151c021584e400c371e0f1f3b80ebd25ab0f7c05ead664f7692cb",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "reports/score-sheet.html",
+      "sha256": "e93ec5a69cec8d20bfdcc2a5bca12f871cc255f34885e9ed26d68010771225f2",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "previews/floor-2d.svg",
+      "sha256": "190eb6e35418528193b19bd7c8b3e21c0ae2157503a0816bb222c8d53c1c2986",
+      "readOnlyGenerated": true
+    },
+    {
+      "path": "evidence/join-diagnostics.json",
+      "sha256": "f1847421014d6c7a9f9979814ff92a2d8649d1771642debe60ca4d254411e657",
+      "readOnlyGenerated": false
+    },
+    {
+      "path": "evidence/source-observations.json",
+      "sha256": "f832c00261f4206f69b46295cd2670fd31f7d469662b9abbf990c6ef72b94b07",
+      "readOnlyGenerated": false
+    },
+    {
+      "path": "evidence/source-contact-diagnostics.json",
+      "sha256": "e95b4a7079e82a26c8d45db0f8152c6604f04719e6b527c8ea8397330d9d2948",
+      "readOnlyGenerated": false
+    },
+    {
+      "path": "evidence/spatial-route-review.json",
+      "sha256": "50be1d47f0bbc8c4a03e4f1ed4435571a3125be5df05108ea044f28c3f640118",
+      "readOnlyGenerated": false
+    }
+  ],
+  "duration": 96.25,
+  "tracks": 48,
+  "events": 53,
+  "unresolvedTechniqueIntervals": 1,
+  "professionalReview": false,
+  "sourceFidelityApproved": false,
+  "originalVideoIncluded": false,
+  "source": {
+    "fileName": "feb9d8e701e02e7844d32c2fe2097068.mp4",
+    "sha256": "3c7bf26f56a8ebef1d4472181e3fa31c6dccdcae3d80a70a192335608c8c44df",
+    "duration": 101.517642
+  }
+}

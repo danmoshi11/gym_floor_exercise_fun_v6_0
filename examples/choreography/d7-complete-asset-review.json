@@ -1,0 +1,3633 @@
+{
+  "format": "gymchoreo/routine",
+  "schemaVersion": 2,
+  "id": "example_d7-complete-asset-review",
+  "revision": 0,
+  "metadata": {
+    "name": "D7 · 跳步、手支撑与26新舞句逐项检视",
+    "initialized": true,
+    "demoOnly": true,
+    "canvasSize": {
+      "width": 800,
+      "height": 800
+    },
+    "choreographyNote": "原创独立资产检视：非比赛成套；相邻技巧不构成已核验连接；俯撑退出/特殊朝向请按提示人工补编；无音乐和评分。",
+    "brand": "gymnova",
+    "gymnastMode": "none",
+    "gymnastName": "",
+    "documentId": "example_d7-complete-asset-review",
+    "motionPlan": {
+      "schemaVersion": 2,
+      "dimensions": {
+        "width": 800,
+        "height": 800,
+        "margin": 0.07142857142857142
+      },
+      "bindings": [
+        {
+          "trackId": "d7-complete-asset-review-transition",
+          "start": 0,
+          "end": 123
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-0",
+          "start": 123,
+          "end": 125
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-1",
+          "start": 125,
+          "end": 127
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-2",
+          "start": 127,
+          "end": 129
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-3",
+          "start": 129,
+          "end": 131
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-4",
+          "start": 131,
+          "end": 133
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-5",
+          "start": 133,
+          "end": 135
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-6",
+          "start": 135,
+          "end": 137
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-7",
+          "start": 137,
+          "end": 139
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-8",
+          "start": 139,
+          "end": 141
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-9",
+          "start": 141,
+          "end": 143
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-10",
+          "start": 143,
+          "end": 145
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-11",
+          "start": 145,
+          "end": 147
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-12",
+          "start": 147,
+          "end": 149
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-13",
+          "start": 149,
+          "end": 151
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-14",
+          "start": 151,
+          "end": 153
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-15",
+          "start": 153,
+          "end": 155
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-16",
+          "start": 155,
+          "end": 157
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-17",
+          "start": 157,
+          "end": 159
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-18",
+          "start": 159,
+          "end": 161
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-19",
+          "start": 161,
+          "end": 163
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-20",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-21",
+          "start": 165,
+          "end": 167
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-22",
+          "start": 167,
+          "end": 169
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-23",
+          "start": 169,
+          "end": 171
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-24",
+          "start": 171,
+          "end": 173
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-25",
+          "start": 173,
+          "end": 175
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-26",
+          "start": 175,
+          "end": 177
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-27",
+          "start": 177,
+          "end": 179
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-28",
+          "start": 179,
+          "end": 181
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-29",
+          "start": 181,
+          "end": 183
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-30",
+          "start": 183,
+          "end": 185
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-31",
+          "start": 185,
+          "end": 187
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-32",
+          "start": 187,
+          "end": 189
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-33",
+          "start": 189,
+          "end": 191
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-34",
+          "start": 191,
+          "end": 193
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-35",
+          "start": 193,
+          "end": 196
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-36",
+          "start": 196,
+          "end": 199.6
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-37",
+          "start": 199.6,
+          "end": 202.6
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-38",
+          "start": 202.6,
+          "end": 206.2
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-39",
+          "start": 206.2,
+          "end": 209.8
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-40",
+          "start": 209.8,
+          "end": 212.2
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-41",
+          "start": 212.2,
+          "end": 214.2
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-42",
+          "start": 214.2,
+          "end": 216.2
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-43",
+          "start": 216.2,
+          "end": 218.2
+        },
+        {
+          "trackId": "d7-complete-asset-review-tech-44",
+          "start": 218.2,
+          "end": 220.4
+        }
+      ],
+      "actions": [
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.202",
+          "skillId": "1.202",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.202-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.302",
+          "skillId": "1.302",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.302-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.204",
+          "skillId": "1.204",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.204-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.105",
+          "skillId": "1.105",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.105-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.305",
+          "skillId": "1.305",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.305-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.405",
+          "skillId": "1.405",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.405-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.206",
+          "skillId": "1.206",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.206-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.306",
+          "skillId": "1.306",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.306-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.407",
+          "skillId": "1.407",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.407-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.108",
+          "skillId": "1.108",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.108-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.108b",
+          "skillId": "1.108b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.108b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.208",
+          "skillId": "1.208",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.208-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.208b",
+          "skillId": "1.208b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.208b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.109b",
+          "skillId": "1.109b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.109b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.209",
+          "skillId": "1.209",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.209b",
+          "skillId": "1.209b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.209c",
+          "skillId": "1.209c",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209c-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.209d",
+          "skillId": "1.209d",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.209d-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.309",
+          "skillId": "1.309",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.309-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.309b",
+          "skillId": "1.309b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.309b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.409",
+          "skillId": "1.409",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.409-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.409b",
+          "skillId": "1.409b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.409b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.310",
+          "skillId": "1.310",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.310-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.111b",
+          "skillId": "1.111b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.111b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.211",
+          "skillId": "1.211",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.211-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.311",
+          "skillId": "1.311",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.311-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.112",
+          "skillId": "1.112",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.112-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.112b",
+          "skillId": "1.112b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.112b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.212",
+          "skillId": "1.212",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.212-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.213",
+          "skillId": "1.213",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.213-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.313",
+          "skillId": "1.313",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.313-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.313b",
+          "skillId": "1.313b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.313b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.214",
+          "skillId": "1.214",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.214-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.214b",
+          "skillId": "1.214b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.214b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-1.514",
+          "skillId": "1.514",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-1.514-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.101",
+          "skillId": "3.101",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.101-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.201",
+          "skillId": "3.201",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.201-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.103",
+          "skillId": "3.103",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.103-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.203",
+          "skillId": "3.203",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.203-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.104",
+          "skillId": "3.104",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.104-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.102",
+          "skillId": "3.102",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-hecht-roll-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.105b",
+          "skillId": "3.105b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.105b-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.305",
+          "skillId": "3.305",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.305-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.207",
+          "skillId": "3.207",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-3.207-representative",
+          "confirmed": false
+        },
+        {
+          "instanceId": "d7-complete-asset-review-instance-3.107b",
+          "skillId": "3.107b",
+          "timeStart": 0,
+          "timeEnd": 1,
+          "pathStart": 0,
+          "pathEnd": 1,
+          "facing": "auto",
+          "variantId": "d7-tsavdaridou-stages",
+          "confirmed": false
+        }
+      ],
+      "choreographyClips": [
+        {
+          "clipId": "d7-complete-asset-review-clip-0",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.ribbon-eight",
+          "assetVersion": 1,
+          "startOffset": 0,
+          "endOffset": 4,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-1",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.wrist-fan",
+          "assetVersion": 1,
+          "startOffset": 4,
+          "endOffset": 8,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-2",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.elbow-accents",
+          "assetVersion": 1,
+          "startOffset": 8,
+          "endOffset": 12,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-3",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.spiral-torso",
+          "assetVersion": 1,
+          "startOffset": 12,
+          "endOffset": 16,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-4",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.hip-sway",
+          "assetVersion": 1,
+          "startOffset": 16,
+          "endOffset": 20,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-5",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.toe-fan",
+          "assetVersion": 1,
+          "startOffset": 20,
+          "endOffset": 24,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-6",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.knee-pulse",
+          "assetVersion": 1,
+          "startOffset": 24,
+          "endOffset": 28,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-7",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.cross-reach",
+          "assetVersion": 1,
+          "startOffset": 28,
+          "endOffset": 32,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-8",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.back-sweep",
+          "assetVersion": 1,
+          "startOffset": 32,
+          "endOffset": 36,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-9",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.dance.25",
+          "assetVersion": 1,
+          "startOffset": 36,
+          "endOffset": 38,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-10",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.kneel-prayer",
+          "assetVersion": 1,
+          "startOffset": 38,
+          "endOffset": 42,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-11",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.kneel-reach",
+          "assetVersion": 1,
+          "startOffset": 42,
+          "endOffset": 46,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-12",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.kneel-bow",
+          "assetVersion": 1,
+          "startOffset": 46,
+          "endOffset": 50,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-13",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.dance.27",
+          "assetVersion": 1,
+          "startOffset": 50,
+          "endOffset": 53,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-14",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.seated-fan",
+          "assetVersion": 1,
+          "startOffset": 53,
+          "endOffset": 57,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-15",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.seated-moon",
+          "assetVersion": 1,
+          "startOffset": 57,
+          "endOffset": 61,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-16",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.bridge.sit-lie",
+          "assetVersion": 1,
+          "startOffset": 61,
+          "endOffset": 64,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-17",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.supine-bicycle",
+          "assetVersion": 1,
+          "startOffset": 64,
+          "endOffset": 68,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-18",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.supine-star",
+          "assetVersion": 1,
+          "startOffset": 68,
+          "endOffset": 72,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-19",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.bridge.lie-side",
+          "assetVersion": 1,
+          "startOffset": 72,
+          "endOffset": 75,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-20",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.side-scissors",
+          "assetVersion": 1,
+          "startOffset": 75,
+          "endOffset": 79,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-21",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.side-tuck",
+          "assetVersion": 1,
+          "startOffset": 79,
+          "endOffset": 83,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-22",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.bridge.side-prone",
+          "assetVersion": 1,
+          "startOffset": 83,
+          "endOffset": 86,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-23",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.prone-wings",
+          "assetVersion": 1,
+          "startOffset": 86,
+          "endOffset": 90,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-24",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.prone-knees",
+          "assetVersion": 1,
+          "startOffset": 90,
+          "endOffset": 94,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-25",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.bridge.prone-kneel",
+          "assetVersion": 1,
+          "startOffset": 94,
+          "endOffset": 97,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-26",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.dance.26",
+          "assetVersion": 1,
+          "startOffset": 97,
+          "endOffset": 99,
+          "pathStart": 0,
+          "pathEnd": 0,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-27",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.march",
+          "assetVersion": 1,
+          "startOffset": 99,
+          "endOffset": 103,
+          "pathStart": 0,
+          "pathEnd": 0.16666666666666666,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-28",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.skip",
+          "assetVersion": 1,
+          "startOffset": 103,
+          "endOffset": 107,
+          "pathStart": 0.16666666666666666,
+          "pathEnd": 0.3333333333333333,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-29",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.polka",
+          "assetVersion": 1,
+          "startOffset": 107,
+          "endOffset": 111,
+          "pathStart": 0.3333333333333333,
+          "pathEnd": 0.5,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-30",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.curtsey-step",
+          "assetVersion": 1,
+          "startOffset": 111,
+          "endOffset": 115,
+          "pathStart": 0.5,
+          "pathEnd": 0.6666666666666666,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-31",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.glide-drag",
+          "assetVersion": 1,
+          "startOffset": 115,
+          "endOffset": 119,
+          "pathStart": 0.6666666666666666,
+          "pathEnd": 0.8333333333333334,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        },
+        {
+          "clipId": "d7-complete-asset-review-clip-32",
+          "trackId": "d7-complete-asset-review-transition",
+          "assetId": "choreo.study.pivot-quarter",
+          "assetVersion": 1,
+          "startOffset": 119,
+          "endOffset": 123,
+          "pathStart": 0.8333333333333334,
+          "pathEnd": 1,
+          "cycles": 1,
+          "amplitude": 1,
+          "mirror": false,
+          "headingOffset": 0,
+          "radius": 0.45,
+          "evidence": "original-editorial-study-not-athlete-transcription"
+        }
+      ]
+    },
+    "placedActions": [
+      {
+        "id": "d7-complete-asset-review-transition",
+        "trackId": "d7-complete-asset-review-transition",
+        "trackIndex": 0,
+        "name": "移动路线",
+        "startTime": 0,
+        "endTime": 123
+      },
+      {
+        "id": "d7-complete-asset-review-tech-0",
+        "trackId": "d7-complete-asset-review-tech-0",
+        "trackIndex": 1,
+        "name": "剪交跳",
+        "startTime": 123,
+        "endTime": 125
+      },
+      {
+        "id": "d7-complete-asset-review-tech-1",
+        "trackId": "d7-complete-asset-review-tech-1",
+        "trackIndex": 2,
+        "name": "剪交180",
+        "startTime": 125,
+        "endTime": 127
+      },
+      {
+        "id": "d7-complete-asset-review-tech-2",
+        "trackId": "d7-complete-asset-review-tech-2",
+        "trackIndex": 3,
+        "name": "交换腿90",
+        "startTime": 127,
+        "endTime": 129
+      },
+      {
+        "id": "d7-complete-asset-review-tech-3",
+        "trackId": "d7-complete-asset-review-tech-3",
+        "trackIndex": 4,
+        "name": "交换腿狼跳",
+        "startTime": 129,
+        "endTime": 131
+      },
+      {
+        "id": "d7-complete-asset-review-tech-4",
+        "trackId": "d7-complete-asset-review-tech-4",
+        "trackIndex": 5,
+        "name": "交换腿结环",
+        "startTime": 131,
+        "endTime": 133
+      },
+      {
+        "id": "d7-complete-asset-review-tech-5",
+        "trackId": "d7-complete-asset-review-tech-5",
+        "trackIndex": 6,
+        "name": "交换腿结环180",
+        "startTime": 133,
+        "endTime": 135
+      },
+      {
+        "id": "d7-complete-asset-review-tech-6",
+        "trackId": "d7-complete-asset-review-tech-6",
+        "trackIndex": 7,
+        "name": "羊跳",
+        "startTime": 135,
+        "endTime": 137
+      },
+      {
+        "id": "d7-complete-asset-review-tech-7",
+        "trackId": "d7-complete-asset-review-tech-7",
+        "trackIndex": 8,
+        "name": "屈体跳360",
+        "startTime": 137,
+        "endTime": 139
+      },
+      {
+        "id": "d7-complete-asset-review-tech-8",
+        "trackId": "d7-complete-asset-review-tech-8",
+        "trackIndex": 9,
+        "name": "劈叉540",
+        "startTime": 139,
+        "endTime": 141
+      },
+      {
+        "id": "d7-complete-asset-review-tech-9",
+        "trackId": "d7-complete-asset-review-tech-9",
+        "trackIndex": 10,
+        "name": "分腿屈体成俯撑",
+        "startTime": 141,
+        "endTime": 143
+      },
+      {
+        "id": "d7-complete-asset-review-tech-10",
+        "trackId": "d7-complete-asset-review-tech-10",
+        "trackIndex": 11,
+        "name": "小跳转体360成俯撑",
+        "startTime": 143,
+        "endTime": 145
+      },
+      {
+        "id": "d7-complete-asset-review-tech-11",
+        "trackId": "d7-complete-asset-review-tech-11",
+        "trackIndex": 12,
+        "name": "分腿屈体360成俯撑",
+        "startTime": 145,
+        "endTime": 147
+      },
+      {
+        "id": "d7-complete-asset-review-tech-12",
+        "trackId": "d7-complete-asset-review-tech-12",
+        "trackIndex": 13,
+        "name": "小跳转体540成俯撑",
+        "startTime": 147,
+        "endTime": 149
+      },
+      {
+        "id": "d7-complete-asset-review-tech-13",
+        "trackId": "d7-complete-asset-review-tech-13",
+        "trackIndex": 14,
+        "name": "鹿跳180",
+        "startTime": 149,
+        "endTime": 151
+      },
+      {
+        "id": "d7-complete-asset-review-tech-14",
+        "trackId": "d7-complete-asset-review-tech-14",
+        "trackIndex": 15,
+        "name": "西松结环",
+        "startTime": 151,
+        "endTime": 153
+      },
+      {
+        "id": "d7-complete-asset-review-tech-15",
+        "trackId": "d7-complete-asset-review-tech-15",
+        "trackIndex": 16,
+        "name": "鹿结环",
+        "startTime": 153,
+        "endTime": 155
+      },
+      {
+        "id": "d7-complete-asset-review-tech-16",
+        "trackId": "d7-complete-asset-review-tech-16",
+        "trackIndex": 17,
+        "name": "劈叉结环",
+        "startTime": 155,
+        "endTime": 157
+      },
+      {
+        "id": "d7-complete-asset-review-tech-17",
+        "trackId": "d7-complete-asset-review-tech-17",
+        "trackIndex": 18,
+        "name": "劈叉结环180",
+        "startTime": 157,
+        "endTime": 159
+      },
+      {
+        "id": "d7-complete-asset-review-tech-18",
+        "trackId": "d7-complete-asset-review-tech-18",
+        "trackIndex": 19,
+        "name": "跨结环",
+        "startTime": 159,
+        "endTime": 161
+      },
+      {
+        "id": "d7-complete-asset-review-tech-19",
+        "trackId": "d7-complete-asset-review-tech-19",
+        "trackIndex": 20,
+        "name": "劈叉结环360",
+        "startTime": 161,
+        "endTime": 163
+      },
+      {
+        "id": "d7-complete-asset-review-tech-20",
+        "trackId": "d7-complete-asset-review-tech-20",
+        "trackIndex": 21,
+        "name": "剪交结环180",
+        "startTime": 163,
+        "endTime": 165
+      },
+      {
+        "id": "d7-complete-asset-review-tech-21",
+        "trackId": "d7-complete-asset-review-tech-21",
+        "trackIndex": 22,
+        "name": "跨结环180",
+        "startTime": 165,
+        "endTime": 167
+      },
+      {
+        "id": "d7-complete-asset-review-tech-22",
+        "trackId": "d7-complete-asset-review-tech-22",
+        "trackIndex": 23,
+        "name": "冰棍720",
+        "startTime": 167,
+        "endTime": 169
+      },
+      {
+        "id": "d7-complete-asset-review-tech-23",
+        "trackId": "d7-complete-asset-review-tech-23",
+        "trackIndex": 24,
+        "name": "剪刀跳",
+        "startTime": 169,
+        "endTime": 171
+      },
+      {
+        "id": "d7-complete-asset-review-tech-24",
+        "trackId": "d7-complete-asset-review-tech-24",
+        "trackIndex": 25,
+        "name": "猫跳360",
+        "startTime": 171,
+        "endTime": 173
+      },
+      {
+        "id": "d7-complete-asset-review-tech-25",
+        "trackId": "d7-complete-asset-review-tech-25",
+        "trackIndex": 26,
+        "name": "猫跳720",
+        "startTime": 173,
+        "endTime": 175
+      },
+      {
+        "id": "d7-complete-asset-review-tech-26",
+        "trackId": "d7-complete-asset-review-tech-26",
+        "trackIndex": 27,
+        "name": "弗沃泰跳转180",
+        "startTime": 175,
+        "endTime": 177
+      },
+      {
+        "id": "d7-complete-asset-review-tech-27",
+        "trackId": "d7-complete-asset-review-tech-27",
+        "trackIndex": 28,
+        "name": "直角跳180",
+        "startTime": 177,
+        "endTime": 179
+      },
+      {
+        "id": "d7-complete-asset-review-tech-28",
+        "trackId": "d7-complete-asset-review-tech-28",
+        "trackIndex": 29,
+        "name": "直角跳360",
+        "startTime": 179,
+        "endTime": 181
+      },
+      {
+        "id": "d7-complete-asset-review-tech-29",
+        "trackId": "d7-complete-asset-review-tech-29",
+        "trackIndex": 30,
+        "name": "团跳360",
+        "startTime": 181,
+        "endTime": 183
+      },
+      {
+        "id": "d7-complete-asset-review-tech-30",
+        "trackId": "d7-complete-asset-review-tech-30",
+        "trackIndex": 31,
+        "name": "团跳720",
+        "startTime": 183,
+        "endTime": 185
+      },
+      {
+        "id": "d7-complete-asset-review-tech-31",
+        "trackId": "d7-complete-asset-review-tech-31",
+        "trackIndex": 32,
+        "name": "团跳720成俯撑",
+        "startTime": 185,
+        "endTime": 187
+      },
+      {
+        "id": "d7-complete-asset-review-tech-32",
+        "trackId": "d7-complete-asset-review-tech-32",
+        "trackIndex": 33,
+        "name": "狼跳360",
+        "startTime": 187,
+        "endTime": 189
+      },
+      {
+        "id": "d7-complete-asset-review-tech-33",
+        "trackId": "d7-complete-asset-review-tech-33",
+        "trackIndex": 34,
+        "name": "狼跳360成俯撑",
+        "startTime": 189,
+        "endTime": 191
+      },
+      {
+        "id": "d7-complete-asset-review-tech-34",
+        "trackId": "d7-complete-asset-review-tech-34",
+        "trackIndex": 35,
+        "name": "狼跳720",
+        "startTime": 191,
+        "endTime": 193
+      },
+      {
+        "id": "d7-complete-asset-review-tech-35",
+        "trackId": "d7-complete-asset-review-tech-35",
+        "trackIndex": 36,
+        "name": "跳起踢腿成倒立",
+        "startTime": 193,
+        "endTime": 196
+      },
+      {
+        "id": "d7-complete-asset-review-tech-36",
+        "trackId": "d7-complete-asset-review-tech-36",
+        "trackIndex": 37,
+        "name": "跳起踢腿成倒立转体540/720",
+        "startTime": 196,
+        "endTime": 199.6
+      },
+      {
+        "id": "d7-complete-asset-review-tech-37",
+        "trackId": "d7-complete-asset-review-tech-37",
+        "trackIndex": 38,
+        "name": "后滚翻成倒立转体180/360",
+        "startTime": 199.6,
+        "endTime": 202.6
+      },
+      {
+        "id": "d7-complete-asset-review-tech-38",
+        "trackId": "d7-complete-asset-review-tech-38",
+        "trackIndex": 39,
+        "name": "后滚翻成倒立转体540/720",
+        "startTime": 202.6,
+        "endTime": 206.2
+      },
+      {
+        "id": "d7-complete-asset-review-tech-39",
+        "trackId": "d7-complete-asset-review-tech-39",
+        "trackIndex": 40,
+        "name": "后软翻成倒立转体360",
+        "startTime": 206.2,
+        "endTime": 209.8
+      },
+      {
+        "id": "d7-complete-asset-review-tech-40",
+        "trackId": "d7-complete-asset-review-tech-40",
+        "trackIndex": 41,
+        "name": "鱼跃前滚翻",
+        "startTime": 209.8,
+        "endTime": 212.2
+      },
+      {
+        "id": "d7-complete-asset-review-tech-41",
+        "trackId": "d7-complete-asset-review-tech-41",
+        "trackIndex": 42,
+        "name": "后跳转体180成前手翻",
+        "startTime": 212.2,
+        "endTime": 214.2
+      },
+      {
+        "id": "d7-complete-asset-review-tech-42",
+        "trackId": "d7-complete-asset-review-tech-42",
+        "trackIndex": 43,
+        "name": "前手翻转体360",
+        "startTime": 214.2,
+        "endTime": 216.2
+      },
+      {
+        "id": "d7-complete-asset-review-tech-43",
+        "trackId": "d7-complete-asset-review-tech-43",
+        "trackIndex": 44,
+        "name": "后手翻转体360",
+        "startTime": 216.2,
+        "endTime": 218.2
+      },
+      {
+        "id": "d7-complete-asset-review-tech-44",
+        "trackId": "d7-complete-asset-review-tech-44",
+        "trackIndex": 45,
+        "name": "阿拉伯手翻成俯撑",
+        "startTime": 218.2,
+        "endTime": 220.4
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "d7-complete-asset-review-transition",
+      "type": "transit",
+      "points": [
+        {
+          "x": 240,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [],
+      "audioSync": {
+        "startTime": 0,
+        "endTime": 123
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-0",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 352,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.202",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Fouetté hop with leg change to cross split (leg separation 180°), also to ring position (tour jeté)",
+          "nameZh": [
+            "剪交跳",
+            "弗沃泰成纵劈叉(剪交)跳(劈叉180°)",
+            "Tour jeté"
+          ],
+          "image": "./cards/cardimages/group01/1_202.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.202"
+        }
+      ],
+      "audioSync": {
+        "startTime": 123,
+        "endTime": 125
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪交跳（tour jeté代表变体）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-1",
+      "type": "line",
+      "points": [
+        {
+          "x": 352,
+          "y": 400
+        },
+        {
+          "x": 384,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.302",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Tour jeté with additional ½ turn (180°) ... (Produnova) / Leap fwd, through tour jeté technique ... (Csillag)",
+          "namedAfter": "Produnova 普罗杜诺娃 / Csillag 克西拉",
+          "nameZh": [
+            "剪交180",
+            "剪交跳转体180°(成单脚/双脚/纵劈叉落)",
+            "普罗杜诺娃",
+            "向前单脚跳经剪交技术、转体270°成分腿屈体跳转体90°",
+            "克西拉"
+          ],
+          "image": "./cards/cardimages/group01/1_302.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.302"
+        }
+      ],
+      "audioSync": {
+        "startTime": 125,
+        "endTime": 127
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪交跳加转180°（总转360°代表变体）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-2",
+      "type": "line",
+      "points": [
+        {
+          "x": 384,
+          "y": 400
+        },
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.204",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Switch leap with ¼ turn (90°) to side split or straddle pike position (both legs above horizontal)",
+          "namedAfter": "Johnson 强森",
+          "nameZh": [
+            "交换腿90",
+            "交换腿侧跨(强森)跳",
+            "交换腿跳转体90°成横劈叉(强森)跳",
+            "Johnson",
+            "强森"
+          ],
+          "image": "./cards/cardimages/group01/1_204.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.204"
+        }
+      ],
+      "audioSync": {
+        "startTime": 127,
+        "endTime": 129
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿90°至侧分腿",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-3",
+      "type": "line",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        },
+        {
+          "x": 448,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.105",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stride leap fwd with change of legs to wolf position",
+          "nameZh": [
+            "交换腿狼跳",
+            "向前交换腿成狼跳"
+          ],
+          "image": "./cards/cardimages/group01/1_105.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.105"
+        }
+      ],
+      "audioSync": {
+        "startTime": 129,
+        "endTime": 131
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿狼跳",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-4",
+      "type": "line",
+      "points": [
+        {
+          "x": 448,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.305",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Switch leap to ring position (180° separation of legs)",
+          "nameZh": [
+            "交换腿结环",
+            "SR",
+            "sr",
+            "交换腿结环(劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_305.png",
+          "video": {
+            "src": "./cards/cardvideos/1_305_Ke_Qinqin_CHN.mp4",
+            "athlete": "Ke Qinqin",
+            "country": "CHN"
+          },
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.305"
+        }
+      ],
+      "audioSync": {
+        "startTime": 131,
+        "endTime": 133
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿结环",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-5",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 512,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.405",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Switch leap to ring position with ½ turn (180°)",
+          "namedAfter": "Sankova 桑科娃",
+          "nameZh": [
+            "交换腿结环180",
+            "SR180",
+            "sr180",
+            "交换腿结环转体180°",
+            "Sankova",
+            "桑科娃"
+          ],
+          "image": "./cards/cardimages/group01/1_405.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.405"
+        }
+      ],
+      "audioSync": {
+        "startTime": 133,
+        "endTime": 135
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 交换腿结环180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-6",
+      "type": "line",
+      "points": [
+        {
+          "x": 512,
+          "y": 400
+        },
+        {
+          "x": 544,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.206",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Jump with upper back arch and head release with feet almost touching head (sheep jump)",
+          "nameZh": [
+            "羊跳",
+            "上体后屈、头后仰，脚几乎触碰头(羊)跳"
+          ],
+          "image": "./cards/cardimages/group01/1_206.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.206"
+        }
+      ],
+      "audioSync": {
+        "startTime": 135,
+        "endTime": 137
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 羊跳（双腿后屈后弓示意）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-7",
+      "type": "line",
+      "points": [
+        {
+          "x": 544,
+          "y": 400
+        },
+        {
+          "x": 576,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.306",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Pike jump (hip < 90°) with 1/1 turn (360°), also landing in front lying support",
+          "namedAfter": "Moerz 莫尔兹",
+          "nameZh": [
+            "屈体跳360",
+            "屈体跳转体360°(髋角<90°)",
+            "屈体跳转体360°成俯撑落",
+            "Moerz",
+            "莫尔兹"
+          ],
+          "image": "./cards/cardimages/group01/1_306.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.306"
+        }
+      ],
+      "audioSync": {
+        "startTime": 137,
+        "endTime": 139
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 屈体跳360°（双脚落地代表变体）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-8",
+      "type": "line",
+      "points": [
+        {
+          "x": 576,
+          "y": 400
+        },
+        {
+          "x": 544,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.407",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Straddle pike or side split jump with 1½ turn (540°)",
+          "nameZh": [
+            "劈叉540",
+            "分腿屈体跳转体540°",
+            "横劈叉跳转体540°"
+          ],
+          "image": "./cards/cardimages/group01/1_407.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.407"
+        }
+      ],
+      "audioSync": {
+        "startTime": 139,
+        "endTime": 141
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 侧分腿屈体跳540°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-9",
+      "type": "line",
+      "points": [
+        {
+          "x": 544,
+          "y": 400
+        },
+        {
+          "x": 512,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.108",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Straddle pike (both legs above horizontal), or side split jump landing in front lying support (also with ½ turn (180°))",
+          "nameZh": [
+            "分腿屈体成俯撑",
+            "分腿屈体跳(双腿高于水平)成俯撑落",
+            "横劈叉跳成俯撑落",
+            "分腿屈体跳转体180°成俯撑落",
+            "横劈叉跳转体180°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_108.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.108"
+        }
+      ],
+      "audioSync": {
+        "startTime": 141,
+        "endTime": 143
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 侧分腿屈体跳落俯撑（不转体代表）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-10",
+      "type": "line",
+      "points": [
+        {
+          "x": 512,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.108b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop with 1/1 turn (360°) to straddle and land in front lying support",
+          "nameZh": [
+            "小跳转体360成俯撑",
+            "小跳转体360°成分腿屈体平行成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_108b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.108b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 143,
+        "endTime": 145
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 小跳360°至分腿俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-11",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 448,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.208",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Straddle pike (both legs above horizontal), or side split jump with 1/1 turn (360°) landing in front lying support",
+          "nameZh": [
+            "分腿屈体360成俯撑",
+            "分腿屈体跳(双腿高于水平)转体360°成俯撑落",
+            "横劈叉跳转体360°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_208b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.208"
+        }
+      ],
+      "audioSync": {
+        "startTime": 145,
+        "endTime": 147
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 侧分腿屈体跳360°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-12",
+      "type": "line",
+      "points": [
+        {
+          "x": 448,
+          "y": 400
+        },
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.208b",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Hop with 1½ turn (540°) in horizontal plane to land in front lying support",
+          "nameZh": [
+            "小跳转体540成俯撑",
+            "小跳转体540°平行成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_208b.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.208b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 147,
+        "endTime": 149
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 水平小跳540°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-13",
+      "type": "line",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        },
+        {
+          "x": 384,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.109b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Stag jump with ½ turn (180°)",
+          "nameZh": [
+            "鹿跳180",
+            "鹿跳转体180°"
+          ],
+          "image": "./cards/cardimages/group01/1_109b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.109b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 149,
+        "endTime": 151
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 鹿跳180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-14",
+      "type": "line",
+      "points": [
+        {
+          "x": 384,
+          "y": 400
+        },
+        {
+          "x": 352,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Sissone to ring position (rear foot at head height, body arched and head dropped bwd, 180° separation of legs), to land on one foot",
+          "nameZh": [
+            "西松结环",
+            "西松结环(后脚位于头高，身体背弓，头向后仰，劈叉180°)成单脚落"
+          ],
+          "image": "./cards/cardimages/group01/1_209b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.209"
+        }
+      ],
+      "audioSync": {
+        "startTime": 151,
+        "endTime": 153
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 西松结环",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-15",
+      "type": "line",
+      "points": [
+        {
+          "x": 352,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209b",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Stag ring jump (rear foot at head height, body arched and head dropped bwd)",
+          "nameZh": [
+            "鹿结环",
+            "鹿结环(后脚位于头高、身体后屈且头后仰、劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_209c.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.209b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 153,
+        "endTime": 155
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 鹿结环",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-16",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 288,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209c",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Split jump to ring position (180° separation of legs) to land on both feet",
+          "nameZh": [
+            "劈叉结环",
+            "劈叉结环(劈叉180°)成双脚落"
+          ],
+          "image": "./cards/cardimages/group01/1_209c.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.209c"
+        }
+      ],
+      "audioSync": {
+        "startTime": 155,
+        "endTime": 157
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 劈叉结环（双脚起落）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-17",
+      "type": "line",
+      "points": [
+        {
+          "x": 288,
+          "y": 400
+        },
+        {
+          "x": 256,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.209d",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Split jump to ring position with ½ turn (180°) to land on both feet",
+          "nameZh": [
+            "劈叉结环180",
+            "劈叉结环转体180°成双脚落"
+          ],
+          "image": "./cards/cardimages/group01/1_209d.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.209d"
+        }
+      ],
+      "audioSync": {
+        "startTime": 157,
+        "endTime": 159
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 劈叉结环180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-18",
+      "type": "line",
+      "points": [
+        {
+          "x": 256,
+          "y": 400
+        },
+        {
+          "x": 224,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.309",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Split ring leap (180° separation of legs)",
+          "nameZh": [
+            "跨结环",
+            "跨结环(劈叉180°)"
+          ],
+          "image": "./cards/cardimages/group01/1_309b.png",
+          "video": {
+            "src": "./cards/cardvideos/1_309_Maiana_Prat_FRA.mp4",
+            "athlete": "Maiana Prat",
+            "country": "FRA"
+          },
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.309"
+        }
+      ],
+      "audioSync": {
+        "startTime": 159,
+        "endTime": 161
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 跨结环（单脚起落）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-19",
+      "type": "line",
+      "points": [
+        {
+          "x": 224,
+          "y": 400
+        },
+        {
+          "x": 256,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.309b",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Split jump to ring position with 1/1 turn (360°)",
+          "namedAfter": "Jurkowska-Kowalska 尤尔科夫斯卡-科瓦尔斯卡",
+          "nameZh": [
+            "劈叉结环360",
+            "劈叉结环转体360°",
+            "Jurkowska-Kowalska",
+            "尤尔科夫斯卡-科瓦尔斯卡"
+          ],
+          "image": "./cards/cardimages/group01/1_309b.png",
+          "video": {
+            "src": "./cards/cardvideos/1_309b_Ke_Qinqin_CHN.mp4",
+            "athlete": "Ke Qinqin",
+            "country": "CHN"
+          },
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.309b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 161,
+        "endTime": 163
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 劈叉结环360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-20",
+      "type": "line",
+      "points": [
+        {
+          "x": 256,
+          "y": 400
+        },
+        {
+          "x": 288,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.409",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Tour jeté, to ring position with additional ½ turn (180°)",
+          "namedAfter": "Ferrari 费拉里",
+          "nameZh": [
+            "剪交结环180",
+            "剪交结环转体180°",
+            "Ferrari",
+            "费拉里"
+          ],
+          "image": "./cards/cardimages/group01/1_409.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.409"
+        }
+      ],
+      "audioSync": {
+        "startTime": 163,
+        "endTime": 165
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪交结环加转180°（总转360°）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-21",
+      "type": "line",
+      "points": [
+        {
+          "x": 288,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.409b",
+          "difficulty": "D",
+          "value": "0.40",
+          "nameEn": "Split leap to ring position with ½ turn (180°)",
+          "namedAfter": "Ting 丁华恬",
+          "nameZh": [
+            "跨结环180",
+            "跨结环转体180°",
+            "Ting",
+            "丁华恬"
+          ],
+          "image": "./cards/cardimages/group01/1_409b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.409b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 165,
+        "endTime": 167
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 跨结环180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-22",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 352,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.310",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Stretched hop or jump with 2/1 turn (720°)",
+          "nameZh": [
+            "冰棍720",
+            "直体跳转体720°",
+            "直体双脚跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_310.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.310"
+        }
+      ],
+      "audioSync": {
+        "startTime": 167,
+        "endTime": 169
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 直体小跳720°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-23",
+      "type": "line",
+      "points": [
+        {
+          "x": 352,
+          "y": 400
+        },
+        {
+          "x": 384,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.111b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Scissors leap forward (legs above horizontal)",
+          "nameZh": [
+            "剪刀跳",
+            "向前剪刀跳(双腿依次高于水平)"
+          ],
+          "image": "./cards/cardimages/group01/1_111b.png",
+          "video": {
+            "src": "./cards/cardvideos/1_111b_Ana_Barbosu_ROU.mp4",
+            "athlete": "Ana Barbosu",
+            "country": "ROU"
+          },
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.111b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 169,
+        "endTime": 171
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 剪刀跳（前方交替直腿）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-24",
+      "type": "line",
+      "points": [
+        {
+          "x": 384,
+          "y": 400
+        },
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.211",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Cat leap with 1/1 turn (360°)",
+          "nameZh": [
+            "猫跳360",
+            "猫跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_211.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.211"
+        }
+      ],
+      "audioSync": {
+        "startTime": 171,
+        "endTime": 173
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 猫跳360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-25",
+      "type": "line",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        },
+        {
+          "x": 448,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.311",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Cat leap with 2/1 turn (720°)",
+          "nameZh": [
+            "猫跳720",
+            "猫跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_311.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.311"
+        }
+      ],
+      "audioSync": {
+        "startTime": 173,
+        "endTime": 175
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 猫跳720°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-26",
+      "type": "line",
+      "points": [
+        {
+          "x": 448,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.112",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop with ½ turn (180°) to land in arabesque with free leg above horizontal (Fouetté hop)",
+          "nameZh": [
+            "弗沃泰跳转180",
+            "弗沃泰跳转体180°成阿拉贝斯落(自由腿高于水平)"
+          ],
+          "image": "./cards/cardimages/group01/1_112.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.112"
+        }
+      ],
+      "audioSync": {
+        "startTime": 175,
+        "endTime": 177
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 弗沃泰半转接后举腿",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-27",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 512,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.112b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hop with ½ turn (180°) free leg extended at horizontal throughout",
+          "nameZh": [
+            "直角跳180",
+            "自由腿全程伸展高于水平小(直角)跳转体180°"
+          ],
+          "image": "./cards/cardimages/group01/1_112b.png",
+          "tags": [
+            "cr1"
+          ],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.112b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 177,
+        "endTime": 179
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 直角单腿跳180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-28",
+      "type": "line",
+      "points": [
+        {
+          "x": 512,
+          "y": 400
+        },
+        {
+          "x": 544,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.212",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Hop with 1/1 turn (360°), free leg extended at horizontal throughout",
+          "nameZh": [
+            "直角跳360",
+            "直角跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_212.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.212"
+        }
+      ],
+      "audioSync": {
+        "startTime": 179,
+        "endTime": 181
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 直角单腿跳360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-29",
+      "type": "line",
+      "points": [
+        {
+          "x": 544,
+          "y": 400
+        },
+        {
+          "x": 576,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.213",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Tuck hop or jump with 1/1 turn (360°)",
+          "nameZh": [
+            "团跳360",
+            "团身小跳转体360°",
+            "团身双脚跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_213.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.213"
+        }
+      ],
+      "audioSync": {
+        "startTime": 181,
+        "endTime": 183
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 团身跳360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-30",
+      "type": "line",
+      "points": [
+        {
+          "x": 576,
+          "y": 400
+        },
+        {
+          "x": 544,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.313",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Tuck hop or jump with 2/1 turn (720°)",
+          "nameZh": [
+            "团跳720",
+            "团身小跳转体720°",
+            "团身双脚跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_313.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.313"
+        }
+      ],
+      "audioSync": {
+        "startTime": 183,
+        "endTime": 185
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 团身跳720°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-31",
+      "type": "line",
+      "points": [
+        {
+          "x": 544,
+          "y": 400
+        },
+        {
+          "x": 512,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.313b",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Tuck hop or jump with 2/1 turn (720°) also landing in front lying support",
+          "nameZh": [
+            "团跳720成俯撑",
+            "团身小跳转体720°成俯撑落",
+            "团身双脚跳转体720°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_313b.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.313b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 185,
+        "endTime": 187
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 团身跳720°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-32",
+      "type": "line",
+      "points": [
+        {
+          "x": 512,
+          "y": 400
+        },
+        {
+          "x": 480,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.214",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Wolf hop or jump with 1/1 turn (360°)",
+          "nameZh": [
+            "狼跳360",
+            "狼小跳转体360°",
+            "狼双脚跳转体360°"
+          ],
+          "image": "./cards/cardimages/group01/1_214.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.214"
+        }
+      ],
+      "audioSync": {
+        "startTime": 187,
+        "endTime": 189
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 狼跳360°（双脚代表）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-33",
+      "type": "line",
+      "points": [
+        {
+          "x": 480,
+          "y": 400
+        },
+        {
+          "x": 448,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.214b",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Wolf hop or jump with 1/1 turn (360°) landing in front lying support",
+          "nameZh": [
+            "狼跳360成俯撑",
+            "狼小跳转体360°成俯撑落",
+            "狼双脚跳转体360°成俯撑落"
+          ],
+          "image": "./cards/cardimages/group01/1_214b.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.214b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 189,
+        "endTime": 191
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 狼跳360°落俯撑",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-34",
+      "type": "line",
+      "points": [
+        {
+          "x": 448,
+          "y": 400
+        },
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "1.514",
+          "difficulty": "E",
+          "value": "0.50",
+          "nameEn": "Wolf hop or jump with 2/1 turn (720°)",
+          "nameZh": [
+            "狼跳720",
+            "狼小跳转体720°",
+            "狼双脚跳转体720°"
+          ],
+          "image": "./cards/cardimages/group01/1_514.png",
+          "tags": [],
+          "type": "leaps",
+          "instanceId": "d7-complete-asset-review-instance-1.514"
+        }
+      ],
+      "audioSync": {
+        "startTime": 191,
+        "endTime": 193
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 狼跳720°（双脚代表）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-35",
+      "type": "point",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.101",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Jump kick or press to hstd - return movement optional, also with ½ and 1/1 turn (180° - 360°) in hstd",
+          "nameZh": [
+            "跳起踢腿成倒立",
+            "跳起踢腿成倒立，落下成任意姿势",
+            "压上成倒立，落下成任意姿势",
+            "跳起踢腿成倒立，倒立转体180°，落下成任意姿势",
+            "踢腿成倒立，倒立转体180°，落下成任意姿势",
+            "跳起踢腿成倒立，倒立转体360°，落下成任意姿势",
+            "压上成倒立，倒立转体360°，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_101.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.101"
+        }
+      ],
+      "audioSync": {
+        "startTime": 193,
+        "endTime": 196
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 踢起倒立转180°后站回",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-36",
+      "type": "point",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.201",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Jump kick or press to hstd with 1½ - 2/1 turn (540° - 720°) in hstd - return movement optional",
+          "nameZh": [
+            "跳起踢腿成倒立转体540/720",
+            "跳起踢腿成倒立，倒立转体540°，落下成任意姿势",
+            "压上成倒立，倒立转体540°，落下成任意姿势",
+            "跳起踢腿成倒立，倒立转体720°，落下成任意姿势",
+            "压上成倒立，倒立转体720°，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_201.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.201"
+        }
+      ],
+      "audioSync": {
+        "startTime": 196,
+        "endTime": 199.6
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 踢起倒立转540°后站回",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-37",
+      "type": "point",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.103",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Roll bwd to hstd with ½ or 1/1 turn (180° - 360°) in hstd",
+          "nameZh": [
+            "后滚翻成倒立转体180/360",
+            "后滚翻成倒立，倒立转体180°",
+            "后滚翻成倒立，倒立转体360°"
+          ],
+          "image": "./cards/cardimages/group03/3_103.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.103"
+        }
+      ],
+      "audioSync": {
+        "startTime": 199.6,
+        "endTime": 202.6
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后滚翻至倒立转180°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-38",
+      "type": "point",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.203",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Roll bwd to hstd with 1½ - 2/1 (540° - 720°) turn in hstd",
+          "nameZh": [
+            "后滚翻成倒立转体540/720",
+            "后滚翻成倒立，倒立转体540°",
+            "后滚翻成倒立，倒立转体720°"
+          ],
+          "image": "./cards/cardimages/group03/3_203.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.203"
+        }
+      ],
+      "audioSync": {
+        "startTime": 202.6,
+        "endTime": 206.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后滚翻至倒立转540°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-39",
+      "type": "point",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.104",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Walkover bwd from stand or extended tuck-sit to hstd with 1/1 turn (360°) in hstd - return movement optional",
+          "nameZh": [
+            "后软翻成倒立转体360",
+            "从站立开始，后软翻成倒立，倒立转体360°，落下成任意姿势",
+            "从一腿前伸团身坐开始，后软翻成倒立，倒立转体360°，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_104.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.104"
+        }
+      ],
+      "audioSync": {
+        "startTime": 206.2,
+        "endTime": 209.8
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后软翻至倒立转360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-40",
+      "type": "line",
+      "points": [
+        {
+          "x": 416,
+          "y": 400
+        },
+        {
+          "x": 384,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.102",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Hecht roll",
+          "nameZh": [
+            "鱼跃前滚翻"
+          ],
+          "image": "./cards/cardimages/group03/3_102.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.102"
+        }
+      ],
+      "audioSync": {
+        "startTime": 209.8,
+        "endTime": 212.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 鱼跃前滚翻",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-41",
+      "type": "line",
+      "points": [
+        {
+          "x": 384,
+          "y": 400
+        },
+        {
+          "x": 352,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.105b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Jump bwd with ½ twist (180°) to handspring fwd - landing optional",
+          "nameZh": [
+            "后跳转体180成前手翻",
+            "后跳转体180°成前手翻，落下成任意姿势"
+          ],
+          "image": "./cards/cardimages/group03/3_105b.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.105b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 212.2,
+        "endTime": 214.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后跳半转成前手翻",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-42",
+      "type": "line",
+      "points": [
+        {
+          "x": 352,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.305",
+          "difficulty": "C",
+          "value": "0.30",
+          "nameEn": "Handspring fwd with 1/1 twist (360°) after hand support or before",
+          "namedAfter": "Mostepanova 莫斯特潘诺娃",
+          "nameZh": [
+            "前手翻转体360",
+            "前手翻转体360°(手撑后转体)",
+            "前跳转体360°前手翻(手撑前转体)",
+            "Mostepanova",
+            "莫斯特潘诺娃"
+          ],
+          "image": "./cards/cardimages/group03/3_305.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.305"
+        }
+      ],
+      "audioSync": {
+        "startTime": 214.2,
+        "endTime": 216.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 前手翻支撑后转360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-43",
+      "type": "line",
+      "points": [
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 288,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.207",
+          "difficulty": "B",
+          "value": "0.20",
+          "nameEn": "Flic-flac with 1/1 twist (360°) before hand support",
+          "nameZh": [
+            "后手翻转体360",
+            "后跳转体360°后手翻(手撑前转体)"
+          ],
+          "image": "./cards/cardimages/group03/3_207.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.207"
+        }
+      ],
+      "audioSync": {
+        "startTime": 216.2,
+        "endTime": 218.2
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 后手翻支撑前转360°",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    },
+    {
+      "id": "d7-complete-asset-review-tech-44",
+      "type": "line",
+      "points": [
+        {
+          "x": 288,
+          "y": 400
+        },
+        {
+          "x": 256,
+          "y": 400
+        }
+      ],
+      "skills": [
+        {
+          "id": "3.107b",
+          "difficulty": "A",
+          "value": "0.10",
+          "nameEn": "Arabian (bwd take-off) with ¼ twist (90°) - free (aerial) cartwheel - continuing with ¼ twist (90°) to front lying support",
+          "namedAfter": "Tsavdaridou 查瓦里杜",
+          "nameZh": [
+            "阿拉伯手翻成俯撑",
+            "阿拉伯后手翻转体90成俯撑",
+            "阿拉伯(后跳)转体90°，挺身侧空翻转体90°成俯撑落",
+            "Tsavdaridou",
+            "查瓦里杜"
+          ],
+          "image": "./cards/cardimages/group03/3_107b.png",
+          "tags": [],
+          "type": "hand_support",
+          "instanceId": "d7-complete-asset-review-instance-3.107b"
+        }
+      ],
+      "audioSync": {
+        "startTime": 218.2,
+        "endTime": 220.4
+      },
+      "referenceBlock": {
+        "name": "独立资产检视 · 阿拉伯侧空翻接俯撑（阶段示意）",
+        "evidence": "representative-preset-not-direct-competition-connection"
+      },
+      "connections": [],
+      "connectionType": "direct",
+      "manualDeductions": []
+    }
+  ],
+  "reports": {
+    "d": null,
+    "e": null,
+    "result": null
+  },
+  "playbackMode": "no_e",
+  "needsRecalculation": false,
+  "isViewing": false
+}

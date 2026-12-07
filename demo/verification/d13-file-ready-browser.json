@@ -1,0 +1,161 @@
+{
+  "scope": "D13 reusable routine file import, export and playback audit",
+  "startedAt": "2026-12-03T05:30:51.450Z",
+  "steps": [
+    {
+      "name": "01 通过网页真实文件输入导入指定成套",
+      "status": "passed"
+    },
+    {
+      "name": "02 使用网页导出成套，记录完整JSON供复测",
+      "status": "passed"
+    },
+    {
+      "name": "03 保存草稿并真实重新导入导出的文件",
+      "status": "passed"
+    },
+    {
+      "name": "04 编排窗口按该文件编译，保留所有动作实例和片段身份",
+      "status": "passed"
+    },
+    {
+      "name": "05 依次定位每次动作/片段的首、中、尾，检查真实渲染",
+      "status": "passed"
+    },
+    {
+      "name": "06 独立端点对照可打开关闭，保持源成套内容",
+      "status": "passed"
+    },
+    {
+      "name": "07 保存当前编排、导出编排文件，不重算已有评分",
+      "status": "passed"
+    },
+    {
+      "name": "08 刷新后恢复同一成套和已保存的时间编排",
+      "status": "passed"
+    },
+    {
+      "name": "09 条件满足后打开完整放映，实际上传本地音乐或注明合成验证音",
+      "status": "passed"
+    },
+    {
+      "name": "10 原速完整播放文件中的整套并核对主时钟",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "User-supplied or example routine; inspected without rejudging. Synthetic audio is identified separately.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "handoff_review.js": "98a40fc7c63957bc0a5dfc7332ea7145398faae770bae17211515187d6fc6756",
+    "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+    "travel_motion.js": "b906c67b8d2e251680ede6927829beb7d7c75ca4a8c3ad6b546a67192c41fdc2",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "motion_rig.js": "2ef99bb3880fc7f5ce4bfc40591be5190fc42dbad8322a2cf8b995168ee48966",
+    "pose_studio.js": "179c00ad08b628981bda0fd860014bf3938712f04b312b17af0e530353976bce",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "5744f9b6da71fde2b0283d5a7e4ca7ec889211dc9f743de59015b2daa69fb985",
+    "motion_workbench.js": "82924523f9b1c64eef4241783ce3618bfe7eb9b6987703c6c9ee4d38d73d6a69",
+    "choreography_editor.js": "2059a093a410e7472a41167e2956ee1cbdbcbe89c33f3b944916fab4bbeea1a9",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81",
+    "routine_view.js": "049ddf2be399a201bec6fa722c091a4048b7c246658e75288e26c2f1881b2928"
+  },
+  "videoClockOrigin": 1796275851945,
+  "input": {
+    "file": "d13-ripple-routine.json",
+    "bytes": 55882,
+    "sha256": "2c30e2cfd6c94867fab18930d28b4a425c63219f143877e93b4bf58b952ed4f8",
+    "audio": null,
+    "fullPlayback": true
+  },
+  "imported": {
+    "routineId": "d9-performance-example",
+    "name": "D13 · 多段空间联动与支撑时序（测试示例）",
+    "tracks": 3,
+    "skills": 3,
+    "frozenE": 9.2
+  },
+  "timeline": {
+    "events": [
+      {
+        "instanceId": "d9-first",
+        "start": 0,
+        "end": 4,
+        "name": "后直360",
+        "hasAnimation": true
+      },
+      {
+        "instanceId": "d9-second",
+        "start": 4,
+        "end": 8,
+        "name": "后直360",
+        "hasAnimation": true
+      },
+      {
+        "instanceId": "d13-route-part-0",
+        "start": 8,
+        "end": 10,
+        "name": "待编排 · 默认行步",
+        "hasAnimation": true
+      },
+      {
+        "instanceId": "d13-route-part-1",
+        "start": 10,
+        "end": 12,
+        "name": "待编排 · 默认行步",
+        "hasAnimation": true
+      },
+      {
+        "instanceId": "d13-route-part-2",
+        "start": 12,
+        "end": 14,
+        "name": "待编排 · 默认行步",
+        "hasAnimation": true
+      },
+      {
+        "instanceId": "d13-route-part-3",
+        "start": 14,
+        "end": 18,
+        "name": "六步支撑时序练习（原创示意）",
+        "hasAnimation": true
+      },
+      {
+        "instanceId": "d9-third",
+        "start": 18,
+        "end": 22,
+        "name": "前团",
+        "hasAnimation": true
+      }
+    ],
+    "warnings": [
+      "后直360：时长超出样片建议范围，请检查。",
+      "前团：时长超出样片建议范围，请检查。",
+      "过渡片段尚未选择资产：d13-route-part-0。",
+      "过渡片段尚未选择资产：d13-route-part-1。",
+      "过渡片段尚未选择资产：d13-route-part-2。",
+      "六步支撑时序练习（原创示意）：自定义动作入口、出口与相邻片段姿态需人工复核。"
+    ],
+    "duration": 22
+  },
+  "arrangedFile": "exported-arrangement.json",
+  "presentationEligibility": {
+    "ready": true
+  },
+  "audioSource": "synthetic-test-clock-not-original-music",
+  "finalE": 9.2,
+  "fullPlaybackCompleted": true,
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T05:31:43.218Z"
+}

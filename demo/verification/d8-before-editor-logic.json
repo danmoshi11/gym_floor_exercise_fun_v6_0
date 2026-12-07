@@ -1,0 +1,19 @@
+{
+  "baseline": "D7.1 / v1.9.1",
+  "passed": 47,
+  "failed": 12,
+  "failures": [
+    "failed workspace save does not publish unpersisted data into the workspace cache",
+    "failed switch keeps the active routine, pointer and flow context together",
+    "failed new workspace creation leaves no phantom draft",
+    "failed deletion restores workspace order and the active identity",
+    "failed undo leaves live composition and undo/redo history unchanged",
+    "read-only old performances cannot replace the latest saved composition",
+    "importing another saved routine creates an independent identity",
+    "legacy duplicate editable identities cannot overwrite one history row",
+    "switch clears stale modal action references even when track IDs match",
+    "modal replacement remaps faults using instance identities, including repeated skills",
+    "start-point OOB no longer retains a previous landing ND flag",
+    "legacy empty arrangement objects migrate to arrays before slot rendering"
+  ]
+}

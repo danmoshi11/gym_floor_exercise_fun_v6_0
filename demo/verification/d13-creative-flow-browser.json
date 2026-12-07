@@ -1,0 +1,132 @@
+{
+  "scope": "D10 custom keyframes, camera track, schematic execution effects",
+  "startedAt": "2026-12-03T05:32:29.714Z",
+  "steps": [
+    {
+      "name": "01 屈膝只映射第一实例，关闭修饰保持E不变",
+      "status": "passed"
+    },
+    {
+      "name": "02 第二实例绞腿可见，基础骨长和冻结扣分保持",
+      "status": "passed"
+    },
+    {
+      "name": "03 真实表单添加镜头与重叠拒绝",
+      "status": "passed"
+    },
+    {
+      "name": "04 镜头随同一时间轴定位，离开镜头回到全场",
+      "status": "passed"
+    },
+    {
+      "name": "05 修改、撤销和重做镜头不影响冻结E",
+      "status": "passed"
+    },
+    {
+      "name": "06 真实鼠标旋转后暂停轨道，再一键恢复",
+      "status": "passed"
+    },
+    {
+      "name": "07 规则建议镜头可导出并导入，旧事件完全保留",
+      "status": "passed"
+    },
+    {
+      "name": "08 音乐主时钟驱动镜头和动作，完整1倍速16秒播放",
+      "status": "passed"
+    },
+    {
+      "name": "09 动作创作入口独立占用编辑器并阻止主流程冲突",
+      "status": "passed"
+    },
+    {
+      "name": "10 真实拖动关节、撤销与重做",
+      "status": "passed"
+    },
+    {
+      "name": "11 锁定脚支点后降髋，无法直接拖走支点",
+      "status": "passed"
+    },
+    {
+      "name": "12 导入具名多帧动作、预览和独立版本保存",
+      "status": "passed"
+    },
+    {
+      "name": "13 多帧增删与撤销、无效导入保留当前动作",
+      "status": "passed"
+    },
+    {
+      "name": "14 动作库配额失败和损坏内容不会覆盖旧版本",
+      "status": "passed"
+    },
+    {
+      "name": "15 自定义资产悬停独立预览，不改变编排时间",
+      "status": "passed"
+    },
+    {
+      "name": "16 真实拖放自定义动作进片段，保留实例并保存",
+      "status": "passed"
+    },
+    {
+      "name": "17 新动作版本不会重定向旧成套，保存重新打开仍嵌入v2",
+      "status": "passed"
+    },
+    {
+      "name": "18 切换文档关闭旧创作，释放编辑锁，历史记录保持",
+      "status": "passed"
+    },
+    {
+      "name": "19 小屏可编辑镜头与造型、无页面横向溢出",
+      "status": "passed"
+    },
+    {
+      "name": "20 旧D9放映快照可直接导入，新快照错误镜头不替换窗口",
+      "status": "passed"
+    },
+    {
+      "name": "21 无效关键帧运行异常会暂停并保留窗口，可恢复重播",
+      "status": "passed"
+    },
+    {
+      "name": "22 未导出镜头和未保存造型的关闭确认可取消",
+      "status": "passed"
+    },
+    {
+      "name": "23 刷新后动作版本库与嵌入成套的版本均可恢复",
+      "status": "passed"
+    },
+    {
+      "name": "24 两个草稿保持各自的自定义动作版本与片段参数",
+      "status": "passed"
+    },
+    {
+      "name": "25 路线级标签保留文字，不编造关节效果",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "motion_rig.js": "2ef99bb3880fc7f5ce4bfc40591be5190fc42dbad8322a2cf8b995168ee48966",
+    "visual_effects.js": "b6ab26016046b6a9ae1b8051900387b24afaf554e86257182a3b4bfe792a88a8",
+    "camera_track.js": "2d3f302467dc2bc4e526836de610acd2f75ef654ac78b6a76154fd96591771b4",
+    "pose_studio.js": "179c00ad08b628981bda0fd860014bf3938712f04b312b17af0e530353976bce",
+    "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+    "choreography_editor.js": "2059a093a410e7472a41167e2956ee1cbdbcbe89c33f3b944916fab4bbeea1a9",
+    "performance_replay.js": "50bd67c7e31ac6bf629d45f6717115963d7d568d3f06dfaf138536e7bd21b297",
+    "performance_stage.js": "25a16d4715904280ab94e7624a9a65375cce88b2e5ce14ab8f5ca9e477021b57",
+    "motion_renderer.js": "b592090b635326ef7ff493e33057b0154f4379066ba229a15e9196b91cbd7ce1",
+    "editor_policy.js": "b0882a809addf6f0927848a4f9a9b11a657c60aef3acfc46ffaf67bdaf0aec81"
+  },
+  "videoClockOrigin": 1796275950015,
+  "summary": {
+    "passed": 25,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T05:33:24.950Z"
+}

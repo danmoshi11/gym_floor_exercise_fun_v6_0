@@ -1,0 +1,70 @@
+{
+  "base": "D8 / v2.0.0",
+  "release": "D9 / v2.1.0",
+  "logicChecks": 272,
+  "demoSupportChecks": 28,
+  "browser": {
+    "d9-performance-report.json": {
+      "passed": 19,
+      "failed": 0,
+      "pageErrors": 0
+    },
+    "d9-full-regression.json": {
+      "passed": 27,
+      "failed": 0,
+      "skipped": 0,
+      "stopped": 0,
+      "pageErrors": 0
+    },
+    "d9-editor-regression.json": {
+      "passed": 22,
+      "failed": 0,
+      "pageErrors": 0
+    },
+    "d9-release-regression.json": {
+      "passed": 11,
+      "failed": 0,
+      "pageErrors": 0
+    },
+    "d9-json-roundtrip.json": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "stopped": 0,
+      "pageErrors": 0
+    }
+  },
+  "distinctBrowserScenarios": 79,
+  "additionalJsonImportRepeat": 1,
+  "sourceHashes": {
+    "performance_replay.js": "dd39674a8d2ad32c1e227b054f5ac708460369068a02a2c698e03a894387c429",
+    "performance_stage.js": "769a567285484b444ba44e6fbbbb8f60edddac97517a24d2778e6e744bca9cc4",
+    "performance_stage.css": "6acd53f2ccb37db9958935226171abe400afa828757f8fd00c5a66f66f2b6798",
+    "scoring_session.js": "39dacb838f6e86067abccae9d64a8c67076312a836f827069e114aa22a72f739",
+    "motion_renderer.js": "5b99ee0f0c0ec8d3e30dc74cc4b7d34f2c9bd9a38f69e2cf9e6b8346037c92ec",
+    "motion_workbench.js": "a486b74abf6903580e8286c5b8be05246ab679cfa85f946215d77813feb14f79",
+    "editor_policy.js": "ccf7d576ed06fad016984fdd1390c4afd355f97426778b8522a7d2c6d2f577f1",
+    "e_score.js": "f8a2a43c9c4722a16e5b0a3f984bb3484a65d016ba352bcb33bfd009736c2a82",
+    "routine_view.js": "c9519c0f1e5b9e749185d35104de772a36610bdcd2e8823907e9af7d8e6c032e"
+  },
+  "video": {
+    "name": "gym_floor_D9_full_presentation_demo.mp4",
+    "durationSeconds": 75.28,
+    "bytes": 6174326,
+    "speed": "original browser capture, 1x",
+    "audioTrack": false
+  },
+  "scope": "frozen score-to-instance-to-presentation-time bridge; full stage; text HUD",
+  "notImplemented": [
+    "full edit revision timeline",
+    "knee/cross-leg joint deformation",
+    "automatic cinematic shots",
+    "joint/contact motion editor"
+  ],
+  "network": "isolated fixtures; all real remote writes blocked",
+  "boundaries": [
+    "Chromium desktop and 390px viewport; not physical touch/all browser engines",
+    "Visibility test includes simulated event",
+    "No professional animation/FIG review or production cloud validation"
+  ]
+}

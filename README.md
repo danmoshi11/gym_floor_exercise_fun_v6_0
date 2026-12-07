@@ -1,12 +1,13 @@
 # 自由操编排项目
 
-当前整理版本：**D35 · 目录分组与保守去重**。以D34为功能基线，页面入口仍是根目录的`index.html`。
+当前版本：**D36 · 补回v6仓库缺失文件，恢复浅色默认显示**。目录整理沿用D35，以D34为功能基线，页面入口仍是根目录的`index.html`。
 
 ## 先看这里
 
 - [每个文件移到哪里、负责什么](docs/FILE_MAP.md)
 - [当前实现、兼容边界与待办](docs/current/HANDOFF_3D_NEXT.md)
 - [逐项动作覆盖情况](docs/current/ASSET_COVERAGE.md)
+- [D36补齐与修复说明](docs/updates/UPDATE_D36_V6_RECOVERY.md)
 - [D35更新与安装说明](docs/updates/UPDATE_D35_CODE_LAYOUT.md)
 - [文档导航](docs/README.md)
 
@@ -32,6 +33,8 @@
 `config.js`和技巧表`data.js`仍留根目录，兼容管理页和维护服务。`cards/`、`music/`、`musictemp/`、`videos/`、`images/`保留原路径。
 
 ## 本地运行与核查
+
+Windows推荐双击根目录的`START_LOCAL.cmd`，会启动本地HTTP服务并打开网页。保留命令窗口，关闭服务后本地网页无法继续读取资源；这不会删除项目。首次从file://切换到HTTP时，草稿存储来源不同，需要从原方式导出工程后导入，原记录不会被清空。
 
 需用HTTP服务，不要直接双击HTML：
 

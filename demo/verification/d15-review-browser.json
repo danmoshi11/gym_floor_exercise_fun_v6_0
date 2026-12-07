@@ -1,0 +1,125 @@
+{
+  "scope": "D13 spatial ripple correction, read-only endpoint comparison and foot support timeline",
+  "startedAt": "2026-12-03T11:13:54.140Z",
+  "steps": [
+    {
+      "name": "01 原成套打开首尾对照，暂停父播放器而不改变评分",
+      "status": "passed"
+    },
+    {
+      "name": "02 对照展开15个关节距离，显示世界误差与显式支点",
+      "status": "passed"
+    },
+    {
+      "name": "03 两个真实3D对照画布可独立旋转，不写入编排",
+      "status": "passed"
+    },
+    {
+      "name": "04 收起后可改选另一对端点，不保留旧来源身份",
+      "status": "passed"
+    },
+    {
+      "name": "05 对照期间主编辑与版本切换继续被统一策略阻止",
+      "status": "passed"
+    },
+    {
+      "name": "06 只读历史允许端点检查，保存和修改按钮仍禁用",
+      "status": "passed"
+    },
+    {
+      "name": "07 切换成套清理对照画布并释放主编辑锁",
+      "status": "passed"
+    },
+    {
+      "name": "08 真实修改首段终点到70%，连续两段越过后仍空间连续",
+      "status": "passed"
+    },
+    {
+      "name": "09 联动支持撤销重做，明确保留旧段ID与内嵌走步",
+      "status": "passed"
+    },
+    {
+      "name": "10 终点早于本段起点拒绝，已保存成套不变",
+      "status": "passed"
+    },
+    {
+      "name": "11 沿线走步显示左右足支撑和摆动区间、结束触地说明",
+      "status": "passed"
+    },
+    {
+      "name": "12 点击足部时段定位真实关键帧与对应脚，不产生改动",
+      "status": "passed"
+    },
+    {
+      "name": "13 时序选择后的帧时间可修改并撤销，所有身份保留",
+      "status": "passed"
+    },
+    {
+      "name": "14 沿线播放实时标记左右足状态，仍为独立预览",
+      "status": "passed"
+    },
+    {
+      "name": "15 支撑编辑保存新版本，不自动替换完整成套内副本",
+      "status": "passed"
+    },
+    {
+      "name": "16 旧固定舞句不被猜测为沿线步态，继续原预览",
+      "status": "passed"
+    },
+    {
+      "name": "17 小屏端点对照可滚动查看，足部时间轴不撑破窗口",
+      "status": "passed"
+    },
+    {
+      "name": "18 新工具不改变原22秒音乐主时钟与冻结E=9.2",
+      "status": "passed"
+    },
+    {
+      "name": "19 对照只是查看状态，刷新不自动恢复已关闭画布或改成套",
+      "status": "passed"
+    },
+    {
+      "name": "20 无效文件导入保持原成套，并清空选择器以便重试",
+      "status": "passed"
+    },
+    {
+      "name": "21 较慢旧文件不能覆盖后选择的新文件",
+      "status": "passed"
+    },
+    {
+      "name": "22 读取文件期间切换草稿，不把旧请求写入新草稿",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Local isolated browser; real remote writes blocked.",
+    "Procedural avatar, explicit fixture deductions, synthetic music.",
+    "Phase windows and deduction commit times are presentation conventions, not official live judging timestamps.",
+    "Only airborne layout faults are visualized; custom poses are constrained schematic keyframes, not physics or professional review."
+  ],
+  "sourceHashes": {
+    "handoff_review.js": "98a40fc7c63957bc0a5dfc7332ea7145398faae770bae17211515187d6fc6756",
+    "choreography_plan.js": "9411bbed385ed88fab615245d356c2ec5e7dbce054390c27dbf883c2b9d0d124",
+    "travel_motion.js": "bceb2e1df7cb7ccf3d6911dac663de03acc4c53b26afd1ecbc39416fea01829b",
+    "routine_versions.js": "4bbba12227c3457826750dea3cf448a2dcdc99f00645f7c31112a2688b935d5e",
+    "version_timeline.js": "9d76971cbaed921f9d006ac2c75ddc43df153ad59c7eb9f1297fd34617ebcbfb",
+    "routine_controller.js": "9c0f792e2ff65b30a9a23c551e2c9e4af26e9aa9684e612ae47bdc3006cbd877",
+    "motion_rig.js": "27313e494d8c28bb1446ecbc8a4f83b94b28684dd275fa4c7580114cd1d1d9d5",
+    "pose_studio.js": "212a671cb7ce00efb5713ea83dc6c662caea99d25b7d7eeb5270d63a9b4aa014",
+    "routine_connectors.js": "f009533d543e8fa7f718e1129cfeacd2c4a4012d0c26282248630fa3505a18e0",
+    "indirect_editor.js": "5b145f8392b5c221cbde1fd995d7c005e943495913985c5ceee54f326e573650",
+    "motion_handoffs.js": "bed3510c30cfd2a1a8f70534ac0dc0859a9ce23ee921887659f18c93097c76d5",
+    "motion_workbench.js": "3818eceb8ecfa8501ff2277bd93d5b00657b683871995b78c6a04505fedaf207",
+    "choreography_editor.js": "f8f4ccefcab41ec31a1df9372d8aaf8888208b026d11f8feb64579d2fb082df5",
+    "editor_policy.js": "1c9024c9631703d5dc13d0461c9699ef05c048e9befb9a43168b54ad27fd943b",
+    "routine_view.js": "abbae44740c1966bd00956ab5270a2b8ed086763fea3a1e1888e61cbd99de712"
+  },
+  "videoClockOrigin": 1796296434569,
+  "summary": {
+    "passed": 22,
+    "failed": 0,
+    "pageErrors": 0
+  },
+  "finishedAt": "2026-12-03T11:14:55.592Z"
+}

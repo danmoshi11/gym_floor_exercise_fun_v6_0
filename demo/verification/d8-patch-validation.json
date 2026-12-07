@@ -1,0 +1,9 @@
+{
+  "base": "D7.1 / v1.9.1",
+  "target": "D8 / v2.0.0",
+  "changedFilesIncludingManifest": 32,
+  "baselineSourceFiles": 186,
+  "unchangedFilesOmitted": 172,
+  "removedFiles": [],
+  "validation": "Archive applied to the D7.1 byte map reconstructs the current source byte-for-byte; every payload SHA-256 matches the manifest."
+}

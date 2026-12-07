@@ -1,0 +1,40 @@
+{
+  "passed": 8,
+  "results": [
+    {
+      "name": "root HTML is served locally without stale caching",
+      "passed": true
+    },
+    {
+      "name": "formal HTML entries resolve every local script and stylesheet",
+      "passed": true
+    },
+    {
+      "name": "restored card, hero, music and reference JSON files are HTTP-readable",
+      "passed": true
+    },
+    {
+      "name": "audio byte ranges retain seek support",
+      "passed": true
+    },
+    {
+      "name": "suffix byte ranges are correct",
+      "passed": true
+    },
+    {
+      "name": "unsatisfiable ranges reject cleanly",
+      "passed": true
+    },
+    {
+      "name": "versioned reference library can be read over HTTP rather than file protocol",
+      "passed": true
+    },
+    {
+      "name": "repository metadata is not served",
+      "passed": true
+    }
+  ],
+  "localScriptStyleReferences": 102,
+  "realBrowserVerified": false,
+  "scope": "Python HTTP server and media range requests; not a GUI/browser test"
+}
