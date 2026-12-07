@@ -51,7 +51,7 @@ const ExecutionEngine = {
         }
 
         let finalScore = baseScore + fluctuation;
-        if (finalScore > 10.0) finalScore = 10.0;
+        finalScore = Math.max(0, Math.min(10, finalScore));
         return parseFloat(finalScore.toFixed(1)); 
     },
 
@@ -85,11 +85,10 @@ const ExecutionEngine = {
                     report.details.push(`[路线${index+1}] 历史执行扣分 : -${track.manualDeductionTotal.toFixed(1)}`);
                 }
             });
-            const scan = window.RulesEngine ? window.RulesEngine.scanGlobalArtistry(tracks) : { warnings: [] };
             const seen = new Set();
             let artistic = 0;
             const selected = options.artistryDeductions || window.currentRoutineData?.artistryDeductions || [];
-            [...(scan.warnings || []), ...selected].forEach(rule => {
+            selected.forEach(rule => {
                 const id = rule.ruleId || rule.id || rule.name;
                 if (seen.has(id)) return;
                 seen.add(id);
@@ -102,7 +101,8 @@ const ExecutionEngine = {
             report.totalDeduction = Math.round((local + artistic) * 1000) / 1000;
             report.artisticDeduction = Math.round(artistic * 1000) / 1000;
             report.finalEScore = Math.round(Math.max(0, 10 - report.totalDeduction) * 1000) / 1000;
-            report.judgesScores = Array(6).fill(report.finalEScore);
+            report.judgesScores = []; // One user's deduction record, not six independent judges.
+            report.calculationPolicy = 'confirmed-deductions-v2';
             return report;
         }
         // ===================== 拦截结束 =====================
@@ -233,13 +233,26 @@ const ExecutionEngine = {
         // ==================================================
         // 终极结算
         // ==================================================
+        report.simulation = {
+            modelId: 'legacy-gameplay-v1', purpose: 'game-simulation-not-official-judging',
+            gymnastId, brand: currentBrand, baseExecution: gymnast.edBase,
+            baseArtistry: gymnast.adMean, usualD, actualD, effectiveDeltaD: deltaD,
+            tags: [...tags], virtualJudgeCount: 3
+        };
         report.extraExecutionDeduction = extraEDeduction;
-        report.totalDeduction = 10 - report.averageScore + report.artisticDeduction + report.fallDeduction + extraEDeduction;
+        report.totalDeduction = Math.round((10 - report.averageScore + report.artisticDeduction + report.fallDeduction + extraEDeduction) * 1000) / 1000;
         report.finalEScore = report.averageScore - report.artisticDeduction - report.fallDeduction - extraEDeduction;
         
         if (report.finalEScore < 0) report.finalEScore = 0;
         report.finalEScore = parseFloat(report.finalEScore.toFixed(3));
 
+        report.details = [
+            `游戏模拟：3位虚拟裁判均值 ${report.averageScore.toFixed(3)}`,
+            `模拟艺术扣分 -${report.artisticDeduction.toFixed(3)}`,
+            `模拟摔倒 ${report.fallCount} 次：-${report.fallDeduction.toFixed(3)}`,
+            `模拟额外执行扣分 -${report.extraExecutionDeduction.toFixed(3)}`,
+            '这些数值来自游戏模型，不是从2D或3D动画识别出的真实扣分。'
+        ];
         return report;
     }
 };

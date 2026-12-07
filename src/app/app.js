@@ -550,19 +550,19 @@ const AppController = {
         // 拉取所有包含 global 标签的艺术扣分项
         const artistryRules = (window.e_jury_deductions || []).filter(r => r.target_tags && r.target_tags.includes("global"));
         
-        const autoIds = new Set((RulesEngine.scanGlobalArtistry(canvasManager.tracks).warnings || []).map(r => r.id));
+        const suggestedIds = new Set((RulesEngine.scanGlobalArtistry(canvasManager.tracks).warnings || []).map(r => r.id));
         if (document.getElementById("artistryScoreModal")) return;
         // 构建全屏模态框让裁判点选艺术扣分...
         const modalHtml = `
             <div id="artistryScoreModal" class="fixed inset-0 bg-black/80 flex items-center justify-center z-[300] backdrop-blur-sm">
                 <div class="bg-white rounded-2xl shadow-2xl p-6 w-11/12 max-w-2xl border-t-8 border-fuchsia-500">
                     <h2 class="text-2xl font-black text-slate-800 mb-2">🎭 全局艺术与编排总评</h2>
-                    <p class="text-sm text-slate-500 mb-4">路线演示已结束，请基于全套表现给予艺术扣分：</p>
+                    <p class="text-sm text-slate-500 mb-4">路线演示已结束，请根据全套表现选择艺术扣分。路线检查仅作提示，不会自动扣分。</p>
                     
                     <div class="grid grid-cols-2 gap-3 max-h-80 overflow-y-auto p-2" id="artistryCheckboxes">
                         ${artistryRules.map(r => `
                             <label class="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-xl cursor-pointer hover:bg-fuchsia-50 transition-colors">
-                                <input type="checkbox" class="w-5 h-5 text-fuchsia-600 rounded" value="${r.deduction}" data-rule-id="${r.id}" data-name="${r.name}" ${autoIds.has(r.id) ? 'checked disabled title="已由编排规则自动认定"' : ''}>
+                                <input type="checkbox" class="w-5 h-5 text-fuchsia-600 rounded" value="${r.deduction}" data-rule-id="${r.id}" data-name="${r.name}" ${suggestedIds.has(r.id) ? 'title="路线检查提示：请核实后自行选择"' : ''}>
                                 <div class="flex flex-col">
                                     <span class="font-bold text-sm text-slate-700">${r.name}</span>
                                     <span class="text-[10px] text-fuchsia-600 font-black">-${r.deduction.toFixed(1)}</span>
@@ -571,7 +571,8 @@ const AppController = {
                         `).join('')}
                     </div>
                     
-                    <div class="mt-6 flex justify-end">
+                    <div class="mt-6 flex justify-end gap-3">
+                        <button onclick="ManualJurySystem.abortJury()" class="px-4 py-3 text-slate-600">取消本次执裁</button>
                         <button onclick="AppController.confirmArtistryAndFinish()" class="bg-gradient-to-r from-fuchsia-600 to-purple-600 text-white font-black px-8 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all">
                             确认打分并生成成绩单
                         </button>
@@ -2519,10 +2520,14 @@ const AppController = {
                 ScoringSession.begin(window.currentPlaybackMode || 'auto_e');
             }
             this.updateUIRoutineList();
-            if (window.currentRoutineData?.gymnastMode === 'custom' &&
+            if ((ScoringSession.current?.totalInput || window.currentRoutineData?.gymnastMode === 'custom') &&
                 window.currentPlaybackMode !== 'manual_e' && window.currentPlaybackMode !== 'no_e' &&
                 !window.currentEScoreReport?.isCustom) {
-                document.getElementById('customScoreModal')?.classList.remove('hidden');
+                const modal = document.getElementById('customScoreModal');
+                modal.dataset.performanceId = ScoringSession.current.id;
+                document.getElementById('customEScoreInput').value = '';
+                ScoringSession.current.status = 'awaiting-input';
+                modal.classList.remove('hidden');
                 return;
             }
             ScoringSession.prepare(window.currentScoreReport);
@@ -2580,7 +2585,7 @@ const AppController = {
         const finalScoreText = playbackMode === 'no_e' ? `D分 ${dReport.totalD.toFixed(1)}` : `总分 ${finalTotal.toFixed(2)}`;
 
         let uploadBtnHtml = '';
-        if ((playbackMode === 'auto_e' || playbackMode === 'skip_to_d') && gymnastMode !== 'custom' && gymnastMode !== 'none') {
+        if ((playbackMode === 'auto_e' || playbackMode === 'skip_to_d') && !eReport.isCustom && gymnastMode !== 'custom' && gymnastMode !== 'none') {
             uploadBtnHtml = `
             <button onclick="AppController.attemptUploadLeaderboard()" class="flex-1 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-black py-3 rounded-xl text-sm transition shadow-lg flex justify-center items-center gap-1.5 transform hover:-translate-y-0.5">
                 <span>🚀 付费冲榜</span>
@@ -2596,6 +2601,7 @@ const AppController = {
         <div id="finalScoreModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-[200] flex items-center justify-center transition-opacity">
             <div class="bg-white p-8 rounded-[2rem] shadow-2xl max-w-lg w-full text-center border border-slate-100">
                 <h2 class="text-3xl font-black text-slate-800 mb-6">成绩单</h2>
+                <p class="text-sm text-slate-500 mb-4">${eReport.noEScore ? '仅D分' : eReport.isCustom ? '直接输入E总分，无逐动作扣分明细' : playbackMode === 'manual_e' ? '手动执裁记录' : '游戏模拟结果，非真实动作质量识别'}</p>
                 
                 <!-- 分数卡片 -->
                 <div class="flex justify-center gap-3 mb-6">
@@ -2714,7 +2720,7 @@ const AppController = {
         // 🚨 资格检查：必须是自动打分模式
         // ==========================================
         const playbackMode = window.currentPlaybackMode || 'auto_e';
-        if (playbackMode !== 'auto_e') {
+        if (playbackMode !== 'auto_e' || window.currentEScoreReport?.isCustom) {
             ToastManager.show('error', '冲榜失败', '❌ 只有【系统自动算E分】模式可参与排行榜！', 4000);
             return;
         }
@@ -2762,14 +2768,24 @@ const AppController = {
     },
 
     // 【新增】处理自定义填分提交
+    cancelScoring: function() {
+        ScoringSession.cancel();
+        document.getElementById('customScoreModal')?.classList.add('hidden');
+        window.ManualJurySystem?.hidePanel(true);
+        this.updateUIRoutineList();
+    },
     confirmCustomScore: function() {
+        const session = ScoringSession.current;
+        const modal = document.getElementById('customScoreModal');
+        if (session?.status !== 'awaiting-input' || modal?.dataset.performanceId !== session.id) return;
         const rawValue = document.getElementById('customEScoreInput').value.trim();
         const value = Number(rawValue);
         if (!rawValue || !Number.isFinite(value) || value < 0 || value > 10) {
             ToastManager.show('error', '输入无效', '请输入 0 到 10 之间的 E 分。'); return;
         }
-        document.getElementById('customScoreModal').classList.add('hidden');
+        modal.classList.add('hidden');
         try {
+            session.status = 'preparing';
             ScoringSession.setReport({ gymnastNameEn: window.currentRoutineData.gymnastName,
                 isCustom: true, fallTrackIds: [], details: [], finalEScore: value });
             if (ScoringSession.current?.skipAnimation) this.showFinalScoreBoard();
@@ -3183,7 +3199,7 @@ const AppController = {
         let history = JSON.parse(localStorage.getItem('gymChoreoHistory') || '[]');
         let routine = history.find(r => r.id === id);
         if (!routine) return;
-        if (ScoringSession.current?.status === 'judging') {
+        if (ScoringSession.isActive()) {
             ToastManager.show('warning', '正在执裁', '请先完成或取消本次执裁。'); return;
         }
 
@@ -3696,9 +3712,9 @@ window.saveRoutine = function() {
 };
 
 window.startPlayback = function(mode) {
-    if (!['auto_e','manual_e','no_e','skip_to_d'].includes(mode)) return;
-    if (ScoringSession.current?.status === 'judging') {
-        ToastManager.show('warning', '执裁尚未结束', '请先完成或取消本次执裁。'); return;
+    if (!['auto_e','manual_e','no_e','skip_to_d','input_e'].includes(mode)) return;
+    if (ScoringSession.isActive()) {
+        ToastManager.show('warning', '评分尚未结束', '请先完成或取消本次评分。'); return;
     }
     if (canvasManager.isAnimating) {
         ToastManager.show('warning', '正在播放', '请先结束当前演示。'); return;

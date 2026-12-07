@@ -1,0 +1,147 @@
+{
+  "release": "D37",
+  "base": "D36 complete recovery",
+  "nodeTestFiles": 24,
+  "newScoringTests": 29,
+  "deterministicSeedSamples": 1000,
+  "scoringRegressionTests": 42,
+  "routineIsolationTests": 62,
+  "performanceReplayTests": 31,
+  "qinDensePoseSamplesUnchanged": 1926,
+  "realBrowser": {
+    "status": "blocked-before-launch",
+    "reason": "Playwright browser executable is absent",
+    "script": "demo/scoring-audit.cjs",
+    "actualScreenshotOrVideo": false
+  },
+  "windowsFolderPickerVerified": false,
+  "originalUploadedCoPFound": false,
+  "professionalRuleReview": false,
+  "fullPerSkillRuleAuditCompleted": false,
+  "dRecognitionMappingCompleted": false,
+  "clickFirstPanelCompleted": false,
+  "tutorialCompleted": false,
+  "remoteWrites": false,
+  "testFiles": [
+    {
+      "file": "tests/asset_expansion.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":14,\"failed\":0}"
+    },
+    {
+      "file": "tests/basic_skills.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":16,\"failed\":0}"
+    },
+    {
+      "file": "tests/choreography.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":19,\"failed\":0}"
+    },
+    {
+      "file": "tests/creative_tools.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":41,\"failed\":0}"
+    },
+    {
+      "file": "tests/d11_features.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":51,\"failed\":0}"
+    },
+    {
+      "file": "tests/d12_features.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":26,\"failed\":0}"
+    },
+    {
+      "file": "tests/d13_features.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":25,\"failed\":0}"
+    },
+    {
+      "file": "tests/d14_features.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":35,\"failed\":0}"
+    },
+    {
+      "file": "tests/d15_features.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":30,\"failed\":0}"
+    },
+    {
+      "file": "tests/d33_release.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":10,\"densePoseSamples\":1926,\"masterBytesUnchanged\":true,\"assetVersions\":71,\"nativeMappings\":132,\"builtInTransitions\":64,\"professionalReview\":false}"
+    },
+    {
+      "file": "tests/d34_json_assets.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":11,\"jsonVersions\":71,\"defaultDecorative\":69,\"technical\":2,\"oldVersionsAutoUpgraded\":false}"
+    },
+    {
+      "file": "tests/d35_layout.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":7,\"scope\":\"Directory contracts, source parsing, retained public entry points; no real browser execution\"}"
+    },
+    {
+      "file": "tests/d36_recovery.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":6,\"scope\":\"Recovered assets, actual music-module URLs, light default and portable example; no real browser execution\"}"
+    },
+    {
+      "file": "tests/d37_scoring.cjs",
+      "exitCode": 0,
+      "lastLine": "# duration_ms 313.75542"
+    },
+    {
+      "file": "tests/final_assets.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":30,\"failed\":0}"
+    },
+    {
+      "file": "tests/motion_plan.cjs",
+      "exitCode": 0,
+      "lastLine": "17 motion tests passed"
+    },
+    {
+      "file": "tests/performance_replay.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":31,\"failed\":0}"
+    },
+    {
+      "file": "tests/preview3d.cjs",
+      "exitCode": 0,
+      "lastLine": "13 tests passed"
+    },
+    {
+      "file": "tests/preview3d_viewer.cjs",
+      "exitCode": 0,
+      "lastLine": "9 UI smoke checks passed (mock DOM)"
+    },
+    {
+      "file": "tests/real_routines.cjs",
+      "exitCode": 0,
+      "lastLine": "12 reference-routine checks passed"
+    },
+    {
+      "file": "tests/release_readiness.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":4,\"failed\":0}"
+    },
+    {
+      "file": "tests/routine_regression.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":62,\"failed\":0}"
+    },
+    {
+      "file": "tests/salto_turn_assets.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":25,\"failed\":0}"
+    },
+    {
+      "file": "tests/scoring_regression.cjs",
+      "exitCode": 0,
+      "lastLine": "{\"passed\":42,\"failed\":0}"
+    }
+  ]
+}

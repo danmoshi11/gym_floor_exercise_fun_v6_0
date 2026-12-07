@@ -8,7 +8,7 @@
     const journals=new Map();
     const journalKey=id=>(W.workspaces[W.currentIndex]?.id||'default')+':'+id;
     const notify=(type,title,message)=>{if(typeof ToastManager!=='undefined') ToastManager.show(type,title,message);};
-    const guard=()=>{if(window.ScoringSession?.current?.status==='judging') throw new Error('请先完成或取消本次执裁。');};
+    const guard=()=>{if(window.ScoringSession?.isActive()) throw new Error('请先完成或取消本次评分。');};
     const safely=fn=>function(...args){try{return fn.apply(this,args);}catch(e){notify('error','操作未完成',e.message);return false;}};
     const S={
         // Failed storage writes must leave the same document, workspace and journal visible.
@@ -87,7 +87,7 @@
             }finally{applying=false;}
         },
         observe:function(){
-            if(applying||window.ScoringSession?.current?.status==='judging')return;
+            if(applying||window.ScoringSession?.isActive())return;
             const doc=this.capture(),jk=journalKey(doc.id);const journal=journals.get(jk)||{undo:[],redo:[]};
             if(journal.previous && D.semantic(journal.previous)!==D.semantic(doc)){
                 journal.undo.push(journal.previous);if(journal.undo.length>50)journal.undo.shift();journal.redo=[];
@@ -137,7 +137,7 @@
     window.RoutineState=S;
     const begin=window.ScoringSession.begin, cancel=window.ScoringSession.cancel;
     window.ScoringSession.begin=function(...args){guard();const previous=S.capture();const result=begin.apply(this,args);if(this.current)this.current.previousDocument=previous;return result;};
-    window.ScoringSession.cancel=function(){const previous=this.current?.status==='judging'?this.current.previousDocument:null;cancel.call(this);if(previous)S.apply(previous);};
+    window.ScoringSession.cancel=function(){const previous=this.current&&this.current.status!=='completed'?this.current.previousDocument:null;cancel.call(this);if(previous)S.apply(previous);};
     W.init=safely(function(){
         if(initialized)return;let stored=null;
         try{const raw=localStorage.getItem(key);if(raw){stored=JSON.parse(raw);if(stored.schemaVersion!==2||!Array.isArray(stored.workspaces)||!stored.workspaces.length||stored.workspaces.length>5)throw new Error('工作区存档结构无效');stored.workspaces=stored.workspaces.map(ws=>({...ws,document:D.normalize(ws.document),...(ws.versionHistory?{versionHistory:V.validate(ws.versionHistory,D.normalize.bind(D))}:{})}));}}
@@ -219,7 +219,7 @@
     window.ShareEngine.importRoutineWorkflow=importCode;
     A.shareFromHistory=safely(function(id){const r=D.readArray('gymChoreoHistory').find(r=>r.id===id);if(!r)throw new Error('成套不存在。');const code=window.ShareEngine.generateShareCode(r);return navigator.clipboard.writeText(code).then(()=>notify('success','完整口令已复制','包含动作、连接、判罚和音乐编排信息；本地音频文件需另行提供。')).catch(()=>prompt('请复制完整口令：',code));});
     if(typeof SupabaseEngine!=='undefined')SupabaseEngine.loadRoutine=safely(function(code){guard();const parsed=window.ShareEngine.parseShareCode(atob(code));if(!parsed)throw new Error('分享内容无法解析。');return S.importJSON(JSON.stringify(parsed.document));});
-    const originalUpdate=A.updateUIRoutineList.bind(A);A.updateUIRoutineList=function(){if(window.ScoringSession?.current?.status==='judging')return originalUpdate();if(!(applying&&window.currentEScoreReport?.isFrozen&&!window.routineNeedsRecalculation&&window.currentScoreReport)){window.ScoringSession.observe();this.runScoringEngine();}window.RoutineView.render(canvasManager.tracks,window.currentScoreReport,this.isViewingMode);try{S.observe();}catch(e){notify('error','成套暂未保存',e.message);}};
+    const originalUpdate=A.updateUIRoutineList.bind(A);A.updateUIRoutineList=function(){if(window.ScoringSession?.isActive())return originalUpdate();if(!(applying&&window.currentEScoreReport?.isFrozen&&!window.routineNeedsRecalculation&&window.currentScoreReport)){window.ScoringSession.observe();this.runScoringEngine();}window.RoutineView.render(canvasManager.tracks,window.currentScoreReport,this.isViewingMode);try{S.observe();}catch(e){notify('error','成套暂未保存',e.message);}};
     if(F){
         const enter=F.enterFlow;F.enterFlow=function(name,options={}){const already=this.getCurrentFlow()===name,result=enter.call(this,name,options);if(result&&!already){try{this._getCurrentWorkspaceState().snapshots[name]=S.capture();}catch{}}return result;};
         F.save=safely(function(name){guard();W.saveCurrentState();const state=this._getCurrentWorkspaceState();state.snapshots[name||state.currentFlow]=S.capture();this.markClean(name);return true;});
@@ -228,6 +228,6 @@
     }
     const clearAll=canvasManager.clearAll;
     if(clearAll)canvasManager.clearAll=safely(function(){guard();const before=S.capture(),wasApplying=applying;applying=true;try{clearAll.call(this);window.currentRoutineData={name:'未命名成套',brand:before.metadata.brand,gymnastMode:'none',initialized:false,documentId:before.id,documentRevision:before.revision};window.currentScoreReport=null;window.currentPerformanceResult=null;window.musicMarkers=[];window.isInPhase3=false;A.applyViewingMode(false);}finally{applying=wasApplying;}A.updateUIRoutineList();});
-    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&initialized&&window.ScoringSession?.current?.status!=='judging')try{W.saveCurrentState();}catch{}});
-    window.addEventListener('pagehide',()=>{if(initialized&&window.ScoringSession?.current?.status!=='judging')try{W.saveCurrentState();}catch{}});
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&initialized&&!window.ScoringSession?.isActive())try{W.saveCurrentState();}catch{}});
+    window.addEventListener('pagehide',()=>{if(initialized&&!window.ScoringSession?.isActive())try{W.saveCurrentState();}catch{}});
 })();

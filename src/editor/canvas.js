@@ -49,7 +49,7 @@ const canvasManager = {
     },
 
     clearAll: function() {
-        if (ScoringSession.current?.status === "judging") { ToastManager.show("warning", "正在执裁", "请先取消或完成本次执裁。"); return; }
+        if (ScoringSession.isActive()) { ToastManager.show("warning", "正在执裁", "请先取消或完成本次执裁。"); return; }
         if (this.stopHighlightAnimation) this.stopHighlightAnimation();
         ScoringSession.current = null;
         ScoringSession.invalidate();

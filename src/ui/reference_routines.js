@@ -8,7 +8,7 @@
   function close(){if(dialog){dialog.close();dialog.remove();dialog=null;}}
   function download(r){const url=URL.createObjectURL(new Blob([JSON.stringify(r.document,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='Rio2016_FX_'+r.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   function load(key){
-    if(window.ScoringSession?.current?.status==='judging'||canvasManager.isAnimating)throw Error('请先结束当前评分或播放。');
+    if(window.ScoringSession?.isActive()||canvasManager.isAnimating)throw Error('请先结束当前评分或播放。');
     const r=data.routines.find(r=>r.id===key);if(!r)throw Error('示例不存在。');
     const W=window.WorkspaceManager;if(W.workspaces.length>=W.MAX_WORKSPACES)throw Error('草稿已满，请先关闭一张草稿，再载入参考成套。');
     const d=window.RoutineDocument.normalize(copy(r.document));window.MotionPlan.compile(d);

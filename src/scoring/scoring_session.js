@@ -8,6 +8,9 @@
 
     const Session = {
         current: null,
+        isActive: function () {
+            return ['preparing', 'awaiting-input', 'judging'].includes(this.current?.status);
+        },
         // Preserve the effective legacy gameplay until a rule profile is selected.
         // A configured cap applies only to ordinary E deductions, never falls or D cards.
         policy: { perSkillExecutionCap: null },
@@ -84,23 +87,23 @@
 
         begin: function (mode, skipAnimation) {
             window.CompositionReview?.assertScorable(this.tracks());
-            if (this.current && this.current.status === 'judging') {
-                throw new Error('请先完成或取消当前执裁。');
-            }
+            if (!['auto_e','manual_e','no_e','skip_to_d','input_e'].includes(mode)) throw new Error('评分方式无效。');
+            if (this.isActive()) throw new Error('请先完成或取消本次评分。');
+            if (!this.tracks().some(t => t.type !== 'transit' && t.skills?.length)) throw new Error('请先添加计分动作。');
             const previous = {
                 tracks: clone(this.tracks()), eReport: clone(window.currentEScoreReport),
-                dReport: clone(window.currentScoreReport), playbackMode: window.currentPlaybackMode,
+                dReport: clone(window.currentScoreReport), result: clone(window.currentPerformanceResult), playbackMode: window.currentPlaybackMode,
                 artistry: clone(window.currentRoutineData?.artistryDeductions || []),
                 needsRecalculation: window.routineNeedsRecalculation === true
             };
-            window.currentPlaybackMode = modeOf(mode);
+            window.currentPlaybackMode = mode === 'input_e' ? 'auto_e' : modeOf(mode);
             if (window.currentPlaybackMode === 'manual_e') {
                 this.tracks().forEach(t => { t.manualDeductions = []; t.manualDeductionTotal = 0; });
                 window.currentRoutineData.artistryDeductions = [];
             }
             const id = 'performance_' + Date.now() + '_' + (++sequence);
             this.current = {
-                id, seed: id, mode: window.currentPlaybackMode,
+                id, seed: id, mode: window.currentPlaybackMode, totalInput: mode === 'input_e',
                 status: window.currentPlaybackMode === 'manual_e' ? 'judging' : 'preparing',
                 previous, skipAnimation: !!skipAnimation, invalidated: false,
                 inputKey: this.inputKey(), report: null, result: null, saved: false,
@@ -132,7 +135,7 @@
             let report;
             if (mode === 'no_e') {
                 report = { finalEScore: 0, noEScore: true, details: [], fallTrackIds: [] };
-            } else if (window.currentRoutineData?.gymnastMode === 'custom') {
+            } else if (session?.totalInput || window.currentRoutineData?.gymnastMode === 'custom') {
                 if (!this.validReport(existing) || !existing.isCustom) throw new Error('请先输入自定义 E 分。');
                 report = existing;
             } else {
@@ -154,6 +157,8 @@
             copy.seed = session?.seed || copy.seed;
             copy.playbackMode = modeOf(window.currentPlaybackMode);
             copy.inputKey = this.inputKey();
+            copy.scoreSource = copy.noEScore ? 'no-e' : copy.isCustom ? 'manual-total' :
+                copy.playbackMode === 'manual_e' ? 'manual-deductions' : 'game-simulation';
             if (session) session.report = copy;
             window.currentEScoreReport = copy;
             return copy;
@@ -217,8 +222,8 @@
         },
 
         detachForLoad: function () {
-            if (this.current?.status === 'judging') {
-                ToastManager.show('warning', '正在执裁', '请先完成或取消本次执裁，再加载成套。');
+            if (this.isActive()) {
+                ToastManager.show('warning', '正在评分', '请先完成或取消本次评分，再加载成套。');
                 return false;
             }
             if (typeof canvasManager?.stopHighlightAnimation === 'function') canvasManager.stopHighlightAnimation();
@@ -241,6 +246,9 @@
             if (!session || session.status === 'completed') return;
             if (typeof canvasManager?.stopHighlightAnimation === 'function') canvasManager.stopHighlightAnimation();
             const previous = session.previous;
+            window.currentPerformanceResult = clone(previous?.result) || null;
+            document.getElementById('customScoreModal')?.classList.add('hidden');
+            document.getElementById('artistryScoreModal')?.remove();
             if (previous) {
                 canvasManager.tracks = clone(previous.tracks);
                 window.currentEScoreReport = clone(previous.eReport);

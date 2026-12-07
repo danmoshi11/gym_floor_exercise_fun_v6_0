@@ -1,41 +1,26 @@
 // rules_engine.js (无模块纯前端全局版)
 const RulesEngine = {
-    // 局部匹配器：给特定动作吐出卡片
+    matchesSkill: function(rule, skill) {
+        if (!rule || !skill || typeof skill.id !== 'string') return false;
+        // Targeted corrections from WAG CoP 2025-2028 §9.3. Old report values are not rewritten.
+        if (['twist_crossing_legs_med','twist_crossing_legs_large','legs_apart_knees_large','landing_lack_of_balance_large'].includes(rule.id)) return false;
+        if (rule.id === 'twist_crossing_legs_small') {
+            const names = (skill.nameZh || []).join(' ');
+            if (!/^[45]\./.test(skill.id) || !((skill.tags || []).includes('cr2') || /180|360|540|720|900|1080|1260|旋/.test(names))) return false;
+        }
+        if (/^legs_apart_knees_/.test(rule.id || '') && skill.id.startsWith('2.')) return false;
+        const tags = rule.target_tags || [], ids = rule.target_ids || [];
+        if (tags.includes('global')) return false;
+        const kind = skill.id.startsWith('1.') ? 'leaps' : skill.id.startsWith('2.') ? 'turns' :
+            skill.id.startsWith('3.') ? 'hand_support' : /^[45]\./.test(skill.id) ? 'acro' : 'unknown';
+        return ids.some(id => String(id) === skill.id) || tags.includes('all') ||
+            tags.includes(kind) || (skill.tags || []).some(tag => tags.includes(tag));
+    },
     getLocalDeductions: function(selectedSkill) {
-        // 安全拦截：从全局 window 读取你清洗出来的扣分库，若无则给空数组，防止崩溃
-        const eDeductions = window.e_jury_deductions || [];
-        const dDeductions = window.d_jury_deductions || [];
-
-        if (!selectedSkill || !selectedSkill.id) return { eJury: [], dJury: [] };
-
-        let skillType = 'unknown';
-        if (selectedSkill.id.startsWith('4.') || selectedSkill.id.startsWith('5.')) skillType = 'acro';
-        else if (selectedSkill.id.startsWith('1.')) skillType = 'leaps';
-        else if (selectedSkill.id.startsWith('2.')) skillType = 'turns';
-        else if (selectedSkill.id.startsWith('3.')) skillType = 'hand_support';
-
-        const eJury = eDeductions.filter(rule => {
-            if (rule.target_tags && rule.target_tags.includes("global")) return false;
-            const matchId = rule.target_ids && rule.target_ids.includes(selectedSkill.id);
-            const matchTag = rule.target_tags && (
-                rule.target_tags.includes(skillType) || 
-                rule.target_tags.includes('all') ||
-                (selectedSkill.tags && rule.target_tags.some(t => selectedSkill.tags.includes(t)))
-            );
-            return matchId || matchTag;
-        });
-
-        const dJury = dDeductions.filter(rule => {
-            const matchId = rule.target_ids && rule.target_ids.includes(selectedSkill.id);
-            const matchTag = rule.target_tags && (
-                rule.target_tags.includes(skillType) || 
-                rule.target_tags.includes('all') ||
-                (selectedSkill.tags && rule.target_tags.some(t => selectedSkill.tags.includes(t)))
-            );
-            return matchId || matchTag;
-        });
-
-        return { eJury, dJury };
+        return {
+            eJury: (window.e_jury_deductions || []).filter(rule => this.matchesSkill(rule, selectedSkill)),
+            dJury: (window.d_jury_deductions || []).filter(rule => this.matchesSkill(rule, selectedSkill))
+        };
     },
 
     // 全局扫描器：扫描 tracks 寻找宏观编排错误

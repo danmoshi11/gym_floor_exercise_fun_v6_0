@@ -53,3 +53,7 @@ python -m http.server 8000
 D35增量包需要同时更新新路径和入口，并删除清单中的旧路径；推荐使用包内`apply_layout_update.py`，先预检再应用。根目录旧的`apply_update.py`及D33/D34清单属于历史更新器，不用于D35。
 
 不要把停用控制器重新加进index.html，也不要随意改变现有script顺序：目前仍有兼容桥接和有意保留的包装链。本次没有把这些复杂逻辑改造成新架构。
+
+## D37：评分流程第一批修复
+
+新增E分评分与直接输入总分入口，统一评分期间的操作限制和取消恢复；完整规则与新面板仍待下一批。详见[更新说明](docs/updates/UPDATE_D37_SCORING_FOUNDATION.md)及[E分业务约定](docs/current/E_SCORING_POLICY.md)。

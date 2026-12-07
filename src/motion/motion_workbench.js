@@ -7,7 +7,7 @@
   const tell=message=>{if(typeof ToastManager!=='undefined')ToastManager.show('warning','成套演示',message);};
   class Workbench{
     constructor(mode){
-      if(window.ScoringSession?.current?.status==='judging')throw Error('请先完成或取消执裁。');
+      if(window.ScoringSession?.isActive())throw Error('请先完成或取消执裁。');
       if(window.PerformanceStage?.status())throw Error('请先退出完整成套放映。');
       if(canvasManager.isAnimating)throw Error('请先结束当前评分播放，再打开编排演示。');
       this.doc=window.RoutineState.capture();if(!this.doc.tracks.length)throw Error('请先绘制路线并编排动作。');

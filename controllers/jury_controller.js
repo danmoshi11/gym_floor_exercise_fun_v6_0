@@ -52,42 +52,15 @@ window.ManualJurySystem = {
         // ==========================================
         // 2. 靶向匹配当前路线的动作 (根据 target_ids 强过滤)
         // ==========================================
+        const cardFilter = document.getElementById('juryCardFilter')?.value || 'all';
         const searchVal = (document.getElementById('juryCardSearch')?.value || '').toLowerCase();
         
-        // 获取当前打分路线包含的动作 ID 集合
-        let trackSkillIds = [];
-        if (this.currentTrack && this.currentTrack.skills) {
-            trackSkillIds = this.currentTrack.skills.map(s => String(s.id));
-        }
-
-        let filtered = allRules.filter(rule => {
-            if (searchVal && !rule.displayName.toLowerCase().includes(searchVal)) return false;
-            
-            // 🟢 极其严格的靶向匹配逻辑：彻底解决转体卡片乱入空翻的问题
-            let hasMatch = false;
-
-            if (rule.target_tags && rule.target_tags.includes("all")) {
-                hasMatch = true; // 全局规则始终放行
-            } else {
-                // 1. 如果有 target_ids，必须完全命中
-                if (rule.target_ids && rule.target_ids.length > 0) {
-                    if (rule.target_ids.some(id => trackSkillIds.includes(String(id)))) {
-                        hasMatch = true;
-                    }
-                }
-                // 2. 如果有 target_tags (如 turns, acro)，按动作的首位 ID 前缀来判断
-                if (rule.target_tags && rule.target_tags.length > 0) {
-                    if (rule.target_tags.includes('turns') && trackSkillIds.some(id => id.startsWith('2.'))) hasMatch = true;
-                    if (rule.target_tags.includes('acro') && trackSkillIds.some(id => id.startsWith('4.') || id.startsWith('5.'))) hasMatch = true;
-                    if (rule.target_tags.includes('leaps') && trackSkillIds.some(id => id.startsWith('1.'))) hasMatch = true;
-                }
-            }
-
-            // 如果这条规则不属于当前路线里做的任何动作大类，直接拦截！
-            if (trackSkillIds.length > 0 && !hasMatch) return false;
-
-            return true;
-        });
+        let filtered = allRules.filter(rule =>
+            (!searchVal || rule.displayName.toLowerCase().includes(searchVal)) &&
+            (cardFilter === 'd_jury' ? rule.isDScore : cardFilter === 'e_jury' ? !rule.isDScore :
+                ['0.1','0.3'].includes(cardFilter) ? !rule.isDScore && rule.deductionNum === Number(cardFilter) : true) &&
+            (this.currentTrack?.skills || []).some(skill => RulesEngine.matchesSkill(rule, skill))
+        );
 
         // ==========================================
         // 3. 按照文件的 Category 完美归类分组
@@ -135,7 +108,8 @@ window.ManualJurySystem = {
                         ruleId: rule.id || ('D:' + rule.displayName),
                         rawAction: rule.d_jury_actions || null,
                         targetIds: rule.target_ids || [],
-                        isFall: rule.id === 'landing_fall_on_mat'
+                        targetTags: rule.target_tags || [],
+                        isFall: rule.id === 'landing_fall_on_mat' || (rule.category === 'landing' && rule.deductionNum >= 1)
                     });
                     
                     // 🟢 D裁卡片特殊视觉：显示警告符号取代 -0.0
@@ -257,9 +231,9 @@ window.ManualJurySystem = {
         try {
             const payload = JSON.parse(decodeURIComponent(raw));
             const value = Number(payload.deduction);
-            if (!Number.isFinite(value) || value < 0) throw new Error('扣分卡片数值无效。');
+            if (typeof payload.deduction !== 'number' || !Number.isFinite(value) || value < 0 || (!payload.isDScore && value === 0)) throw new Error('扣分卡片数值无效。');
             const skill = this.currentTrack?.skills?.[skillIndex];
-            if (payload.targetIds?.length && skill && !payload.targetIds.includes(skill.id)) {
+            if ((payload.targetIds?.length || payload.targetTags?.length) && !RulesEngine.matchesSkill({id:payload.ruleId,target_ids:payload.targetIds,target_tags:payload.targetTags}, skill)) {
                 throw new Error('该卡片不适用于此动作。');
             }
             const data = { ...payload, deduction: payload.isDScore ? 0 : value };
@@ -331,8 +305,9 @@ window.ManualJurySystem = {
     },
 
     removeFault: function(skillIndex, faultIndex) {
-        const fault = this.appliedFaults[skillIndex][faultIndex];
-        this.currentDeductions -= fault.deduction;
+        const fault = this.appliedFaults[skillIndex]?.[faultIndex];
+        if (!fault) return;
+        if (!fault.isDScore) this.currentDeductions -= fault.deduction;
         this.appliedFaults[skillIndex].splice(faultIndex, 1);
         this.updateDropZoneUI(skillIndex);
         this.updateTotalUI();
@@ -440,24 +415,11 @@ window.ManualJurySystem = {
             });
         }
 
-        // ✨ 核心黑科技：裁判面板弹出时，扫描艺术违规并弹窗警告！
+        const sessionId = window.ScoringSession?.current?.id;
         setTimeout(() => {
-            let validTracks = canvasManager.tracks.filter(t => t.skills && t.skills.length > 0);
-            let isLastTrack = track.id === validTracks[validTracks.length - 1]?.id;
-            
-            // 警报 1：开场直接技巧
-            if (index === 0 && track.type === 'line') {
-                ToastManager.show('warning', '艺术分违规提示', '🎭 选手开场直接进入技巧串，缺乏舞蹈铺垫！\\n建议在【艺术与编排】分类中拖拽罚分。', 5500);
-            }
-            // 警报 2：结尾没有舞蹈
-            if (isLastTrack && track.type === 'line') {
-                ToastManager.show('warning', '艺术分违规提示', '🎭 选手以技巧串直接结束成套，缺乏舞蹈收尾！\\n建议在【艺术与编排】分类中拖拽罚分。', 5500);
-            }
-            // 警报 3：技巧串超限
-            let acroCount = canvasManager.tracks.filter((t, i) => i <= index && t.type === 'line' && t.skills.length > 0).length;
-            if (track.type === 'line' && acroCount > 4) {
-                ToastManager.show('warning', '编排违规提示', '⚠️ 这是本成套的第 ' + acroCount + ' 串技巧！\\n多余的技巧串应予以编排扣分！', 5500);
-            }
+            if (this.currentTrack !== track || window.ScoringSession?.current?.id !== sessionId) return;
+            const hints = RulesEngine.scanGlobalArtistry(canvasManager.tracks).warnings || [];
+            if (hints.length) ToastManager.show('info', '艺术总评提示', '路线形状不能判断真实艺术表现；请在最后的艺术总评中核实后手动选择扣分。', 4500);
         }, 500);
     },
 
@@ -511,7 +473,7 @@ window.ManualJurySystem = {
         if (!this.currentTrack) return;
         const faults = [];
         this.appliedFaults.forEach((items, skillIdx) => items.forEach(f => faults.push({
-            skillIdx, faultName: f.name || f.faultName, deduction: Number(f.deduction) || 0,
+            skillIdx, skillInstanceId: this.currentTrack.skills[skillIdx]?.instanceId || null, faultName: f.name || f.faultName, deduction: Number(f.deduction) || 0,
             ruleId: f.ruleId || null, isArtistry: !!f.isArtistry, isDScore: !!f.isDScore,
             isFall: !!f.isFall, rawAction: f.rawAction ? JSON.parse(JSON.stringify(f.rawAction)) : null,
             scope: f.scope || 'skill'
@@ -525,6 +487,8 @@ window.ManualJurySystem = {
         }
         const callback = this.nextCallback;
         this.nextCallback = null;
+        this.currentTrack = null;
+        this.appliedFaults = [];
         this.hidePanel(true);
         if (window.AppController) window.AppController.updateUIRoutineList();
         if (typeof callback === 'function') callback();

@@ -111,7 +111,7 @@
 
  }
  function openBundle(bundle,file){if(active&&!active.close())return false;active=new Stage(bundle);window.EditorPolicy?.refresh();if(file)active.loadAudio(file);return true;}
- function guard(){if(window.VersionTimeline?.status()||window.IndirectEditor?.status())throw Error('请先关闭版本或间接连接窗口。');if(window.PoseStudio?.status())throw Error('请先关闭动作创作。');if(window.ScoringSession?.current?.status==='judging'||canvasManager.isAnimating)throw Error('请先结束评分播放或取消执裁。');}
+ function guard(){if(window.VersionTimeline?.status()||window.IndirectEditor?.status())throw Error('请先关闭版本或间接连接窗口。');if(window.PoseStudio?.status())throw Error('请先关闭动作创作。');if(window.ScoringSession?.isActive()||canvasManager.isAnimating)throw Error('请先结束评分播放或取消执裁。');}
  window.PerformanceStage={
   openRoutine(){try{guard();if(window.MotionWorkbench?.status())throw Error('请从编排窗口进入完整播放。');const doc=window.RoutineState.capture();return openBundle(build(doc,true),window.ProjectSession?.get(doc)?.file);}catch(e){tell(e);return false;}},
   open(){try{guard();if(window.MotionWorkbench?.status())throw Error('请先保存编排，使用编排窗口中的“完整放映”入口。');const doc=window.RoutineState.capture();return openBundle(build(doc),window.ProjectSession?.get(doc)?.file);}catch(e){tell(e);return false;}},

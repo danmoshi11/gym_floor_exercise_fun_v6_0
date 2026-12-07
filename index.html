@@ -1001,8 +1001,9 @@
     <div id="customScoreModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-[260] flex items-center justify-center hidden">
         <div class="bg-white p-8 rounded-[2rem] shadow-2xl max-w-sm w-full text-center border border-slate-100">
             <h2 class="text-2xl font-black text-slate-800 mb-2">手动输入 E 分</h2>
-            <p class="text-slate-500 mb-6 text-sm">此选手不在自动算法库中，请输入预估完成分（含艺术扣分），以便结算总分。</p>
+            <p class="text-slate-500 mb-6 text-sm">请输入0—10的E总分（已包含执行与艺术扣分）。系统不会据此编造逐动作扣分。</p>
             <input type="number" id="customEScoreInput" step="0.001" min="0" max="10" placeholder="例如: 8.500" oninput="limitDecimalPlaces(this, 3)" class="w-full p-4 mb-6 bg-slate-50 border border-slate-200 rounded-xl text-center text-2xl font-black text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-300">
+            <button onclick="AppController.cancelScoring()" class="w-full mb-3 text-slate-500 py-2">取消本次评分</button>
             <button onclick="AppController.confirmCustomScore()" class="w-full bg-blue-600 text-white font-bold py-3.5 rounded-xl hover:bg-blue-700 shadow-md transition-all">确认并亮相</button>
         </div>
     </div>
@@ -1049,7 +1050,8 @@
 
     <div id="playbackOptionsModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-[260]">
         <div class="bg-white rounded-xl shadow-2xl w-11/12 max-w-md p-6 transform transition-all">
-            <h3 class="text-xl font-bold mb-4 text-slate-800 border-b pb-2">请选择模拟裁判模式</h3>
+            <h3 class="text-xl font-bold mb-4 text-slate-800 border-b pb-2">选择评分方式</h3>
+            <p class="text-sm text-slate-500">系统模拟基于选手与场地参数，不能识别动画中的真实完成质量；同次表演只生成一次结果。</p>
             <div class="space-y-3 mt-4">
                 <button onclick="startPlayback('no_e')" class="w-full p-3 bg-slate-50 hover:bg-slate-100 text-slate-700 text-left rounded-lg font-medium transition shadow-sm border border-slate-200">
                     👀 我只看看成套，看完给D不给E
@@ -1058,8 +1060,9 @@
                     ⚡ 不看成套了，直接给个D和E
                 </button>
                 <button onclick="startPlayback('auto_e')" class="w-full p-3 bg-blue-50 hover:bg-blue-100 text-blue-700 text-left rounded-lg font-medium border border-blue-200 transition shadow-sm">
-                    🤖 看看成套，系统给我打个E
+                    系统模拟 E 分（游戏模型）
                 </button>
+                <button onclick="startPlayback('input_e')" class="w-full p-3 bg-slate-50 text-slate-700 text-left rounded-lg border border-slate-200">直接输入 E 总分</button>
                 <button onclick="startPlayback('manual_e')" class="w-full p-3 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-left rounded-lg font-bold border-2 border-indigo-300 transition shadow-md relative overflow-hidden">
                     <span class="relative z-10">👨‍⚖️ 看看成套，我要来亲自打E</span>
                     <div class="absolute right-0 top-0 bottom-0 w-2 bg-indigo-500"></div>
@@ -1077,15 +1080,14 @@
         <div class="px-6 py-3 border-b border-slate-200 flex justify-between items-center bg-white rounded-tr-[2rem] shrink-0 select-none">
             <div class="flex items-center gap-4">
                 <h2 class="text-base font-black text-slate-800 flex items-center gap-2">
-                    👨‍⚖️ 国际体联裁判台
+                    手动执裁台
                 </h2>
                 <div class="flex bg-slate-100 rounded-lg p-1 border border-slate-200">
                     <input type="text" id="juryCardSearch" placeholder="搜索扣分项..." class="bg-transparent text-[11px] px-2 outline-none w-32 font-bold text-slate-600">
                     <div class="w-px h-4 bg-slate-300 mx-1.5 self-center"></div>
                     <select id="juryCardFilter" class="bg-transparent text-[11px] outline-none font-bold text-slate-600 pr-1 cursor-pointer">
-                        <option value="recommend">⭐ 常见 E裁推荐</option>
-                        <option value="all">所有 E裁扣分</option>
-                        <option value="artistry" class="text-fuchsia-600 font-black">🎭 艺术与编排 (E裁)</option>
+                        <option value="all">全部适用判罚（D/E）</option>
+                        <option value="e_jury">全部 E裁扣分</option>
                         <option value="d_jury" class="text-blue-600 font-black">🟦 降组与承认 (D裁)</option>
                         <option value="0.1">小失误 (-0.1)</option>
                         <option value="0.3">中失误 (-0.3)</option>
