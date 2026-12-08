@@ -1,0 +1,22 @@
+{
+  "primary": "User supplied CoP 2024-07-01 and Help Desk April 2026; see SCORING_SOURCE_REGISTER.json",
+  "visuallyReviewedThisBatch": [
+    "cop:56",
+    "cop:57",
+    "cop:58",
+    "helpdesk:90",
+    "helpdesk:92",
+    "helpdesk:93"
+  ],
+  "textReviewed": [
+    "cop:23",
+    "cop:24",
+    "cop:26",
+    "cop:27",
+    "cop:38",
+    "cop:169",
+    "helpdesk:91"
+  ],
+  "supplementaryOfficialSearch": "Official 2023 Help Desk / 2025-2028 Appendix search did not resolve the exact seven-slot allocation in the user materials; no web edition silently substituted.",
+  "professionalReview": false
+}

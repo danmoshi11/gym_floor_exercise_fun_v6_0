@@ -1,0 +1,15 @@
+PASS second batch consists of twelve new named patterns
+PASS floor connector chain has identical shared endpoints
+PASS floor connector pairs are exact time reversals
+PASS seated and supine heights stay low without lifting the full body
+PASS all new floor poses remain finite under mirror and amplitude limits
+PASS stop-beat root travel actually pauses rather than sliding through the pause
+PASS backward and half-turn assets have distinct entry and exit directions
+PASS full eight-part floor chain compiles without posture mismatch
+PASS wrong ground posture and half-turn exit generate actionable warnings
+PASS two new skill profiles show one-leg turn and no-hand split aerial
+PASS all three competition templates now map all 59 listed skill instances
+PASS old explicitly unavailable variants remain disabled until user opts in
+PASS floor fixture saves portable clips and preserves empty score reports
+PASS clip undo preserves concurrently enabled skill mappings and route bindings
+{"passed":14,"failed":0}

@@ -1,0 +1,18 @@
+PASS stable route and instance identifiers, eight sample assets
+PASS creating and compiling never mutate input
+PASS floor margins map to full 12 by 12 field
+PASS duplicate instance IDs and empty paths are rejected
+PASS name aliases never choose an animation
+PASS unknown variants are explicit missing assets
+PASS skill replacement cannot reuse stale action settings
+PASS reordering tracks never rebinds their times
+PASS overlapping routes and overlapping actions are rejected
+PASS backwards spatial anchors and NaN are rejected
+PASS action timing and placement independently affect sampled state
+PASS exact boundary belongs to following action, end retains endpoint
+PASS saving plan preserves all scoring reports and annotations
+PASS unbound newly drawn tracks require explicit reconciliation
+PASS removed references remain visible in warnings
+PASS support actions and saltos produce finite nonpenetrating schematic poses
+PASS repeated skill IDs use independent instance timing
+17 motion tests passed

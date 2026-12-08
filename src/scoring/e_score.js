@@ -63,6 +63,17 @@ const ExecutionEngine = {
         // 🌟 新增拦截：手动打分模式 (Manual E-Jury)
         // ==================================================
         if ((options.playbackMode || window.currentPlaybackMode) === 'manual_e') {
+            const profile = options.manualEProfile || window.currentRoutineData?.manualEProfile;
+            if (profile) {
+                const current=window.ManualEPolicy, policy=current?.forProfile ? current.forProfile(profile) : current?.id===profile ? current : null;
+                if (!policy) throw Error('此手动评分规则版本不可用。');
+                const selected = options.artistryDeductions || window.currentRoutineData?.artistryDeductions || [];
+                const report = policy.adjudicate(tracks, selected, window.e_jury_deductions || [], {performanceId:options.incidentPerformanceId ?? window.currentRoutineData?.incidentPerformanceId});
+                return {...report,baseScore:10,judgesScores:[],calculationPolicy:profile,details:[
+                    ...report.effectiveDeductions.map(f=>`[${f.trackId}] ${f.ruleId} : -${f.amount.toFixed(1)}${f.amount!==f.requested?'（原选'+f.requested.toFixed(1)+'；'+(f.reason||'按本次落地上限计入')+'）':''}`),
+                    ...report.artistryItems.map(f=>`[全局艺术] ${f.name} : -${f.deduction.toFixed(1)}`)
+                ]};
+            }
             const report = { baseScore: 10, fallCount: 0, fallDeduction: 0,
                 totalDeduction: 0, finalEScore: 10, fallTrackIds: [], details: [], judgesScores: [], artistryItems: [] };
             let local = 0;

@@ -1,0 +1,20 @@
+PASS named versioned original assets and source scopes
+PASS legacy upgrade is pure and rejects unsupported plans
+PASS segment creation does not alter document or scoring
+PASS splitting empty slots preserves coverage and independent IDs
+PASS hover sampling has no source side effects or nondeterminism
+PASS stationary dance holds anchor and next walk completes distance
+PASS local circle is bounded and returns to anchor
+PASS repeated assets retain independent parameters
+PASS complete phrases cannot be split or silently repeated
+PASS time overlap gaps and stale route durations are rejected
+PASS invalid spatial anchors, numeric input and duplicated IDs are refused
+PASS stationary slides are refused and posture mismatch warns
+PASS unknown assets and versions preserve data without substituting animation
+PASS choreography cannot cover scored skills or hide in version1
+PASS boundary movement preserves neighbour timing and merge is explicit
+PASS all clips have finite nonpenetrating poses and observable movement
+PASS walking turn rotates the body and mirrored orientation reverses it
+PASS export normalization and route reorder keep clip identities
+PASS restoring before delayed canvas initialization cannot crash redraw
+{"passed":19,"failed":0}

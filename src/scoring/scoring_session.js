@@ -25,12 +25,18 @@
                 athlete: meta.gymnastMode || 'none', brand: meta.brand || 'gymnova',
                 mode: modeOf(source ? source.playbackMode : window.currentPlaybackMode),
                 artistry: meta.artistryDeductions || [],
+                ...(meta.manualEProfile ? {manualEProfile:meta.manualEProfile} : {}),
+                ...(meta.dScoreProfile ? {dScoreProfile:meta.dScoreProfile} : {}),
+                ...(meta.incidentProfile?{incidentProfile:meta.incidentProfile,incidentPerformanceId:meta.incidentPerformanceId??null}:{}),
                 tracks: (source ? source.tracks : this.tracks()).map(t => ({
                     id: t.id, type: t.type, points: t.points || [],
+                    ...(t.scoringOOB?{scoringOOB:t.scoringOOB}:{}),
+                    ...(t.dScoringFacts?{dScoringFacts:t.dScoringFacts}:{}),
                     connections: Array.from({length:Math.max(0,(t.skills||[]).length-1)}, (_,i)=>(t.connections||[])[i]||t.connectionType||'direct'), connectionType: t.connectionType || 'direct',
                     nd: t.nd || 0, figNoCV: !!t.figNoCV,
                     skills: (t.skills || []).map(s => ({
                         id: s.id, name: s.nameZh, difficulty: s.difficulty, tags: s.tags,
+                        ...(meta.incidentProfile?{instanceId:s.instanceId}:{}),
                         ghost: !!s.ghost, figInvalid: !!s.figInvalid,
                         oobStatus: s.oobStatus, oobFoot: s.oobFoot, hasOOB: !!s.hasOOB
                     })),
@@ -49,7 +55,16 @@
         },
 
         neutralDeduction: function () {
-            return round(this.tracks().reduce((total, t) => {
+            const meta=window.currentRoutineData||{};
+            if(meta.incidentProfile){
+                const current=window.ScoringIncidents,incidents=current?.forProfile?current.forProfile(meta.incidentProfile):current;
+                if(incidents?.id!==meta.incidentProfile)throw Error('评分事件版本不可用。');
+                const d=ChoreographyEngine.calculateDScore(this.tracks(),{profile:meta.dScoreProfile,incidentProfile:meta.incidentProfile,incidentPerformanceId:meta.incidentPerformanceId});
+                return round((d.additionalNeutralDeduction||0)+incidents.neutral(this.tracks()));
+            }
+            const current=window.DRecognition,profile=window.currentRoutineData?.dScoreProfile,policy=current?.forProfile?current.forProfile(profile):current?.id===profile?current:null;
+            const additional=policy?(policy.additionalNeutralDeduction?policy.additionalNeutralDeduction(this.tracks()):policy.prepare(this.tracks()).neutralDeduction):0;
+            return round(additional+this.tracks().reduce((total, t) => {
                 // Legacy track.nd is negative; normalize only when reading it.
                 const explicit = Number(t.nd);
                 if (Number.isFinite(explicit) && explicit !== 0) return total + Math.abs(explicit);
@@ -94,14 +109,20 @@
                 tracks: clone(this.tracks()), eReport: clone(window.currentEScoreReport),
                 dReport: clone(window.currentScoreReport), result: clone(window.currentPerformanceResult), playbackMode: window.currentPlaybackMode,
                 artistry: clone(window.currentRoutineData?.artistryDeductions || []),
-                needsRecalculation: window.routineNeedsRecalculation === true
+                needsRecalculation: window.routineNeedsRecalculation === true,
+                profileSettings:Object.fromEntries(['manualEProfile','dScoreProfile','incidentProfile','incidentPerformanceId'].filter(k=>Object.hasOwn(window.currentRoutineData,k)).map(k=>[k,clone(window.currentRoutineData[k])]))
             };
             window.currentPlaybackMode = mode === 'input_e' ? 'auto_e' : modeOf(mode);
             if (window.currentPlaybackMode === 'manual_e') {
                 this.tracks().forEach(t => { t.manualDeductions = []; t.manualDeductionTotal = 0; });
                 window.currentRoutineData.artistryDeductions = [];
+                if (window.ManualEPolicy) window.currentRoutineData.manualEProfile = window.ManualEPolicy.id;
             }
+            if(window.DRecognition && !window.DRecognition.hasLegacy(this.tracks()))window.currentRoutineData.dScoreProfile=window.DRecognition.id;
             const id = 'performance_' + Date.now() + '_' + (++sequence);
+            if(window.ManualEPolicy?.incidentProfile&&window.currentPlaybackMode==='manual_e')window.currentRoutineData.incidentProfile=window.ManualEPolicy.incidentProfile;
+            else if(window.ScoringIncidents && window.currentRoutineData.manualEProfile==='user-cop-e-v3'&&!window.ScoringIncidents.forProfile)window.currentRoutineData.incidentProfile=window.ScoringIncidents.id;
+            if(window.currentRoutineData.incidentProfile)window.currentRoutineData.incidentPerformanceId=window.currentPlaybackMode==='manual_e'?id:null;
             this.current = {
                 id, seed: id, mode: window.currentPlaybackMode, totalInput: mode === 'input_e',
                 status: window.currentPlaybackMode === 'manual_e' ? 'judging' : 'preparing',
@@ -170,6 +191,7 @@
             const session = viewingSaved && window.currentEScoreReport.performanceId !== this.current?.id ? null : this.current;
             const key = this.inputKey();
             if (!Number.isFinite(dReport?.totalD)) throw new Error('D 分结果无效，未生成成绩。');
+            if(dReport.incidentIncomplete)throw Error('摔倒后的先落脚或转体完成条件未确认，请在D区确认后再结算。');
             if (session?.invalidated) throw new Error('成套已修改，请重新开始表演。');
             if (session?.status === 'failed' || session?.status === 'cancelled') throw new Error('本次表演未完成。');
             if (session?.result && session.result.inputKey === key &&
@@ -184,7 +206,7 @@
                 }
                 report = this.setReport(ExecutionEngine.calculateEScore(
                     window.currentRoutineData?.gymnastMode || 'none', this.tracks(), dReport.totalD,
-                    { playbackMode: 'manual_e', artistryDeductions: window.currentRoutineData?.artistryDeductions || [] }));
+                    { playbackMode: 'manual_e', manualEProfile:window.currentRoutineData?.manualEProfile, artistryDeductions: window.currentRoutineData?.artistryDeductions || [] }));
             } else {
                 report = this.prepare(dReport);
             }
@@ -256,6 +278,7 @@
                 window.currentPlaybackMode = previous.playbackMode;
                 window.currentRoutineData.artistryDeductions = clone(previous.artistry);
                 window.routineNeedsRecalculation = previous.needsRecalculation;
+                if(previous.profileSettings){for(const k of ['manualEProfile','dScoreProfile','incidentProfile','incidentPerformanceId'])delete window.currentRoutineData[k];Object.assign(window.currentRoutineData,clone(previous.profileSettings));}
             }
             this.current = null;
             this.lockFinish(false);

@@ -1,0 +1,13 @@
+PASS all catalog IDs are now unique
+PASS legacy switch IDs migrate by explicit name, not difficulty or guesswork
+PASS switch half alias migrates and unrelated tour-jete remains distinct
+PASS all three files are portable and have four tumbling lines
+PASS Biles tumbling order matches the same-event federation report
+PASS Raisman indirect entry and direct punch layout are retained
+PASS historical official scores never masquerade as live score reports
+PASS uncertain details and illustrative route timing remain explicit
+PASS per-occurrence identifiers are unique and repeated hand supports retained
+PASS all mapped profiles sample finite above-floor joints
+PASS two somersaults and body-axis twist are represented separately
+PASS unsupported elements remain explicit missing assets
+12 reference-routine checks passed

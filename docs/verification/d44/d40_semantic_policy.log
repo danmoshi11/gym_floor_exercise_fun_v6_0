@@ -1,0 +1,44 @@
+✔ actual entry loads retained v1 then v2 then scoring session without duplicate scripts (1.333722ms)
+✔ registry routes old and new versions and refuses unknown versions (0.097997ms)
+✔ all original catalogue identities and values remain unchanged (7.724293ms)
+✔ three switch-specific rows are available for all six intended application variants (11.531938ms)
+✔ switch-specific rows exclude tour-jete, ordinary split leaps, wolf and turns (7.824785ms)
+✔ canonical v2 switch adjudication accepts mapped aliases with exact severities (3.686814ms)
+✔ a forged target does not turn an ordinary split leap into a switch leap (2.197939ms)
+✔ old v1 switch selection remains unchanged when explicitly selected (2.245561ms)
+✔ wolf and tuck front-support variants inherit their specific shape rows (2.121223ms)
+✔ specific shape rules do not spread to unrelated support finishes (1.869396ms)
+✔ all seven explicit prescribed finishes exclude normal hand contact and feet-first faults (2.577248ms)
+✔ extra unexpected hand contact requires explicit per-instance context (1.830608ms)
+✔ planned support is never converted to a feet-first fault by the checkbox (1.637328ms)
+✔ genuine falls and knee/hip falls remain available on every prescribed finish (1.781684ms)
+✔ normal acro, tuck jumps and regular hand-spring keep ordinary landing options (3.105682ms)
+✔ v2 rejects unsupported prescribed contact but charges confirmed extra support exactly 1.0 (3.20486ms)
+✔ a v1 hand-support deduction still recalculates unchanged with v2 present (1.764178ms)
+✔ new manual sessions explicitly select v2 and cancellation restores prior v1 metadata (7.860338ms)
+✔ unversioned history retains its legacy calculation despite both modules being loaded (2.108936ms)
+✔ unknown version cannot silently use v2 (2.408716ms)
+✔ actual drop uses canonical v2 alias matching (5.94949ms)
+✔ actual drop refuses a normal support contact before context confirmation (2.89856ms)
+✔ context selection is per instance even for repeated skill IDs (5.40373ms)
+✔ toggling context after a committed choice does not silently erase its evidence (5.966455ms)
+✔ confirm persists per-instance context and new profile in the document (5.669439ms)
+✔ rendered control appears only on prescribed-support actions (3.638411ms)
+✔ moving to another route resets context without altering previous committed faults (4.791742ms)
+✔ new body-shape variants reject incorrect amounts and wrong instance identities (4.408066ms)
+✔ raw choices stay immutable while v2 retains landing cap behaviour (2.846603ms)
+✔ v1 frozen replay and JSON restoration work with the v2 registry loaded (5.920576ms)
+✔ v2 variant deductions freeze, export and replay without changing identities (4.247526ms)
+✔ two different policies preserve independent expected results for the same raw rule (1.898339ms)
+✔ resolved rules carry targeted sources without mutating the legacy catalogue (2.422706ms)
+✔ published v1 module stays byte-identical to D39 (0.331868ms)
+✔ portable teaching project preserves v2, explicit contact evidence, and E=9.3 (6.058023ms)
+✔ portable teaching project replays its frozen ledger after JSON roundtrip (3.861987ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 141.669364

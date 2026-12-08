@@ -1,0 +1,8 @@
+PASS 91 old paths have replacements and no shadow runtime source remains
+PASS main entry retains68 baseline scripts plus two versioned E policies and five live controllers
+PASS all formal entry scripts and styles resolve relative to their page
+PASS source graph CommonJS modules remain usable from grouped directories
+PASS obsolete earlier panel and fake upload definitions are absent
+PASS main source and standalone HTML inline scripts parse after the path migration
+PASS new documentation points at the real grouped source and retained tools
+{"passed":7,"scope":"Directory contracts, source parsing, retained public entry points; no real browser execution"}

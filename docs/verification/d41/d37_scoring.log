@@ -1,0 +1,37 @@
+✔ unsupported mode rejects before mutation (9.551408ms)
+✔ movement-only routine cannot start scoring (2.411348ms)
+✔ repeated start cannot reroll a preparing performance (1.834302ms)
+✔ automatic result records model and reproduces from frozen seed (4.54562ms)
+✔ 1000 simulation seeds stay bounded and reconcile all components (10.71365ms)
+✔ virtual judge score never becomes negative (4.057001ms)
+✔ route-shape artistry guesses cannot silently deduct (3.5276ms)
+✔ confirmed artistry counts once without fictitious six judges (1.869657ms)
+✔ artistry UI offers cancellation and never locks inferred penalties (1.802604ms)
+✔ turn-only card cannot be dropped on a leap (2.209489ms)
+✔ hand-support, ID and tag alternatives share the matching helper (1.697944ms)
+✔ invalid card values do not change deductions (2.277943ms)
+✔ severity and D-only filters change the actual card list (2.710316ms)
+✔ duplicate route confirm calls continuation once and keeps instance identity (4.595257ms)
+✔ removing E keeps D cards; repeated remove is harmless (1.2588ms)
+✔ total entry works for any athlete and keeps compatible playback mode (2.593096ms)
+✔ invalid total stays pending without creating a score (2.493774ms)
+✔ total entry accepts 0 and 10 (4.62979ms)
+✔ repeated confirm cannot change frozen score or duplicate history (2.754404ms)
+✔ pending total blocks another performance; stale modal cannot commit (2.516429ms)
+✔ pending total blocks editing, switching, saving and imports (3.431783ms)
+✔ cancel restores entire previous document, result and viewing mode (17.159344ms)
+✔ cancel then switch drafts does not transfer E report (5.988984ms)
+✔ old frozen manual and automatic reports remain untouched (1.964502ms)
+✔ manual total cannot spend coins on simulated-score leaderboard (3.735399ms)
+✔ D-only never acquires an E source (3.547269ms)
+✔ wolf and other standing turns are never offered crossing-leg cards (2.217501ms)
+✔ crossing-leg severity is only .1 for twisting acrobatics (2.744458ms)
+✔ direct drag cannot bypass withdrawn .3 or .5 crossing-leg card (1.91044ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 124.968781

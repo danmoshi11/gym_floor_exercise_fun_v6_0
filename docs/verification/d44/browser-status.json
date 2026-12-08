@@ -1,0 +1,11 @@
+{
+  "release": "D44",
+  "attemptedThisBatch": false,
+  "realBrowserVerified": false,
+  "newBrowserStepsExecuted": false,
+  "videoRecorded": false,
+  "scriptSyntaxChecked": true,
+  "inheritedBlocker": "D43 cloud browser local page connection refused; error-tab observation denied by browser security policy. No retry or workaround attempted this batch.",
+  "previousEvidence": "docs/verification/d43/browser-attempt.json",
+  "currentUIEvidence": "Controller plus simulated-DOM tests only; no real layout/drag/keyboard/video verification."
+}

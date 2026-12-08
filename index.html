@@ -1087,6 +1087,7 @@
                     <div class="w-px h-4 bg-slate-300 mx-1.5 self-center"></div>
                     <select id="juryCardFilter" class="bg-transparent text-[11px] outline-none font-bold text-slate-600 pr-1 cursor-pointer">
                         <option value="all">全部适用判罚（D/E）</option>
+                        <option value="selected">已选判罚</option>
                         <option value="e_jury">全部 E裁扣分</option>
                         <option value="d_jury" class="text-blue-600 font-black">🟦 降组与承认 (D裁)</option>
                         <option value="0.1">小失误 (-0.1)</option>
@@ -1097,7 +1098,7 @@
 
             <div class="flex items-center gap-4">
                 <div class="text-right">
-                    <div class="text-[9px] font-bold text-slate-400 uppercase tracking-widest">E裁总扣</div>
+                    <div class="text-[9px] font-bold text-slate-400 uppercase tracking-widest">本路线E扣</div>
                     <div class="text-lg font-black text-rose-600 leading-none" id="juryDeckTotalDeduction">-0.0</div>
                 </div>
                 <button onclick="ManualJurySystem.abortJury()" class="bg-slate-200 hover:bg-slate-300 text-slate-700 font-black px-4 py-1.5 rounded-xl text-xs shadow-sm transition-all">
@@ -1325,8 +1326,16 @@
 
     <script src="config.js"></script>
     <script src="data.js"></script>
+    <script src="src/scoring/manual_e_policy.js"></script>
+    <script src="src/scoring/manual_e_policy_v2.js"></script>
+    <script src="src/scoring/scoring_incidents.js"></script>
+    <script src="src/scoring/manual_e_policy_v3.js"></script>
+    <script src="src/scoring/scoring_incidents_v2.js"></script>
+    <script src="src/scoring/manual_e_policy_v4.js"></script>
     <script src="src/scoring/scoring_session.js"></script>
     <script src="src/app/app.js"></script>
+    <script src="src/scoring/d_recognition.js"></script>
+    <script src="src/scoring/d_rules_v2.js"></script>
     <script src="src/scoring/d_score.js"></script>
     <script src="src/editor/canvas.js"></script>
     
@@ -1342,6 +1351,8 @@
     <!-- ✨【新增】控制器层 -->
     <script src="controllers/workspace_controller.js"></script>
     <script src="controllers/jury_controller.js"></script>
+    <script src="src/scoring/jury_panel.js"></script>
+    <link rel="stylesheet" href="styles/scoring/jury_panel.css">
     
     <!-- ✨【新增】：管理器层 -->
     <script src="src/music/music_manager.js"></script>

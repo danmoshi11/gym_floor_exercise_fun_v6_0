@@ -1,0 +1,33 @@
+/* Observational audit of the D37 baseline, not tests that require bugs to remain. */
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+if(fs.existsSync(path.resolve(__dirname,'../../src/scoring/manual_e_policy.js')))throw Error('Historical D37 audit only. Use inventory-d39.cjs for D39; retained D38 evidence must not be overwritten.');
+const {fixture,run,track}=require('../../tests/helpers/scoring_fixture.cjs');
+const c=fixture();run(c,'data.js');run(c,'src/scoring/e_jury_deductions.js');run(c,'src/scoring/d_jury_deductions.js');
+const catalog=vm.runInContext('skillsData',c),skill=id=>JSON.parse(JSON.stringify(catalog.find(s=>s.id===id))),rules=s=>c.RulesEngine.getLocalDeductions(s).eJury;
+const findings=[];
+function add(id,title,observation,refs,code,priority='high'){findings.push({id,title,priority,status:'open-observed-not-fixed',observation,sources:refs,code,professionalReview:false});}
+let s=skill('5.402-tuck'),selected=rules(s).filter(r=>r.id.startsWith('tuck_imprecise_2'));
+add('F38-01','Non-twisting double-salto shape row still offers an unsupported .3 option',{skillId:s.id,options:selected.map(r=>({id:r.id,amount:r.deduction}))},[{source:'cop',page:37,section:'9.3'},{source:'helpdesk',page:36}],['src/scoring/e_jury_deductions.js','src/scoring/rules_engine.js']);
+selected=rules(skill('5.101-tuck')).filter(r=>r.id.startsWith('balk_'));
+add('F38-02','Empty-run row has three severities and lacks the FX attempted-line condition',{options:selected.map(r=>({id:r.id,amount:r.deduction})),lineHasPerformedElementGuard:false},[{source:'cop',page:37,section:'9.3'},{source:'helpdesk',page:37}],['src/scoring/e_jury_deductions.js','controllers/jury_controller.js']);
+selected=rules(skill('2.507')).filter(r=>r.id.startsWith('body_posture_not_straight'));
+add('F38-03','Non-dance body-alignment row is offered on a squat turn and has a .3 severity',{skillId:'2.507',options:selected.map(r=>({id:r.id,amount:r.deduction}))},[{source:'cop',page:37,section:'9.3'},{source:'helpdesk',page:37}],['src/scoring/e_jury_deductions.js','src/scoring/rules_engine.js']);
+add('F38-04','Artistry total has incomplete severity choices',{rows:['art_posture','art_music_express','art_music_connect'].map(id=>c.e_jury_deductions.filter(r=>r.id===id).map(r=>({id:r.id,amount:r.deduction})))},[{source:'cop',page:57,section:'13.5'},{source:'helpdesk',page:96}],['src/scoring/e_jury_deductions.js','src/app/app.js']);
+selected=rules(skill('2.507')).filter(r=>r.id==='landing_deep_squat');
+add('F38-05','Squat-turn catalogue permits a deep-squat landing fault without a landing-phase context',{skillId:'2.507',options:selected.map(r=>({id:r.id,amount:r.deduction})),contextRequiredButNotStored:'distinguish prescribed squat, balance loss, genuine landing'},[{source:'cop',page:37,section:'9.3'},{source:'helpdesk',page:21},{source:'helpdesk',page:96}],['src/scoring/rules_engine.js','controllers/jury_controller.js']);
+const t=track('audit-landing',[skill('5.101-layout')]);t.manualDeductions=Array.from({length:9},()=>({skillIdx:0,ruleId:'landing_extra_step_hop',faultName:'step',deduction:.1}));
+const e=c._e.calculateEScore('none',[t],0,{playbackMode:'manual_e',artistryDeductions:[]});
+add('F38-06','No automatic non-fall landing-only cap is applied',{nineLandingStepsEach:.1,totalDeduction:e.totalDeduction,finalE:e.finalEScore,currentOptionalCap:c.ScoringSession.policy.perSkillExecutionCap,requiredScope:'landing episode, not all execution faults on one skill'},[{source:'cop',page:37,section:'9.3'}],['src/scoring/e_score.js','src/scoring/scoring_session.js','controllers/jury_controller.js']);
+const memmel=track('audit-d',[skill('2.403')],'point'),rule=c.d_jury_deductions.find(r=>r.target_ids?.includes('2.403'));
+memmel.manualDeductions=[{skillIdx:0,isDScore:true,deduction:0,rawAction:rule.d_jury_actions}];const d=c._d.calculateDScore([memmel]);
+add('F38-07','D devaluation still subtracts a flat amount without recognizing another element',{originalSkill:'2.403',countedSkillId:d.trackReports[0].skills[0].id,countedDifficulty:d.trackReports[0].skills[0].difficulty,flatPenalty:d.downgradePenalty,recognitionTargetInRecord:null},[{source:'cop',page:29,section:'8.2.1'},{source:'helpdesk',page:21}],['src/scoring/d_score.js','src/scoring/d_jury_deductions.js']);
+const attitude=skill('2.204'),bad=c.d_jury_deductions.find(r=>r.target_ids?.includes('2.204'));
+add('F38-08','One fixed D-penalty row mixes mismatching original difficulties',{skill:attitude.id,catalogDifficulty:attitude.difficulty,legacyCondition:bad.fault_condition,fixedPenalty:bad.d_jury_actions.penalty},[{source:'cop',page:29,section:'8.2.1'},{source:'helpdesk',page:21}],['src/scoring/d_jury_deductions.js','src/scoring/d_score.js']);
+const one=track('one-salto',[skill('5.402-tuck')]);const oneD=c._d.calculateDScore([one]);
+add('F38-09','A geometric line with a single salto is treated as an acro line',{skillsInRoute:one.skills.length,cr3Awarded:oneD.crDetails.cr3,acroClassification:'track.type === line && skills.length > 0'},[{source:'cop',page:56,section:'13.2,13.3'},{source:'helpdesk',page:90}],['src/scoring/d_score.js']);
+add('F38-10','Coach-assistance and feet-not-first cases share one D card without their different final-score implications',{ruleName:c.d_jury_deductions[0].fault_condition,rawActions:c.d_jury_deductions[0].d_jury_actions,hasOwnNeutralPenalty:false},[{source:'cop',page:38,section:'9.3 D-Jury'}],['src/scoring/d_jury_deductions.js','src/scoring/scoring_session.js']);
+const control=rules(skill('2.507')).filter(r=>r.id.startsWith('twist_crossing_legs'));
+const report={scope:'First source-backed audit only; current runtime remains D37; not complete 132-skill review',sources:'docs/current/SCORING_SOURCE_REGISTER.json',pdfTablesVisuallyInspected:['cop:29','cop:37','cop:38','cop:57','helpdesk:36','helpdesk:96'],findings,alreadyCorrectedD37Control:{skillId:'2.507',crossingLegOptions:control.length},runtimeWrites:false,remoteWrites:false};
+const file=path.resolve(__dirname,'../../docs/verification/d38/first-rule-audit.json');fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({findings:findings.length,priorD37WolfTurnCrossingLegOptions:control.length,allFindingsStillOpen:true}));

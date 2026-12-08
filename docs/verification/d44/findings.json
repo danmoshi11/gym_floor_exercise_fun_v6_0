@@ -1,0 +1,859 @@
+{
+  "release": "D44",
+  "date": "2026-12-08",
+  "findings": [
+    {
+      "id": "F38-01",
+      "title": "Non-twisting double-salto shape row still offers an unsupported .3 option",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "skillId": "5.402-tuck",
+        "options": [
+          {
+            "id": "tuck_imprecise_2_small",
+            "amount": 0.1
+          },
+          {
+            "id": "tuck_imprecise_2_med",
+            "amount": 0.3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 36
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/scoring/rules_engine.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-02",
+      "title": "Empty-run row has three severities and lacks the FX attempted-line condition",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "options": [
+          {
+            "id": "balk_small",
+            "amount": 0.1
+          },
+          {
+            "id": "balk_med",
+            "amount": 0.3
+          },
+          {
+            "id": "balk_large",
+            "amount": 0.5
+          }
+        ],
+        "lineHasPerformedElementGuard": false
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 37
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-03",
+      "title": "Non-dance body-alignment row is offered on a squat turn and has a .3 severity",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "skillId": "2.507",
+        "options": [
+          {
+            "id": "body_posture_not_straight_small",
+            "amount": 0.1
+          },
+          {
+            "id": "body_posture_not_straight_med",
+            "amount": 0.3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 37
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/scoring/rules_engine.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-04",
+      "title": "Artistry total has incomplete severity choices",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "rows": [
+          [
+            {
+              "id": "art_posture",
+              "amount": 0.1
+            }
+          ],
+          [
+            {
+              "id": "art_music_express",
+              "amount": 0.1
+            }
+          ],
+          [
+            {
+              "id": "art_music_connect",
+              "amount": 0.1
+            }
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 57,
+          "section": "13.5"
+        },
+        {
+          "source": "helpdesk",
+          "page": 96
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/app/app.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-05",
+      "title": "Squat-turn catalogue permits a deep-squat landing fault without a landing-phase context",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "skillId": "2.507",
+        "options": [
+          {
+            "id": "landing_deep_squat",
+            "amount": 0.5
+          }
+        ],
+        "contextRequiredButNotStored": "distinguish prescribed squat, balance loss, genuine landing"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        },
+        {
+          "source": "helpdesk",
+          "page": 96
+        }
+      ],
+      "code": [
+        "src/scoring/rules_engine.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-06",
+      "title": "No automatic non-fall landing-only cap is applied",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "nineLandingStepsEach": 0.1,
+        "totalDeduction": 0.9,
+        "finalE": 9.1,
+        "currentOptionalCap": null,
+        "requiredScope": "landing episode, not all execution faults on one skill"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        }
+      ],
+      "code": [
+        "src/scoring/e_score.js",
+        "src/scoring/scoring_session.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-07",
+      "title": "D devaluation still subtracts a flat amount without recognizing another element",
+      "priority": "high",
+      "status": "partially-addressed-d-profile-v1-logic-tested",
+      "observation": {
+        "originalSkill": "2.403",
+        "countedSkillId": "2.403",
+        "countedDifficulty": "D",
+        "flatPenalty": 0.2,
+        "recognitionTargetInRecord": null
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29,
+          "section": "8.2.1"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        }
+      ],
+      "code": [
+        "src/scoring/d_score.js",
+        "src/scoring/d_jury_deductions.js"
+      ],
+      "professionalReview": false,
+      "closureScope": "Explicit supported target mappings only; unversioned legacy is preserved; not complete 132-skill recognition.",
+      "evidence": "tests/d41_d_recognition.cjs"
+    },
+    {
+      "id": "F38-08",
+      "title": "One fixed D-penalty row mixes mismatching original difficulties",
+      "priority": "high",
+      "status": "partially-addressed-d-profile-v1-logic-tested",
+      "observation": {
+        "skill": "2.204",
+        "catalogDifficulty": "B",
+        "legacyCondition": "自由腿掉下 (C降A, D降B, E降B)",
+        "fixedPenalty": 0.2
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29,
+          "section": "8.2.1"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        }
+      ],
+      "code": [
+        "src/scoring/d_jury_deductions.js",
+        "src/scoring/d_score.js"
+      ],
+      "professionalReview": false,
+      "closureScope": "Explicit supported target mappings only; unversioned legacy is preserved; not complete 132-skill recognition.",
+      "evidence": "tests/d41_d_recognition.cjs"
+    },
+    {
+      "id": "F38-09",
+      "title": "A geometric line with a single salto is treated as an acro line",
+      "priority": "high",
+      "status": "main-cases-addressed-new-d-v2-professional-edge-review-pending",
+      "observation": {
+        "skillsInRoute": 1,
+        "cr3Awarded": true,
+        "acroClassification": "track.type === line && skills.length > 0"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 56,
+          "section": "13.2,13.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 90
+        }
+      ],
+      "code": [
+        "src/scoring/d_score.js"
+      ],
+      "professionalReview": false,
+      "closureScope": "Semantic acro flight chains, CR2/3/4 scope and DMT/ND main cases; no blanket claim all CR/CV rules completed.",
+      "evidence": "tests/d42_composition.cjs; docs/verification/d42/v1-v2-counterexamples.json"
+    },
+    {
+      "id": "F38-10",
+      "title": "Coach-assistance and feet-not-first cases share one D card without their different final-score implications",
+      "priority": "high",
+      "status": "partially-addressed-d-profile-v1",
+      "observation": {
+        "ruleName": "教练员提供帮助 / 摔倒脚未先落地",
+        "rawActions": {
+          "no_dv": true,
+          "no_cv": true,
+          "no_cr": true,
+          "no_dismount_bonus": true
+        },
+        "hasOwnNeutralPenalty": false
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 38,
+          "section": "9.3 D-Jury"
+        }
+      ],
+      "code": [
+        "src/scoring/d_jury_deductions.js",
+        "src/scoring/scoring_session.js"
+      ],
+      "professionalReview": false,
+      "closureScope": "Split completed/during assistance and prescribed landing cards; assistance ND=1.0 separated from E. Shared E/D incident UI still pending."
+    },
+    {
+      "id": "F39-01",
+      "title": "换腿跳内部别名漏匹配特定扣分规则",
+      "status": "addressed-v2-logic-tested-browser-pending",
+      "kind": "bug",
+      "priority": "high",
+      "observation": {
+        "exampleSkill": "1.301-switch",
+        "missingRulePrefix": "split_leap_swing",
+        "staleTargets": [
+          "1.304",
+          "1.404",
+          "1.205"
+        ]
+      },
+      "next": "核对内部ID与CoP元素映射后修复；保留所有原ID。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 153
+        }
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ],
+      "closureScope": "user-cop-e-v2 only; v1 remains immutable. F39-02: E selection only; D invalidation/ND still pending.",
+      "evidence": "tests/d40_semantic_policy.cjs"
+    },
+    {
+      "id": "F39-02",
+      "title": "规定俯撑收尾仍可被选择手撑跌倒项目",
+      "status": "addressed-v2-logic-tested-browser-pending",
+      "kind": "bug",
+      "priority": "high",
+      "observation": {
+        "skillId": "1.108",
+        "offered": "landing_hand_support"
+      },
+      "next": "区分规定支撑与非预期跌倒；不能一概删除真实跌倒。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 155
+        },
+        {
+          "source": "cop",
+          "page": 37
+        }
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ],
+      "closureScope": "user-cop-e-v2 only; v1 remains immutable. F39-02: E selection only; D invalidation/ND still pending.",
+      "evidence": "tests/d40_semantic_policy.cjs"
+    },
+    {
+      "id": "F39-03",
+      "title": "新增落地上限后列表与导出仍显示原始金额",
+      "status": "fixed-actual-routine-renderer-d41-logic-tested-browser-pending",
+      "kind": "integration-bug-found-during-development",
+      "priority": "high",
+      "observation": "九次0.1原选0.9，列表与明细应与E/3D一致结算0.8。",
+      "evidence": "tests/d41_d_recognition.cjs: normal routine renderer uses capped E amounts",
+      "tasks": [
+        "J3-06"
+      ],
+      "reopenedInD41": "D39 covered app.js display, but live RoutineView renderer still showed raw E values. Same issue ID retained."
+    },
+    {
+      "id": "F40-01",
+      "title": "剪交跳误匹配换腿跳前摆/摆腿弯曲规则",
+      "kind": "bug",
+      "status": "fixed-v2-logic-tested-browser-pending",
+      "priority": "high",
+      "observation": "1.202、1.302、1.402-tour曾被列入switch专属规则；旧规则内部ID语义冲突。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 32
+        },
+        {
+          "source": "cop",
+          "page": 153
+        }
+      ],
+      "evidence": "tests/d40_semantic_policy.cjs: switch-specific rows exclude tour-jete",
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ]
+    },
+    {
+      "id": "F40-02",
+      "title": "俯撑收尾变体缺少本类型专属姿态选项",
+      "kind": "bug",
+      "status": "fixed-v2-logic-tested-browser-pending",
+      "priority": "high",
+      "observation": "1.313b缺团跳膝高，1.214b缺狼跳伸腿高度；1.108b/1.208b缺分腿屈体姿态条目。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 31
+        },
+        {
+          "source": "cop",
+          "page": 155
+        },
+        {
+          "source": "cop",
+          "page": 158
+        },
+        {
+          "source": "cop",
+          "page": 159
+        }
+      ],
+      "evidence": "tests/d40_semantic_policy.cjs: wolf and tuck front-support variants",
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ]
+    },
+    {
+      "id": "F40-03",
+      "title": "CoP同箱变体使用不同内部ID，D引擎可能重复计DV",
+      "kind": "bug",
+      "status": "addressed-five-reviewed-pairs-new-d-profile-only",
+      "priority": "high",
+      "observation": "1.313+1.313b当前DV=0.6，同带星号动作格按时间顺序仅认一次，应为0.3；另两组也已复现。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 155
+        },
+        {
+          "source": "cop",
+          "page": 158
+        },
+        {
+          "source": "cop",
+          "page": 159
+        }
+      ],
+      "evidence": "tests/d41_d_recognition.cjs: known same-box variants",
+      "tasks": [
+        "D2-01",
+        "D2-03",
+        "D2-05"
+      ],
+      "next": "把内部实例、CoP认可动作、同箱重复键分开，随D版本化改认一起修复，不能改历史报告。",
+      "closureScope": "Five starred pairs verified; does not globally merge equal-number acro variants. Legacy scores unchanged."
+    },
+    {
+      "id": "F41-01",
+      "title": "末串有不认下法奖励判定时仍从另一D动作补发0.2",
+      "kind": "bug",
+      "priority": "high",
+      "status": "fixed-new-d-profile-logic-tested-browser-pending",
+      "observation": "三条技巧路线，末串F+D；F已明确完成后跌倒，旧路径跳过F后用D补发0.2。新版本整条末串不再补发。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 27
+        },
+        {
+          "source": "cop",
+          "page": 38
+        }
+      ],
+      "tasks": [
+        "D2-03",
+        "D2-05"
+      ],
+      "evidence": "tests/d41_d_recognition.cjs: last-line bonus cannot be rescued"
+    },
+    {
+      "id": "F41-02",
+      "title": "升级D规则时旧最终成绩未先失效，导致保存校验失败",
+      "kind": "integration-bug-found-during-development",
+      "priority": "high",
+      "status": "fixed-logic-tested-browser-pending",
+      "observation": "先保存旧成绩，再显式计算新D；旧最终成绩仍引用旧D，归档校验不一致。已先解除当前E冻结和最终成绩，保持已保存历史字节不变。",
+      "tasks": [
+        "D2-04",
+        "V7-01",
+        "V7-03"
+      ],
+      "evidence": "tests/d41_d_recognition.cjs: explicit D upgrade invalidates old E/result",
+      "beforeFailureEvidence": "docs/verification/d41/before-upgrade-lifecycle-fix.log"
+    },
+    {
+      "id": "F41-03",
+      "title": "2.404b中文长别名360°与英文和主名称720°矛盾",
+      "kind": "content-bug",
+      "priority": "low",
+      "status": "fixed-new-catalogue-text-old-snapshots-preserved",
+      "observation": "Berar主名称后扳腿720、英文2/1 turn (720)，次级中文别名却写立转360；本批规则以英文/主名称及CoP为准，未改旧名字。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 161
+        }
+      ],
+      "code": [
+        "data.js: group2_turns.series_04"
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ],
+      "closureScope": "Only the incorrect 360-degree secondary Chinese alias becomes 720. IDs, values and animations unchanged.",
+      "evidence": "tests/d42_composition.cjs: name-only corrections"
+    },
+    {
+      "id": "F41-04",
+      "title": "新版D判罚若缺失元数据版本会被旧算法忽略",
+      "kind": "integration-bug-found-during-development",
+      "priority": "high",
+      "status": "fixed-logic-tested-browser-pending",
+      "observation": "删除含dDecision工程的dScoreProfile后，旧路径原先会忽略改认；现在导入及直接计算均明确拒绝，不改变原工程。",
+      "tasks": [
+        "D2-01",
+        "D2-04",
+        "V7-05"
+      ],
+      "evidence": "tests/d41_d_recognition.cjs: stripped D profile"
+    },
+    {
+      "id": "F42-01",
+      "title": "落地出界被错误视为无DV并传播到后续动作",
+      "kind": "bug",
+      "priority": "high",
+      "status": "new-explicit-events-fixed-legacy-data-not-inferred-browser-pending",
+      "observation": "旧single_out/double_out源标记及figInvalid会否认落地动作；v2不因落地出界本身否认DV/CR/CV，完全界外起跳与明确D无效仍另行否认。旧编辑器事件传播尚未重构。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 38
+        },
+        {
+          "source": "helpdesk",
+          "page": 90
+        }
+      ],
+      "tasks": [
+        "R1-05",
+        "D2-03",
+        "J3-06"
+      ],
+      "evidence": "tests/d43_incidents.cjs",
+      "closureScope": "D43新逐次标注不传播、独立累计；旧记录按原解释保留，明确清除后重记。"
+    },
+    {
+      "id": "F42-02",
+      "title": "仅凭++或手撑动作就可能产生错误CV",
+      "kind": "bug",
+      "priority": "high",
+      "status": "main-formulas-fixed-v2-logic-tested-browser-pending",
+      "observation": "旧路径跳过辅助后仍凭++给分，也把组3手撑当可加CV的空翻。v2要求明确辅助动作，手撑不挣CV，直接/间接公式及跨连接重复另算。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 26
+        },
+        {
+          "source": "cop",
+          "page": 27
+        },
+        {
+          "source": "cop",
+          "page": 57
+        }
+      ],
+      "tasks": [
+        "D2-03",
+        "D2-05"
+      ],
+      "evidence": "tests/d42_composition.cjs: physical indirect and hand-support cases"
+    },
+    {
+      "id": "F42-03",
+      "title": "相邻双脚出界无法区分一次标记传播与两次独立事件",
+      "kind": "data-model-design-gap",
+      "priority": "high",
+      "status": "new-explicit-events-fixed-legacy-data-not-inferred-browser-pending",
+      "observation": "旧ND代码把连续double_out合并为一次，而旧编辑器也会传播同一标记；缺少事件身份，不能直接改成逐行累加，否则会对一次出界重复扣分。",
+      "sources": [
+        {
+          "source": "helpdesk",
+          "page": 90
+        }
+      ],
+      "tasks": [
+        "R1-04",
+        "R1-05",
+        "J3-06"
+      ],
+      "next": "共享事件模型记录真实发生次数与动作/时间，旧记录按兼容策略保留。",
+      "closureScope": "D43新逐次标注不传播、独立累计；旧记录按原解释保留，明确清除后重记。",
+      "evidence": "tests/d43_incidents.cjs"
+    },
+    {
+      "id": "F42-04",
+      "title": "5.602英文1¼周与540度矛盾",
+      "kind": "content-bug",
+      "priority": "low",
+      "status": "fixed-new-catalogue-text-old-snapshots-preserved",
+      "observation": "依据CoP页169改为1½ twist (540°)，不改原ID/难度/动画。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 169
+        }
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ],
+      "evidence": "tests/d42_composition.cjs: name-only corrections"
+    },
+    {
+      "id": "F42-05",
+      "title": "无下法七项中的类别名额与零技巧串边界仍需规则确认",
+      "kind": "rule-interpretation-boundary",
+      "priority": "medium",
+      "status": "open-declared-model-assumption",
+      "observation": "本模型按缺少下法的技巧名额处理为舞蹈最多5、技巧最多4；用户资料明确最多7项但未在相关段落写出该配额细节。零技巧串独立空翻DV边界及少见连接也未完整核验。页面与模型文档明确试算边界，不称官方成绩。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 56
+        },
+        {
+          "source": "cop",
+          "page": 58
+        }
+      ],
+      "tasks": [
+        "R1-03",
+        "D2-03",
+        "D2-05"
+      ]
+    },
+    {
+      "id": "F42-06",
+      "title": "非计分移动占位可能被当作技术动作或阻塞D计算",
+      "kind": "implementation-bug",
+      "priority": "medium",
+      "status": "fixed-d-v2-logic-tested",
+      "observation": "v2评分投影忽略transit内部的非计分占位而保留原文档；只有移动占位的工程不能开启D计算。",
+      "tasks": [
+        "D2-03",
+        "V7-03"
+      ],
+      "evidence": "tests/d42_composition.cjs: movement placeholders"
+    },
+    {
+      "id": "F43-01",
+      "title": "同次落地的不同摔倒类卡可能重复扣1.0",
+      "priority": "high",
+      "status": "fixed-new-e3-logic-tested-browser-pending",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37
+        }
+      ],
+      "tasks": [
+        "R1-04",
+        "R1-05",
+        "J3-06"
+      ],
+      "evidence": "tests/d43_incidents.cjs: one landing vs two distinct landings"
+    },
+    {
+      "id": "F43-02",
+      "title": "E摔倒与D先落脚/CV/下法事实缺乏共同身份",
+      "priority": "high",
+      "status": "fixed-supported-airborne-landings-explicit-unknowns-remain",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29
+        },
+        {
+          "source": "cop",
+          "page": 38
+        }
+      ],
+      "tasks": [
+        "R1-05",
+        "D2-04",
+        "J3-06"
+      ],
+      "closureScope": "D/E共享来源，未知先落脚标待核，阻止冻结；地面转体和其他规定落地仍需分支规则。",
+      "evidence": "tests/d43_incidents.cjs"
+    },
+    {
+      "id": "F43-03",
+      "title": "基础ScoringSession取消接口未恢复评分版本字段",
+      "priority": "medium",
+      "status": "base-interface-hardened-logic-tested",
+      "observation": "正常RoutineState桥接原有previousDocument兜底；基础接口缺少字段存在性和值的恢复，新增incident字段时一并补全。",
+      "tasks": [
+        "R1-06",
+        "J3-05"
+      ],
+      "evidence": "tests/d43_incidents.cjs: base cancellation and complete document bridge"
+    },
+    {
+      "id": "F43-04",
+      "title": "地面转体实际跌倒仍只有失衡选项，未完整覆盖落地/支撑/完成条件",
+      "priority": "high",
+      "status": "targeted-turn-fall-support-fixed-e4-browser-and-professional-review-pending",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29
+        },
+        {
+          "source": "cop",
+          "page": 37
+        }
+      ],
+      "observation": "2.407等ground-turn受E2过滤，只留小/中失衡；E3当前继承该范围，不能合法记录真正摔倒。不可直接把规定屈腿当深蹲，需区分完成、触垫与跌倒。",
+      "tasks": [
+        "R1-02",
+        "R1-03",
+        "R1-05",
+        "J3-01"
+      ],
+      "evidence": "tests/d44_jury_panel.cjs",
+      "next": "先补有来源的地面转体跌倒/完成条件与反例，再开展点击式D/E面板。",
+      "closureScope": "19 catalogued ground turns now offer actual fall/support/knee-hip fall; D completion/recognized target must be confirmed. Old E3 retained."
+    },
+    {
+      "id": "F43-05",
+      "title": "卡片校验失败时可能留下半提交的选择和金额",
+      "priority": "medium",
+      "status": "fixed-transactional-selection-logic-tested",
+      "tasks": [
+        "J3-05",
+        "V7-05"
+      ],
+      "evidence": "tests/d43_incidents.cjs: rejected drop restores prior selection"
+    },
+    {
+      "id": "F44-01",
+      "title": "未先落脚明确不承认时仍叠加该动作其他执行错误",
+      "priority": "high",
+      "status": "fixed-e4-targeted-source-rule",
+      "sources": [
+        {
+          "source": "helpdesk",
+          "page": 41
+        }
+      ],
+      "tasks": [
+        "R1-03",
+        "R1-05",
+        "J3-06"
+      ],
+      "closureScope": "仅明确未先落脚这一有来源条件，原选保留、生效0并解释；不扩大到所有无DV判定。",
+      "evidence": "tests/d44_jury_panel.cjs: fall-only and independent other-action faults"
+    },
+    {
+      "id": "F44-02",
+      "title": "同一次步伐或手接触的不同描述可能重复累计",
+      "priority": "high",
+      "status": "fixed-e4-same-occurrence-only",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37
+        },
+        {
+          "source": "helpdesk",
+          "page": 39
+        }
+      ],
+      "tasks": [
+        "R1-04",
+        "J3-03",
+        "J3-05"
+      ],
+      "closureScope": "小/大步同次选最高，未摔倒触垫与支撑同次互斥；明确不同次数不自动删。所有落地互斥尚未全面专业核验。",
+      "evidence": "tests/d44_jury_panel.cjs"
+    },
+    {
+      "id": "F44-03",
+      "title": "已识别为单脚落地的leap仍提供步伐扣分且未反馈首跳CR1",
+      "priority": "medium",
+      "status": "fixed-targeted-e4-explicit-landing-context",
+      "sources": [
+        {
+          "source": "helpdesk",
+          "page": 39
+        },
+        {
+          "source": "cop",
+          "page": 56
+        }
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03",
+        "D2-03",
+        "J3-03"
+      ],
+      "closureScope": "23项已识别leap默认不提供步伐，实际双脚需逐动作确认；首跳本次CR1投影同步，原编排确认不改。不宣称全部舞蹈变体核验。",
+      "evidence": "tests/d44_jury_panel.cjs"
+    }
+  ]
+}

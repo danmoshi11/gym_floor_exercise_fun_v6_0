@@ -1,0 +1,26 @@
+PASS catalog remains 132 unique IDs and mappings are 87 actual IDs
+PASS all entries of salto groups and turn group now have representative mappings
+PASS 45 new profiles have distinct pose timelines, rather than renamed copies
+PASS new profiles sample deterministically and stay finite above floor
+PASS forward twists have exact endpoint rotation counts and half-turn exits
+PASS backward and double saltos preserve direction and twist counts
+PASS double fronts complete two rotations, with tuck and pike distinct
+PASS Arabian initiates half-turn before main forward somersault
+PASS side aerial and saltos rotate laterally without hand support
+PASS whip has lower flight and arch distinct from ordinary layout
+PASS new upright and wolf turns have correct total rotation and one raised leg
+PASS held split keeps 180 degree separation and hand at raised foot
+PASS attitude thigh stays horizontal, while back hold uses both hands
+PASS scale raises extended free leg above hip, illusion reaches standing split without hand touch
+PASS back spin uses low torso and closed hip rather than upright turning
+PASS new eight transition assets have distinct animated trajectories
+PASS new transitions finite with mirrored and extreme amplitude samples
+PASS new kneeling/prone bridge endpoints match existing clips and reverse exactly
+PASS four new standing phrases loop at identical endpoints
+PASS four importable examples cover all 45 new skills and every new phrase
+PASS old unavailable and unknown variants survive compile and apply
+PASS clip-only undo cannot change mappings or historical reports
+PASS 510 original D5 pose samples and all 72 profile definitions remain compatible
+PASS side-plane and back-spin entry limitations are visible compile warnings
+PASS heel-toe phrase rocks actual heel/toe landmarks and swaps them when mirrored
+{"passed":25,"failed":0}

@@ -1,0 +1,23 @@
+{
+  "finding": "F40-03",
+  "status": "open-reproduced-not-fixed",
+  "counterexamples": {
+    "1.108+1.108b": {
+      "currentDV": 0.2,
+      "expectedDVFromFirstVariant": 0.1,
+      "sourcePage": 155
+    },
+    "1.313+1.313b": {
+      "currentDV": 0.6,
+      "expectedDVFromFirstVariant": 0.3,
+      "sourcePage": 158
+    },
+    "1.214+1.214b": {
+      "currentDV": 0.4,
+      "expectedDVFromFirstVariant": 0.2,
+      "sourcePage": 159
+    }
+  },
+  "explanation": "CoP star-box elements count once chronologically; current D engine deduplicates application IDs only.",
+  "remoteWrites": false
+}

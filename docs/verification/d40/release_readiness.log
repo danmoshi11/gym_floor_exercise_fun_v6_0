@@ -1,0 +1,5 @@
+PASS a trailing time gap ends at the route endpoint without resurrecting the last skill
+PASS a skill that really ends at the final instant retains its final pose
+PASS tail-gap sampling preserves reports, stable IDs and user plan values
+PASS sampling after the end clamps to a true gap endpoint, not an expired event
+{"passed":4,"failed":0}

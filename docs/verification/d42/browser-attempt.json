@@ -1,0 +1,27 @@
+{
+  "scope": "D42 composition, legacy D41 recognition and v1/v2 E lifecycle; isolated browser and synthetic deductions, not professional rule verification",
+  "startedAt": "2026-12-08T07:02:50.490Z",
+  "steps": [],
+  "errors": [],
+  "limitations": [
+    "Isolated local browser; all remote writes blocked.",
+    "Fault-injected storage failures, fixture routines and synthesized music.",
+    "Window inventory checks appearance/layout; not every remote business transaction.",
+    "Desktop and 390px viewport, not real mobile touch or all browser engines."
+  ],
+  "sourceHashes": {
+    "src/scoring/manual_e_policy.js": "2dece46152dbd8ef354e5421fec0d188a2d02aad7ce9ed1083ad8c328eda3287",
+    "src/scoring/manual_e_policy_v2.js": "85944eb937bed9002ec20a7c0b709d4a780b506768514e2ab7c72a690a4ac632",
+    "src/scoring/d_recognition.js": "86abc76a3e098883e66f5311af1bcd6adce7deec790b1397277a6944e3ac4ebf",
+    "src/scoring/d_rules_v2.js": "c6e477b43e815d61e89fdec598ac77db3df1cd3e078ff098c66a45b78192f1db",
+    "src/editor/routine_controller.js": "2787dfd74b2917db38ff12b07ffbc705678261a80043d8100a9a1d503038960b",
+    "src/editor/editor_policy.js": "d1b4d6f710bededde1dd51ebc312f533e48cf9dc85896693d82736e0553b8eff",
+    "styles/ui/studio_ui.css": "4be1d14cff3bedffaca1b936e32dc1a18e48385b0153d5da2601e8013a9868a0",
+    "src/editor/flow_state_manager.js": "d33b868db283c2946a0e4a37f9518cf0d4dbd7d96c3432d835b05e0d4e5f6c8b",
+    "src/app/app.js": "5a8bed8046dca109953853fae1932202bf9e01cb27c475467fed0add385c3bb6",
+    "src/editor/canvas.js": "2571f4396a595eec341aca3390725072790253a721cbb866bf84238ad64b7994",
+    "src/music/music_flow_controller.js": "30455d3cb697104a86a92d63fc29db653d606dc77e62d0d534b64df9dc0b2993"
+  },
+  "fatal": "browserType.launch: Executable doesn't exist at /home/agent/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝\n    at main (/workspace/scratch/470f00522f7e/work/d42/demo/scoring-audit.cjs:14:25)",
+  "finishedAt": "2026-12-08T07:02:50.863Z"
+}

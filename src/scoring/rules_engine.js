@@ -1,7 +1,13 @@
 // rules_engine.js (无模块纯前端全局版)
 const RulesEngine = {
-    matchesSkill: function(rule, skill) {
+    matchesSkill: function(rule, skill, context = {}) {
         if (!rule || !skill || typeof skill.id !== 'string') return false;
+        if ((rule.target_tags || []).includes('global')) return false;
+        if (window.ManualEPolicy && !rule.isDScore && !rule.d_jury_actions) {
+            const current=window.ManualEPolicy, profile=window.currentRoutineData?.manualEProfile;
+            const policy=profile && current.forProfile ? current.forProfile(profile) : current;
+            return !!policy && policy.validate(rule,skill,context);
+        }
         // Targeted corrections from WAG CoP 2025-2028 §9.3. Old report values are not rewritten.
         if (['twist_crossing_legs_med','twist_crossing_legs_large','legs_apart_knees_large','landing_lack_of_balance_large'].includes(rule.id)) return false;
         if (rule.id === 'twist_crossing_legs_small') {
@@ -16,10 +22,10 @@ const RulesEngine = {
         return ids.some(id => String(id) === skill.id) || tags.includes('all') ||
             tags.includes(kind) || (skill.tags || []).some(tag => tags.includes(tag));
     },
-    getLocalDeductions: function(selectedSkill) {
+    getLocalDeductions: function(selectedSkill, context = {}) {
         return {
-            eJury: (window.e_jury_deductions || []).filter(rule => this.matchesSkill(rule, selectedSkill)),
-            dJury: (window.d_jury_deductions || []).filter(rule => this.matchesSkill(rule, selectedSkill))
+            eJury: (window.e_jury_deductions || []).filter(rule => this.matchesSkill(rule, selectedSkill, context)),
+            dJury: (window.d_jury_deductions || []).filter(rule => this.matchesSkill(rule, selectedSkill, context))
         };
     },
 

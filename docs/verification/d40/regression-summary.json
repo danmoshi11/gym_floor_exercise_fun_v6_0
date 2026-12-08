@@ -1,0 +1,110 @@
+{
+  "passedFiles": 26,
+  "failedFiles": 0,
+  "results": [
+    {
+      "file": "tests/asset_expansion.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/basic_skills.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/choreography.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/creative_tools.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d11_features.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d12_features.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d13_features.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d14_features.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d15_features.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d33_release.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d34_json_assets.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d35_layout.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d36_recovery.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d37_scoring.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d39_manual_policy.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/d40_semantic_policy.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/final_assets.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/motion_plan.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/performance_replay.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/preview3d.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/preview3d_viewer.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/real_routines.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/release_readiness.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/routine_regression.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/salto_turn_assets.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/scoring_regression.cjs",
+      "exitCode": 0
+    }
+  ]
+}

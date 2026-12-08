@@ -1,0 +1,346 @@
+{
+  "scope": "First source-backed audit only; current runtime remains D37; not complete 132-skill review",
+  "sources": "docs/current/SCORING_SOURCE_REGISTER.json",
+  "pdfTablesVisuallyInspected": [
+    "cop:29",
+    "cop:37",
+    "cop:38",
+    "cop:57",
+    "helpdesk:36",
+    "helpdesk:96"
+  ],
+  "findings": [
+    {
+      "id": "F38-01",
+      "title": "Non-twisting double-salto shape row still offers an unsupported .3 option",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "skillId": "5.402-tuck",
+        "options": [
+          {
+            "id": "tuck_imprecise_2_small",
+            "amount": 0.1
+          },
+          {
+            "id": "tuck_imprecise_2_med",
+            "amount": 0.3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 36
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/scoring/rules_engine.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-02",
+      "title": "Empty-run row has three severities and lacks the FX attempted-line condition",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "options": [
+          {
+            "id": "balk_small",
+            "amount": 0.1
+          },
+          {
+            "id": "balk_med",
+            "amount": 0.3
+          },
+          {
+            "id": "balk_large",
+            "amount": 0.5
+          }
+        ],
+        "lineHasPerformedElementGuard": false
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 37
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-03",
+      "title": "Non-dance body-alignment row is offered on a squat turn and has a .3 severity",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "skillId": "2.507",
+        "options": [
+          {
+            "id": "body_posture_not_straight_small",
+            "amount": 0.1
+          },
+          {
+            "id": "body_posture_not_straight_med",
+            "amount": 0.3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 37
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/scoring/rules_engine.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-04",
+      "title": "Artistry total has incomplete severity choices",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "rows": [
+          [
+            {
+              "id": "art_posture",
+              "amount": 0.1
+            }
+          ],
+          [
+            {
+              "id": "art_music_express",
+              "amount": 0.1
+            }
+          ],
+          [
+            {
+              "id": "art_music_connect",
+              "amount": 0.1
+            }
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 57,
+          "section": "13.5"
+        },
+        {
+          "source": "helpdesk",
+          "page": 96
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/app/app.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-05",
+      "title": "Squat-turn catalogue permits a deep-squat landing fault without a landing-phase context",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "skillId": "2.507",
+        "options": [
+          {
+            "id": "landing_deep_squat",
+            "amount": 0.5
+          }
+        ],
+        "contextRequiredButNotStored": "distinguish prescribed squat, balance loss, genuine landing"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        },
+        {
+          "source": "helpdesk",
+          "page": 96
+        }
+      ],
+      "code": [
+        "src/scoring/rules_engine.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-06",
+      "title": "No automatic non-fall landing-only cap is applied",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "nineLandingStepsEach": 0.1,
+        "totalDeduction": 0.9,
+        "finalE": 9.1,
+        "currentOptionalCap": null,
+        "requiredScope": "landing episode, not all execution faults on one skill"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        }
+      ],
+      "code": [
+        "src/scoring/e_score.js",
+        "src/scoring/scoring_session.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-07",
+      "title": "D devaluation still subtracts a flat amount without recognizing another element",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "originalSkill": "2.403",
+        "countedSkillId": "2.403",
+        "countedDifficulty": "D",
+        "flatPenalty": 0.2,
+        "recognitionTargetInRecord": null
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29,
+          "section": "8.2.1"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        }
+      ],
+      "code": [
+        "src/scoring/d_score.js",
+        "src/scoring/d_jury_deductions.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-08",
+      "title": "One fixed D-penalty row mixes mismatching original difficulties",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "skill": "2.204",
+        "catalogDifficulty": "B",
+        "legacyCondition": "自由腿掉下 (C降A, D降B, E降B)",
+        "fixedPenalty": 0.2
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29,
+          "section": "8.2.1"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        }
+      ],
+      "code": [
+        "src/scoring/d_jury_deductions.js",
+        "src/scoring/d_score.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-09",
+      "title": "A geometric line with a single salto is treated as an acro line",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "skillsInRoute": 1,
+        "cr3Awarded": true,
+        "acroClassification": "track.type === line && skills.length > 0"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 56,
+          "section": "13.2,13.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 90
+        }
+      ],
+      "code": [
+        "src/scoring/d_score.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-10",
+      "title": "Coach-assistance and feet-not-first cases share one D card without their different final-score implications",
+      "priority": "high",
+      "status": "open-observed-not-fixed",
+      "observation": {
+        "ruleName": "教练员提供帮助 / 摔倒脚未先落地",
+        "rawActions": {
+          "no_dv": true,
+          "no_cv": true,
+          "no_cr": true,
+          "no_dismount_bonus": true
+        },
+        "hasOwnNeutralPenalty": false
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 38,
+          "section": "9.3 D-Jury"
+        }
+      ],
+      "code": [
+        "src/scoring/d_jury_deductions.js",
+        "src/scoring/scoring_session.js"
+      ],
+      "professionalReview": false
+    }
+  ],
+  "alreadyCorrectedD37Control": {
+    "skillId": "2.507",
+    "crossingLegOptions": 0
+  },
+  "runtimeWrites": false,
+  "remoteWrites": false
+}

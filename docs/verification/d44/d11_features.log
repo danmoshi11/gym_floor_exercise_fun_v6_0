@@ -1,0 +1,52 @@
+PASS old workspace history absence yields empty state without invented versions
+PASS first save captures actual existing baseline and current edit separately
+PASS identical baseline and saved current deduplicate
+PASS content comparison ignores revision counters but includes frozen score changes
+PASS object property order does not manufacture a new version
+PASS append clones documents and leaves previous archive immutable
+PASS named checkpoint can save identical content with a new stable ID
+PASS restoration creates a branch from selected earlier version
+PASS unknown parent and duplicate version ID are rejected
+PASS retention holds latest 40 entries and records removed count
+PASS archive byte budget trims older entries without dropping branch heads
+PASS oversized singleton cannot silently produce an unusable archive
+PASS workspaces can retain several routine IDs without mixing entries
+PASS readonly performance loads do not create edit versions
+PASS archive validates routine IDs, sequence, head and parent direction
+PASS version diff counts stable route and skill identities
+PASS D10 custom rig upgrades only via explicit pure operation
+PASS v1 rig refuses rotated torso even if pose alone is geometrically valid
+PASS v2 custom frames require explicit torso orientation
+PASS torso lean, side and yaw preserve every bone length
+PASS torso manipulation preserves input and locked feet
+PASS unreachable torso contact fails without changing pose
+PASS torso angle bounds, missing and nonfinite fields reject
+PASS dense tilted interpolation preserves fixed bones and support anchors
+PASS torso yaw interpolation takes shortest wraparound path
+PASS world contact markers follow yaw and mirror transformations
+PASS bridge creates separate non-scoring asset instead of overwriting source
+PASS bridge releases incompatible contacts explicitly while retaining shared anchors
+PASS compatible shared foot contact remains fixed through a bridge
+PASS bridge rejects unsupported duration and does not change source versions
+PASS indirect connector inserts explicit chronological auxiliary instances
+PASS indirect insertion leaves source snapshots and original instance IDs untouched
+PASS fault indices move to original target after inserting intermediate skills
+PASS filtering auxiliary skills preserves original indirect D/CV relation
+PASS new scored-input sequence explicitly invalidates current E/result
+PASS connector reserves ordered contiguous times and holds total music duration
+PASS other routes, chosen variants and clip identities remain unchanged
+PASS direct edges, unsupported or excessive intermediates are refused
+PASS already explicit auxiliary chain cannot be inserted a second time blindly
+PASS existing free time gap is used without shrinking outer events
+PASS D11 indirect JSON roundtrip retains all intermediate instances
+PASS handoff diagnostics flag unspecified indirect edge
+PASS explicit auxiliary sequence removes missing-middle diagnostic
+PASS handoff diagnostics flag unknown assets without inventing pose
+PASS handoff diagnostics flag time gap and anchor discontinuity
+PASS grounded inferred bridge records original endpoint IDs and retarget error
+PASS bridge generator refuses overwriting or moving reserved segments
+PASS airborne and inverted endpoints cannot masquerade as grounded bridge poses
+PASS inferred bridge dense samples have finite joints and preserved bone lengths
+PASS oversized autosave keeps current document save available with explicit version gap
+PASS restore provenance is recorded independently of branch parent
+{"passed":51,"failed":0}

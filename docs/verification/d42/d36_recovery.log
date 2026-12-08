@@ -1,0 +1,7 @@
+PASS 132 skill cards and referenced action videos are physically present
+PASS 13 hero videos and both image galleries are restored
+PASS actual built-in playlist resolves all15 files without duplicating music/
+PASS music resolver retains full, directory-relative and remote URLs
+PASS light rollback retains dialog accessibility annotation without forcing dark appearance
+PASS local launch helper and complete portable Qin project are retained
+{"passed":6,"scope":"Recovered assets, actual music-module URLs, light default and portable example; no real browser execution"}

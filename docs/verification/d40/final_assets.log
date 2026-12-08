@@ -1,0 +1,31 @@
+PASS 132 unique catalog IDs each have an exact representative mapping
+PASS all new profiles explicitly disclose representative-only scope
+PASS all 45 new technical trajectories are distinct without metadata fingerprints
+PASS new techniques are deterministic finite and nonpenetrating at 201 samples each
+PASS stretched and cat double-turns have two full axial rotations
+PASS tour jete distinguishes base half-turn from the additional half-turn
+PASS ring profile has front/back thigh separation, bent rear leg and head release
+PASS sissone ring uses a diagonal split and a one-leg landing cue
+PASS sheep folds both rear knees toward head rather than using a split
+PASS switch ring changes leg lead before reaching the ring apex
+PASS pike and side straddle show feet above hip at apex with straight shins
+PASS cat has alternating knees while scissors has two straight forward legs
+PASS horizontal 540-degree hop rotates in the horizontal plane
+PASS seven front-support exits finish with low palms and extended torso
+PASS L hop keeps free heel horizontal, fouette ends with raised backward free leg
+PASS handstand support phase has feet overhead and both palms at the floor
+PASS chosen handstand turns are 180, 540 and 360 degrees with distinct entries
+PASS fish roll first extends horizontally then tucks into a forward roll
+PASS twisting handsprings place twist before or after actual hand contact
+PASS Tsavdaridou has two quarter turns, an aerial phase and final support only
+PASS 64 named transitions include 26 distinct new articulated patterns
+PASS new transitions remain finite and above floor at mirrored amplitude bounds
+PASS new stationary phrases return to their own exact endpoints
+PASS floor phrases connect to existing canonical posture bridges
+PASS quarter-pivot pauses root movement while turning then completes the route
+PASS four examples compile all 45 skills and 26 new phrases without scores
+PASS unsupported variants and IDs still preserve explicit missing references
+PASS front support and final quarter-turn boundaries remain explicit warnings
+PASS 815 D6 poses and all original profile definitions remain unchanged
+PASS leg folding does not pull airborne jump hips below their standing baseline
+{"passed":30,"failed":0}

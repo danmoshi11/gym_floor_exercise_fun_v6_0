@@ -1,0 +1,2248 @@
+{
+  "format": "gymchoreo/project",
+  "schemaVersion": 1,
+  "document": {
+    "format": "gymchoreo/routine",
+    "schemaVersion": 2,
+    "id": "d42-composition-teaching",
+    "revision": 0,
+    "metadata": {
+      "name": "D42：技巧串与构成教学（非正式成绩）",
+      "brand": "gymnova",
+      "gymnastMode": "none",
+      "documentId": "d42-composition-teaching",
+      "notes": "Synthetic source-confirmed planning conditions, not athlete execution. No music. Rule review is partial.",
+      "artistryDeductions": [],
+      "manualEProfile": "user-cop-e-v2",
+      "dScoreProfile": "user-cop-d-v2",
+      "gymnastName": "",
+      "motionPlan": {
+        "schemaVersion": 1,
+        "dimensions": {
+          "width": 800,
+          "height": 800,
+          "margin": 0.07142857142857142
+        },
+        "bindings": [
+          {
+            "trackId": "d42-route-0",
+            "start": 0,
+            "end": 6
+          },
+          {
+            "trackId": "d42-route-1",
+            "start": 6,
+            "end": 9
+          },
+          {
+            "trackId": "d42-route-2",
+            "start": 9,
+            "end": 12
+          },
+          {
+            "trackId": "d42-route-3",
+            "start": 12,
+            "end": 15
+          },
+          {
+            "trackId": "d42-route-4",
+            "start": 15,
+            "end": 18
+          }
+        ],
+        "actions": [
+          {
+            "instanceId": "d42-instance-0-0",
+            "skillId": "3.106",
+            "timeStart": 0,
+            "timeEnd": 0.25,
+            "pathStart": 0,
+            "pathEnd": 0.25,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-0-1",
+            "skillId": "3.107",
+            "timeStart": 0.25,
+            "timeEnd": 0.5,
+            "pathStart": 0.25,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "two-arm",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-0-2",
+            "skillId": "5.401",
+            "timeStart": 0.5,
+            "timeEnd": 0.75,
+            "pathStart": 0.5,
+            "pathEnd": 0.75,
+            "facing": "auto",
+            "variantId": "d6-5.401-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-0-3",
+            "skillId": "4.101-tuck",
+            "timeStart": 0.75,
+            "timeEnd": 1,
+            "pathStart": 0.75,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-1-0",
+            "skillId": "3.105",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "front-stepout-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-1-1",
+            "skillId": "4.501",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d6-4.501-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-2-0",
+            "skillId": "3.106",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-2-1",
+            "skillId": "5.603",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-3-0",
+            "skillId": "1.101",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "split-leap-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-3-1",
+            "skillId": "1.301-switch",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "switch-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-4-0",
+            "skillId": "2.403",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "d6-2.403-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d42-instance-4-1",
+            "skillId": "2.204",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d6-2.204-schematic",
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    "tracks": [
+      {
+        "id": "d42-route-0",
+        "type": "line",
+        "skills": [
+          {
+            "id": "3.106",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Round-off",
+            "nameZh": [
+              "踺子",
+              "毽子"
+            ],
+            "image": "./cards/cardimages/group03/3_106.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d42-instance-0-0",
+            "ghost": true
+          },
+          {
+            "id": "3.107",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+            "nameZh": [
+              "小翻",
+              "后手翻",
+              "单臂后手翻",
+              "踢腿后手翻",
+              "单臂踢腿后手翻"
+            ],
+            "image": "./cards/cardimages/group03/3_107.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d42-instance-0-1",
+            "ghost": true
+          },
+          {
+            "id": "5.401",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "Salto bwd stretched with 2½ twist (900°)",
+            "nameZh": [
+              "后直900",
+              "直体后空翻转体900°"
+            ],
+            "image": "./cards/cardimages/group05/5_401.png",
+            "video": {
+              "src": "./cards/cardvideos/5_401_Cheng_Fei_CHN.mp4",
+              "athlete": "Cheng Fei",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr2"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-0-2"
+          },
+          {
+            "id": "4.101-tuck",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Salto fwd tucked",
+            "nameZh": [
+              "前团",
+              "团身前空翻"
+            ],
+            "image": "./cards/cardimages/group04/4_101_pike.png",
+            "video": {
+              "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+              "athlete": "Qiu Qiyuan",
+              "country": "CHN"
+            },
+            "tags": [
+              "fwd"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-0-3"
+          }
+        ],
+        "connections": [
+          "direct",
+          "direct",
+          "direct"
+        ],
+        "points": [
+          {
+            "x": 110,
+            "y": 100
+          },
+          {
+            "x": 180,
+            "y": 220
+          }
+        ],
+        "manualDeductions": [],
+        "manualDeductionTotal": 0,
+        "cvValue": 0.1,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d42-route-1",
+        "type": "line",
+        "skills": [
+          {
+            "id": "3.105",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Handspring fwd, take-off from one leg or Flyspring fwd, take-off from both legs - with or without hecht phase before hand support - landing optional",
+            "nameZh": [
+              "前手翻",
+              "手撑前无鱼跃阶段单脚起跳前手翻，落下成任意姿势",
+              "手撑有无鱼跃阶段单脚起跳前手翻，落下成任意姿势",
+              "手撑前有鱼跃阶段双脚起跳前手翻，落下成任意姿势",
+              "手撑前有鱼跃阶段双脚起跳前手翻，落下成任意姿势"
+            ],
+            "image": "./cards/cardimages/group03/3_105.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d42-instance-1-0",
+            "ghost": true
+          },
+          {
+            "id": "4.501",
+            "difficulty": "E",
+            "value": "0.50",
+            "nameEn": "Double salto fwd tucked",
+            "namedAfter": "Podkopayeva 波德科帕耶娃",
+            "nameZh": [
+              "前团两周",
+              "团身前空翻两周",
+              "Podkopayeva",
+              "波德科帕耶娃"
+            ],
+            "image": "./cards/cardimages/group04/4_501.png",
+            "video": {
+              "src": "./cards/cardvideos/4_501_Emma_Fioravanti_ITA.mp4",
+              "athlete": "Emma Fioravanti",
+              "country": "ITA"
+            },
+            "tags": [
+              "fwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-1-1"
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "points": [
+          {
+            "x": 145,
+            "y": 100
+          },
+          {
+            "x": 215,
+            "y": 220
+          }
+        ],
+        "manualDeductions": [],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d42-route-2",
+        "type": "line",
+        "skills": [
+          {
+            "id": "3.106",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Round-off",
+            "nameZh": [
+              "踺子",
+              "毽子"
+            ],
+            "image": "./cards/cardimages/group03/3_106.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d42-instance-2-0",
+            "ghost": true
+          },
+          {
+            "id": "5.603",
+            "difficulty": "F",
+            "value": "0.60",
+            "nameEn": "Double salto bwd stretched",
+            "nameZh": [
+              "后直两周",
+              "直体后空翻两周"
+            ],
+            "image": "./cards/cardimages/group05/5_603.png",
+            "video": {
+              "src": "./cards/cardvideos/5_603_Anna_Ppavlova_RUS.mp4",
+              "athlete": "Anna Pavlova",
+              "country": "RUS"
+            },
+            "tags": [
+              "bwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-2-1"
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "points": [
+          {
+            "x": 180,
+            "y": 100
+          },
+          {
+            "x": 250,
+            "y": 220
+          }
+        ],
+        "manualDeductions": [
+          {
+            "ruleId": "flexed_feet",
+            "faultName": "勾脚（教学设定）",
+            "deduction": 0.1,
+            "skillIdx": 1,
+            "skillInstanceId": "d42-instance-2-1"
+          }
+        ],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0.2,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d42-route-3",
+        "type": "curve",
+        "skills": [
+          {
+            "id": "1.101",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Split leap fwd (leg separation 180°)",
+            "nameZh": [
+              "跨跳",
+              "向前纵劈叉单脚(跨)跳(劈叉180°)",
+              "向前纵劈叉单脚跳"
+            ],
+            "image": "./cards/cardimages/group01/1_101.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d42-instance-3-0"
+          },
+          {
+            "id": "1.301-switch",
+            "legacyId": "1.301",
+            "catalogNumber": "1.301",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+            "nameZh": [
+              "交换腿跳",
+              "交换腿纵劈叉单脚(跨)跳"
+            ],
+            "image": "./cards/cardimages/group01/1_202.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d42-instance-3-1"
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "points": [
+          {
+            "x": 215,
+            "y": 100
+          },
+          {
+            "x": 285,
+            "y": 220
+          }
+        ],
+        "dScoringFacts": {
+          "version": 1,
+          "dancePassage": {
+            "version": 1,
+            "firstInstanceId": "d42-instance-3-0",
+            "secondInstanceId": "d42-instance-3-1",
+            "firstSkillId": "1.101",
+            "secondSkillId": "1.301-switch",
+            "firstTakeoff": "one-foot",
+            "secondTakeoff": "one-foot",
+            "firstLanding": "one-foot",
+            "continuous": true,
+            "travel": "forward"
+          }
+        },
+        "manualDeductions": [],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d42-route-4",
+        "type": "point",
+        "skills": [
+          {
+            "id": "2.403",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+            "namedAfter": "Memmel 梅梅尔",
+            "nameZh": [
+              "高举腿720",
+              "高举腿立转720°",
+              "Memmel",
+              "梅梅尔"
+            ],
+            "image": "./cards/cardimages/group02/2_403.png",
+            "video": {
+              "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+              "athlete": "Liu Tingting",
+              "country": "CHN"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d42-instance-4-0"
+          },
+          {
+            "id": "2.204",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "1/1 turn (360°) in back attitude (thigh of free leg at horizontal throughout turn)",
+            "nameZh": [
+              "阿提丢360",
+              "一腿后阿提丢，自由腿大腿全程位于水平(阿提丢)立转360°"
+            ],
+            "image": "./cards/cardimages/group02/2_204.png",
+            "video": {
+              "src": "./cards/cardvideos/2_204_Ksenia_Afanaseva_RUS.mp4",
+              "athlete": "Ksenia Afanaseva",
+              "country": "RUS"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d42-instance-4-1"
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "points": [
+          {
+            "x": 250,
+            "y": 100
+          },
+          {
+            "x": 320,
+            "y": 220
+          }
+        ],
+        "dScoringFacts": {
+          "version": 1,
+          "turnConnections": [
+            {
+              "version": 1,
+              "firstInstanceId": "d42-instance-4-0",
+              "secondInstanceId": "d42-instance-4-1",
+              "firstSkillId": "2.403",
+              "secondSkillId": "2.204",
+              "oppositeLeg": true,
+              "noDemiPlie": true
+            }
+          ]
+        },
+        "manualDeductions": [],
+        "manualDeductionTotal": 0,
+        "cvValue": 0.1,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      }
+    ],
+    "reports": {
+      "d": {
+        "policyId": "user-cop-d-v2",
+        "dv": 2.5,
+        "cr": 2,
+        "cv": 0.2,
+        "dmtBonus": 0.2,
+        "compositionPenalty": 0,
+        "downgradePenalty": 0,
+        "totalD": 4.9,
+        "additionalNeutralDeduction": 0,
+        "recognitionDecisions": [],
+        "partialRuleReview": true,
+        "warnings": [
+          "D42：按本版技巧串/构成与连接模型试算；未完成132项及全部技术条件的专业复核。"
+        ],
+        "countedSkills": [
+          {
+            "id": "5.603",
+            "difficulty": "F",
+            "value": "0.60",
+            "nameEn": "Double salto bwd stretched",
+            "nameZh": [
+              "后直两周",
+              "直体后空翻两周"
+            ],
+            "image": "./cards/cardimages/group05/5_603.png",
+            "video": {
+              "src": "./cards/cardvideos/5_603_Anna_Ppavlova_RUS.mp4",
+              "athlete": "Anna Pavlova",
+              "country": "RUS"
+            },
+            "tags": [
+              "bwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-2-1",
+            "_dOriginal": {
+              "id": "5.603",
+              "difficulty": "F",
+              "name": "后直两周"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-2",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-2-1",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "4.501",
+            "difficulty": "E",
+            "value": "0.50",
+            "nameEn": "Double salto fwd tucked",
+            "namedAfter": "Podkopayeva 波德科帕耶娃",
+            "nameZh": [
+              "前团两周",
+              "团身前空翻两周",
+              "Podkopayeva",
+              "波德科帕耶娃"
+            ],
+            "image": "./cards/cardimages/group04/4_501.png",
+            "video": {
+              "src": "./cards/cardvideos/4_501_Emma_Fioravanti_ITA.mp4",
+              "athlete": "Emma Fioravanti",
+              "country": "ITA"
+            },
+            "tags": [
+              "fwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-1-1",
+            "_dOriginal": {
+              "id": "4.501",
+              "difficulty": "E",
+              "name": "前团两周"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-1",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-1-1",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "5.401",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "Salto bwd stretched with 2½ twist (900°)",
+            "nameZh": [
+              "后直900",
+              "直体后空翻转体900°"
+            ],
+            "image": "./cards/cardimages/group05/5_401.png",
+            "video": {
+              "src": "./cards/cardvideos/5_401_Cheng_Fei_CHN.mp4",
+              "athlete": "Cheng Fei",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr2"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-0-2",
+            "_dOriginal": {
+              "id": "5.401",
+              "difficulty": "D",
+              "name": "后直900"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-0",
+              "skillIndex": 2,
+              "instanceId": "d42-instance-0-2",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "2.403",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+            "namedAfter": "Memmel 梅梅尔",
+            "nameZh": [
+              "高举腿720",
+              "高举腿立转720°",
+              "Memmel",
+              "梅梅尔"
+            ],
+            "image": "./cards/cardimages/group02/2_403.png",
+            "video": {
+              "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+              "athlete": "Liu Tingting",
+              "country": "CHN"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d42-instance-4-0",
+            "_dOriginal": {
+              "id": "2.403",
+              "difficulty": "D",
+              "name": "高举腿720"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-4",
+              "skillIndex": 0,
+              "instanceId": "d42-instance-4-0",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "1.301-switch",
+            "legacyId": "1.301",
+            "catalogNumber": "1.301",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+            "nameZh": [
+              "交换腿跳",
+              "交换腿纵劈叉单脚(跨)跳"
+            ],
+            "image": "./cards/cardimages/group01/1_202.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d42-instance-3-1",
+            "_dOriginal": {
+              "id": "1.301-switch",
+              "difficulty": "B",
+              "name": "交换腿跳"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-3",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-3-1",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "2.204",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "1/1 turn (360°) in back attitude (thigh of free leg at horizontal throughout turn)",
+            "nameZh": [
+              "阿提丢360",
+              "一腿后阿提丢，自由腿大腿全程位于水平(阿提丢)立转360°"
+            ],
+            "image": "./cards/cardimages/group02/2_204.png",
+            "video": {
+              "src": "./cards/cardvideos/2_204_Ksenia_Afanaseva_RUS.mp4",
+              "athlete": "Ksenia Afanaseva",
+              "country": "RUS"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d42-instance-4-1",
+            "_dOriginal": {
+              "id": "2.204",
+              "difficulty": "B",
+              "name": "阿提丢360"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-4",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-4-1",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "4.101-tuck",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Salto fwd tucked",
+            "nameZh": [
+              "前团",
+              "团身前空翻"
+            ],
+            "image": "./cards/cardimages/group04/4_101_pike.png",
+            "video": {
+              "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+              "athlete": "Qiu Qiyuan",
+              "country": "CHN"
+            },
+            "tags": [
+              "fwd"
+            ],
+            "type": "acro",
+            "instanceId": "d42-instance-0-3",
+            "_dOriginal": {
+              "id": "4.101-tuck",
+              "difficulty": "A",
+              "name": "前团"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-0",
+              "skillIndex": 3,
+              "instanceId": "d42-instance-0-3",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "1.101",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Split leap fwd (leg separation 180°)",
+            "nameZh": [
+              "跨跳",
+              "向前纵劈叉单脚(跨)跳(劈叉180°)",
+              "向前纵劈叉单脚跳"
+            ],
+            "image": "./cards/cardimages/group01/1_101.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d42-instance-3-0",
+            "_dOriginal": {
+              "id": "1.101",
+              "difficulty": "A",
+              "name": "跨跳"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d42-route-3",
+              "skillIndex": 0,
+              "instanceId": "d42-instance-3-0",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          }
+        ],
+        "crDetails": {
+          "cr1": true,
+          "cr2": true,
+          "cr3": true,
+          "cr4": true
+        },
+        "crEvidence": {
+          "cr1": [
+            {
+              "trackId": "d42-route-3",
+              "skillIndex": 0,
+              "instanceId": "d42-instance-3-0",
+              "dvStatus": "counted",
+              "name": "跨跳"
+            },
+            {
+              "trackId": "d42-route-3",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-3-1",
+              "dvStatus": "counted",
+              "name": "交换腿跳"
+            }
+          ],
+          "cr2": [
+            {
+              "trackId": "d42-route-0",
+              "skillIndex": 2,
+              "instanceId": "d42-instance-0-2",
+              "dvStatus": "counted",
+              "name": "后直900"
+            }
+          ],
+          "cr3": [
+            {
+              "trackId": "d42-route-1",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-1-1",
+              "dvStatus": "counted",
+              "name": "前团两周"
+            },
+            {
+              "trackId": "d42-route-2",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-2-1",
+              "dvStatus": "counted",
+              "name": "后直两周"
+            }
+          ],
+          "cr4": [
+            {
+              "trackId": "d42-route-0",
+              "skillIndex": 2,
+              "instanceId": "d42-instance-0-2",
+              "dvStatus": "counted",
+              "name": "后直900",
+              "direction": "bwd"
+            },
+            {
+              "trackId": "d42-route-0",
+              "skillIndex": 3,
+              "instanceId": "d42-instance-0-3",
+              "dvStatus": "counted",
+              "name": "前团",
+              "direction": "fwd"
+            },
+            {
+              "trackId": "d42-route-1",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-1-1",
+              "dvStatus": "counted",
+              "name": "前团两周",
+              "direction": "fwd"
+            },
+            {
+              "trackId": "d42-route-2",
+              "skillIndex": 1,
+              "instanceId": "d42-instance-2-1",
+              "dvStatus": "counted",
+              "name": "后直两周",
+              "direction": "bwd"
+            }
+          ]
+        },
+        "danceCandidates": [
+          {
+            "trackId": "d42-route-3",
+            "firstInstanceId": "d42-instance-3-0",
+            "secondInstanceId": "d42-instance-3-1",
+            "firstSkillId": "1.101",
+            "secondSkillId": "1.301-switch",
+            "names": [
+              "跨跳",
+              "交换腿跳"
+            ],
+            "confirmed": true
+          }
+        ],
+        "turnCandidates": [
+          {
+            "trackId": "d42-route-4",
+            "firstInstanceId": "d42-instance-4-0",
+            "secondInstanceId": "d42-instance-4-1",
+            "firstSkillId": "2.403",
+            "secondSkillId": "2.204",
+            "names": [
+              "高举腿720",
+              "阿提丢360"
+            ],
+            "confirmed": true
+          }
+        ],
+        "acroLines": [
+          {
+            "id": "d42-route-0:acro:0",
+            "trackId": "d42-route-0",
+            "trackIndex": 0,
+            "ordinal": 1,
+            "counting": true,
+            "start": 0,
+            "end": 3,
+            "mixedEnd": 3
+          },
+          {
+            "id": "d42-route-1:acro:0",
+            "trackId": "d42-route-1",
+            "trackIndex": 1,
+            "ordinal": 2,
+            "counting": true,
+            "start": 0,
+            "end": 1,
+            "mixedEnd": 1
+          },
+          {
+            "id": "d42-route-2:acro:0",
+            "trackId": "d42-route-2",
+            "trackIndex": 2,
+            "ordinal": 3,
+            "counting": true,
+            "start": 0,
+            "end": 1,
+            "mixedEnd": 1
+          }
+        ],
+        "maxCountingElements": 8,
+        "dismount": {
+          "attempted": true,
+          "credited": true,
+          "instanceId": "d42-instance-2-1",
+          "trackId": "d42-route-2",
+          "difficulty": "F",
+          "missingAttemptND": 0
+        },
+        "trackReports": [
+          {
+            "id": "d42-route-0",
+            "cvValue": 0.1,
+            "dmtBonus": 0,
+            "cvAwards": [
+              {
+                "trackId": "d42-route-0",
+                "skillIndices": [
+                  2,
+                  3
+                ],
+                "names": [
+                  "后直900",
+                  "前团"
+                ],
+                "difficulties": [
+                  "D",
+                  "A"
+                ],
+                "connection": "direct",
+                "amount": 0.1,
+                "awarded": true
+              }
+            ],
+            "skills": [
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-0-0",
+                "dvStatus": "supporting",
+                "id": "3.106",
+                "name": "踺子",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.106",
+                  "difficulty": "A",
+                  "name": "踺子"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-0-1",
+                "dvStatus": "supporting",
+                "id": "3.107",
+                "name": "小翻",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.107",
+                  "difficulty": "A",
+                  "name": "小翻"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 2,
+                "instanceId": "d42-instance-0-2",
+                "dvStatus": "counted",
+                "id": "5.401",
+                "name": "后直900",
+                "difficulty": "D",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "5.401",
+                  "difficulty": "D",
+                  "name": "后直900"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 3,
+                "instanceId": "d42-instance-0-3",
+                "dvStatus": "counted",
+                "id": "4.101-tuck",
+                "name": "前团",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "4.101-tuck",
+                  "difficulty": "A",
+                  "name": "前团"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d42-route-1",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d42-route-1",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-1-0",
+                "dvStatus": "supporting",
+                "id": "3.105",
+                "name": "前手翻",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.105",
+                  "difficulty": "A",
+                  "name": "前手翻"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-1",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-1-1",
+                "dvStatus": "counted",
+                "id": "4.501",
+                "name": "前团两周",
+                "difficulty": "E",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "4.501",
+                  "difficulty": "E",
+                  "name": "前团两周"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d42-route-2",
+            "cvValue": 0,
+            "dmtBonus": 0.2,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d42-route-2",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-2-0",
+                "dvStatus": "supporting",
+                "id": "3.106",
+                "name": "踺子",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.106",
+                  "difficulty": "A",
+                  "name": "踺子"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-2",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-2-1",
+                "dvStatus": "counted",
+                "id": "5.603",
+                "name": "后直两周",
+                "difficulty": "F",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "5.603",
+                  "difficulty": "F",
+                  "name": "后直两周"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d42-route-3",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d42-route-3",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-3-0",
+                "dvStatus": "counted",
+                "id": "1.101",
+                "name": "跨跳",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "1.101",
+                  "difficulty": "A",
+                  "name": "跨跳"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-3",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-3-1",
+                "dvStatus": "counted",
+                "id": "1.301-switch",
+                "name": "交换腿跳",
+                "difficulty": "B",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "1.301-switch",
+                  "difficulty": "B",
+                  "name": "交换腿跳"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d42-route-4",
+            "cvValue": 0.1,
+            "dmtBonus": 0,
+            "cvAwards": [
+              {
+                "trackId": "d42-route-4",
+                "skillIndices": [
+                  0,
+                  1
+                ],
+                "names": [
+                  "高举腿720",
+                  "阿提丢360"
+                ],
+                "difficulties": [
+                  "D",
+                  "B"
+                ],
+                "connection": "direct",
+                "amount": 0.1,
+                "awarded": true
+              }
+            ],
+            "skills": [
+              {
+                "trackId": "d42-route-4",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-4-0",
+                "dvStatus": "counted",
+                "id": "2.403",
+                "name": "高举腿720",
+                "difficulty": "D",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "2.403",
+                  "difficulty": "D",
+                  "name": "高举腿720"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d42-route-4",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-4-1",
+                "dvStatus": "counted",
+                "id": "2.204",
+                "name": "阿提丢360",
+                "difficulty": "B",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "2.204",
+                  "difficulty": "B",
+                  "name": "阿提丢360"
+                },
+                "decisions": []
+              }
+            ]
+          }
+        ]
+      },
+      "e": {
+        "policyId": "user-cop-e-v2",
+        "source": {
+          "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+          "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+        },
+        "effectiveDeductions": [
+          {
+            "sourceId": "d42-route-2:0",
+            "trackId": "d42-route-2",
+            "skillInstanceId": "d42-instance-2-1",
+            "ruleId": "flexed_feet",
+            "requested": 0.1,
+            "amount": 0.1,
+            "phase": "execution",
+            "landingId": null,
+            "isFall": false
+          }
+        ],
+        "artistryItems": [],
+        "totalDeduction": 0.1,
+        "artisticDeduction": 0,
+        "fallCount": 0,
+        "fallDeduction": 0,
+        "fallTrackIds": [],
+        "finalEScore": 9.9,
+        "baseScore": 10,
+        "judgesScores": [],
+        "calculationPolicy": "user-cop-e-v2",
+        "details": [
+          "[d42-route-2] flexed_feet : -0.1"
+        ],
+        "performanceId": "d42-teaching-performance",
+        "seed": "d42-teaching-seed",
+        "playbackMode": "manual_e",
+        "inputKey": "v1:3339:70d15a6c:7c5cbf48",
+        "scoreSource": "manual-deductions",
+        "isFrozen": true,
+        "status": "completed"
+      },
+      "result": {
+        "performanceId": "d42-teaching-performance",
+        "dReport": {
+          "policyId": "user-cop-d-v2",
+          "dv": 2.5,
+          "cr": 2,
+          "cv": 0.2,
+          "dmtBonus": 0.2,
+          "compositionPenalty": 0,
+          "downgradePenalty": 0,
+          "totalD": 4.9,
+          "additionalNeutralDeduction": 0,
+          "recognitionDecisions": [],
+          "partialRuleReview": true,
+          "warnings": [
+            "D42：按本版技巧串/构成与连接模型试算；未完成132项及全部技术条件的专业复核。"
+          ],
+          "countedSkills": [
+            {
+              "id": "5.603",
+              "difficulty": "F",
+              "value": "0.60",
+              "nameEn": "Double salto bwd stretched",
+              "nameZh": [
+                "后直两周",
+                "直体后空翻两周"
+              ],
+              "image": "./cards/cardimages/group05/5_603.png",
+              "video": {
+                "src": "./cards/cardvideos/5_603_Anna_Ppavlova_RUS.mp4",
+                "athlete": "Anna Pavlova",
+                "country": "RUS"
+              },
+              "tags": [
+                "bwd",
+                "cr3"
+              ],
+              "type": "acro",
+              "instanceId": "d42-instance-2-1",
+              "_dOriginal": {
+                "id": "5.603",
+                "difficulty": "F",
+                "name": "后直两周"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-2",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-2-1",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "4.501",
+              "difficulty": "E",
+              "value": "0.50",
+              "nameEn": "Double salto fwd tucked",
+              "namedAfter": "Podkopayeva 波德科帕耶娃",
+              "nameZh": [
+                "前团两周",
+                "团身前空翻两周",
+                "Podkopayeva",
+                "波德科帕耶娃"
+              ],
+              "image": "./cards/cardimages/group04/4_501.png",
+              "video": {
+                "src": "./cards/cardvideos/4_501_Emma_Fioravanti_ITA.mp4",
+                "athlete": "Emma Fioravanti",
+                "country": "ITA"
+              },
+              "tags": [
+                "fwd",
+                "cr3"
+              ],
+              "type": "acro",
+              "instanceId": "d42-instance-1-1",
+              "_dOriginal": {
+                "id": "4.501",
+                "difficulty": "E",
+                "name": "前团两周"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-1",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-1-1",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "5.401",
+              "difficulty": "D",
+              "value": "0.40",
+              "nameEn": "Salto bwd stretched with 2½ twist (900°)",
+              "nameZh": [
+                "后直900",
+                "直体后空翻转体900°"
+              ],
+              "image": "./cards/cardimages/group05/5_401.png",
+              "video": {
+                "src": "./cards/cardvideos/5_401_Cheng_Fei_CHN.mp4",
+                "athlete": "Cheng Fei",
+                "country": "CHN"
+              },
+              "tags": [
+                "bwd",
+                "cr2"
+              ],
+              "type": "acro",
+              "instanceId": "d42-instance-0-2",
+              "_dOriginal": {
+                "id": "5.401",
+                "difficulty": "D",
+                "name": "后直900"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-0",
+                "skillIndex": 2,
+                "instanceId": "d42-instance-0-2",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "2.403",
+              "difficulty": "D",
+              "value": "0.40",
+              "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+              "namedAfter": "Memmel 梅梅尔",
+              "nameZh": [
+                "高举腿720",
+                "高举腿立转720°",
+                "Memmel",
+                "梅梅尔"
+              ],
+              "image": "./cards/cardimages/group02/2_403.png",
+              "video": {
+                "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+                "athlete": "Liu Tingting",
+                "country": "CHN"
+              },
+              "tags": [],
+              "type": "turns",
+              "instanceId": "d42-instance-4-0",
+              "_dOriginal": {
+                "id": "2.403",
+                "difficulty": "D",
+                "name": "高举腿720"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-4",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-4-0",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "1.301-switch",
+              "legacyId": "1.301",
+              "catalogNumber": "1.301",
+              "difficulty": "B",
+              "value": "0.20",
+              "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+              "nameZh": [
+                "交换腿跳",
+                "交换腿纵劈叉单脚(跨)跳"
+              ],
+              "image": "./cards/cardimages/group01/1_202.png",
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d42-instance-3-1",
+              "_dOriginal": {
+                "id": "1.301-switch",
+                "difficulty": "B",
+                "name": "交换腿跳"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-3",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-3-1",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "2.204",
+              "difficulty": "B",
+              "value": "0.20",
+              "nameEn": "1/1 turn (360°) in back attitude (thigh of free leg at horizontal throughout turn)",
+              "nameZh": [
+                "阿提丢360",
+                "一腿后阿提丢，自由腿大腿全程位于水平(阿提丢)立转360°"
+              ],
+              "image": "./cards/cardimages/group02/2_204.png",
+              "video": {
+                "src": "./cards/cardvideos/2_204_Ksenia_Afanaseva_RUS.mp4",
+                "athlete": "Ksenia Afanaseva",
+                "country": "RUS"
+              },
+              "tags": [],
+              "type": "turns",
+              "instanceId": "d42-instance-4-1",
+              "_dOriginal": {
+                "id": "2.204",
+                "difficulty": "B",
+                "name": "阿提丢360"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-4",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-4-1",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "4.101-tuck",
+              "difficulty": "A",
+              "value": "0.10",
+              "nameEn": "Salto fwd tucked",
+              "nameZh": [
+                "前团",
+                "团身前空翻"
+              ],
+              "image": "./cards/cardimages/group04/4_101_pike.png",
+              "video": {
+                "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+                "athlete": "Qiu Qiyuan",
+                "country": "CHN"
+              },
+              "tags": [
+                "fwd"
+              ],
+              "type": "acro",
+              "instanceId": "d42-instance-0-3",
+              "_dOriginal": {
+                "id": "4.101-tuck",
+                "difficulty": "A",
+                "name": "前团"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-0",
+                "skillIndex": 3,
+                "instanceId": "d42-instance-0-3",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "1.101",
+              "difficulty": "A",
+              "value": "0.10",
+              "nameEn": "Split leap fwd (leg separation 180°)",
+              "nameZh": [
+                "跨跳",
+                "向前纵劈叉单脚(跨)跳(劈叉180°)",
+                "向前纵劈叉单脚跳"
+              ],
+              "image": "./cards/cardimages/group01/1_101.png",
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d42-instance-3-0",
+              "_dOriginal": {
+                "id": "1.101",
+                "difficulty": "A",
+                "name": "跨跳"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d42-route-3",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-3-0",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            }
+          ],
+          "crDetails": {
+            "cr1": true,
+            "cr2": true,
+            "cr3": true,
+            "cr4": true
+          },
+          "crEvidence": {
+            "cr1": [
+              {
+                "trackId": "d42-route-3",
+                "skillIndex": 0,
+                "instanceId": "d42-instance-3-0",
+                "dvStatus": "counted",
+                "name": "跨跳"
+              },
+              {
+                "trackId": "d42-route-3",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-3-1",
+                "dvStatus": "counted",
+                "name": "交换腿跳"
+              }
+            ],
+            "cr2": [
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 2,
+                "instanceId": "d42-instance-0-2",
+                "dvStatus": "counted",
+                "name": "后直900"
+              }
+            ],
+            "cr3": [
+              {
+                "trackId": "d42-route-1",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-1-1",
+                "dvStatus": "counted",
+                "name": "前团两周"
+              },
+              {
+                "trackId": "d42-route-2",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-2-1",
+                "dvStatus": "counted",
+                "name": "后直两周"
+              }
+            ],
+            "cr4": [
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 2,
+                "instanceId": "d42-instance-0-2",
+                "dvStatus": "counted",
+                "name": "后直900",
+                "direction": "bwd"
+              },
+              {
+                "trackId": "d42-route-0",
+                "skillIndex": 3,
+                "instanceId": "d42-instance-0-3",
+                "dvStatus": "counted",
+                "name": "前团",
+                "direction": "fwd"
+              },
+              {
+                "trackId": "d42-route-1",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-1-1",
+                "dvStatus": "counted",
+                "name": "前团两周",
+                "direction": "fwd"
+              },
+              {
+                "trackId": "d42-route-2",
+                "skillIndex": 1,
+                "instanceId": "d42-instance-2-1",
+                "dvStatus": "counted",
+                "name": "后直两周",
+                "direction": "bwd"
+              }
+            ]
+          },
+          "danceCandidates": [
+            {
+              "trackId": "d42-route-3",
+              "firstInstanceId": "d42-instance-3-0",
+              "secondInstanceId": "d42-instance-3-1",
+              "firstSkillId": "1.101",
+              "secondSkillId": "1.301-switch",
+              "names": [
+                "跨跳",
+                "交换腿跳"
+              ],
+              "confirmed": true
+            }
+          ],
+          "turnCandidates": [
+            {
+              "trackId": "d42-route-4",
+              "firstInstanceId": "d42-instance-4-0",
+              "secondInstanceId": "d42-instance-4-1",
+              "firstSkillId": "2.403",
+              "secondSkillId": "2.204",
+              "names": [
+                "高举腿720",
+                "阿提丢360"
+              ],
+              "confirmed": true
+            }
+          ],
+          "acroLines": [
+            {
+              "id": "d42-route-0:acro:0",
+              "trackId": "d42-route-0",
+              "trackIndex": 0,
+              "ordinal": 1,
+              "counting": true,
+              "start": 0,
+              "end": 3,
+              "mixedEnd": 3
+            },
+            {
+              "id": "d42-route-1:acro:0",
+              "trackId": "d42-route-1",
+              "trackIndex": 1,
+              "ordinal": 2,
+              "counting": true,
+              "start": 0,
+              "end": 1,
+              "mixedEnd": 1
+            },
+            {
+              "id": "d42-route-2:acro:0",
+              "trackId": "d42-route-2",
+              "trackIndex": 2,
+              "ordinal": 3,
+              "counting": true,
+              "start": 0,
+              "end": 1,
+              "mixedEnd": 1
+            }
+          ],
+          "maxCountingElements": 8,
+          "dismount": {
+            "attempted": true,
+            "credited": true,
+            "instanceId": "d42-instance-2-1",
+            "trackId": "d42-route-2",
+            "difficulty": "F",
+            "missingAttemptND": 0
+          },
+          "trackReports": [
+            {
+              "id": "d42-route-0",
+              "cvValue": 0.1,
+              "dmtBonus": 0,
+              "cvAwards": [
+                {
+                  "trackId": "d42-route-0",
+                  "skillIndices": [
+                    2,
+                    3
+                  ],
+                  "names": [
+                    "后直900",
+                    "前团"
+                  ],
+                  "difficulties": [
+                    "D",
+                    "A"
+                  ],
+                  "connection": "direct",
+                  "amount": 0.1,
+                  "awarded": true
+                }
+              ],
+              "skills": [
+                {
+                  "trackId": "d42-route-0",
+                  "skillIndex": 0,
+                  "instanceId": "d42-instance-0-0",
+                  "dvStatus": "supporting",
+                  "id": "3.106",
+                  "name": "踺子",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.106",
+                    "difficulty": "A",
+                    "name": "踺子"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-0",
+                  "skillIndex": 1,
+                  "instanceId": "d42-instance-0-1",
+                  "dvStatus": "supporting",
+                  "id": "3.107",
+                  "name": "小翻",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.107",
+                    "difficulty": "A",
+                    "name": "小翻"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-0",
+                  "skillIndex": 2,
+                  "instanceId": "d42-instance-0-2",
+                  "dvStatus": "counted",
+                  "id": "5.401",
+                  "name": "后直900",
+                  "difficulty": "D",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "5.401",
+                    "difficulty": "D",
+                    "name": "后直900"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-0",
+                  "skillIndex": 3,
+                  "instanceId": "d42-instance-0-3",
+                  "dvStatus": "counted",
+                  "id": "4.101-tuck",
+                  "name": "前团",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "4.101-tuck",
+                    "difficulty": "A",
+                    "name": "前团"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d42-route-1",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d42-route-1",
+                  "skillIndex": 0,
+                  "instanceId": "d42-instance-1-0",
+                  "dvStatus": "supporting",
+                  "id": "3.105",
+                  "name": "前手翻",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.105",
+                    "difficulty": "A",
+                    "name": "前手翻"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-1",
+                  "skillIndex": 1,
+                  "instanceId": "d42-instance-1-1",
+                  "dvStatus": "counted",
+                  "id": "4.501",
+                  "name": "前团两周",
+                  "difficulty": "E",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "4.501",
+                    "difficulty": "E",
+                    "name": "前团两周"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d42-route-2",
+              "cvValue": 0,
+              "dmtBonus": 0.2,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d42-route-2",
+                  "skillIndex": 0,
+                  "instanceId": "d42-instance-2-0",
+                  "dvStatus": "supporting",
+                  "id": "3.106",
+                  "name": "踺子",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.106",
+                    "difficulty": "A",
+                    "name": "踺子"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-2",
+                  "skillIndex": 1,
+                  "instanceId": "d42-instance-2-1",
+                  "dvStatus": "counted",
+                  "id": "5.603",
+                  "name": "后直两周",
+                  "difficulty": "F",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "5.603",
+                    "difficulty": "F",
+                    "name": "后直两周"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d42-route-3",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d42-route-3",
+                  "skillIndex": 0,
+                  "instanceId": "d42-instance-3-0",
+                  "dvStatus": "counted",
+                  "id": "1.101",
+                  "name": "跨跳",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "1.101",
+                    "difficulty": "A",
+                    "name": "跨跳"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-3",
+                  "skillIndex": 1,
+                  "instanceId": "d42-instance-3-1",
+                  "dvStatus": "counted",
+                  "id": "1.301-switch",
+                  "name": "交换腿跳",
+                  "difficulty": "B",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "1.301-switch",
+                    "difficulty": "B",
+                    "name": "交换腿跳"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d42-route-4",
+              "cvValue": 0.1,
+              "dmtBonus": 0,
+              "cvAwards": [
+                {
+                  "trackId": "d42-route-4",
+                  "skillIndices": [
+                    0,
+                    1
+                  ],
+                  "names": [
+                    "高举腿720",
+                    "阿提丢360"
+                  ],
+                  "difficulties": [
+                    "D",
+                    "B"
+                  ],
+                  "connection": "direct",
+                  "amount": 0.1,
+                  "awarded": true
+                }
+              ],
+              "skills": [
+                {
+                  "trackId": "d42-route-4",
+                  "skillIndex": 0,
+                  "instanceId": "d42-instance-4-0",
+                  "dvStatus": "counted",
+                  "id": "2.403",
+                  "name": "高举腿720",
+                  "difficulty": "D",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "2.403",
+                    "difficulty": "D",
+                    "name": "高举腿720"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d42-route-4",
+                  "skillIndex": 1,
+                  "instanceId": "d42-instance-4-1",
+                  "dvStatus": "counted",
+                  "id": "2.204",
+                  "name": "阿提丢360",
+                  "difficulty": "B",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "2.204",
+                    "difficulty": "B",
+                    "name": "阿提丢360"
+                  },
+                  "decisions": []
+                }
+              ]
+            }
+          ]
+        },
+        "eReport": {
+          "policyId": "user-cop-e-v2",
+          "source": {
+            "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+            "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+          },
+          "effectiveDeductions": [
+            {
+              "sourceId": "d42-route-2:0",
+              "trackId": "d42-route-2",
+              "skillInstanceId": "d42-instance-2-1",
+              "ruleId": "flexed_feet",
+              "requested": 0.1,
+              "amount": 0.1,
+              "phase": "execution",
+              "landingId": null,
+              "isFall": false
+            }
+          ],
+          "artistryItems": [],
+          "totalDeduction": 0.1,
+          "artisticDeduction": 0,
+          "fallCount": 0,
+          "fallDeduction": 0,
+          "fallTrackIds": [],
+          "finalEScore": 9.9,
+          "baseScore": 10,
+          "judgesScores": [],
+          "calculationPolicy": "user-cop-e-v2",
+          "details": [
+            "[d42-route-2] flexed_feet : -0.1"
+          ],
+          "performanceId": "d42-teaching-performance",
+          "seed": "d42-teaching-seed",
+          "playbackMode": "manual_e",
+          "inputKey": "v1:3339:70d15a6c:7c5cbf48",
+          "scoreSource": "manual-deductions",
+          "isFrozen": true,
+          "status": "completed"
+        },
+        "neutralDeduction": 0,
+        "total": 14.8,
+        "inputKey": "v1:3339:70d15a6c:7c5cbf48",
+        "status": "completed"
+      }
+    },
+    "playbackMode": "manual_e",
+    "needsRecalculation": false,
+    "isViewing": false
+  },
+  "presentation": {
+    "schemaVersion": 1,
+    "visualEffects": true,
+    "cameraTrack": {
+      "schemaVersion": 1,
+      "shots": []
+    }
+  },
+  "audio": null
+}

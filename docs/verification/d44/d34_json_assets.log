@@ -1,0 +1,12 @@
+PASS 71 JSON identities, versions and payload hashes stay exact
+PASS descriptor path traversal, duplicates, invalid hashes and experimental selection reject
+PASS CRLF checkout loads identically and does not require a new asset version
+PASS get returns an isolated copy and cannot mutate registry payload
+PASS six geometric floor presets match the D33 compatibility constructors
+PASS reindex dry run leaves manifest bytes unchanged and is deterministic
+PASS changed payload under an existing version is refused
+PASS new versions append without changing old recommendations or selecting themselves
+PASS missing older versions cannot be silently removed
+PASS Node load rejects corruption before publishing a partial catalog
+PASS main runtime stops importing reference construction JS and formal example needs no pack
+{"passed":11,"jsonVersions":71,"defaultDecorative":69,"technical":2,"oldVersionsAutoUpgraded":false}

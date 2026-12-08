@@ -230,6 +230,10 @@ window.verifyUploadPassword = function() {
 };
 
 const AppController = {
+    getManualEPolicy: function() {
+        const current=window.ManualEPolicy, profile=window.currentRoutineData?.manualEProfile;
+        return current?.forProfile ? current.forProfile(profile) : current?.id===profile ? current : null;
+    },
     // 在 AppController 顶部新增属性
     isViewingMode: false,
 
@@ -549,6 +553,7 @@ const AppController = {
     showArtistryPanel: function() {
         // 拉取所有包含 global 标签的艺术扣分项
         const artistryRules = (window.e_jury_deductions || []).filter(r => r.target_tags && r.target_tags.includes("global"));
+        const policy = this.getManualEPolicy();
         
         const suggestedIds = new Set((RulesEngine.scanGlobalArtistry(canvasManager.tracks).warnings || []).map(r => r.id));
         if (document.getElementById("artistryScoreModal")) return;
@@ -560,7 +565,7 @@ const AppController = {
                     <p class="text-sm text-slate-500 mb-4">路线演示已结束，请根据全套表现选择艺术扣分。路线检查仅作提示，不会自动扣分。</p>
                     
                     <div class="grid grid-cols-2 gap-3 max-h-80 overflow-y-auto p-2" id="artistryCheckboxes">
-                        ${artistryRules.map(r => `
+                        ${artistryRules.map(r => policy ? `<label class="flex items-center justify-between gap-3 p-3 bg-slate-50 border border-slate-200 rounded-xl"><span>${r.name}</span><select data-artistry-rule="${r.id}" data-name="${r.name}" aria-label="${r.name}"><option value="0">不扣分</option>${policy.decorate(r).amounts.map(n=>`<option value="${n}">−${n.toFixed(1)}</option>`).join('')}</select></label>` : `
                             <label class="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-xl cursor-pointer hover:bg-fuchsia-50 transition-colors">
                                 <input type="checkbox" class="w-5 h-5 text-fuchsia-600 rounded" value="${r.deduction}" data-rule-id="${r.id}" data-name="${r.name}" ${suggestedIds.has(r.id) ? 'title="路线检查提示：请核实后自行选择"' : ''}>
                                 <div class="flex flex-col">
@@ -586,7 +591,9 @@ const AppController = {
     confirmArtistryAndFinish: function() {
         const modal = document.getElementById('artistryScoreModal');
         if (!modal || ScoringSession.current?.status !== 'judging') return;
-        window.currentRoutineData.artistryDeductions = Array.from(
+        if(this.getManualEPolicy()){
+            window.currentRoutineData.artistryDeductions=Array.from(document.querySelectorAll('#artistryCheckboxes select[data-artistry-rule]')).filter(el=>Number(el.value)>0).map(el=>({ruleId:el.dataset.artistryRule,name:el.dataset.name,deduction:Number(el.value)}));
+        } else window.currentRoutineData.artistryDeductions = Array.from(
             document.querySelectorAll('#artistryCheckboxes input:checked:not(:disabled)')
         ).map(cb => ({ ruleId: cb.dataset.ruleId, name: cb.dataset.name, deduction: Number(cb.value) }));
         ScoringSession.current.artistryConfirmed = true;
@@ -2010,6 +2017,7 @@ const AppController = {
     
     remapModalFaults: function(track) {
         const next=this.modal.skills;
+        if(track.scoringOOB)track.scoringOOB.events=track.scoringOOB.events.filter(e=>next.some(s=>s.instanceId===e.skillInstanceId));
         track.manualDeductions=(track.manualDeductions||[]).flatMap(f=>{
             if(f.skillIdx==null)return [{...f}];
             const instance=track.skills[f.skillIdx]?.instanceId;
@@ -2180,6 +2188,12 @@ const AppController = {
         this.markRoutineModified();
         const track = canvasManager.tracks.find(t => t.id === this.modal.currentTrackId);
         if (track) {
+            // New incident routes retain individual observations; do not write legacy propagated flags.
+            if(track.scoringOOB){
+                this.remapModalFaults(track);track.skills=JSON.parse(JSON.stringify(this.modal.skills));track.connections=[...this.modal.connections];
+                canvasManager.redraw();this.updateUIRoutineList();document.getElementById('oobModal').classList.add('hidden');
+                ToastManager.show('info','动作已保存','逐次出界记录保持不变；请在动作下方的“出界记录”修改。');return;
+            }
             // 保存动作和连接关系（深度拷贝，确保每个动作都是独立对象）
             this.remapModalFaults(track);
             track.skills = this.modal.skills.map((skill, index) => {
@@ -2333,10 +2347,11 @@ const AppController = {
                         </div>`;
                 }
                 
-                let faultsForThisSkill = (track.manualDeductions || []).filter(f => f.skillIdx === skillIndex);
+                const visibleFaults = this.getManualEPolicy() ? this.getManualEPolicy().displayFaults(track,window.e_jury_deductions||[]) : (track.manualDeductions||[]);
+                let faultsForThisSkill = visibleFaults.filter(f => f.skillIdx === skillIndex);
                 
                 if (faultsForThisSkill.length > 0) {
-                    let totalDed = faultsForThisSkill.reduce((sum, f) => sum + f.deduction, 0);
+                    let totalDed = faultsForThisSkill.filter(f=>!f.isDScore).reduce((sum, f) => sum + f.deduction, 0);
                     let faultTags = faultsForThisSkill.map(f => {
                         let tagColor = f.isArtistry ? 'text-fuchsia-600 border-fuchsia-200 bg-fuchsia-50' : 'text-rose-500 border-rose-200 bg-white';
                         return `<span class="text-[9px] ${tagColor} px-1 rounded shadow-sm whitespace-nowrap">${f.faultName}</span>`;
@@ -2410,6 +2425,7 @@ const AppController = {
             this.markRoutineModified();
             track.manualDeductions = (track.manualDeductions || []).filter(f => f.skillIdx !== skillIndex).map(f => ({ ...f, skillIdx: f.skillIdx > skillIndex ? f.skillIdx - 1 : f.skillIdx }));
             track.manualDeductionTotal = track.manualDeductions.filter(f => !f.isDScore).reduce((sum, f) => sum + (Number(f.deduction) || 0), 0);
+            if(track.scoringOOB)track.scoringOOB.events=track.scoringOOB.events.filter(e=>e.skillInstanceId!==track.skills[skillIndex].instanceId);
             track.skills.splice(skillIndex, 1);
             if (track.connections && track.connections.length > 0) {
                 let connIndex = Math.max(0, skillIndex - 1);
@@ -2424,6 +2440,7 @@ const AppController = {
     // ✨ 动作级别出界判定
     // ==========================================
     setSkillOOB: function(trackId, skillIndex, oobType) {
+        if(window.ScoringIncidents&&window.currentRoutineData?.dScoreProfile==='user-cop-d-v2')return window.RoutineActions.editOOB(trackId,skillIndex,oobType);
         this.markRoutineModified();
         const track = canvasManager.tracks.find(t => t.id === trackId);
         if (!track) return;
@@ -2453,6 +2470,7 @@ const AppController = {
     },
     
     clearSkillOOB: function(trackId, skillIndex) {
+        if(window.ScoringIncidents&&window.currentRoutineData?.dScoreProfile==='user-cop-d-v2')return window.RoutineActions.editOOB(trackId,skillIndex,'clear');
         this.markRoutineModified();
         const track = canvasManager.tracks.find(t => t.id === trackId);
         if (!track) return;
@@ -2475,7 +2493,7 @@ const AppController = {
     },
 
     runScoringEngine: function() {
-        const report = ChoreographyEngine.calculateDScore(canvasManager.tracks);
+        const report = ChoreographyEngine.calculateDScore(canvasManager.tracks,{profile:window.currentRoutineData?.dScoreProfile,incidentProfile:window.currentRoutineData?.incidentProfile,incidentPerformanceId:window.currentRoutineData?.incidentPerformanceId});
         const unresolved=canvasManager.tracks.filter(t=>window.CompositionReview?.pending(t));if(unresolved.length){report.incomplete=true;report.unresolvedTrackIds=unresolved.map(t=>t.id);report.warnings.unshift('尚有'+unresolved.length+'段未识别，当前数值仅供编辑，不是完整成套D分。');}
         (report.trackReports || []).forEach(detail => {
             const track = canvasManager.tracks.find(t => t.id === detail.id);
@@ -2483,7 +2501,7 @@ const AppController = {
         });
         let totalND = ScoringSession.neutralDeduction();
 
-        document.getElementById('score-totalD').innerText = report.incomplete?'待识别':report.totalD.toFixed(2);
+        document.getElementById('score-totalD').innerText = report.incidentIncomplete?'待核':report.incomplete?'待识别':report.totalD.toFixed(2);
         document.getElementById('score-dv').innerText = report.dv.toFixed(2);
         document.getElementById('score-cr').innerText = report.cr.toFixed(2);
         document.getElementById('score-cv').innerText = report.cv.toFixed(2);
@@ -3596,9 +3614,10 @@ const AppController = {
             let deductionHtml = '';
             if (track.manualDeductions && track.manualDeductions.length > 0) {
                 deductionHtml = `<ul class="mt-2 space-y-1">`;
-                track.manualDeductions.forEach(d => {
+                const visibleFaults=this.getManualEPolicy() ? this.getManualEPolicy().displayFaults(track,window.e_jury_deductions||[]) : track.manualDeductions;
+                visibleFaults.forEach(d => {
                     let color = d.isDScore ? 'text-blue-600 bg-blue-50' : (d.isArtistry ? 'text-fuchsia-600 bg-fuchsia-50' : 'text-rose-600 bg-rose-50');
-                    deductionHtml += `<li class="text-xs flex items-center gap-2"><span class="px-1.5 py-0.5 rounded ${color} font-black">-${d.deduction.toFixed(1)}</span> <span class="text-slate-600">${d.faultName}</span></li>`;
+                    deductionHtml += `<li class="text-xs flex items-center gap-2"><span class="px-1.5 py-0.5 rounded ${color} font-black">-${d.deduction.toFixed(1)}</span> <span class="text-slate-600">${d.faultName}${d.requested!==undefined&&d.requested!==d.deduction?'（原选'+d.requested.toFixed(1)+'）':''}</span></li>`;
                 });
                 deductionHtml += `</ul>`;
             } else {

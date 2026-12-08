@@ -1,0 +1,17 @@
+PASS twelve new skill IDs are catalog entries with separate versioned variants
+PASS all available profiles are finite above-floor and deterministic
+PASS half turns and full jumps retain exact rotation counts
+PASS two and three turns retain one-leg support and correct angles
+PASS horizontal turn keeps free heel at hip height
+PASS single-leg leap entry is distinct from two-foot split jump entry
+PASS pike uses two extended forward legs while wolf keeps one folded
+PASS cat leap alternates raised knees
+PASS front handspring has opposite roll direction and hand-support phase
+PASS new floor states have six named assets and no raised standing torso
+PASS extended floor chain has matching endpoints including both new loops
+PASS side/supine and side/prone connections are reversible
+PASS extended document compiles 14 floor clips and 12 skills with empty scores
+PASS new animation availability does not override saved unavailable choices
+PASS new split and switch-half profiles reach full separation at their apex
+PASS valid timing boundaries do not produce floating-point duration warnings
+{"passed":16,"failed":0}

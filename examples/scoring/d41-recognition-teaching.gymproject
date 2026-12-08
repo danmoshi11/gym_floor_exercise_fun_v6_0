@@ -1,0 +1,1203 @@
+{
+  "format": "gymchoreo/project",
+  "schemaVersion": 1,
+  "document": {
+    "format": "gymchoreo/routine",
+    "schemaVersion": 2,
+    "id": "d41-recognition-teaching",
+    "revision": 0,
+    "metadata": {
+      "name": "D41：改认与同格排重教学（非正式成绩）",
+      "brand": "gymnova",
+      "gymnastMode": "none",
+      "documentId": "d41-recognition-teaching",
+      "notes": "Synthetic judging choices. D remains a partial-rule trial; no athlete, source-video or music score is claimed.",
+      "artistryDeductions": [],
+      "manualEProfile": "user-cop-e-v2",
+      "dScoreProfile": "user-cop-d-v1",
+      "gymnastName": "",
+      "motionPlan": {
+        "schemaVersion": 1,
+        "dimensions": {
+          "width": 800,
+          "height": 800,
+          "margin": 0.07142857142857142
+        },
+        "bindings": [
+          {
+            "trackId": "d41-route-0",
+            "start": 0,
+            "end": 3
+          },
+          {
+            "trackId": "d41-route-1",
+            "start": 3,
+            "end": 6
+          }
+        ],
+        "actions": [
+          {
+            "instanceId": "d41-instance-0-0",
+            "skillId": "2.403",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "d6-2.403-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d41-instance-0-1",
+            "skillId": "2.201",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "single-leg-double-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d41-instance-1-0",
+            "skillId": "1.313",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "d7-1.313-representative",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d41-instance-1-1",
+            "skillId": "1.313b",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d7-1.313b-representative",
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    "tracks": [
+      {
+        "id": "d41-route-0",
+        "type": "point",
+        "skills": [
+          {
+            "id": "2.403",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+            "namedAfter": "Memmel 梅梅尔",
+            "nameZh": [
+              "高举腿720",
+              "高举腿立转720°",
+              "Memmel",
+              "梅梅尔"
+            ],
+            "image": "./cards/cardimages/group02/2_403.png",
+            "video": {
+              "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+              "athlete": "Liu Tingting",
+              "country": "CHN"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d41-instance-0-0"
+          },
+          {
+            "id": "2.201",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+            "nameZh": [
+              "立转720",
+              "自由腿低于水平立转720°"
+            ],
+            "image": "./cards/cardimages/group02/2_201.png",
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d41-instance-0-1"
+          }
+        ],
+        "points": [
+          {
+            "x": 150,
+            "y": 120
+          },
+          {
+            "x": 180,
+            "y": 180
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "manualDeductions": [
+          {
+            "isDScore": true,
+            "ruleId": "D41:leg-position:2.403:2.201",
+            "faultName": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+            "deduction": 0,
+            "skillIdx": 0,
+            "skillInstanceId": "d41-instance-0-0",
+            "dDecision": {
+              "profileId": "user-cop-d-v1",
+              "ruleId": "D41:leg-position:2.403:2.201",
+              "originalSkillId": "2.403",
+              "group": "recognition",
+              "status": "recognized-other",
+              "targetSkillId": "2.201",
+              "effects": {},
+              "sources": {
+                "cop": [
+                  29,
+                  160,
+                  161
+                ],
+                "helpdesk": [
+                  21
+                ]
+              },
+              "skillInstanceId": "d41-instance-0-0",
+              "originalDifficulty": "D",
+              "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+              "source": {
+                "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+              },
+              "targetSnapshot": {
+                "id": "2.201",
+                "difficulty": "B",
+                "value": "0.20",
+                "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+                "nameZh": [
+                  "立转720",
+                  "自由腿低于水平立转720°"
+                ],
+                "image": "./cards/cardimages/group02/2_201.png",
+                "tags": [],
+                "type": "turns"
+              }
+            }
+          },
+          {
+            "isDScore": true,
+            "ruleId": "D41:coach-after:2.403",
+            "faultName": "完成后教练帮助；ND -1.0",
+            "deduction": 0,
+            "skillIdx": 0,
+            "skillInstanceId": "d41-instance-0-0",
+            "dDecision": {
+              "profileId": "user-cop-d-v1",
+              "ruleId": "D41:coach-after:2.403",
+              "originalSkillId": "2.403",
+              "group": "assistance",
+              "status": "modifier",
+              "targetSkillId": null,
+              "effects": {
+                "no_cv": true,
+                "no_dismount_bonus": true,
+                "neutral": 1
+              },
+              "sources": {
+                "cop": [
+                  38
+                ],
+                "helpdesk": []
+              },
+              "skillInstanceId": "d41-instance-0-0",
+              "originalDifficulty": "D",
+              "reason": "完成后教练帮助；ND -1.0",
+              "source": {
+                "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+              }
+            }
+          },
+          {
+            "ruleId": "flexed_feet",
+            "faultName": "勾脚（教学设定）",
+            "deduction": 0.1,
+            "skillIdx": 0,
+            "skillInstanceId": "d41-instance-0-0"
+          }
+        ],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d41-route-1",
+        "type": "curve",
+        "skills": [
+          {
+            "id": "1.313",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Tuck hop or jump with 2/1 turn (720°)",
+            "nameZh": [
+              "团跳720",
+              "团身小跳转体720°",
+              "团身双脚跳转体720°"
+            ],
+            "image": "./cards/cardimages/group01/1_313.png",
+            "tags": [],
+            "type": "leaps",
+            "instanceId": "d41-instance-1-0"
+          },
+          {
+            "id": "1.313b",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Tuck hop or jump with 2/1 turn (720°) also landing in front lying support",
+            "nameZh": [
+              "团跳720成俯撑",
+              "团身小跳转体720°成俯撑落",
+              "团身双脚跳转体720°成俯撑落"
+            ],
+            "image": "./cards/cardimages/group01/1_313b.png",
+            "tags": [],
+            "type": "leaps",
+            "instanceId": "d41-instance-1-1"
+          }
+        ],
+        "points": [
+          {
+            "x": 220,
+            "y": 120
+          },
+          {
+            "x": 250,
+            "y": 180
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "manualDeductions": [],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      }
+    ],
+    "reports": {
+      "d": {
+        "dv": 0.5,
+        "cr": 0,
+        "cv": 0,
+        "dmtBonus": 0,
+        "compositionPenalty": 0,
+        "totalD": 0.5,
+        "warnings": [
+          "D41局部规则：已按明确目标改认/同格排重；技巧串、下法与完整连接规则仍待核验。",
+          "⚠️ 动作 [立转720] 重复，只计入第一次 DV。",
+          "⚠️ 动作 [团跳720成俯撑] 重复，只计入第一次 DV。",
+          "⚠️ 舞蹈不足！当前 2/3 个。",
+          "⚠️ 技巧不足！当前 0/3 个。",
+          "⚠️ CR1未满足：缺少舞蹈串(含180°劈叉)。",
+          "⚠️ CR2未满足：空翻缺≥360°转体。",
+          "⚠️ CR3未满足：缺双周空翻。",
+          "⚠️ CR4未满足：成套中需同时包含【向前】和【向后】空翻。"
+        ],
+        "countedSkills": [
+          {
+            "id": "1.313",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Tuck hop or jump with 2/1 turn (720°)",
+            "nameZh": [
+              "团跳720",
+              "团身小跳转体720°",
+              "团身双脚跳转体720°"
+            ],
+            "image": "./cards/cardimages/group01/1_313.png",
+            "tags": [],
+            "type": "leaps",
+            "instanceId": "d41-instance-1-0",
+            "_dOriginal": {
+              "id": "1.313",
+              "difficulty": "C",
+              "name": "团跳720"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d41-route-1",
+              "skillIndex": 0,
+              "instanceId": "d41-instance-1-0",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "isDance": true
+          },
+          {
+            "id": "2.201",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+            "nameZh": [
+              "立转720",
+              "自由腿低于水平立转720°"
+            ],
+            "image": "./cards/cardimages/group02/2_201.png",
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d41-instance-0-0",
+            "_dOriginal": {
+              "id": "2.403",
+              "difficulty": "D",
+              "name": "高举腿720"
+            },
+            "_dDecisions": [
+              {
+                "trackId": "d41-route-0",
+                "skillIndex": 0,
+                "profileId": "user-cop-d-v1",
+                "ruleId": "D41:leg-position:2.403:2.201",
+                "originalSkillId": "2.403",
+                "group": "recognition",
+                "status": "recognized-other",
+                "targetSkillId": "2.201",
+                "effects": {},
+                "sources": {
+                  "cop": [
+                    29,
+                    160,
+                    161
+                  ],
+                  "helpdesk": [
+                    21
+                  ]
+                },
+                "skillInstanceId": "d41-instance-0-0",
+                "originalDifficulty": "D",
+                "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+                "source": {
+                  "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                  "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                },
+                "targetSnapshot": {
+                  "id": "2.201",
+                  "difficulty": "B",
+                  "value": "0.20",
+                  "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+                  "nameZh": [
+                    "立转720",
+                    "自由腿低于水平立转720°"
+                  ],
+                  "image": "./cards/cardimages/group02/2_201.png",
+                  "tags": [],
+                  "type": "turns"
+                }
+              },
+              {
+                "trackId": "d41-route-0",
+                "skillIndex": 0,
+                "profileId": "user-cop-d-v1",
+                "ruleId": "D41:coach-after:2.403",
+                "originalSkillId": "2.403",
+                "group": "assistance",
+                "status": "modifier",
+                "targetSkillId": null,
+                "effects": {
+                  "no_cv": true,
+                  "no_dismount_bonus": true,
+                  "neutral": 1
+                },
+                "sources": {
+                  "cop": [
+                    38
+                  ],
+                  "helpdesk": []
+                },
+                "skillInstanceId": "d41-instance-0-0",
+                "originalDifficulty": "D",
+                "reason": "完成后教练帮助；ND -1.0",
+                "source": {
+                  "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                  "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                }
+              }
+            ],
+            "_trace": {
+              "trackId": "d41-route-0",
+              "skillIndex": 0,
+              "instanceId": "d41-instance-0-0",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": true,
+            "_noCR": false,
+            "_noDMT": true,
+            "isDance": true
+          }
+        ],
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "crEvidence": {
+          "cr1": [],
+          "cr2": [],
+          "cr3": [],
+          "cr4": []
+        },
+        "downgradePenalty": 0,
+        "policyId": "user-cop-d-v1",
+        "recognitionDecisions": [
+          {
+            "trackId": "d41-route-0",
+            "skillIndex": 0,
+            "profileId": "user-cop-d-v1",
+            "ruleId": "D41:leg-position:2.403:2.201",
+            "originalSkillId": "2.403",
+            "group": "recognition",
+            "status": "recognized-other",
+            "targetSkillId": "2.201",
+            "effects": {},
+            "sources": {
+              "cop": [
+                29,
+                160,
+                161
+              ],
+              "helpdesk": [
+                21
+              ]
+            },
+            "skillInstanceId": "d41-instance-0-0",
+            "originalDifficulty": "D",
+            "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+            "source": {
+              "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+              "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+            },
+            "targetSnapshot": {
+              "id": "2.201",
+              "difficulty": "B",
+              "value": "0.20",
+              "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+              "nameZh": [
+                "立转720",
+                "自由腿低于水平立转720°"
+              ],
+              "image": "./cards/cardimages/group02/2_201.png",
+              "tags": [],
+              "type": "turns"
+            }
+          },
+          {
+            "trackId": "d41-route-0",
+            "skillIndex": 0,
+            "profileId": "user-cop-d-v1",
+            "ruleId": "D41:coach-after:2.403",
+            "originalSkillId": "2.403",
+            "group": "assistance",
+            "status": "modifier",
+            "targetSkillId": null,
+            "effects": {
+              "no_cv": true,
+              "no_dismount_bonus": true,
+              "neutral": 1
+            },
+            "sources": {
+              "cop": [
+                38
+              ],
+              "helpdesk": []
+            },
+            "skillInstanceId": "d41-instance-0-0",
+            "originalDifficulty": "D",
+            "reason": "完成后教练帮助；ND -1.0",
+            "source": {
+              "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+              "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+            }
+          }
+        ],
+        "additionalNeutralDeduction": 1,
+        "partialRuleReview": true,
+        "trackReports": [
+          {
+            "id": "d41-route-0",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d41-route-0",
+                "skillIndex": 0,
+                "instanceId": "d41-instance-0-0",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": true,
+                "ghost": false,
+                "difficulty": "B",
+                "id": "2.201",
+                "name": "立转720",
+                "original": {
+                  "id": "2.403",
+                  "difficulty": "D",
+                  "name": "高举腿720"
+                },
+                "decisions": [
+                  {
+                    "trackId": "d41-route-0",
+                    "skillIndex": 0,
+                    "profileId": "user-cop-d-v1",
+                    "ruleId": "D41:leg-position:2.403:2.201",
+                    "originalSkillId": "2.403",
+                    "group": "recognition",
+                    "status": "recognized-other",
+                    "targetSkillId": "2.201",
+                    "effects": {},
+                    "sources": {
+                      "cop": [
+                        29,
+                        160,
+                        161
+                      ],
+                      "helpdesk": [
+                        21
+                      ]
+                    },
+                    "skillInstanceId": "d41-instance-0-0",
+                    "originalDifficulty": "D",
+                    "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+                    "source": {
+                      "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                      "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                    },
+                    "targetSnapshot": {
+                      "id": "2.201",
+                      "difficulty": "B",
+                      "value": "0.20",
+                      "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+                      "nameZh": [
+                        "立转720",
+                        "自由腿低于水平立转720°"
+                      ],
+                      "image": "./cards/cardimages/group02/2_201.png",
+                      "tags": [],
+                      "type": "turns"
+                    }
+                  },
+                  {
+                    "trackId": "d41-route-0",
+                    "skillIndex": 0,
+                    "profileId": "user-cop-d-v1",
+                    "ruleId": "D41:coach-after:2.403",
+                    "originalSkillId": "2.403",
+                    "group": "assistance",
+                    "status": "modifier",
+                    "targetSkillId": null,
+                    "effects": {
+                      "no_cv": true,
+                      "no_dismount_bonus": true,
+                      "neutral": 1
+                    },
+                    "sources": {
+                      "cop": [
+                        38
+                      ],
+                      "helpdesk": []
+                    },
+                    "skillInstanceId": "d41-instance-0-0",
+                    "originalDifficulty": "D",
+                    "reason": "完成后教练帮助；ND -1.0",
+                    "source": {
+                      "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                      "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                    }
+                  }
+                ]
+              },
+              {
+                "trackId": "d41-route-0",
+                "skillIndex": 1,
+                "instanceId": "d41-instance-0-1",
+                "dvStatus": "repeat",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "B",
+                "id": "2.201",
+                "name": "立转720",
+                "original": {
+                  "id": "2.201",
+                  "difficulty": "B",
+                  "name": "立转720"
+                },
+                "decisions": []
+              }
+            ],
+            "cvAwards": []
+          },
+          {
+            "id": "d41-route-1",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d41-route-1",
+                "skillIndex": 0,
+                "instanceId": "d41-instance-1-0",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "C",
+                "id": "1.313",
+                "name": "团跳720",
+                "original": {
+                  "id": "1.313",
+                  "difficulty": "C",
+                  "name": "团跳720"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d41-route-1",
+                "skillIndex": 1,
+                "instanceId": "d41-instance-1-1",
+                "dvStatus": "repeat",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "C",
+                "id": "1.313b",
+                "name": "团跳720成俯撑",
+                "original": {
+                  "id": "1.313b",
+                  "difficulty": "C",
+                  "name": "团跳720成俯撑"
+                },
+                "decisions": []
+              }
+            ],
+            "cvAwards": []
+          }
+        ]
+      },
+      "e": {
+        "policyId": "user-cop-e-v2",
+        "source": {
+          "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+          "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+        },
+        "effectiveDeductions": [
+          {
+            "sourceId": "d41-route-0:2",
+            "trackId": "d41-route-0",
+            "skillInstanceId": "d41-instance-0-0",
+            "ruleId": "flexed_feet",
+            "requested": 0.1,
+            "amount": 0.1,
+            "phase": "execution",
+            "landingId": null,
+            "isFall": false
+          }
+        ],
+        "artistryItems": [],
+        "totalDeduction": 0.1,
+        "artisticDeduction": 0,
+        "fallCount": 0,
+        "fallDeduction": 0,
+        "fallTrackIds": [],
+        "finalEScore": 9.9,
+        "baseScore": 10,
+        "judgesScores": [],
+        "calculationPolicy": "user-cop-e-v2",
+        "details": [
+          "[d41-route-0] flexed_feet : -0.1"
+        ],
+        "performanceId": "d41-teaching-performance",
+        "seed": "d41-teaching-seed",
+        "playbackMode": "manual_e",
+        "inputKey": "v1:2766:be210cd5:7c7ed24d",
+        "scoreSource": "manual-deductions",
+        "isFrozen": true,
+        "status": "completed"
+      },
+      "result": {
+        "performanceId": "d41-teaching-performance",
+        "dReport": {
+          "dv": 0.5,
+          "cr": 0,
+          "cv": 0,
+          "dmtBonus": 0,
+          "compositionPenalty": 0,
+          "totalD": 0.5,
+          "warnings": [
+            "D41局部规则：已按明确目标改认/同格排重；技巧串、下法与完整连接规则仍待核验。",
+            "⚠️ 动作 [立转720] 重复，只计入第一次 DV。",
+            "⚠️ 动作 [团跳720成俯撑] 重复，只计入第一次 DV。",
+            "⚠️ 舞蹈不足！当前 2/3 个。",
+            "⚠️ 技巧不足！当前 0/3 个。",
+            "⚠️ CR1未满足：缺少舞蹈串(含180°劈叉)。",
+            "⚠️ CR2未满足：空翻缺≥360°转体。",
+            "⚠️ CR3未满足：缺双周空翻。",
+            "⚠️ CR4未满足：成套中需同时包含【向前】和【向后】空翻。"
+          ],
+          "countedSkills": [
+            {
+              "id": "1.313",
+              "difficulty": "C",
+              "value": "0.30",
+              "nameEn": "Tuck hop or jump with 2/1 turn (720°)",
+              "nameZh": [
+                "团跳720",
+                "团身小跳转体720°",
+                "团身双脚跳转体720°"
+              ],
+              "image": "./cards/cardimages/group01/1_313.png",
+              "tags": [],
+              "type": "leaps",
+              "instanceId": "d41-instance-1-0",
+              "_dOriginal": {
+                "id": "1.313",
+                "difficulty": "C",
+                "name": "团跳720"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d41-route-1",
+                "skillIndex": 0,
+                "instanceId": "d41-instance-1-0",
+                "dvStatus": "counted"
+              },
+              "figInvalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "isDance": true
+            },
+            {
+              "id": "2.201",
+              "difficulty": "B",
+              "value": "0.20",
+              "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+              "nameZh": [
+                "立转720",
+                "自由腿低于水平立转720°"
+              ],
+              "image": "./cards/cardimages/group02/2_201.png",
+              "tags": [],
+              "type": "turns",
+              "instanceId": "d41-instance-0-0",
+              "_dOriginal": {
+                "id": "2.403",
+                "difficulty": "D",
+                "name": "高举腿720"
+              },
+              "_dDecisions": [
+                {
+                  "trackId": "d41-route-0",
+                  "skillIndex": 0,
+                  "profileId": "user-cop-d-v1",
+                  "ruleId": "D41:leg-position:2.403:2.201",
+                  "originalSkillId": "2.403",
+                  "group": "recognition",
+                  "status": "recognized-other",
+                  "targetSkillId": "2.201",
+                  "effects": {},
+                  "sources": {
+                    "cop": [
+                      29,
+                      160,
+                      161
+                    ],
+                    "helpdesk": [
+                      21
+                    ]
+                  },
+                  "skillInstanceId": "d41-instance-0-0",
+                  "originalDifficulty": "D",
+                  "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+                  "source": {
+                    "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                    "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                  },
+                  "targetSnapshot": {
+                    "id": "2.201",
+                    "difficulty": "B",
+                    "value": "0.20",
+                    "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+                    "nameZh": [
+                      "立转720",
+                      "自由腿低于水平立转720°"
+                    ],
+                    "image": "./cards/cardimages/group02/2_201.png",
+                    "tags": [],
+                    "type": "turns"
+                  }
+                },
+                {
+                  "trackId": "d41-route-0",
+                  "skillIndex": 0,
+                  "profileId": "user-cop-d-v1",
+                  "ruleId": "D41:coach-after:2.403",
+                  "originalSkillId": "2.403",
+                  "group": "assistance",
+                  "status": "modifier",
+                  "targetSkillId": null,
+                  "effects": {
+                    "no_cv": true,
+                    "no_dismount_bonus": true,
+                    "neutral": 1
+                  },
+                  "sources": {
+                    "cop": [
+                      38
+                    ],
+                    "helpdesk": []
+                  },
+                  "skillInstanceId": "d41-instance-0-0",
+                  "originalDifficulty": "D",
+                  "reason": "完成后教练帮助；ND -1.0",
+                  "source": {
+                    "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                    "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                  }
+                }
+              ],
+              "_trace": {
+                "trackId": "d41-route-0",
+                "skillIndex": 0,
+                "instanceId": "d41-instance-0-0",
+                "dvStatus": "counted"
+              },
+              "figInvalid": false,
+              "_noCV": true,
+              "_noCR": false,
+              "_noDMT": true,
+              "isDance": true
+            }
+          ],
+          "crDetails": {
+            "cr1": false,
+            "cr2": false,
+            "cr3": false,
+            "cr4": false
+          },
+          "crEvidence": {
+            "cr1": [],
+            "cr2": [],
+            "cr3": [],
+            "cr4": []
+          },
+          "downgradePenalty": 0,
+          "policyId": "user-cop-d-v1",
+          "recognitionDecisions": [
+            {
+              "trackId": "d41-route-0",
+              "skillIndex": 0,
+              "profileId": "user-cop-d-v1",
+              "ruleId": "D41:leg-position:2.403:2.201",
+              "originalSkillId": "2.403",
+              "group": "recognition",
+              "status": "recognized-other",
+              "targetSkillId": "2.201",
+              "effects": {},
+              "sources": {
+                "cop": [
+                  29,
+                  160,
+                  161
+                ],
+                "helpdesk": [
+                  21
+                ]
+              },
+              "skillInstanceId": "d41-instance-0-0",
+              "originalDifficulty": "D",
+              "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+              "source": {
+                "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+              },
+              "targetSnapshot": {
+                "id": "2.201",
+                "difficulty": "B",
+                "value": "0.20",
+                "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+                "nameZh": [
+                  "立转720",
+                  "自由腿低于水平立转720°"
+                ],
+                "image": "./cards/cardimages/group02/2_201.png",
+                "tags": [],
+                "type": "turns"
+              }
+            },
+            {
+              "trackId": "d41-route-0",
+              "skillIndex": 0,
+              "profileId": "user-cop-d-v1",
+              "ruleId": "D41:coach-after:2.403",
+              "originalSkillId": "2.403",
+              "group": "assistance",
+              "status": "modifier",
+              "targetSkillId": null,
+              "effects": {
+                "no_cv": true,
+                "no_dismount_bonus": true,
+                "neutral": 1
+              },
+              "sources": {
+                "cop": [
+                  38
+                ],
+                "helpdesk": []
+              },
+              "skillInstanceId": "d41-instance-0-0",
+              "originalDifficulty": "D",
+              "reason": "完成后教练帮助；ND -1.0",
+              "source": {
+                "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+              }
+            }
+          ],
+          "additionalNeutralDeduction": 1,
+          "partialRuleReview": true,
+          "trackReports": [
+            {
+              "id": "d41-route-0",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "skills": [
+                {
+                  "trackId": "d41-route-0",
+                  "skillIndex": 0,
+                  "instanceId": "d41-instance-0-0",
+                  "dvStatus": "counted",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": true,
+                  "ghost": false,
+                  "difficulty": "B",
+                  "id": "2.201",
+                  "name": "立转720",
+                  "original": {
+                    "id": "2.403",
+                    "difficulty": "D",
+                    "name": "高举腿720"
+                  },
+                  "decisions": [
+                    {
+                      "trackId": "d41-route-0",
+                      "skillIndex": 0,
+                      "profileId": "user-cop-d-v1",
+                      "ruleId": "D41:leg-position:2.403:2.201",
+                      "originalSkillId": "2.403",
+                      "group": "recognition",
+                      "status": "recognized-other",
+                      "targetSkillId": "2.201",
+                      "effects": {},
+                      "sources": {
+                        "cop": [
+                          29,
+                          160,
+                          161
+                        ],
+                        "helpdesk": [
+                          21
+                        ]
+                      },
+                      "skillInstanceId": "d41-instance-0-0",
+                      "originalDifficulty": "D",
+                      "reason": "转体期间自由腿降到水平以下，已完成原编排整周数 → 立转720〔B〕",
+                      "source": {
+                        "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                        "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                      },
+                      "targetSnapshot": {
+                        "id": "2.201",
+                        "difficulty": "B",
+                        "value": "0.20",
+                        "nameEn": "2/1 turn (720°) on one leg - free leg optional below horizontal",
+                        "nameZh": [
+                          "立转720",
+                          "自由腿低于水平立转720°"
+                        ],
+                        "image": "./cards/cardimages/group02/2_201.png",
+                        "tags": [],
+                        "type": "turns"
+                      }
+                    },
+                    {
+                      "trackId": "d41-route-0",
+                      "skillIndex": 0,
+                      "profileId": "user-cop-d-v1",
+                      "ruleId": "D41:coach-after:2.403",
+                      "originalSkillId": "2.403",
+                      "group": "assistance",
+                      "status": "modifier",
+                      "targetSkillId": null,
+                      "effects": {
+                        "no_cv": true,
+                        "no_dismount_bonus": true,
+                        "neutral": 1
+                      },
+                      "sources": {
+                        "cop": [
+                          38
+                        ],
+                        "helpdesk": []
+                      },
+                      "skillInstanceId": "d41-instance-0-0",
+                      "originalDifficulty": "D",
+                      "reason": "完成后教练帮助；ND -1.0",
+                      "source": {
+                        "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+                        "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "trackId": "d41-route-0",
+                  "skillIndex": 1,
+                  "instanceId": "d41-instance-0-1",
+                  "dvStatus": "repeat",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "difficulty": "B",
+                  "id": "2.201",
+                  "name": "立转720",
+                  "original": {
+                    "id": "2.201",
+                    "difficulty": "B",
+                    "name": "立转720"
+                  },
+                  "decisions": []
+                }
+              ],
+              "cvAwards": []
+            },
+            {
+              "id": "d41-route-1",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "skills": [
+                {
+                  "trackId": "d41-route-1",
+                  "skillIndex": 0,
+                  "instanceId": "d41-instance-1-0",
+                  "dvStatus": "counted",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "difficulty": "C",
+                  "id": "1.313",
+                  "name": "团跳720",
+                  "original": {
+                    "id": "1.313",
+                    "difficulty": "C",
+                    "name": "团跳720"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d41-route-1",
+                  "skillIndex": 1,
+                  "instanceId": "d41-instance-1-1",
+                  "dvStatus": "repeat",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "difficulty": "C",
+                  "id": "1.313b",
+                  "name": "团跳720成俯撑",
+                  "original": {
+                    "id": "1.313b",
+                    "difficulty": "C",
+                    "name": "团跳720成俯撑"
+                  },
+                  "decisions": []
+                }
+              ],
+              "cvAwards": []
+            }
+          ]
+        },
+        "eReport": {
+          "policyId": "user-cop-e-v2",
+          "source": {
+            "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+            "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+          },
+          "effectiveDeductions": [
+            {
+              "sourceId": "d41-route-0:2",
+              "trackId": "d41-route-0",
+              "skillInstanceId": "d41-instance-0-0",
+              "ruleId": "flexed_feet",
+              "requested": 0.1,
+              "amount": 0.1,
+              "phase": "execution",
+              "landingId": null,
+              "isFall": false
+            }
+          ],
+          "artistryItems": [],
+          "totalDeduction": 0.1,
+          "artisticDeduction": 0,
+          "fallCount": 0,
+          "fallDeduction": 0,
+          "fallTrackIds": [],
+          "finalEScore": 9.9,
+          "baseScore": 10,
+          "judgesScores": [],
+          "calculationPolicy": "user-cop-e-v2",
+          "details": [
+            "[d41-route-0] flexed_feet : -0.1"
+          ],
+          "performanceId": "d41-teaching-performance",
+          "seed": "d41-teaching-seed",
+          "playbackMode": "manual_e",
+          "inputKey": "v1:2766:be210cd5:7c7ed24d",
+          "scoreSource": "manual-deductions",
+          "isFrozen": true,
+          "status": "completed"
+        },
+        "neutralDeduction": 1,
+        "total": 9.4,
+        "inputKey": "v1:2766:be210cd5:7c7ed24d",
+        "status": "completed"
+      }
+    },
+    "playbackMode": "manual_e",
+    "needsRecalculation": false,
+    "isViewing": false
+  },
+  "presentation": {
+    "schemaVersion": 1,
+    "visualEffects": true,
+    "cameraTrack": {
+      "schemaVersion": 1,
+      "shots": []
+    }
+  },
+  "audio": null
+}

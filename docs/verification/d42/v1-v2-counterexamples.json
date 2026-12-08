@@ -1,0 +1,300 @@
+{
+  "scope": "Observed current immutable v1 versus v2; not tests requiring legacy bugs in new profiles",
+  "examples": [
+    {
+      "name": "single-double-is-not-line",
+      "skills": [
+        "5.402-tuck"
+      ],
+      "v1": {
+        "dv": 0.4,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": true,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.4,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.4,
+        "cr": 0,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.4,
+        "additionalND": 0.5,
+        "acroLines": 0
+      }
+    },
+    {
+      "name": "single-line-dismount-treatment",
+      "skills": [
+        "3.106",
+        "5.603"
+      ],
+      "v1": {
+        "dv": 0.7,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": true,
+          "cr4": false
+        },
+        "cv": 0.2,
+        "dmt": 0,
+        "D": 0.9,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.1,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": true,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.6,
+        "additionalND": 0.5,
+        "acroLines": 1
+      }
+    },
+    {
+      "name": "bare-indirect-without-bridge",
+      "skills": [
+        "5.201-360layout",
+        "5.402-tuck"
+      ],
+      "v1": {
+        "dv": 0.6,
+        "cr": 1,
+        "crDetails": {
+          "cr1": false,
+          "cr2": true,
+          "cr3": true,
+          "cr4": false
+        },
+        "cv": 0.1,
+        "dmt": 0,
+        "D": 1.2,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.6,
+        "cr": 0,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.6,
+        "additionalND": 0.5,
+        "acroLines": 0
+      }
+    },
+    {
+      "name": "hand-support-does-not-earn-CV",
+      "skills": [
+        "3.107",
+        "5.501"
+      ],
+      "v1": {
+        "dv": 0.6,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": true,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0.2,
+        "dmt": 0,
+        "D": 0.8,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.1,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": true,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.6,
+        "additionalND": 0.5,
+        "acroLines": 1
+      }
+    },
+    {
+      "name": "jumps-are-not-CR1",
+      "skills": [
+        "1.107",
+        "1.307"
+      ],
+      "v1": {
+        "dv": 0.4,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": true,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.9,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.4,
+        "cr": 0,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.4,
+        "additionalND": 0.5,
+        "acroLines": 0
+      }
+    },
+    {
+      "name": "OOB-landing-is-ND-not-DV",
+      "skills": [
+        "5.401",
+        "4.101-tuck"
+      ],
+      "v1": {
+        "dv": 0.1,
+        "cr": 0,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.1,
+        "cr": 1,
+        "crDetails": {
+          "cr1": false,
+          "cr2": true,
+          "cr3": false,
+          "cr4": true
+        },
+        "cv": 0.1,
+        "dmt": 0,
+        "D": 1.2,
+        "additionalND": 0.5,
+        "acroLines": 1
+      }
+    },
+    {
+      "name": "curve-can-contain-acro-line",
+      "skills": [
+        "5.104",
+        "5.402-tuck"
+      ],
+      "v1": {
+        "dv": 0.5,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": true,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 1,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.1,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": true,
+          "cr4": false
+        },
+        "cv": 0.1,
+        "dmt": 0,
+        "D": 0.7,
+        "additionalND": 0.5,
+        "acroLines": 1
+      }
+    },
+    {
+      "name": "more-dance-boxes-reviewed",
+      "skills": [
+        "1.109",
+        "1.109b"
+      ],
+      "v1": {
+        "dv": 0.2,
+        "cr": 0.5,
+        "crDetails": {
+          "cr1": true,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.7,
+        "additionalND": 0,
+        "acroLines": null
+      },
+      "v2": {
+        "dv": 0.1,
+        "cr": 0,
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "cv": 0,
+        "dmt": 0,
+        "D": 0.1,
+        "additionalND": 0.5,
+        "acroLines": 0
+      }
+    }
+  ]
+}

@@ -673,7 +673,7 @@ const group2_turns = {
             value: "0.40",
             nameEn: "2/1 turn (720°) with free leg held with both hands bwd/upward throughout turn",
             namedAfter: "Berar 贝拉尔",
-            nameZh: ["后扳腿720", "自由腿全程后上举、手抱自由腿(后扳腿)立转360°", "Berar", "贝拉尔"],
+            nameZh: ["后扳腿720", "自由腿全程后上举、手抱自由腿(后扳腿)立转720°", "Berar", "贝拉尔"],
             image: "./cards/cardimages/group02/2_404b.png",
             tags: []
         }
@@ -1427,7 +1427,7 @@ const group5_bwd_saltos = {
             id: "5.602",
             difficulty: "F",
             value: "0.60",
-            nameEn: "Double salto bwd tucked with 1¼ twist (540°)",
+            nameEn: "Double salto bwd tucked with 1½ twist (540°)",
             namedAfter: "Heron 赫伦",
             nameZh: ["后团540旋", "后团540炫", "团身后空翻两周转体540°", "Heron", "赫伦"],
             image: "./cards/cardimages/group05/5_602.png",

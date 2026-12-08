@@ -102,3 +102,17 @@
 - src/editor/routine_controller.js负责兼容桥接，旧方法包装链仍在；本批未合并其状态事务。
 - examples中的工程、动作JSON和媒体路径保留；项目文件可以继续导入。
 - docs/history中的说明记录历史状态，出现旧根路径是正常的。
+
+## D43评分事件增补
+
+- `src/scoring/scoring_incidents.js`：动作/表演事件身份、落地事实、独立出界及兼容投影。
+- `src/scoring/manual_e_policy_v3.js`：事件去重与明确次数、生效账本；旧E1/E2模块保留。
+- `docs/current/SCORING_INCIDENTS_D43.md`：数据、来源与未完成边界。
+- `examples/scoring/d43-qin-user-list.gymproject`：独立的用户动作清单D5条件回归，非完整秦心怡复刻替换。
+
+## D44执裁台增补
+
+- `src/scoring/scoring_incidents_v2.js`：转体平衡事件、完成/改认上下文与旧v1分派。
+- `src/scoring/manual_e_policy_v4.js`：有来源的转体跌倒和明确互斥，旧E1/E2/E3保持。
+- `src/scoring/jury_panel.js`及`styles/scoring/jury_panel.css`：新原生按钮界面，复用控制器的applyRule，不另存一份判罚。
+- `docs/current/JURY_PANEL_D44.md`：操作、数据、来源与验收边界。

@@ -1,0 +1,17 @@
+{
+  "release": "D38 documentation and first rule audit",
+  "runtimeBaseline": "D37",
+  "runtimeFilesModified": 0,
+  "d37PayloadHashesVerified": 28,
+  "checklistItems": 54,
+  "uniqueStableIds": true,
+  "allTenFindingsStillOpen": true,
+  "sourcePdfPages": {
+    "cop": 215,
+    "helpdesk": 99
+  },
+  "newFeatureImplementation": false,
+  "newBrowserExecution": false,
+  "newVideo": false,
+  "remoteWrites": false
+}

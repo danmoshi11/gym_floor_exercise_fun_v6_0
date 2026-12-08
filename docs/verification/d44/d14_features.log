@@ -1,0 +1,36 @@
+PASS 15 reference asset IDs are stable unique and non-scoring
+PASS every asset has a verified uploaded source time range and explicit adaptation
+PASS reference poses are distinct keyframe content rather than renamed duplicates
+PASS ref_qin2025_opening-fan dense keyframe and planted foot verification
+PASS ref_qin2025_point-and-gaze dense keyframe and planted foot verification
+PASS ref_qin2025_knee-and-rise dense keyframe and planted foot verification
+PASS ref_qin2025_pulse-walk dense keyframe and planted foot verification
+PASS ref_qin2025_lift-and-open dense keyframe and planted foot verification
+PASS ref_qin2025_side-touch dense keyframe and planted foot verification
+PASS ref_qin2025_ribbon-walk dense keyframe and planted foot verification
+PASS ref_qin2025_diagonal-walk dense keyframe and planted foot verification
+PASS ref_qin2025_arc-and-fold dense keyframe and planted foot verification
+PASS ref_qin2025_reach-step dense keyframe and planted foot verification
+PASS ref_qin2025_gather-before-leap dense keyframe and planted foot verification
+PASS ref_qin2025_low-side-reach dense keyframe and planted foot verification
+PASS ref_qin2025_low-turn-reach dense keyframe and planted foot verification
+PASS ref_qin2025_rise-and-flourish dense keyframe and planted foot verification
+PASS ref_qin2025_final-lunge dense keyframe and planted foot verification
+PASS reference lookup returns copies
+PASS soft gait uses different lower-limb or contact definition
+PASS prance gait uses different lower-limb or contact definition
+PASS cross gait uses different lower-limb or contact definition
+PASS unsupported gait rejected and old template contract retained
+PASS source timeline covers uploaded file without gaps or overlaps
+PASS study routine embeds all 15 copies without scoring or official routine claims
+PASS project no-audio roundtrip preserves identity all reports and embedded versions
+PASS project audio bytes and checksum roundtrip exactly
+PASS project camera and visual settings roundtrip
+PASS project rejects corrupted audio SHA
+PASS project rejects malformed base64, extra bytes, wrong declared size
+PASS project rejects unsafe filenames and non-audio MIME
+PASS project rejects unsupported version, malformed routine and invalid camera
+PASS project rejects stale music reference without embedded bytes
+PASS project rejects music identity mismatch
+PASS project size gates run before reading oversized audio
+{"passed":35,"failed":0}

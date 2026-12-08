@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "scope": "Targeted incident implementation; source edition not automatically upgraded",
+  "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+  "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c",
+  "copPages": [
+    29,
+    37,
+    38,
+    55,
+    56,
+    57,
+    58
+  ],
+  "copPage37VisualTableReviewed": true,
+  "helpDeskPages": [
+    36,
+    37,
+    90
+  ],
+  "externalOfficialSearch": "Official FIG/WG CoP result discovered; implementation uses supplied local edition, not a silent rules upgrade.",
+  "professionalReview": false,
+  "notResolved": [
+    "Ground turns: actual falls and completion",
+    "Post-fall landing-rule mutual exclusion",
+    "Multiple independent falls within one action",
+    "Per-performance ND editor and precise ND timing",
+    "D42 seven-counting-slot/rare-composition boundaries"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "sourceId": "wag-helpdesk-2026-04",
+      "uploadedName": "WAG Help Desk 2º Edition 16 th cycle – Apr 2026 revised(1).pdf",
+      "sha256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c",
+      "bytes": 11891592,
+      "pdfPages": 99,
+      "coverVersion": "2nd edition, April 2026",
+      "libraryFileId": "libfile_d6157f7275d88191aa2208087c6b1c42",
+      "ruleScope": "User-supplied sources for this review; not asserted latest at end of 2026",
+      "fullProfessionalReview": false
+    },
+    {
+      "sourceId": "wag-cop-2025-2028-published-2024-07-01",
+      "uploadedName": "en_1.1 - WAG COP 2025-2028(1).pdf",
+      "sha256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+      "bytes": 23925168,
+      "pdfPages": 215,
+      "coverVersion": "publication: 01 July 2024; approved February 2024",
+      "libraryFileId": "libfile_5dfb4c5e58908191a95e6c14e965f390",
+      "ruleScope": "User-supplied sources for this review; not asserted latest at end of 2026",
+      "fullProfessionalReview": false
+    }
+  ],
+  "chineseTranslationRequired": false,
+  "englishUsedAsPrimary": true,
+  "historicalD37NotRewritten": true
+}

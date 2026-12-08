@@ -3,8 +3,8 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {parseArgs,startServer,makeWav,networkDecision}=require('./demo-support.cjs');
 const opts=parseArgs(process.argv.slice(2)),out=opts.output||path.join(__dirname,'demo-results','release-audit-'+new Date().toISOString().replace(/[:.]/g,'-')),assets=opts.assets||path.join(__dirname,'assets');
 const assetCount=Object.keys(require("../src/motion/choreography_assets.js").assets).length,skillCount=Object.keys(require("../src/motion/motion_plan.js").assets).length;
-const report={scope:'D37 E scoring lifecycle; isolated browser and synthetic deductions, not professional rule verification',startedAt:new Date().toISOString(),steps:[],errors:[],limitations:['Isolated local browser; all remote writes blocked.','Fault-injected storage failures, fixture routines and synthesized music.','Window inventory checks appearance/layout; not every remote business transaction.','Desktop and 390px viewport, not real mobile touch or all browser engines.']};
-report.sourceHashes=Object.fromEntries(["src/editor/routine_controller.js","src/editor/editor_policy.js","styles/ui/studio_ui.css","src/editor/flow_state_manager.js","src/app/app.js","src/editor/canvas.js","src/music/music_flow_controller.js"].map(name=>[name,require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(opts.project,name))).digest('hex')]));
+const report={scope:'D44 native jury panel and turn-fall conditions, legacy D/E lifecycle; isolated browser and synthetic deductions, not professional rule verification',startedAt:new Date().toISOString(),steps:[],errors:[],limitations:['Isolated local browser; all remote writes blocked.','Fault-injected storage failures, fixture routines and synthesized music.','Window inventory checks appearance/layout; not every remote business transaction.','Desktop and 390px viewport, not real mobile touch or all browser engines.']};
+report.sourceHashes=Object.fromEntries(["src/scoring/manual_e_policy.js","src/scoring/manual_e_policy_v2.js","src/scoring/d_recognition.js","src/scoring/d_rules_v2.js","src/scoring/scoring_incidents.js","src/scoring/manual_e_policy_v3.js","src/scoring/manual_e_policy_v4.js","src/scoring/scoring_incidents_v2.js","src/scoring/jury_panel.js","src/editor/routine_controller.js","src/editor/editor_policy.js","styles/ui/studio_ui.css","src/editor/flow_state_manager.js","src/app/app.js","src/editor/canvas.js","src/music/music_flow_controller.js"].map(name=>[name,require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(opts.project,name))).digest('hex')]));
 let browser,context,page,server;
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 async function caption(text){await page.evaluate(text=>{let el=document.getElementById('referenceDemoCaption');if(!el){el=document.createElement('div');el.id='referenceDemoCaption';Object.assign(el.style,{position:'fixed',bottom:'12px',left:'16px',zIndex:'2147483647',padding:'10px 16px',background:'#223d31ee',color:'#fff',font:'14px/1.6 system-ui',borderRadius:'5px',pointerEvents:'none'});document.body.append(el);}el.textContent=text;},text);}
@@ -73,6 +73,8 @@ async function main(){
  await check('04 艺术总评提示不自动勾选，允许取消',async()=>{
   await load();await page.evaluate(()=>{window.ScoringSession.begin('manual_e');window.AppController.showArtistryPanel();});
   assert.equal(await page.locator('#artistryCheckboxes input:checked').count(),0);
+  assert.equal(await page.locator('#artistryCheckboxes select[data-artistry-rule="art_posture"] option').allTextContents().then(x=>x.length),3);
+  assert.equal(await page.locator('#artistryCheckboxes select[data-artistry-rule="art_music_express"] option').count(),4);
   await click('#artistryScoreModal button[onclick*="abortJury"]');
   assert.equal(await page.evaluate(()=>window.EditorPolicy.capabilities().canEdit),true);
  });
@@ -84,6 +86,68 @@ async function main(){
   await page.evaluate(()=>window.AppController.showFinalScoreBoard());
   assert.equal(await page.evaluate(()=>JSON.stringify(window.currentEScoreReport)),before);
   assert.equal(await page.evaluate(()=>window.currentEScoreReport.simulation.modelId),'legacy-gameplay-v1');
+ });
+ await check('06 规定俯撑额外接触按当前动作确认，使用原生按钮记录',async()=>{
+  await load();await page.evaluate(()=>{
+   const s=JSON.parse(JSON.stringify(skillsData.find(s=>s.id==='1.108')));
+   canvasManager.tracks=[{id:'contact-route',type:'curve',skills:[{...s,instanceId:'contact-a'},{...s,instanceId:'contact-b'}],points:[{x:100,y:100},{x:200,y:180}],connections:['direct']}];
+   window.AppController.updateUIRoutineList();window.ScoringSession.begin('manual_e');window.ManualJurySystem.showPanel(canvasManager.tracks[0],0,()=>{});
+  });
+  assert.equal(await page.locator('[data-jury-context="contact"]').count(),1);
+  assert.equal(await page.locator('[data-jury-rule="landing_hand_support"]').count(),0);
+  await page.locator('[data-jury-context="contact"]').check();await click('[data-jury-rule="landing_hand_support"]');
+  await click('[data-jury-next]');assert.equal(await page.locator('[data-jury-context="contact"]').isChecked(),false);
+  assert.equal(await page.locator('[data-jury-rule="landing_hand_support"]').count(),0);
+  const counts=await page.evaluate(()=>window.ManualJurySystem.appliedFaults.map(f=>f.length));assert.deepEqual(counts,[1,0]);
+  await click('#juryCardDeck button[onclick*="abortJury"]');
+ });
+ await check('07 换腿跳与剪交跳的专属扣分不混用',async()=>{
+  await load();
+  const result=await page.evaluate(()=>{
+   const r=window.e_jury_deductions.find(r=>r.id==='split_leap_swing_insufficient'),p=window.ManualEPolicy;
+   return ['1.301-switch','1.302-switch','1.402-tour','1.301'].map(id=>p.validate(r,skillsData.find(s=>s.id===id)));
+  });
+  assert.deepEqual(result,[true,true,false,false]);
+ });
+ await check('08 D实际改认、同身份排重和ND独立结算',async()=>{
+  await load();
+  await page.evaluate(()=>{
+   const items=['2.403','2.201'].map((id,i)=>({...JSON.parse(JSON.stringify(skillsData.find(s=>s.id===id))),instanceId:'d41-browser-'+i}));
+   canvasManager.tracks=[{id:'d41-browser-route',type:'point',skills:items,points:[{x:150,y:150}],connections:['direct']}];
+   window.AppController.updateUIRoutineList();window.ScoringSession.begin('manual_e');window.currentRoutineData.dScoreProfile='user-cop-d-v1';window.currentRoutineData.manualEProfile='user-cop-e-v2';delete window.currentRoutineData.incidentProfile;delete window.currentRoutineData.incidentPerformanceId;const j=window.ManualJurySystem;j.showPanel(canvasManager.tracks[0],0,()=>{});
+   for(const code of ['leg-position','coach-after']){const r=window.DRecognition.cards(items[0]).find(r=>r.id.startsWith('D41:'+code+':'));
+    j.drop({preventDefault(){},target:{closest(){return null;}},dataTransfer:{getData(){return encodeURIComponent(JSON.stringify({isDScore:true,deduction:0,ruleId:r.id,targetTags:['all']}));}}},0);}
+   j.confirmAndContinue();window.ScoringSession.current.artistryConfirmed=true;window.AppController.runScoringEngine();window.ScoringSession.finalize(window.currentScoreReport);window.AppController.updateUIRoutineList();
+  });
+  assert.equal(await page.locator('[data-d-recognition]').count(),1);
+  const r=await page.evaluate(()=>({source:canvasManager.tracks[0].skills[0].id,recognized:window.currentScoreReport.trackReports[0].skills[0].id,D:window.currentScoreReport.dv,ND:window.currentPerformanceResult.neutralDeduction,E:window.currentEScoreReport.finalEScore}));
+  assert.deepEqual(r,{source:'2.403',recognized:'2.201',D:.2,ND:1,E:10});
+ });
+ await check('09 新D构成工程导入、撤销与重确认，不混用旧E总分',async()=>{
+  await load();
+  const archive=JSON.parse(fs.readFileSync(path.join(opts.project,'examples/scoring/d42-composition-teaching.gymproject'),'utf8'));
+  await page.evaluate(doc=>{window.ScoringSession.cancel();window.ScoringSession.current=null;window.RoutineState.apply(doc);},archive.document);
+  assert.equal(await page.evaluate(()=>window.currentScoreReport.totalD),4.9);
+  await click('[data-action="clear-d-conditions"][data-track-id="d42-route-3"]');
+  assert.equal(await page.evaluate(()=>window.currentScoreReport.totalD),4.4);
+  assert.equal(await page.evaluate(()=>window.currentPerformanceResult),null);
+  await click('[data-action="confirm-d-condition"][data-kind="dance"][data-track-id="d42-route-3"]');
+  assert.equal(await page.evaluate(()=>window.currentScoreReport.totalD),4.9);
+  assert.equal(await page.evaluate(()=>window.currentEScoreReport.isFrozen),false);
+ });
+ await check('10 点击转体跌倒与D完成确认，换档、再记一次与取消',async()=>{
+  await load();await page.evaluate(()=>{
+   const ids=['2.407','2.403'];canvasManager.tracks=[{id:'click-jury-route',type:'point',points:[{x:150,y:150}],skills:ids.map((id,index)=>({...JSON.parse(JSON.stringify(skillsData.find(s=>s.id===id))),instanceId:'click-jury-'+index})),connections:['direct']}];
+   window.AppController.updateUIRoutineList();window.ScoringSession.begin('manual_e');window.ManualJurySystem.showPanel(canvasManager.tracks[0],0,()=>{});
+  });
+  await click('[data-jury-rule="landing_fall_on_mat"]');assert.equal(await page.locator('[data-jury-rule="landing_feet_not_first"]').count(),0);
+  await click('[data-jury-d="1"][data-jury-rule^="D41:fall-after-completion:"]');
+  assert.equal(await page.evaluate(()=>window.ManualJurySystem.currentDeductions),1);
+  await click('[data-jury-next]');await click('[data-jury-rule="landing_lack_of_balance_small"]:not([data-jury-repeat])');await click('[data-jury-rule="landing_lack_of_balance_med"]:not([data-jury-repeat])');
+  await click('[data-jury-rule="landing_lack_of_balance_med"][data-jury-repeat="1"]');
+  assert.equal(await page.evaluate(()=>window.ManualJurySystem.appliedFaults[1].length),2);
+  assert.equal(await page.evaluate(()=>window.ManualJurySystem.currentDeductions),1.6);
+  await click('#juryCardDeck button[onclick*="abortJury"]');assert.equal(await page.evaluate(()=>window.ScoringSession.current),null);
  });
  report.summary={passed:report.steps.filter(s=>s.status==='passed').length,failed:report.steps.filter(s=>s.status==='failed').length,pageErrors:report.errors.length};
  if(report.summary.failed||report.errors.length)process.exitCode=1;

@@ -1,0 +1,26 @@
+PASS ripple correction carries through every overtaken segment
+PASS ripple does not mutate old plan or scoring snapshots
+PASS ripple stops at first walk retaining remaining distance
+PASS ripple preserves all segment identities times settings and frozen reports
+PASS ripple through stationary clips keeps their anchor fixed
+PASS ripple to final route endpoint leaves no stale downstream anchor
+PASS segment endpoint before own start rejects explicitly without source mutation
+PASS ripple through opt-in v3 preserves embedded immutable motion identity
+PASS phase schedule partitions both feet from zero to duration
+PASS phase segments link to the real source keyframe boundary
+PASS phase schedule states agree with actual planted feet over dense time samples
+PASS phase schedule records final touchdown separately from preceding interval
+PASS phase schedule preserves author asset and does not add scoring fields
+PASS phase schedule rejects stationary assets instead of guessing gait
+PASS phase schedule rejects damaged contact or keyframe definitions
+PASS schedule can distinguish a final-only contact from no outgoing stance
+PASS endpoint comparison uses exact adjacent clip IDs and world poses
+PASS comparison lists all fifteen joint distances sorted descending
+PASS comparison foot contacts are explicit world supports, not guessed from height
+PASS comparison does not mutate plan source document or frozen reports
+PASS nonadjacent stale and missing IDs are rejected
+PASS comparison retains time gaps and root distance as separate measurements
+PASS missing asset cannot be presented as a trustworthy endpoint comparison
+PASS ground-height legacy foot does not acquire an invented locked contact
+PASS reference route seek and comparison do not alter v3 gait output
+{"passed":25,"failed":0}

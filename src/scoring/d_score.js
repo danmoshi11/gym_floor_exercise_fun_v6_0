@@ -5,15 +5,31 @@
 const ChoreographyEngine = {
     diffValues: { 'A': 0.1, 'B': 0.2, 'C': 0.3, 'D': 0.4, 'E': 0.5, 'F': 0.6, 'G': 0.7, 'H': 0.8, 'I': 0.9, 'J': 1.0 },
 
-    calculateDScore: function(tracks) {
+    calculateDScore: function(tracks, options = {}) {
         if (!Array.isArray(tracks)) throw new Error('轨迹数据必须为数组。');
-        const prepared = tracks.map(track => {
+        if(!options.profile && tracks.some(t=>(t?.manualDeductions||[]).some(f=>f.isDScore&&f.dDecision)))throw Error('新版D判罚缺少评分规则版本，不能按旧算法忽略。');
+        const current=window.DRecognition,policy=options.profile ? (current?.forProfile?current.forProfile(options.profile):current) : null;
+        if(options.profile && (!policy||policy.id!==options.profile))throw Error('此D评分规则版本不可用。');
+        if(options.incidentProfile){
+            const currentIncidents=window.ScoringIncidents,incidents=currentIncidents?.forProfile?currentIncidents.forProfile(options.incidentProfile):currentIncidents;
+            if(incidents?.id!==options.incidentProfile||policy?.id!=='user-cop-d-v2')throw Error('评分事件规则版本与D模型不匹配。');
+            const projected=incidents.projectD(tracks,options.incidentPerformanceId,policy,options.catalog||policy.catalog());
+            const report=policy.calculate(projected.tracks,options);
+            report.incidentPolicy=incidents.id;report.sharedIncidents=projected.landing;
+            report.warnings.unshift(...projected.warnings);report.incidentIncomplete=projected.warnings.length>0;
+            if(report.incidentIncomplete)report.incomplete=true;
+            return report;
+        }
+        if(policy?.calculate)return policy.calculate(tracks,options);
+        const projection=policy?policy.prepare(tracks,options.catalog||policy.catalog()):null;
+        const prepared = (projection?projection.tracks:tracks).map(track => {
             if (!track || !Array.isArray(track.skills)) throw new Error('轨迹缺少动作数组。');
             const t = JSON.parse(JSON.stringify(track));
             t.connections = Array.isArray(t.connections) ? t.connections : [];
             t.points = Array.isArray(t.points) ? t.points : [];
             t.figNoDV = false; t.figNoCR = false; t.figNoDMT = false;
             t._downgradePenalty = 0;
+            if(!policy){delete t._dPolicy;delete t._dEffects;}
             t.skills.forEach((skill, skillIndex) => {
                 skill._trace = { trackId:t.id, skillIndex, instanceId:skill.instanceId || t.id+":"+skillIndex, dvStatus:"not_selected" };
                 if (t.type === "transit") {skill._trace.dvStatus="transit"; return;}
@@ -23,6 +39,7 @@ const ChoreographyEngine = {
                 }
                 skill.figInvalid = !!skill.figInvalid || ['start','start_out','single_out','double_out'].includes(skill.oobStatus);
                 skill._noCV = false; skill._noCR = false; skill._noDMT = false;
+                if(policy){const effects=t._dEffects[skillIndex];skill.figInvalid=skill.figInvalid||!!effects.no_dv;skill._noCV=!!effects.no_cv;skill._noCR=!!effects.no_cr;skill._noDMT=!!effects.no_dismount_bonus;}
             });
             (t.manualDeductions || []).filter(f => f.isDScore).forEach(fault => {
                 const actions = fault.rawAction || fault.d_jury_actions || {};
@@ -46,9 +63,10 @@ const ChoreographyEngine = {
             return t;
         });
         const report = this._calculatePrepared(prepared);
+        if(policy){report.policyId=policy.id;report.recognitionDecisions=projection.decisions;report.additionalNeutralDeduction=projection.neutralDeduction;report.partialRuleReview=true;report.warnings.unshift('D41局部规则：已按明确目标改认/同格排重；技巧串、下法与完整连接规则仍待核验。');}
         report.trackReports = prepared.map(t => ({
             id: t.id, cvValue: t.cvValue || 0, dmtBonus: t.dmtBonus || 0,
-            skills: t.skills.map(s => ({ ...s._trace, invalid: !!s.figInvalid, noCR: !!s._noCR, noCV: !!s._noCV, ghost:!!s.ghost, difficulty:s.difficulty, id:s.id, name:s.nameZh?.[0] || "移动路线" })),
+            skills: t.skills.map(s => ({ ...s._trace, invalid: !!s.figInvalid, noCR: !!s._noCR, noCV: !!s._noCV, ghost:!!s.ghost, difficulty:s.difficulty, id:s.id, name:s.nameZh?.[0] || "移动路线", ...(policy?{original:s._dOriginal,decisions:s._dDecisions}: {}) })),
             cvAwards:t._cvAwards || []
         }));
         return report;
@@ -108,7 +126,8 @@ const ChoreographyEngine = {
 
                 if (isAcroLine && acroLinesCount > 4) {canCountDV=false;skill._trace.dvStatus="acro_limit";}
                 // ⭐ 幽灵动作不计入重复检测，所以检查重复前先排除幽灵动作
-                if (seenIds.has(skill.id)) {
+                const recognitionKey=track._dPolicy && window.DRecognition ? (window.DRecognition.forProfile?.(track._dPolicy)||window.DRecognition).key(skill) : skill.id;
+                if (seenIds.has(recognitionKey)) {
                     canCountDV = false; skill._trace.dvStatus="repeat";
                     report.warnings.push(`⚠️ 动作 [${skill.nameZh[0]}] 重复，只计入第一次 DV。`);
                 }
@@ -121,7 +140,7 @@ const ChoreographyEngine = {
                 }
 
                 if (canCountDV) {
-                    seenIds.add(skill.id);
+                    seenIds.add(recognitionKey);
                     allSkills.push({ ...skill, isDance: isDance });
                 }
             });
@@ -167,6 +186,7 @@ const ChoreographyEngine = {
                 let val = this.diffValues[s.difficulty];
                 if (val > highestDmtVal) highestDmtVal = val;
             });
+            if(lastValidLine?._dPolicy && lastValidLine.skills.some(s=>s._noDMT)){highestDmtVal=-1;report.warnings.push('最后技巧路线有明确不认下法奖励的判定，不能改取同串另一动作补发奖励。');}
             if (highestDmtVal >= 0.4) {
                 report.dmtBonus = 0.2;
                 lastValidLine.dmtBonus = 0.2; // ✨ 核心：将 0.2 的下法加分印章，精准盖在这条路线上！
@@ -209,7 +229,7 @@ const ChoreographyEngine = {
         tracks.forEach(track => {
             const eligible = track.skills.filter(s => !s.figInvalid && !s.ghost && !s._noCR);
             if (track.type === 'curve' && eligible.length >= 2) {
-                let uniqueSkills = new Set(eligible.map(s => s.id));
+                let uniqueSkills = new Set(eligible.map(s => track._dPolicy && window.DRecognition ? (window.DRecognition.forProfile?.(track._dPolicy)||window.DRecognition).key(s) : s.id));
                 if (uniqueSkills.size >= 2 && eligible.some(s => s.tags && s.tags.includes('cr1'))) {
                     report.crDetails.cr1 = true;
                     report.crEvidence.cr1=eligible.map(evidence);

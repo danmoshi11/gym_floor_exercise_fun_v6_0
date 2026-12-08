@@ -2,7 +2,7 @@
 (function(){
     'use strict';
     const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const status={counted:'计入 DV',outside_eight:'未入前八',category_limit:'达到类别上限',repeat:'重复，不再计 DV',turn_limit:'同类转体计分限制',not_recognized:'难度未获承认',supporting:'辅助动作，不计 DV',acro_limit:'技巧串数量超限',start_out:'起点出界，难度未承认',not_selected:'未选入 DV'};
+    const status={counted:'计入 DV',outside_eight:'未入本次计分槽位',category_limit:'达到类别上限',repeat:'重复，不再计 DV',turn_limit:'同类转体计分限制',not_recognized:'难度未获承认',supporting:'辅助动作，不计 DV',acro_limit:'技巧串数量超限',start_out:'起点出界，难度未承认',not_selected:'未选入 DV',no_dmt_dv:'无下法资格，此项不计DV',after_last_line:'末串后的技巧不计DV'};
     const names={line:'技巧路线',curve:'跳步路线',point:'转体路线',support:'支撑动作',transit:'移动路线'};
     const crNames={cr1:'舞蹈串与劈叉要求',cr2:'空翻含纵轴转体',cr3:'双周空翻',cr4:'前后方向空翻'};
     const number=value=>Number(value||0).toFixed(2);
@@ -41,26 +41,44 @@
                     html+='<div class="routine-transit">移动 / 过渡：保留在表演顺序中，不计难度。</div>';
                 }else skills.forEach((skill,si)=>{
                     total++;const recognition=detail?.skills?.[si]||{},counted=recognition.dvStatus==='counted';
-                    const faults=(track.manualDeductions||[]).filter(f=>f.skillIdx===si||f.scope==='track');
-                    if(si>0){const connection=(track.connections||[])[si-1]||track.connectionType||'direct';html+=`<div class="routine-connection"><span aria-label="${connection==='direct'?'直接连接':'间接连接'}">${connection==='direct'?'+':'++'}</span><span>${connection==='direct'?'直接连接':'间接连接'}</span>${readonly?'':`<button type="button" data-action="connection" data-track="${ti}" data-skill="${si-1}">切换</button>${connection==='indirect'&&!skill.ghost&&!skills[si-1].ghost?`<button type="button" data-action="indirect" data-track="${ti}" data-skill="${si-1}">补入中间动作</button>`:''}`}</div>`;}
-                    html+=`<div class="routine-skill ${counted?'is-counted':''}" data-skill-instance="${escape(skill.instanceId||'')}"><span class="routine-difficulty">${escape(skill.difficulty)}</span><div class="routine-skill-main"><strong>${escape(skill.nameZh?.[0]||skill.nameEn||'未命名动作')}</strong><div class="routine-skill-meta"><span>${escape(skill.id)}</span>${skill.referenceEvidence?`<span title="${escape(skill.referenceEvidence.note||'')}">${escape(window.ReferenceRoutines?.evidenceLabel(skill)||'参考动作')}</span>`:''}<span>${escape(status[recognition.dvStatus]||'待计算')}</span>${recognition.noCR?'<span>CR 不承认</span>':''}${recognition.noCV?'<span>CV 不承认</span>':''}${skill.oobStatus?`<span>出界：${escape(skill.oobStatus)}${skill.oobFoot==='double'?'（双脚）':''}</span>`:''}</div></div><span class="routine-value">${counted?number(ChoreographyEngine.diffValues[skill.difficulty]):'—'}</span>${readonly?'':`<button type="button" data-action="delete-skill" data-track="${ti}" data-skill="${si}" aria-label="删除动作">删除</button>`}</div>`;
-                    if(faults.length)html+='<ul class="routine-faults">'+faults.map(f=>`<li>${f.isDScore?'D 裁判定':'E 扣分 -'+number(f.deduction)}：${escape(f.faultName||'未命名判罚')}</li>`).join('')+'</ul>';
+                    const ePolicy=window.AppController?.getManualEPolicy?.();
+                    const faults=(ePolicy?ePolicy.displayFaults(track,window.e_jury_deductions||[]):(track.manualDeductions||[])).filter(f=>f.skillIdx===si||f.scope==='track');
+                    if(si>0){const connection=(track.connections||[])[si-1]||track.connectionType||'direct';html+=`<div class="routine-connection"><span aria-label="${connection==='direct'?'直接连接':'间接连接'}">${connection==='direct'?'+':'++'}</span><span>${connection==='direct'?'直接连接':'间接连接'}</span>${readonly?'':`<button type="button" data-action="connection" data-track="${ti}" data-skill="${si-1}">切换</button>${connection==='indirect'&&!skill.ghost&&!skills[si-1].ghost&&[skill,skills[si-1]].every(s=>/^[45]\./.test(s.id)&&!['4.103','4.104'].includes(s.id))?`<button type="button" data-action="indirect" data-track="${ti}" data-skill="${si-1}">补入中间动作</button>`:''}`}</div>`;}
+                    html+=`<div class="routine-skill ${counted?'is-counted':''}" data-skill-instance="${escape(skill.instanceId||'')}"><span class="routine-difficulty">${escape(skill.difficulty)}</span><div class="routine-skill-main"><strong>${escape(skill.nameZh?.[0]||skill.nameEn||'未命名动作')}</strong><div class="routine-skill-meta"><span>${escape(skill.id)}</span>${skill.referenceEvidence?`<span title="${escape(skill.referenceEvidence.note||'')}">${escape(window.ReferenceRoutines?.evidenceLabel(skill)||'参考动作')}</span>`:''}<span>${escape(status[recognition.dvStatus]||'待计算')}</span>${recognition.noCR?'<span>CR 不承认</span>':''}${recognition.noCV?'<span>CV 不承认</span>':''}${skill.oobStatus?`<span>出界：${escape(skill.oobStatus)}${skill.oobFoot==='double'?'（双脚）':''}</span>`:''}</div></div><span class="routine-value">${counted?number(ChoreographyEngine.diffValues[recognition.difficulty||skill.difficulty]):'—'}</span>${readonly?'':`<button type="button" data-action="delete-skill" data-track="${ti}" data-skill="${si}" aria-label="删除动作">删除</button>`}</div>`;
+                    if(window.currentRoutineData?.dScoreProfile==='user-cop-d-v2'&&window.ScoringIncidents){
+                        const oob=track.scoringOOB?.events.filter(e=>e.skillInstanceId===skill.instanceId)||[];
+                        html+=`<details class="routine-oob"><summary>出界记录：${oob.length}次</summary><p class="routine-muted">落地出界单独扣ND，不自动取消DV；完全界外起跳另行确认。重复点同档会替换，只有“另一次”才增加次数。</p>${oob.map(e=>`<p>${e.phase==='takeoff'?'完全界外起跳 · D不承认':`落地${e.contact==='double'?'双脚/多部位':'一脚/手'}出界 · ND -${e.contact==='double'?'0.3':'0.1'}`}</p>`).join('')}${readonly?'':`<div class="routine-toolbar">${[['single','落地一处 -0.1'],['double','落地多处 -0.3'],['takeoff','确认完全界外起跳'],['clear','清除此动作记录']].map(([choice,label])=>`<button type="button" data-action="oob" data-track="${ti}" data-skill="${si}" data-choice="${choice}">${label}</button>`).join('')}<button type="button" data-action="oob" data-track="${ti}" data-skill="${si}" data-choice="single" data-repeat="1">另一次一处出界 +0.1</button><button type="button" data-action="oob" data-track="${ti}" data-skill="${si}" data-choice="double" data-repeat="1">另一次多处出界 +0.3</button></div>`}</details>`;
+                    }
+                    if(recognition.decisions?.length){const changed=recognition.decisions.some(d=>d.group==='recognition'&&d.targetSkillId)||recognition.invalid;
+                        if(changed)html+=`<div data-d-recognition style="color:#b91c1c;font-size:12px;padding:6px 12px">${escape(skill.nameZh?.[0])}〔${escape(skill.difficulty)}〕 <span aria-label="D裁改认">→</span> ${recognition.invalid?'不予认可':escape(recognition.name)+'〔'+escape(recognition.difficulty)+'〕'}</div>`;
+                    }
+                    if(faults.length)html+='<ul class="routine-faults">'+faults.map(f=>`<li>${f.isDScore?'D 裁判定':'E 扣分 -'+number(f.deduction)}：${escape(f.faultName||'未命名判罚')}${f.scoringNote?' · '+escape(f.scoringNote):''}${f.requested!==undefined&&f.requested!==f.deduction?'（原选'+number(f.requested)+'）':''}</li>`).join('')+'</ul>';
                 });
+                if(!readonly&&window.ScoringIncidents?.hasLegacyOOB(track))html+=`<p class="routine-pending">旧出界次数不明确，保留原算法；清除后需逐次重新记录。<button type="button" data-action="oob" data-track="${ti}" data-skill="0" data-choice="clear-legacy">清除本路线旧出界标记</button></p>`;
                 html+='</section>';
             });
             if(!tracks.length)html+='<p class="routine-empty">在场地上绘制路线，再配置动作。</p>';
             html+='<p class="routine-legend">+ 直接连接 · ++ 间接连接 · — 不计入本次 DV。未计分动作仍完整保留。</p>';
             if(report){
+                if(report.danceCandidates||report.turnCandidates){
+                    html+='<section class="routine-explanation"><h3>D编排条件确认</h3><p class="routine-muted">由用户确认编排技术条件；不会从曲线、动画或音乐自动识别。改变动作后请重新确认。</p>';
+                    for(const kind of ['dance','turn'])for(const c of (kind==='dance'?report.danceCandidates:report.turnCandidates)||[]){
+                        const text=kind==='dance'?'确认：两跳单脚起跳、首跳单脚落、连续向前无走步停顿':'确认：异腿迈步进入转体，无半蹲';
+                        html+=`<div class="routine-rule"><span>${c.names.map(escape).join(' + ')} · ${c.confirmed?'已确认':'待确认'}</span>${readonly||c.confirmed?'':`<button type="button" data-action="confirm-d-condition" data-kind="${kind}" data-track-id="${escape(c.trackId)}" data-first="${escape(c.firstInstanceId)}" data-second="${escape(c.secondInstanceId)}">${text}</button>`}</div>`;
+                    }
+                    if(!readonly)for(const t of tracks.filter(t=>t.dScoringFacts))html+=`<button type="button" data-action="clear-d-conditions" data-track-id="${escape(t.id)}">撤销本路线技术确认</button>`;
+                    html+='</section>';
+                }
                 html+='<section class="routine-explanation"><h3>构成要求 CR <span>'+number(report.cr)+'</span></h3>';
                 for(const [cr,title]of Object.entries(crNames)){const met=!!report.crDetails?.[cr];html+=`<div class="routine-rule"><span>${met?'✓':'○'} ${title}</span><b>${met?'+0.50':'0.00'}</b><small>${met?(sourceNames(report.crEvidence?.[cr])||'当前规则判定满足'):'当前成套未满足此项'}</small></div>`;}
                 html+='<h3>连接价值 CV <span>'+number(report.cv)+'</span></h3>';
                 let awards=0;
                 reports.forEach(r=>(r.cvAwards||[]).forEach(a=>{awards++;html+=`<div class="routine-rule"><span>${a.names.map(escape).join(a.connection==='direct'?' + ':' ++ ')}</span><b>${a.awarded?'+'+number(a.amount):'0.00'}</b><small>${a.difficulties.map(escape).join(' + ')} · ${a.connection==='direct'?'直接':'间接'}连接 · ${a.awarded?'当前规则匹配':escape(a.reason)}</small></div>`;}));
                 if(!awards)html+='<p class="routine-muted">没有获得连接加分的组合；连接关系仍保留在动作序列中。</p>';
-                html+=`<div class="routine-d-summary"><span>DV <b>${number(report.dv)}</b></span><span>CR <b>${number(report.cr)}</b></span><span>CV <b>${number(report.cv)}</b></span><span>下法 <b>${number(report.dmtBonus)}</b></span><span>D 扣分 <b>-${number((report.compositionPenalty||0)+(report.downgradePenalty||0))}</b></span><span>D <b>${report.incomplete?'待识别':number(report.totalD)}</b></span></div><p class="routine-muted">依据当前项目规则引擎生成；规则条款的全面复核仍待单独验收。</p></section>`;
+                html+=`<div class="routine-d-summary"><span>DV <b>${number(report.dv)}</b></span><span>CR <b>${number(report.cr)}</b></span><span>CV <b>${number(report.cv)}</b></span><span>下法 <b>${number(report.dmtBonus)}</b></span><span>D 扣分 <b>-${number((report.compositionPenalty||0)+(report.downgradePenalty||0))}</b></span><span>额外ND <b>-${number(report.additionalNeutralDeduction)}</b></span><span>D <b>${report.incidentIncomplete?'待核落地条件':report.incomplete?'待识别':number(report.totalD)}</b></span></div><p class="routine-muted">依据当前项目规则引擎生成；规则条款的全面复核仍待单独验收。</p></section>`;
             }
             list.innerHTML=html;
-            const count=document.getElementById('skillCount');if(count)count.textContent=`${total} 个动作 · ${report?.countedSkills?.length||0}/8 计分`;
+            const count=document.getElementById('skillCount');if(count)count.textContent=`${total} 个动作 · ${report?.countedSkills?.length||0}/${report?.maxCountingElements||8} 计分`;
             if(list.dataset.routineBound!=='1'){
                 list.dataset.routineBound='1';
                 list.addEventListener('click',event=>{
@@ -68,7 +86,7 @@
                     const action=button.dataset.action,ti=Number(button.dataset.track),si=Number(button.dataset.skill),track=canvasManager.tracks[ti];
                     const state=window.RoutineState;if(!state)return;
                     try{
-                        if(action==='score-e'){if(window.EditorPolicy.allow('canEdit'))window.saveRoutine();}else if(action==='calculate-d')window.RoutineActions.calculateD();else if(action==='routine-play')window.PerformanceStage.openRoutine();else if(action==='export-project')window.ProjectSession.exportFile(state.capture()).catch(e=>ToastManager.show('error','工程未导出',e.message));else if(action==='versions')window.VersionTimeline.open();
+                        if(action==='confirm-d-condition')window.RoutineActions.confirmCondition(button.dataset.kind,{trackId:button.dataset.trackId,firstInstanceId:button.dataset.first,secondInstanceId:button.dataset.second});else if(action==='clear-d-conditions')window.RoutineActions.clearConditions(button.dataset.trackId);else if(action==='score-e'){if(window.EditorPolicy.allow('canEdit'))window.saveRoutine();}else if(action==='calculate-d')window.RoutineActions.calculateD();else if(action==='routine-play')window.PerformanceStage.openRoutine();else if(action==='export-project')window.ProjectSession.exportFile(state.capture()).catch(e=>ToastManager.show('error','工程未导出',e.message));else if(action==='versions')window.VersionTimeline.open();
                         else if(action==='copy-current')window.AppController.copyCurrentRoutine();
                         else if(action==='indirect')window.IndirectEditor.open(track.id,track.skills[si].instanceId,track.skills[si+1].instanceId);
                         else if(action==='save')window.AppController.saveDraft();
@@ -78,6 +96,7 @@
                         else if(action==='references')window.ReferenceRoutines.open();
                         else if(action==='undo')state.undo();else if(action==='redo')state.undo(true);else if(action==='export')state.exportJSON();
                         else if(!window.AppController.isViewingMode && track){
+                            if(action==='oob')window.RoutineActions.editOOB(track.id,si,button.dataset.choice,button.dataset.repeat==='1');
                             if(action==='edit')window.AppController.openModalById(track.id);
                             if(action==='delete-skill')window.AppController.removeSkillFromTrack(track.id,si);
                             if(action==='delete-track')window.SidebarInteraction.deleteTrack(ti);

@@ -1,0 +1,32 @@
+PASS matching frozen scoring snapshot is attributed without mutating document
+PASS repeated catalog IDs bind to separate action instances and time windows
+PASS progressive E starts at 10 and deductions commit at action end
+PASS D and ND never reduce the E running total
+PASS global artistry has no fabricated action instance and commits at end
+PASS final progressive E exactly matches the frozen report
+PASS seek backwards and replay are pure: no accumulated double deductions
+PASS old total-only scores do not invent action-level errors
+PASS auto simulation is total-only even when stale manual faults remain
+PASS custom E is total-only
+PASS no-E mode does not display a false zero E
+PASS unscored composition can play without generating a score
+PASS unfrozen reports are not treated as completed performances
+PASS changed scoring inputs reject old report attribution
+PASS needs-recalculation flag blocks stale E playback
+PASS only presentation timing changes preserve scoring key
+PASS unconfirmed or unavailable skills block full-stage presentation
+PASS fault indices are resolved strictly instead of guessing catalog identity
+PASS mismatched totals fall back to the original total without fabricated remainder
+PASS valid explicit phase windows are carried with their source marker
+PASS invalid phase windows are refused
+PASS snapshot export/import retains identity and complete event mapping
+PASS tampered event, timing or performance identity snapshots are rejected
+PASS duplicate artistry source IDs are counted only once
+PASS deductions above ten keep the original raw total and E floor at zero
+PASS invalid time values are refused and negative time clamps to start
+PASS new source-aware scoring key matches the existing current-document key
+PASS frozen artistry items survive later rule changes without reinterpretation
+PASS conflicting report performance identities are rejected
+PASS a selected but missing transition asset cannot silently become a walking avatar
+PASS temporary presentation music references round-trip separately from the scoring document
+{"passed":31,"failed":0}

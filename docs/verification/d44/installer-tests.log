@@ -1,0 +1,13 @@
+PASS preflight is read-only for the D43 baseline
+PASS new files install, targeted fixes back up, unrelated user data stays
+PASS repeat update makes no further changes
+PASS CRLF baseline and context are accepted
+PASS local source modifications stop the entire repair
+PASS existing user configuration is never overwritten as a new file
+PASS wrong project selection fails before writing
+PASS corrupted recovery payload is rejected
+PASS failed writes roll back newly installed files
+PASS optional known documentation may be absent
+PASS known previous documentation upgrades
+PASS optional documentation never overwrites local edits
+{"passed": 12}

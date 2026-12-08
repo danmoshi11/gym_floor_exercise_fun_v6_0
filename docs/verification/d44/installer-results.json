@@ -1,0 +1,55 @@
+{
+  "passed": 12,
+  "results": [
+    {
+      "name": "preflight is read-only for the D43 baseline",
+      "passed": true
+    },
+    {
+      "name": "new files install, targeted fixes back up, unrelated user data stays",
+      "passed": true
+    },
+    {
+      "name": "repeat update makes no further changes",
+      "passed": true
+    },
+    {
+      "name": "CRLF baseline and context are accepted",
+      "passed": true
+    },
+    {
+      "name": "local source modifications stop the entire repair",
+      "passed": true
+    },
+    {
+      "name": "existing user configuration is never overwritten as a new file",
+      "passed": true
+    },
+    {
+      "name": "wrong project selection fails before writing",
+      "passed": true
+    },
+    {
+      "name": "corrupted recovery payload is rejected",
+      "passed": true
+    },
+    {
+      "name": "failed writes roll back newly installed files",
+      "passed": true
+    },
+    {
+      "name": "optional known documentation may be absent",
+      "passed": true
+    },
+    {
+      "name": "known previous documentation upgrades",
+      "passed": true
+    },
+    {
+      "name": "optional documentation never overwrites local edits",
+      "passed": true
+    }
+  ],
+  "folderPickerNativeGUIVerified": false,
+  "remoteWrites": false
+}

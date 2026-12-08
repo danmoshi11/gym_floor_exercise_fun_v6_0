@@ -1,0 +1,2400 @@
+{
+  "format": "gymchoreo/project",
+  "schemaVersion": 1,
+  "document": {
+    "format": "gymchoreo/routine",
+    "schemaVersion": 2,
+    "id": "d43-qin-user-list-verification",
+    "revision": 0,
+    "metadata": {
+      "name": "秦心怡动作清单：D=5.0条件验证（用户提供，非比赛审核）",
+      "documentId": "d43-qin-user-list-verification",
+      "brand": "gymnova",
+      "gymnastMode": "none",
+      "dScoreProfile": "user-cop-d-v2",
+      "incidentProfile": "user-cop-incidents-v1",
+      "incidentPerformanceId": null,
+      "referenceInput": {
+        "source": "user-specified-action-list-2026-12-08",
+        "verifiedFromVideo": false,
+        "assumptions": [
+          "前团与后直720之间为明确辅助动作的间接衔接",
+          "跨结环与交换腿结环满足单脚起跳、首跳单脚落、连续向前的舞蹈串条件",
+          "三个技巧串及下法按规定完成，无摔倒"
+        ],
+        "note": "路线仅为规则测试排布，未导入或改写秦心怡已认可的空间路线、舞句、音乐或动画。"
+      },
+      "gymnastName": "",
+      "motionPlan": {
+        "schemaVersion": 1,
+        "dimensions": {
+          "width": 800,
+          "height": 800,
+          "margin": 0.07142857142857142
+        },
+        "bindings": [
+          {
+            "trackId": "d43-qin-route-0",
+            "start": 0,
+            "end": 4.5
+          },
+          {
+            "trackId": "d43-qin-route-1",
+            "start": 4.5,
+            "end": 6.5
+          },
+          {
+            "trackId": "d43-qin-route-2",
+            "start": 6.5,
+            "end": 12.5
+          },
+          {
+            "trackId": "d43-qin-route-3",
+            "start": 12.5,
+            "end": 14.5
+          },
+          {
+            "trackId": "d43-qin-route-4",
+            "start": 14.5,
+            "end": 16.5
+          },
+          {
+            "trackId": "d43-qin-route-5",
+            "start": 16.5,
+            "end": 21
+          },
+          {
+            "trackId": "d43-qin-route-6",
+            "start": 21,
+            "end": 24
+          }
+        ],
+        "actions": [
+          {
+            "instanceId": "d43-qin-instance-0-0",
+            "skillId": "3.106",
+            "timeStart": 0,
+            "timeEnd": 0.3333333333333333,
+            "pathStart": 0,
+            "pathEnd": 0.3333333333333333,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-0-1",
+            "skillId": "3.107",
+            "timeStart": 0.3333333333333333,
+            "timeEnd": 0.6666666666666666,
+            "pathStart": 0.3333333333333333,
+            "pathEnd": 0.6666666666666666,
+            "facing": "auto",
+            "variantId": "two-arm",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-0-2",
+            "skillId": "5.402-pike",
+            "timeStart": 0.6666666666666666,
+            "timeEnd": 1,
+            "pathStart": 0.6666666666666666,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-1-0",
+            "skillId": "2.403",
+            "timeStart": 0,
+            "timeEnd": 1,
+            "pathStart": 0,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d6-2.403-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-2-0",
+            "skillId": "4.101-tuck",
+            "timeStart": 0,
+            "timeEnd": 0.25,
+            "pathStart": 0,
+            "pathEnd": 0.25,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-2-1",
+            "skillId": "3.106",
+            "timeStart": 0.25,
+            "timeEnd": 0.5,
+            "pathStart": 0.25,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-2-2",
+            "skillId": "3.107",
+            "timeStart": 0.5,
+            "timeEnd": 0.75,
+            "pathStart": 0.5,
+            "pathEnd": 0.75,
+            "facing": "auto",
+            "variantId": "two-arm",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-2-3",
+            "skillId": "5.301-720",
+            "timeStart": 0.75,
+            "timeEnd": 1,
+            "pathStart": 0.75,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d6-5.301-720-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-3-0",
+            "skillId": "1.307",
+            "timeStart": 0,
+            "timeEnd": 1,
+            "pathStart": 0,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "straddle-full-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-4-0",
+            "skillId": "2.407",
+            "timeStart": 0,
+            "timeEnd": 1,
+            "pathStart": 0,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "wolf-double-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-5-0",
+            "skillId": "3.106",
+            "timeStart": 0,
+            "timeEnd": 0.3333333333333333,
+            "pathStart": 0,
+            "pathEnd": 0.3333333333333333,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-5-1",
+            "skillId": "3.107",
+            "timeStart": 0.3333333333333333,
+            "timeEnd": 0.6666666666666666,
+            "pathStart": 0.3333333333333333,
+            "pathEnd": 0.6666666666666666,
+            "facing": "auto",
+            "variantId": "two-arm",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-5-2",
+            "skillId": "5.402-tuck",
+            "timeStart": 0.6666666666666666,
+            "timeEnd": 1,
+            "pathStart": 0.6666666666666666,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "standard",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-6-0",
+            "skillId": "1.309",
+            "timeStart": 0,
+            "timeEnd": 0.5,
+            "pathStart": 0,
+            "pathEnd": 0.5,
+            "facing": "auto",
+            "variantId": "d7-1.309-representative",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d43-qin-instance-6-1",
+            "skillId": "1.305",
+            "timeStart": 0.5,
+            "timeEnd": 1,
+            "pathStart": 0.5,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d7-1.305-representative",
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    "tracks": [
+      {
+        "id": "d43-qin-route-0",
+        "type": "line",
+        "points": [
+          {
+            "x": 90,
+            "y": 90
+          },
+          {
+            "x": 160,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "3.106",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Round-off",
+            "nameZh": [
+              "踺子",
+              "毽子"
+            ],
+            "image": "./cards/cardimages/group03/3_106.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d43-qin-instance-0-0",
+            "ghost": true
+          },
+          {
+            "id": "3.107",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+            "nameZh": [
+              "小翻",
+              "后手翻",
+              "单臂后手翻",
+              "踢腿后手翻",
+              "单臂踢腿后手翻"
+            ],
+            "image": "./cards/cardimages/group03/3_107.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d43-qin-instance-0-1",
+            "ghost": true
+          },
+          {
+            "id": "5.402-pike",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "Double salto bwd piked",
+            "namedAfter": "Kim 金淑琼",
+            "nameZh": [
+              "后屈两周",
+              "屈体后空翻两周",
+              "Kim",
+              "金淑琼"
+            ],
+            "image": "./cards/cardimages/group05/5_402_tuck.png",
+            "video": {
+              "src": "./cards/cardvideos/5_402_pike_Qin_Xinyi_CHN.mp4",
+              "athlete": "Qin Xinyi",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-0-2"
+          }
+        ],
+        "connections": [
+          "direct",
+          "direct"
+        ],
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct",
+        "manualDeductions": []
+      },
+      {
+        "id": "d43-qin-route-1",
+        "type": "point",
+        "points": [
+          {
+            "x": 125,
+            "y": 90
+          },
+          {
+            "x": 195,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "2.403",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+            "namedAfter": "Memmel 梅梅尔",
+            "nameZh": [
+              "高举腿720",
+              "高举腿立转720°",
+              "Memmel",
+              "梅梅尔"
+            ],
+            "image": "./cards/cardimages/group02/2_403.png",
+            "video": {
+              "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+              "athlete": "Liu Tingting",
+              "country": "CHN"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d43-qin-instance-1-0"
+          }
+        ],
+        "connections": [],
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct",
+        "manualDeductions": []
+      },
+      {
+        "id": "d43-qin-route-2",
+        "type": "line",
+        "points": [
+          {
+            "x": 160,
+            "y": 90
+          },
+          {
+            "x": 230,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "4.101-tuck",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Salto fwd tucked",
+            "nameZh": [
+              "前团",
+              "团身前空翻"
+            ],
+            "image": "./cards/cardimages/group04/4_101_pike.png",
+            "video": {
+              "src": "./cards/cardvideos/4_101_tuck_Qiu_Qiyuan_CHN.mp4",
+              "athlete": "Qiu Qiyuan",
+              "country": "CHN"
+            },
+            "tags": [
+              "fwd"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-2-0"
+          },
+          {
+            "id": "3.106",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Round-off",
+            "nameZh": [
+              "踺子",
+              "毽子"
+            ],
+            "image": "./cards/cardimages/group03/3_106.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d43-qin-instance-2-1",
+            "ghost": true
+          },
+          {
+            "id": "3.107",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+            "nameZh": [
+              "小翻",
+              "后手翻",
+              "单臂后手翻",
+              "踢腿后手翻",
+              "单臂踢腿后手翻"
+            ],
+            "image": "./cards/cardimages/group03/3_107.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d43-qin-instance-2-2",
+            "ghost": true
+          },
+          {
+            "id": "5.301-720",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Salto bwd stretched with 2/1 twist (720°)",
+            "nameZh": [
+              "后直720",
+              "直体后空翻转体720°"
+            ],
+            "image": "./cards/cardimages/group05/5_301_540.png",
+            "video": {
+              "src": "./cards/cardvideos/5_301_720_Qiu_Qiyuan_CHN.mp4",
+              "athlete": "Qiu Qiyuan",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr2"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-2-3"
+          }
+        ],
+        "connections": [
+          "indirect",
+          "direct",
+          "direct"
+        ],
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct",
+        "manualDeductions": []
+      },
+      {
+        "id": "d43-qin-route-3",
+        "type": "curve",
+        "points": [
+          {
+            "x": 195,
+            "y": 90
+          },
+          {
+            "x": 265,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "1.307",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Straddle pike or side split jump with 1/1 turn (360°)",
+            "namedAfter": "Popa 坡帕",
+            "nameZh": [
+              "劈叉360",
+              "分腿屈体跳转体360°",
+              "横劈叉跳转体360°",
+              "Popa",
+              "坡帕"
+            ],
+            "image": "./cards/cardimages/group01/1_307.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d43-qin-instance-3-0"
+          }
+        ],
+        "connections": [],
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct",
+        "manualDeductions": []
+      },
+      {
+        "id": "d43-qin-route-4",
+        "type": "point",
+        "points": [
+          {
+            "x": 230,
+            "y": 90
+          },
+          {
+            "x": 300,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "2.407",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 (720°) pirouette starting with free leg at horizontal, lowering to complete the turn in wolf position",
+            "nameZh": [
+              "蹲转720",
+              "开始水平平腿，完成落下成蹲转720°"
+            ],
+            "image": "./cards/cardimages/group02/2_307.png",
+            "video": {
+              "src": "./cards/cardvideos/2_407_Vladislava_Urazova_RUS.mp4",
+              "athlete": "Vladislava Urazova",
+              "country": "RUS"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d43-qin-instance-4-0"
+          }
+        ],
+        "connections": [],
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct",
+        "manualDeductions": []
+      },
+      {
+        "id": "d43-qin-route-5",
+        "type": "line",
+        "points": [
+          {
+            "x": 265,
+            "y": 90
+          },
+          {
+            "x": 335,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "3.106",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Round-off",
+            "nameZh": [
+              "踺子",
+              "毽子"
+            ],
+            "image": "./cards/cardimages/group03/3_106.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d43-qin-instance-5-0",
+            "ghost": true
+          },
+          {
+            "id": "3.107",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "All flic-flac and gainer flic-flac variations, also with support of one arm",
+            "nameZh": [
+              "小翻",
+              "后手翻",
+              "单臂后手翻",
+              "踢腿后手翻",
+              "单臂踢腿后手翻"
+            ],
+            "image": "./cards/cardimages/group03/3_107.png",
+            "tags": [],
+            "isGhostable": true,
+            "type": "hand_support",
+            "instanceId": "d43-qin-instance-5-1",
+            "ghost": true
+          },
+          {
+            "id": "5.402-tuck",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "Double salto bwd tucked",
+            "namedAfter": "Kim 金淑琼",
+            "nameZh": [
+              "后团两周",
+              "团身后空翻两周",
+              "Kim",
+              "金淑琼"
+            ],
+            "image": "./cards/cardimages/group05/5_402_tuck.png",
+            "video": {
+              "src": "./cards/cardvideos/5_402_tuck_Zhou_Yaqin_CHN.mp4",
+              "athlete": "Zhou Yaqin",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-5-2"
+          }
+        ],
+        "connections": [
+          "direct",
+          "direct"
+        ],
+        "cvValue": 0,
+        "dmtBonus": 0.2,
+        "connectionType": "direct",
+        "manualDeductions": []
+      },
+      {
+        "id": "d43-qin-route-6",
+        "type": "curve",
+        "points": [
+          {
+            "x": 300,
+            "y": 90
+          },
+          {
+            "x": 370,
+            "y": 260
+          }
+        ],
+        "skills": [
+          {
+            "id": "1.309",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Split ring leap (180° separation of legs)",
+            "nameZh": [
+              "跨结环",
+              "跨结环(劈叉180°)"
+            ],
+            "image": "./cards/cardimages/group01/1_309b.png",
+            "video": {
+              "src": "./cards/cardvideos/1_309_Maiana_Prat_FRA.mp4",
+              "athlete": "Maiana Prat",
+              "country": "FRA"
+            },
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d43-qin-instance-6-0"
+          },
+          {
+            "id": "1.305",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Switch leap to ring position (180° separation of legs)",
+            "nameZh": [
+              "交换腿结环",
+              "SR",
+              "sr",
+              "交换腿结环(劈叉180°)"
+            ],
+            "image": "./cards/cardimages/group01/1_305.png",
+            "video": {
+              "src": "./cards/cardvideos/1_305_Ke_Qinqin_CHN.mp4",
+              "athlete": "Ke Qinqin",
+              "country": "CHN"
+            },
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d43-qin-instance-6-1"
+          }
+        ],
+        "connections": [
+          "direct"
+        ],
+        "dScoringFacts": {
+          "version": 1,
+          "dancePassage": {
+            "version": 1,
+            "firstInstanceId": "d43-qin-instance-6-0",
+            "secondInstanceId": "d43-qin-instance-6-1",
+            "firstSkillId": "1.309",
+            "secondSkillId": "1.305",
+            "firstTakeoff": "one-foot",
+            "secondTakeoff": "one-foot",
+            "firstLanding": "one-foot",
+            "continuous": true,
+            "travel": "forward"
+          }
+        },
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct",
+        "manualDeductions": []
+      }
+    ],
+    "reports": {
+      "d": {
+        "policyId": "user-cop-d-v2",
+        "dv": 2.8,
+        "cr": 2,
+        "cv": 0,
+        "dmtBonus": 0.2,
+        "compositionPenalty": 0,
+        "downgradePenalty": 0,
+        "totalD": 5,
+        "additionalNeutralDeduction": 0,
+        "recognitionDecisions": [],
+        "partialRuleReview": true,
+        "warnings": [
+          "D42：按本版技巧串/构成与连接模型试算；未完成132项及全部技术条件的专业复核。"
+        ],
+        "countedSkills": [
+          {
+            "id": "5.402-tuck",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "Double salto bwd tucked",
+            "namedAfter": "Kim 金淑琼",
+            "nameZh": [
+              "后团两周",
+              "团身后空翻两周",
+              "Kim",
+              "金淑琼"
+            ],
+            "image": "./cards/cardimages/group05/5_402_tuck.png",
+            "video": {
+              "src": "./cards/cardvideos/5_402_tuck_Zhou_Yaqin_CHN.mp4",
+              "athlete": "Zhou Yaqin",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-5-2",
+            "_dOriginal": {
+              "id": "5.402-tuck",
+              "difficulty": "D",
+              "name": "后团两周"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-5",
+              "skillIndex": 2,
+              "instanceId": "d43-qin-instance-5-2",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "5.402-pike",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "Double salto bwd piked",
+            "namedAfter": "Kim 金淑琼",
+            "nameZh": [
+              "后屈两周",
+              "屈体后空翻两周",
+              "Kim",
+              "金淑琼"
+            ],
+            "image": "./cards/cardimages/group05/5_402_tuck.png",
+            "video": {
+              "src": "./cards/cardvideos/5_402_pike_Qin_Xinyi_CHN.mp4",
+              "athlete": "Qin Xinyi",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr3"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-0-2",
+            "_dOriginal": {
+              "id": "5.402-pike",
+              "difficulty": "D",
+              "name": "后屈两周"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-0",
+              "skillIndex": 2,
+              "instanceId": "d43-qin-instance-0-2",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "2.403",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+            "namedAfter": "Memmel 梅梅尔",
+            "nameZh": [
+              "高举腿720",
+              "高举腿立转720°",
+              "Memmel",
+              "梅梅尔"
+            ],
+            "image": "./cards/cardimages/group02/2_403.png",
+            "video": {
+              "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+              "athlete": "Liu Tingting",
+              "country": "CHN"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d43-qin-instance-1-0",
+            "_dOriginal": {
+              "id": "2.403",
+              "difficulty": "D",
+              "name": "高举腿720"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-1",
+              "skillIndex": 0,
+              "instanceId": "d43-qin-instance-1-0",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "2.407",
+            "difficulty": "D",
+            "value": "0.40",
+            "nameEn": "2/1 (720°) pirouette starting with free leg at horizontal, lowering to complete the turn in wolf position",
+            "nameZh": [
+              "蹲转720",
+              "开始水平平腿，完成落下成蹲转720°"
+            ],
+            "image": "./cards/cardimages/group02/2_307.png",
+            "video": {
+              "src": "./cards/cardvideos/2_407_Vladislava_Urazova_RUS.mp4",
+              "athlete": "Vladislava Urazova",
+              "country": "RUS"
+            },
+            "tags": [],
+            "type": "turns",
+            "instanceId": "d43-qin-instance-4-0",
+            "_dOriginal": {
+              "id": "2.407",
+              "difficulty": "D",
+              "name": "蹲转720"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-4",
+              "skillIndex": 0,
+              "instanceId": "d43-qin-instance-4-0",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "5.301-720",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Salto bwd stretched with 2/1 twist (720°)",
+            "nameZh": [
+              "后直720",
+              "直体后空翻转体720°"
+            ],
+            "image": "./cards/cardimages/group05/5_301_540.png",
+            "video": {
+              "src": "./cards/cardvideos/5_301_720_Qiu_Qiyuan_CHN.mp4",
+              "athlete": "Qiu Qiyuan",
+              "country": "CHN"
+            },
+            "tags": [
+              "bwd",
+              "cr2"
+            ],
+            "type": "acro",
+            "instanceId": "d43-qin-instance-2-3",
+            "_dOriginal": {
+              "id": "5.301-720",
+              "difficulty": "C",
+              "name": "后直720"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-2",
+              "skillIndex": 3,
+              "instanceId": "d43-qin-instance-2-3",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "1.307",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Straddle pike or side split jump with 1/1 turn (360°)",
+            "namedAfter": "Popa 坡帕",
+            "nameZh": [
+              "劈叉360",
+              "分腿屈体跳转体360°",
+              "横劈叉跳转体360°",
+              "Popa",
+              "坡帕"
+            ],
+            "image": "./cards/cardimages/group01/1_307.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d43-qin-instance-3-0",
+            "_dOriginal": {
+              "id": "1.307",
+              "difficulty": "C",
+              "name": "劈叉360"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-3",
+              "skillIndex": 0,
+              "instanceId": "d43-qin-instance-3-0",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "1.309",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Split ring leap (180° separation of legs)",
+            "nameZh": [
+              "跨结环",
+              "跨结环(劈叉180°)"
+            ],
+            "image": "./cards/cardimages/group01/1_309b.png",
+            "video": {
+              "src": "./cards/cardvideos/1_309_Maiana_Prat_FRA.mp4",
+              "athlete": "Maiana Prat",
+              "country": "FRA"
+            },
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d43-qin-instance-6-0",
+            "_dOriginal": {
+              "id": "1.309",
+              "difficulty": "C",
+              "name": "跨结环"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-6",
+              "skillIndex": 0,
+              "instanceId": "d43-qin-instance-6-0",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          },
+          {
+            "id": "1.305",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Switch leap to ring position (180° separation of legs)",
+            "nameZh": [
+              "交换腿结环",
+              "SR",
+              "sr",
+              "交换腿结环(劈叉180°)"
+            ],
+            "image": "./cards/cardimages/group01/1_305.png",
+            "video": {
+              "src": "./cards/cardvideos/1_305_Ke_Qinqin_CHN.mp4",
+              "athlete": "Ke Qinqin",
+              "country": "CHN"
+            },
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d43-qin-instance-6-1",
+            "_dOriginal": {
+              "id": "1.305",
+              "difficulty": "C",
+              "name": "交换腿结环"
+            },
+            "_dDecisions": [],
+            "_trace": {
+              "trackId": "d43-qin-route-6",
+              "skillIndex": 1,
+              "instanceId": "d43-qin-instance-6-1",
+              "dvStatus": "counted"
+            },
+            "_invalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "_blocked": false
+          }
+        ],
+        "crDetails": {
+          "cr1": true,
+          "cr2": true,
+          "cr3": true,
+          "cr4": true
+        },
+        "crEvidence": {
+          "cr1": [
+            {
+              "trackId": "d43-qin-route-6",
+              "skillIndex": 0,
+              "instanceId": "d43-qin-instance-6-0",
+              "dvStatus": "counted",
+              "name": "跨结环"
+            },
+            {
+              "trackId": "d43-qin-route-6",
+              "skillIndex": 1,
+              "instanceId": "d43-qin-instance-6-1",
+              "dvStatus": "counted",
+              "name": "交换腿结环"
+            }
+          ],
+          "cr2": [
+            {
+              "trackId": "d43-qin-route-2",
+              "skillIndex": 3,
+              "instanceId": "d43-qin-instance-2-3",
+              "dvStatus": "counted",
+              "name": "后直720"
+            }
+          ],
+          "cr3": [
+            {
+              "trackId": "d43-qin-route-0",
+              "skillIndex": 2,
+              "instanceId": "d43-qin-instance-0-2",
+              "dvStatus": "counted",
+              "name": "后屈两周"
+            },
+            {
+              "trackId": "d43-qin-route-5",
+              "skillIndex": 2,
+              "instanceId": "d43-qin-instance-5-2",
+              "dvStatus": "counted",
+              "name": "后团两周"
+            }
+          ],
+          "cr4": [
+            {
+              "trackId": "d43-qin-route-0",
+              "skillIndex": 2,
+              "instanceId": "d43-qin-instance-0-2",
+              "dvStatus": "counted",
+              "name": "后屈两周",
+              "direction": "bwd"
+            },
+            {
+              "trackId": "d43-qin-route-2",
+              "skillIndex": 0,
+              "instanceId": "d43-qin-instance-2-0",
+              "dvStatus": "outside_eight",
+              "name": "前团",
+              "direction": "fwd"
+            },
+            {
+              "trackId": "d43-qin-route-2",
+              "skillIndex": 3,
+              "instanceId": "d43-qin-instance-2-3",
+              "dvStatus": "counted",
+              "name": "后直720",
+              "direction": "bwd"
+            },
+            {
+              "trackId": "d43-qin-route-5",
+              "skillIndex": 2,
+              "instanceId": "d43-qin-instance-5-2",
+              "dvStatus": "counted",
+              "name": "后团两周",
+              "direction": "bwd"
+            }
+          ]
+        },
+        "danceCandidates": [
+          {
+            "trackId": "d43-qin-route-6",
+            "firstInstanceId": "d43-qin-instance-6-0",
+            "secondInstanceId": "d43-qin-instance-6-1",
+            "firstSkillId": "1.309",
+            "secondSkillId": "1.305",
+            "names": [
+              "跨结环",
+              "交换腿结环"
+            ],
+            "confirmed": true
+          }
+        ],
+        "turnCandidates": [],
+        "acroLines": [
+          {
+            "id": "d43-qin-route-0:acro:0",
+            "trackId": "d43-qin-route-0",
+            "trackIndex": 0,
+            "ordinal": 1,
+            "counting": true,
+            "start": 0,
+            "end": 2,
+            "mixedEnd": 2
+          },
+          {
+            "id": "d43-qin-route-2:acro:0",
+            "trackId": "d43-qin-route-2",
+            "trackIndex": 2,
+            "ordinal": 2,
+            "counting": true,
+            "start": 0,
+            "end": 3,
+            "mixedEnd": 3
+          },
+          {
+            "id": "d43-qin-route-5:acro:0",
+            "trackId": "d43-qin-route-5",
+            "trackIndex": 5,
+            "ordinal": 3,
+            "counting": true,
+            "start": 0,
+            "end": 2,
+            "mixedEnd": 2
+          }
+        ],
+        "maxCountingElements": 8,
+        "dismount": {
+          "attempted": true,
+          "credited": true,
+          "instanceId": "d43-qin-instance-5-2",
+          "trackId": "d43-qin-route-5",
+          "difficulty": "D",
+          "missingAttemptND": 0
+        },
+        "trackReports": [
+          {
+            "id": "d43-qin-route-0",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-0",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-0-0",
+                "dvStatus": "supporting",
+                "id": "3.106",
+                "name": "踺子",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.106",
+                  "difficulty": "A",
+                  "name": "踺子"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-0",
+                "skillIndex": 1,
+                "instanceId": "d43-qin-instance-0-1",
+                "dvStatus": "supporting",
+                "id": "3.107",
+                "name": "小翻",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.107",
+                  "difficulty": "A",
+                  "name": "小翻"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-0",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-0-2",
+                "dvStatus": "counted",
+                "id": "5.402-pike",
+                "name": "后屈两周",
+                "difficulty": "D",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "5.402-pike",
+                  "difficulty": "D",
+                  "name": "后屈两周"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d43-qin-route-1",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-1",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-1-0",
+                "dvStatus": "counted",
+                "id": "2.403",
+                "name": "高举腿720",
+                "difficulty": "D",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "2.403",
+                  "difficulty": "D",
+                  "name": "高举腿720"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d43-qin-route-2",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-2-0",
+                "dvStatus": "outside_eight",
+                "id": "4.101-tuck",
+                "name": "前团",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "4.101-tuck",
+                  "difficulty": "A",
+                  "name": "前团"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 1,
+                "instanceId": "d43-qin-instance-2-1",
+                "dvStatus": "supporting",
+                "id": "3.106",
+                "name": "踺子",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.106",
+                  "difficulty": "A",
+                  "name": "踺子"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-2-2",
+                "dvStatus": "supporting",
+                "id": "3.107",
+                "name": "小翻",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.107",
+                  "difficulty": "A",
+                  "name": "小翻"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 3,
+                "instanceId": "d43-qin-instance-2-3",
+                "dvStatus": "counted",
+                "id": "5.301-720",
+                "name": "后直720",
+                "difficulty": "C",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "5.301-720",
+                  "difficulty": "C",
+                  "name": "后直720"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d43-qin-route-3",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-3",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-3-0",
+                "dvStatus": "counted",
+                "id": "1.307",
+                "name": "劈叉360",
+                "difficulty": "C",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "1.307",
+                  "difficulty": "C",
+                  "name": "劈叉360"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d43-qin-route-4",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-4",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-4-0",
+                "dvStatus": "counted",
+                "id": "2.407",
+                "name": "蹲转720",
+                "difficulty": "D",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "2.407",
+                  "difficulty": "D",
+                  "name": "蹲转720"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d43-qin-route-5",
+            "cvValue": 0,
+            "dmtBonus": 0.2,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-5",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-5-0",
+                "dvStatus": "supporting",
+                "id": "3.106",
+                "name": "踺子",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.106",
+                  "difficulty": "A",
+                  "name": "踺子"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-5",
+                "skillIndex": 1,
+                "instanceId": "d43-qin-instance-5-1",
+                "dvStatus": "supporting",
+                "id": "3.107",
+                "name": "小翻",
+                "difficulty": "A",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": true,
+                "original": {
+                  "id": "3.107",
+                  "difficulty": "A",
+                  "name": "小翻"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-5",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-5-2",
+                "dvStatus": "counted",
+                "id": "5.402-tuck",
+                "name": "后团两周",
+                "difficulty": "D",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "5.402-tuck",
+                  "difficulty": "D",
+                  "name": "后团两周"
+                },
+                "decisions": []
+              }
+            ]
+          },
+          {
+            "id": "d43-qin-route-6",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "cvAwards": [],
+            "skills": [
+              {
+                "trackId": "d43-qin-route-6",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-6-0",
+                "dvStatus": "counted",
+                "id": "1.309",
+                "name": "跨结环",
+                "difficulty": "C",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "1.309",
+                  "difficulty": "C",
+                  "name": "跨结环"
+                },
+                "decisions": []
+              },
+              {
+                "trackId": "d43-qin-route-6",
+                "skillIndex": 1,
+                "instanceId": "d43-qin-instance-6-1",
+                "dvStatus": "counted",
+                "id": "1.305",
+                "name": "交换腿结环",
+                "difficulty": "C",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "original": {
+                  "id": "1.305",
+                  "difficulty": "C",
+                  "name": "交换腿结环"
+                },
+                "decisions": []
+              }
+            ]
+          }
+        ],
+        "incidentPolicy": "user-cop-incidents-v1",
+        "sharedIncidents": [],
+        "incidentIncomplete": false
+      },
+      "e": {
+        "finalEScore": 0,
+        "noEScore": true,
+        "details": [],
+        "fallTrackIds": [],
+        "performanceId": "performance_1796715005879_1",
+        "seed": "performance_1796715005879_1",
+        "playbackMode": "no_e",
+        "inputKey": "v1:4265:d1b65d75:a733ecfd",
+        "scoreSource": "no-e",
+        "isFrozen": true,
+        "status": "completed"
+      },
+      "result": {
+        "performanceId": "performance_1796715005879_1",
+        "dReport": {
+          "policyId": "user-cop-d-v2",
+          "dv": 2.8,
+          "cr": 2,
+          "cv": 0,
+          "dmtBonus": 0.2,
+          "compositionPenalty": 0,
+          "downgradePenalty": 0,
+          "totalD": 5,
+          "additionalNeutralDeduction": 0,
+          "recognitionDecisions": [],
+          "partialRuleReview": true,
+          "warnings": [
+            "D42：按本版技巧串/构成与连接模型试算；未完成132项及全部技术条件的专业复核。"
+          ],
+          "countedSkills": [
+            {
+              "id": "5.402-tuck",
+              "difficulty": "D",
+              "value": "0.40",
+              "nameEn": "Double salto bwd tucked",
+              "namedAfter": "Kim 金淑琼",
+              "nameZh": [
+                "后团两周",
+                "团身后空翻两周",
+                "Kim",
+                "金淑琼"
+              ],
+              "image": "./cards/cardimages/group05/5_402_tuck.png",
+              "video": {
+                "src": "./cards/cardvideos/5_402_tuck_Zhou_Yaqin_CHN.mp4",
+                "athlete": "Zhou Yaqin",
+                "country": "CHN"
+              },
+              "tags": [
+                "bwd",
+                "cr3"
+              ],
+              "type": "acro",
+              "instanceId": "d43-qin-instance-5-2",
+              "_dOriginal": {
+                "id": "5.402-tuck",
+                "difficulty": "D",
+                "name": "后团两周"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-5",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-5-2",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "5.402-pike",
+              "difficulty": "D",
+              "value": "0.40",
+              "nameEn": "Double salto bwd piked",
+              "namedAfter": "Kim 金淑琼",
+              "nameZh": [
+                "后屈两周",
+                "屈体后空翻两周",
+                "Kim",
+                "金淑琼"
+              ],
+              "image": "./cards/cardimages/group05/5_402_tuck.png",
+              "video": {
+                "src": "./cards/cardvideos/5_402_pike_Qin_Xinyi_CHN.mp4",
+                "athlete": "Qin Xinyi",
+                "country": "CHN"
+              },
+              "tags": [
+                "bwd",
+                "cr3"
+              ],
+              "type": "acro",
+              "instanceId": "d43-qin-instance-0-2",
+              "_dOriginal": {
+                "id": "5.402-pike",
+                "difficulty": "D",
+                "name": "后屈两周"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-0",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-0-2",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "2.403",
+              "difficulty": "D",
+              "value": "0.40",
+              "nameEn": "2/1 turn (720°) with free leg held upward in 180° split position throughout turn",
+              "namedAfter": "Memmel 梅梅尔",
+              "nameZh": [
+                "高举腿720",
+                "高举腿立转720°",
+                "Memmel",
+                "梅梅尔"
+              ],
+              "image": "./cards/cardimages/group02/2_403.png",
+              "video": {
+                "src": "./cards/cardvideos/2_403_Liu_Tingting_CHN.mp4",
+                "athlete": "Liu Tingting",
+                "country": "CHN"
+              },
+              "tags": [],
+              "type": "turns",
+              "instanceId": "d43-qin-instance-1-0",
+              "_dOriginal": {
+                "id": "2.403",
+                "difficulty": "D",
+                "name": "高举腿720"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-1",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-1-0",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "2.407",
+              "difficulty": "D",
+              "value": "0.40",
+              "nameEn": "2/1 (720°) pirouette starting with free leg at horizontal, lowering to complete the turn in wolf position",
+              "nameZh": [
+                "蹲转720",
+                "开始水平平腿，完成落下成蹲转720°"
+              ],
+              "image": "./cards/cardimages/group02/2_307.png",
+              "video": {
+                "src": "./cards/cardvideos/2_407_Vladislava_Urazova_RUS.mp4",
+                "athlete": "Vladislava Urazova",
+                "country": "RUS"
+              },
+              "tags": [],
+              "type": "turns",
+              "instanceId": "d43-qin-instance-4-0",
+              "_dOriginal": {
+                "id": "2.407",
+                "difficulty": "D",
+                "name": "蹲转720"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-4",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-4-0",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "5.301-720",
+              "difficulty": "C",
+              "value": "0.30",
+              "nameEn": "Salto bwd stretched with 2/1 twist (720°)",
+              "nameZh": [
+                "后直720",
+                "直体后空翻转体720°"
+              ],
+              "image": "./cards/cardimages/group05/5_301_540.png",
+              "video": {
+                "src": "./cards/cardvideos/5_301_720_Qiu_Qiyuan_CHN.mp4",
+                "athlete": "Qiu Qiyuan",
+                "country": "CHN"
+              },
+              "tags": [
+                "bwd",
+                "cr2"
+              ],
+              "type": "acro",
+              "instanceId": "d43-qin-instance-2-3",
+              "_dOriginal": {
+                "id": "5.301-720",
+                "difficulty": "C",
+                "name": "后直720"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 3,
+                "instanceId": "d43-qin-instance-2-3",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "1.307",
+              "difficulty": "C",
+              "value": "0.30",
+              "nameEn": "Straddle pike or side split jump with 1/1 turn (360°)",
+              "namedAfter": "Popa 坡帕",
+              "nameZh": [
+                "劈叉360",
+                "分腿屈体跳转体360°",
+                "横劈叉跳转体360°",
+                "Popa",
+                "坡帕"
+              ],
+              "image": "./cards/cardimages/group01/1_307.png",
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d43-qin-instance-3-0",
+              "_dOriginal": {
+                "id": "1.307",
+                "difficulty": "C",
+                "name": "劈叉360"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-3",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-3-0",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "1.309",
+              "difficulty": "C",
+              "value": "0.30",
+              "nameEn": "Split ring leap (180° separation of legs)",
+              "nameZh": [
+                "跨结环",
+                "跨结环(劈叉180°)"
+              ],
+              "image": "./cards/cardimages/group01/1_309b.png",
+              "video": {
+                "src": "./cards/cardvideos/1_309_Maiana_Prat_FRA.mp4",
+                "athlete": "Maiana Prat",
+                "country": "FRA"
+              },
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d43-qin-instance-6-0",
+              "_dOriginal": {
+                "id": "1.309",
+                "difficulty": "C",
+                "name": "跨结环"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-6",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-6-0",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            },
+            {
+              "id": "1.305",
+              "difficulty": "C",
+              "value": "0.30",
+              "nameEn": "Switch leap to ring position (180° separation of legs)",
+              "nameZh": [
+                "交换腿结环",
+                "SR",
+                "sr",
+                "交换腿结环(劈叉180°)"
+              ],
+              "image": "./cards/cardimages/group01/1_305.png",
+              "video": {
+                "src": "./cards/cardvideos/1_305_Ke_Qinqin_CHN.mp4",
+                "athlete": "Ke Qinqin",
+                "country": "CHN"
+              },
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d43-qin-instance-6-1",
+              "_dOriginal": {
+                "id": "1.305",
+                "difficulty": "C",
+                "name": "交换腿结环"
+              },
+              "_dDecisions": [],
+              "_trace": {
+                "trackId": "d43-qin-route-6",
+                "skillIndex": 1,
+                "instanceId": "d43-qin-instance-6-1",
+                "dvStatus": "counted"
+              },
+              "_invalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "_blocked": false
+            }
+          ],
+          "crDetails": {
+            "cr1": true,
+            "cr2": true,
+            "cr3": true,
+            "cr4": true
+          },
+          "crEvidence": {
+            "cr1": [
+              {
+                "trackId": "d43-qin-route-6",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-6-0",
+                "dvStatus": "counted",
+                "name": "跨结环"
+              },
+              {
+                "trackId": "d43-qin-route-6",
+                "skillIndex": 1,
+                "instanceId": "d43-qin-instance-6-1",
+                "dvStatus": "counted",
+                "name": "交换腿结环"
+              }
+            ],
+            "cr2": [
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 3,
+                "instanceId": "d43-qin-instance-2-3",
+                "dvStatus": "counted",
+                "name": "后直720"
+              }
+            ],
+            "cr3": [
+              {
+                "trackId": "d43-qin-route-0",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-0-2",
+                "dvStatus": "counted",
+                "name": "后屈两周"
+              },
+              {
+                "trackId": "d43-qin-route-5",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-5-2",
+                "dvStatus": "counted",
+                "name": "后团两周"
+              }
+            ],
+            "cr4": [
+              {
+                "trackId": "d43-qin-route-0",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-0-2",
+                "dvStatus": "counted",
+                "name": "后屈两周",
+                "direction": "bwd"
+              },
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 0,
+                "instanceId": "d43-qin-instance-2-0",
+                "dvStatus": "outside_eight",
+                "name": "前团",
+                "direction": "fwd"
+              },
+              {
+                "trackId": "d43-qin-route-2",
+                "skillIndex": 3,
+                "instanceId": "d43-qin-instance-2-3",
+                "dvStatus": "counted",
+                "name": "后直720",
+                "direction": "bwd"
+              },
+              {
+                "trackId": "d43-qin-route-5",
+                "skillIndex": 2,
+                "instanceId": "d43-qin-instance-5-2",
+                "dvStatus": "counted",
+                "name": "后团两周",
+                "direction": "bwd"
+              }
+            ]
+          },
+          "danceCandidates": [
+            {
+              "trackId": "d43-qin-route-6",
+              "firstInstanceId": "d43-qin-instance-6-0",
+              "secondInstanceId": "d43-qin-instance-6-1",
+              "firstSkillId": "1.309",
+              "secondSkillId": "1.305",
+              "names": [
+                "跨结环",
+                "交换腿结环"
+              ],
+              "confirmed": true
+            }
+          ],
+          "turnCandidates": [],
+          "acroLines": [
+            {
+              "id": "d43-qin-route-0:acro:0",
+              "trackId": "d43-qin-route-0",
+              "trackIndex": 0,
+              "ordinal": 1,
+              "counting": true,
+              "start": 0,
+              "end": 2,
+              "mixedEnd": 2
+            },
+            {
+              "id": "d43-qin-route-2:acro:0",
+              "trackId": "d43-qin-route-2",
+              "trackIndex": 2,
+              "ordinal": 2,
+              "counting": true,
+              "start": 0,
+              "end": 3,
+              "mixedEnd": 3
+            },
+            {
+              "id": "d43-qin-route-5:acro:0",
+              "trackId": "d43-qin-route-5",
+              "trackIndex": 5,
+              "ordinal": 3,
+              "counting": true,
+              "start": 0,
+              "end": 2,
+              "mixedEnd": 2
+            }
+          ],
+          "maxCountingElements": 8,
+          "dismount": {
+            "attempted": true,
+            "credited": true,
+            "instanceId": "d43-qin-instance-5-2",
+            "trackId": "d43-qin-route-5",
+            "difficulty": "D",
+            "missingAttemptND": 0
+          },
+          "trackReports": [
+            {
+              "id": "d43-qin-route-0",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-0",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-0-0",
+                  "dvStatus": "supporting",
+                  "id": "3.106",
+                  "name": "踺子",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.106",
+                    "difficulty": "A",
+                    "name": "踺子"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-0",
+                  "skillIndex": 1,
+                  "instanceId": "d43-qin-instance-0-1",
+                  "dvStatus": "supporting",
+                  "id": "3.107",
+                  "name": "小翻",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.107",
+                    "difficulty": "A",
+                    "name": "小翻"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-0",
+                  "skillIndex": 2,
+                  "instanceId": "d43-qin-instance-0-2",
+                  "dvStatus": "counted",
+                  "id": "5.402-pike",
+                  "name": "后屈两周",
+                  "difficulty": "D",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "5.402-pike",
+                    "difficulty": "D",
+                    "name": "后屈两周"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d43-qin-route-1",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-1",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-1-0",
+                  "dvStatus": "counted",
+                  "id": "2.403",
+                  "name": "高举腿720",
+                  "difficulty": "D",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "2.403",
+                    "difficulty": "D",
+                    "name": "高举腿720"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d43-qin-route-2",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-2",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-2-0",
+                  "dvStatus": "outside_eight",
+                  "id": "4.101-tuck",
+                  "name": "前团",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "4.101-tuck",
+                    "difficulty": "A",
+                    "name": "前团"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-2",
+                  "skillIndex": 1,
+                  "instanceId": "d43-qin-instance-2-1",
+                  "dvStatus": "supporting",
+                  "id": "3.106",
+                  "name": "踺子",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.106",
+                    "difficulty": "A",
+                    "name": "踺子"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-2",
+                  "skillIndex": 2,
+                  "instanceId": "d43-qin-instance-2-2",
+                  "dvStatus": "supporting",
+                  "id": "3.107",
+                  "name": "小翻",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.107",
+                    "difficulty": "A",
+                    "name": "小翻"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-2",
+                  "skillIndex": 3,
+                  "instanceId": "d43-qin-instance-2-3",
+                  "dvStatus": "counted",
+                  "id": "5.301-720",
+                  "name": "后直720",
+                  "difficulty": "C",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "5.301-720",
+                    "difficulty": "C",
+                    "name": "后直720"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d43-qin-route-3",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-3",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-3-0",
+                  "dvStatus": "counted",
+                  "id": "1.307",
+                  "name": "劈叉360",
+                  "difficulty": "C",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "1.307",
+                    "difficulty": "C",
+                    "name": "劈叉360"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d43-qin-route-4",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-4",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-4-0",
+                  "dvStatus": "counted",
+                  "id": "2.407",
+                  "name": "蹲转720",
+                  "difficulty": "D",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "2.407",
+                    "difficulty": "D",
+                    "name": "蹲转720"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d43-qin-route-5",
+              "cvValue": 0,
+              "dmtBonus": 0.2,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-5",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-5-0",
+                  "dvStatus": "supporting",
+                  "id": "3.106",
+                  "name": "踺子",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.106",
+                    "difficulty": "A",
+                    "name": "踺子"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-5",
+                  "skillIndex": 1,
+                  "instanceId": "d43-qin-instance-5-1",
+                  "dvStatus": "supporting",
+                  "id": "3.107",
+                  "name": "小翻",
+                  "difficulty": "A",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": true,
+                  "original": {
+                    "id": "3.107",
+                    "difficulty": "A",
+                    "name": "小翻"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-5",
+                  "skillIndex": 2,
+                  "instanceId": "d43-qin-instance-5-2",
+                  "dvStatus": "counted",
+                  "id": "5.402-tuck",
+                  "name": "后团两周",
+                  "difficulty": "D",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "5.402-tuck",
+                    "difficulty": "D",
+                    "name": "后团两周"
+                  },
+                  "decisions": []
+                }
+              ]
+            },
+            {
+              "id": "d43-qin-route-6",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "cvAwards": [],
+              "skills": [
+                {
+                  "trackId": "d43-qin-route-6",
+                  "skillIndex": 0,
+                  "instanceId": "d43-qin-instance-6-0",
+                  "dvStatus": "counted",
+                  "id": "1.309",
+                  "name": "跨结环",
+                  "difficulty": "C",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "1.309",
+                    "difficulty": "C",
+                    "name": "跨结环"
+                  },
+                  "decisions": []
+                },
+                {
+                  "trackId": "d43-qin-route-6",
+                  "skillIndex": 1,
+                  "instanceId": "d43-qin-instance-6-1",
+                  "dvStatus": "counted",
+                  "id": "1.305",
+                  "name": "交换腿结环",
+                  "difficulty": "C",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "original": {
+                    "id": "1.305",
+                    "difficulty": "C",
+                    "name": "交换腿结环"
+                  },
+                  "decisions": []
+                }
+              ]
+            }
+          ],
+          "incidentPolicy": "user-cop-incidents-v1",
+          "sharedIncidents": [],
+          "incidentIncomplete": false
+        },
+        "eReport": {
+          "finalEScore": 0,
+          "noEScore": true,
+          "details": [],
+          "fallTrackIds": [],
+          "performanceId": "performance_1796715005879_1",
+          "seed": "performance_1796715005879_1",
+          "playbackMode": "no_e",
+          "inputKey": "v1:4265:d1b65d75:a733ecfd",
+          "scoreSource": "no-e",
+          "isFrozen": true,
+          "status": "completed"
+        },
+        "neutralDeduction": 0,
+        "total": 5,
+        "inputKey": "v1:4265:d1b65d75:a733ecfd",
+        "status": "completed"
+      }
+    },
+    "playbackMode": "no_e",
+    "needsRecalculation": false,
+    "isViewing": false
+  },
+  "presentation": {
+    "schemaVersion": 1,
+    "visualEffects": true,
+    "cameraTrack": {
+      "schemaVersion": 1,
+      "shots": []
+    }
+  },
+  "audio": null
+}

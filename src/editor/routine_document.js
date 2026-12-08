@@ -69,6 +69,18 @@
                 });
                 return t;
             });
+            if(!metadata.dScoreProfile && tracks.some(t=>t.manualDeductions.some(f=>f.isDScore&&f.dDecision)))throw Error('新版D判罚缺少评分规则版本，请使用原工程文件。');
+            if(metadata.dScoreProfile){const current=window.DRecognition,policy=current?.forProfile?current.forProfile(metadata.dScoreProfile):current?.id===metadata.dScoreProfile?current:null;if(!policy)throw Error('D评分规则版本不可用，请先更新程序。');policy.prepare(tracks);}
+            const hasIncidents=tracks.some(t=>t.scoringOOB||(t.manualDeductions||[]).some(f=>f.scoringEvent));
+            if(hasIncidents&&!metadata.incidentProfile)throw Error('评分事件缺少规则版本。');
+            if(metadata.incidentProfile){
+                const current=window.ScoringIncidents,incidents=current?.forProfile?current.forProfile(metadata.incidentProfile):current;
+                if(incidents?.id!==metadata.incidentProfile||metadata.dScoreProfile!=='user-cop-d-v2')throw Error('评分事件规则版本不可用或D模型不匹配。');
+                if(metadata.incidentPerformanceId!=null&&(typeof metadata.incidentPerformanceId!=='string'||!metadata.incidentPerformanceId))throw Error('评分事件的表演身份无效。');
+                incidents.validate(tracks);
+            }
+            if(['user-cop-e-v3','user-cop-e-v4'].includes(metadata.manualEProfile)&&!metadata.incidentProfile)throw Error('新版手动评分缺少事件规则版本。');
+            if(metadata.manualEProfile==='user-cop-e-v4'&&metadata.incidentProfile!=='user-cop-incidents-v2')throw Error('E4必须使用对应的第二版事件规则。');
             if(catalogMigrations.length){
                 metadata.catalogIdentityMigration={version:1,recalculationRequestedAtMigration:true,changes:catalogMigrations};
                 for(const change of catalogMigrations)for(const action of metadata.motionPlan?.actions||[])if(action.instanceId===change.instanceId&&action.skillId===change.from)action.skillId=change.to;

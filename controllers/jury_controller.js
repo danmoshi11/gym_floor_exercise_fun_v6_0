@@ -2,6 +2,23 @@
 // 裁判打分系统 (ManualJurySystem)
 // ==========================================
 window.ManualJurySystem = {
+    getIncidents: function(){const i=window.ScoringIncidents,p=window.currentRoutineData?.incidentProfile;return i?.forProfile?i.forProfile(p):i?.id===p?i:null;},
+    getDPolicy: function(){const current=window.DRecognition,profile=window.currentRoutineData?.dScoreProfile;return current?.forProfile?current.forProfile(profile):current?.id===profile?current:null;},
+    getPolicy: function() {
+        const current=window.ManualEPolicy, profile=window.currentRoutineData?.manualEProfile;
+        return current?.forProfile ? current.forProfile(profile) : current?.id===profile ? current : null;
+    },
+    skillContext: function(index) {
+        const instance=this.currentTrack?.skills?.[index]?.instanceId;
+        return {attemptNoElement:this.attemptNoElement===true,unplannedContact:!!instance&&this.landingContexts?.[instance]===true,...(this.getPolicy()?.id==='user-cop-e-v4'?{twoFootLanding:!!instance&&this.twoFootLandings?.[instance]===true}:{})};
+    },
+    setContactContext: function(index, checked) {
+        const skill=this.currentTrack?.skills?.[index], policy=this.getPolicy();
+        if(!skill?.instanceId || policy?.traits(skill).prescribedFinish!=='front-support'&&!(policy?.id==='user-cop-e-v4'&&skill.id.startsWith('2.')))return;
+        if(!this.landingContexts)this.landingContexts={};
+        this.landingContexts[skill.instanceId]=checked===true;
+        this.initCardDeck();
+    },
     currentTrack: null,
     nextCallback: null,
     currentDeductions: 0,
@@ -14,6 +31,8 @@ window.ManualJurySystem = {
         ScoringSession.cancel();
         this.nextCallback = null;
         this.currentTrack = null;
+        this.landingContexts = {};
+        this.twoFootLandings = {};
         this.appliedFaults = [];
         this.currentDeductions = 0;
         this.hidePanel(true);
@@ -38,7 +57,9 @@ window.ManualJurySystem = {
             deductionNum: r.deduction || 0 // E裁保留数值
         }));
         
-        const dDeductions = (window.d_jury_deductions || []).map(r => ({
+        const dPolicy=this.getDPolicy();
+        const dSource=dPolicy?Array.from(new Map((this.currentTrack?.skills||[]).flatMap(s=>dPolicy.cards(s)).map(r=>[r.id,r])).values()):(window.d_jury_deductions||[]);
+        const dDeductions = dSource.map(r => ({
             ...r, 
             isDScore: true, 
             displayName: r.fault_condition || r.description || "未命名",
@@ -59,7 +80,7 @@ window.ManualJurySystem = {
             (!searchVal || rule.displayName.toLowerCase().includes(searchVal)) &&
             (cardFilter === 'd_jury' ? rule.isDScore : cardFilter === 'e_jury' ? !rule.isDScore :
                 ['0.1','0.3'].includes(cardFilter) ? !rule.isDScore && rule.deductionNum === Number(cardFilter) : true) &&
-            (this.currentTrack?.skills || []).some(skill => RulesEngine.matchesSkill(rule, skill))
+            (this.currentTrack?.skills || []).some((skill,index) => RulesEngine.matchesSkill(rule, skill, this.skillContext(index)))
         );
 
         // ==========================================
@@ -89,6 +110,7 @@ window.ManualJurySystem = {
             targetGroup[cnCat].push(rule);
         });
 
+        const usesPolicy = this.getPolicy();
         const renderGroupCards = (groupObj, isDZone) => {
             let html = '';
             for (const [catName, rules] of Object.entries(groupObj)) {
@@ -142,7 +164,7 @@ window.ManualJurySystem = {
         // ==========================================
         // 4. 渲染双区布局 🟢 (严格的 3:7 宽度配比)
         // ==========================================
-        container.innerHTML = `
+        container.innerHTML = `${usesPolicy?`<label class="text-xs text-slate-600" style="display:block;min-width:190px;padding:8px"><input type="checkbox" ${this.attemptNoElement?'checked':''} onchange="ManualJurySystem.setAttemptContext(this.checked)"> 本次技巧尝试未完成任何动作<br><small>同一错误换档会替换；Shift拖入另记一次。规定屈腿与编舞动作不因姿势本身扣分。</small></label>`:''}
             <div class="flex w-full gap-3 pb-2 min-h-[500px] max-h-[50vh]">
                 <div style="flex: 3;" class="bg-blue-50/50 p-2 rounded-xl border border-blue-100 flex flex-col min-w-0">
                     <div class="text-xs font-black text-blue-700 border-b border-blue-200 pb-1 mb-2 shrink-0">🟦 D裁 (降组/无效)</div>
@@ -228,28 +250,62 @@ window.ManualJurySystem = {
         if (zone) zone.classList.remove('bg-indigo-50', 'border-indigo-400', 'scale-[1.01]', 'shadow-inner');
         const raw = event.dataTransfer.getData('text/plain');
         if (!raw || raw === 'remove_fault' || !this.appliedFaults[skillIndex]) return;
+        try{return this.applyRule(JSON.parse(decodeURIComponent(raw)),skillIndex,{repeat:!!event.shiftKey});}
+        catch(error){ToastManager.show('error','卡片未添加',error.message);return false;}
+    },
+    applyRule: function(payload,skillIndex,options={}) {
+        if(!this.currentTrack?.skills?.[skillIndex]||!this.appliedFaults[skillIndex])return false;
+        if(this.getPolicy()?.id==='user-cop-e-v4'&&(window.ScoringSession?.current?.status!=='judging'||!canvasManager.tracks.includes(this.currentTrack)||window.AppController?.isViewingMode))return false;
+        const beforeFaults=JSON.parse(JSON.stringify(this.appliedFaults)),beforeTotal=this.currentDeductions;
         try {
-            const payload = JSON.parse(decodeURIComponent(raw));
+            const profile = this.getPolicy();
             const value = Number(payload.deduction);
             if (typeof payload.deduction !== 'number' || !Number.isFinite(value) || value < 0 || (!payload.isDScore && value === 0)) throw new Error('扣分卡片数值无效。');
             const skill = this.currentTrack?.skills?.[skillIndex];
-            if ((payload.targetIds?.length || payload.targetTags?.length) && !RulesEngine.matchesSkill({id:payload.ruleId,target_ids:payload.targetIds,target_tags:payload.targetTags}, skill)) {
+            if ((payload.targetIds?.length || payload.targetTags?.length) && !RulesEngine.matchesSkill({id:payload.ruleId,isDScore:payload.isDScore,target_ids:payload.targetIds,target_tags:payload.targetTags}, skill, this.skillContext(skillIndex))) {
                 throw new Error('该卡片不适用于此动作。');
             }
-            const data = { ...payload, deduction: payload.isDScore ? 0 : value };
+            let data = { ...payload, isDScore:!!payload.isDScore, deduction: payload.isDScore ? 0 : value };
+            if (profile && !payload.isDScore) {
+                const rule=profile.resolve(payload.ruleId,window.e_jury_deductions||[]),context=this.skillContext(skillIndex);
+                if(!profile.validate(rule,skill,context)||!rule.amounts.includes(value))throw Error('此动作/阶段不允许该扣分项目或金额。');
+                const phase=profile.phase(rule,skill);
+                data={...data,name:rule.name,deduction:value,isFall:['landing_hand_support','landing_kneel_sit_on_mat','landing_fall_on_mat','landing_feet_not_first'].includes(rule.id),phase,context,skillInstanceId:skill.instanceId,landingId:phase==='landing'?skill.instanceId+':landing-1':null};
+                const family=profile.family(rule.id),list=this.appliedFaults[skillIndex];
+                const old=list.findIndex(f=>!f.isDScore&&profile.family(f.ruleId||'')===family&&f.phase===phase);
+                if(old>=0&&!options.repeat)list.splice(old,1);
+            }
+            if(data.isDScore && this.getDPolicy()){
+                const decision=this.getDPolicy().decision(data.ruleId,skill);
+                data={...data,name:decision.reason,deduction:0,rawAction:null,dDecision:decision,skillInstanceId:skill.instanceId};
+                this.appliedFaults[skillIndex]=this.appliedFaults[skillIndex].filter(f=>!f.isDScore||f.dDecision?.group!==decision.group);
+            }
             if (data.isDScore && this.appliedFaults[skillIndex].some(f => f.isDScore && f.ruleId === data.ruleId)) return;
             const cap = window.ScoringSession?.policy.perSkillExecutionCap;
-            if (!data.isDScore && !data.isFall && Number.isFinite(cap) && cap >= 0) {
+            if (!profile && !data.isDScore && !data.isFall && Number.isFinite(cap) && cap >= 0) {
                 const used = this.appliedFaults[skillIndex].filter(f => !f.isDScore && !f.isFall)
                     .reduce((sum, f) => sum + f.deduction, 0);
                 data.deduction = Math.round(Math.min(value, Math.max(0, cap - used)) * 1000) / 1000;
                 if (data.deduction <= 0) { ToastManager.show('info', '已达执行扣分上限', '摔倒与 D 裁判罚仍可单独记录。'); return; }
             }
+            if(window.currentRoutineData?.incidentProfile && window.ScoringIncidents){
+                const phase=data.phase||(data.dDecision?.group==='landing-effect'?(skill.id.startsWith('2.')&&this.getPolicy()?.id==='user-cop-e-v4'?'balance':'landing'):'execution');
+                data.scoringEvent=window.ScoringIncidents.bind(skill,window.ScoringSession.current?.id,phase,data.isDScore?data.dDecision.group:profile.family(data.ruleId),!!options.repeat&&!data.isDScore);
+            }
             this.appliedFaults[skillIndex].push(data);
             this.currentDeductions = this.appliedFaults.flat().filter(f => !f.isDScore).reduce((sum, f) => sum + f.deduction, 0);
             this.updateDropZoneUI(skillIndex);
             this.updateTotalUI();
-        } catch (error) { ToastManager.show('error', '卡片未添加', error.message); }
+            this.onSelectionChanged?.();return true;
+        } catch (error) {
+            this.appliedFaults=beforeFaults;this.currentDeductions=beforeTotal;this.updateDropZoneUI(skillIndex);this.updateTotalUI();
+            ToastManager.show('error', '卡片未添加', error.message);return false;
+        }
+    },
+    setAttemptContext: function(value) {
+        this.attemptNoElement=!!value;
+        // Context does not rewrite a committed fault; removal/re-judging remains explicit.
+        this.initCardDeck();
     },
     dragFaultStart: function(event, skillIndex, faultIndex) {
         event.dataTransfer.setData('text/plain', 'remove_fault');
@@ -305,12 +361,14 @@ window.ManualJurySystem = {
     },
 
     removeFault: function(skillIndex, faultIndex) {
+        if(this.getPolicy()?.id==='user-cop-e-v4'&&(window.ScoringSession?.current?.status!=='judging'||!canvasManager.tracks.includes(this.currentTrack)||window.AppController?.isViewingMode))return false;
         const fault = this.appliedFaults[skillIndex]?.[faultIndex];
         if (!fault) return;
         if (!fault.isDScore) this.currentDeductions -= fault.deduction;
         this.appliedFaults[skillIndex].splice(faultIndex, 1);
         this.updateDropZoneUI(skillIndex);
         this.updateTotalUI();
+        this.onSelectionChanged?.();return true;
     },
 
     updateDropZoneUI: function(skillIndex) {
@@ -353,7 +411,14 @@ window.ManualJurySystem = {
 
     updateTotalUI: function() {
         this.currentDeductions = Math.round(this.currentDeductions * 10) / 10;
-        document.getElementById('juryDeckTotalDeduction').innerText = `-${this.currentDeductions.toFixed(1)}`;
+        let label = `-${this.currentDeductions.toFixed(1)}`;
+        if(this.currentTrack && this.getPolicy()){
+            const faults=this.appliedFaults.flatMap((list,skillIdx)=>list.map(f=>({...f,skillIdx,skillInstanceId:this.currentTrack.skills[skillIdx]?.instanceId})));
+            const report=this.getPolicy().adjudicate([{...this.currentTrack,manualDeductions:faults}],[],window.e_jury_deductions||[]),requested=this.currentDeductions;
+            this.currentDeductions=report.totalDeduction;
+            label=`-${report.totalDeduction.toFixed(1)}`+(requested!==report.totalDeduction?`（原选${requested.toFixed(1)}）`:'');
+        }
+        document.getElementById('juryDeckTotalDeduction').innerText = label;
     },
 
     showPanel: function(track, index, nextCallback) {
@@ -363,6 +428,9 @@ window.ManualJurySystem = {
         }
 
         this.currentTrack = track;
+        this.landingContexts = {};
+        this.twoFootLandings = {};
+        this.attemptNoElement = false;
         this.nextCallback = nextCallback;
         this.currentDeductions = 0;
         this.appliedFaults = track.skills.map((_, i) => (track.manualDeductions || [])
@@ -433,6 +501,8 @@ window.ManualJurySystem = {
         `;
 
         track.skills.forEach((skill, idx) => {
+            const policy=this.getPolicy(), planned=policy?.traits(skill).prescribedFinish==='front-support';
+            const contactHint=planned?`<label class="block text-xs text-slate-600 p-2"><input type="checkbox" data-contact-context="${idx}" ${this.skillContext(idx).unplannedContact?'checked':''} onchange="ManualJurySystem.setContactContext(${idx},this.checked)"> 规定俯撑以外，发生额外触垫／支撑错误<br><small>正常俯撑不算跌倒；勾选后才提供额外触垫／支撑扣分，实际跌倒仍可另选。</small></label>`:'';
             html += `
                 <div class="mb-3 bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden transform transition-all duration-300">
                     <div class="bg-slate-50 px-2.5 py-2 border-b border-slate-100 flex justify-between items-center select-none">
@@ -442,6 +512,7 @@ window.ManualJurySystem = {
                         </div>
                         <span class="text-[9px] font-bold bg-white border border-slate-200 px-1.5 py-0.5 rounded text-slate-500 shadow-sm">${skill.difficulty} 组</span>
                     </div>
+                    ${contactHint}
                     <div class="p-2 bg-white">
                         <div id="dropZone_${idx}" 
                              class="drop-zone border-2 border-dashed border-slate-300 rounded-xl min-h-[60px] flex flex-col items-center justify-center p-1.5 transition-all duration-200 bg-slate-50"
@@ -471,13 +542,19 @@ window.ManualJurySystem = {
 
     confirmAndContinue: function() {
         if (!this.currentTrack) return;
+        if(this.getPolicy()?.id==='user-cop-e-v4'&&(window.ScoringSession?.current?.status!=='judging'||window.AppController?.isViewingMode||!canvasManager.tracks.includes(this.currentTrack)))return false;
         const faults = [];
         this.appliedFaults.forEach((items, skillIdx) => items.forEach(f => faults.push({
             skillIdx, skillInstanceId: this.currentTrack.skills[skillIdx]?.instanceId || null, faultName: f.name || f.faultName, deduction: Number(f.deduction) || 0,
             ruleId: f.ruleId || null, isArtistry: !!f.isArtistry, isDScore: !!f.isDScore,
             isFall: !!f.isFall, rawAction: f.rawAction ? JSON.parse(JSON.stringify(f.rawAction)) : null,
-            scope: f.scope || 'skill'
+            scope: f.scope || 'skill', ...(f.scoringEvent?{scoringEvent:JSON.parse(JSON.stringify(f.scoringEvent))}:{}), ...(f.replayPhaseWindow?{replayPhaseWindow:[...f.replayPhaseWindow]}:{}), ...(f.dDecision?{dDecision:JSON.parse(JSON.stringify(f.dDecision))}:{}), ...(f.phase?{phase:f.phase,context:f.context||{},landingId:f.landingId||null}:{})
         })));
+        if(['user-cop-e-v3','user-cop-e-v4'].includes(this.getPolicy()?.id)){
+            const candidate={...this.currentTrack,manualDeductions:faults};
+            try{this.getPolicy().adjudicate([candidate],[],window.e_jury_deductions||[]);this.getIncidents().projectD([candidate],window.currentRoutineData.incidentPerformanceId,this.getDPolicy(),this.getDPolicy().catalog());}
+            catch(error){ToastManager.show('error','本路线未提交',error.message);return false;}
+        }
         this.currentTrack.manualDeductions = faults;
         this.currentTrack.manualDeductionTotal = Math.round(faults.filter(f => !f.isDScore)
             .reduce((sum, f) => sum + f.deduction, 0) * 1000) / 1000;
@@ -488,6 +565,8 @@ window.ManualJurySystem = {
         const callback = this.nextCallback;
         this.nextCallback = null;
         this.currentTrack = null;
+        this.landingContexts = {};
+        this.twoFootLandings = {};
         this.appliedFaults = [];
         this.hidePanel(true);
         if (window.AppController) window.AppController.updateUIRoutineList();

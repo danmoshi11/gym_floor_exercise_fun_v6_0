@@ -1,0 +1,490 @@
+{
+  "release": "D40",
+  "date": "2026-12-08",
+  "findings": [
+    {
+      "id": "F38-01",
+      "title": "Non-twisting double-salto shape row still offers an unsupported .3 option",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "skillId": "5.402-tuck",
+        "options": [
+          {
+            "id": "tuck_imprecise_2_small",
+            "amount": 0.1
+          },
+          {
+            "id": "tuck_imprecise_2_med",
+            "amount": 0.3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 36
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/scoring/rules_engine.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-02",
+      "title": "Empty-run row has three severities and lacks the FX attempted-line condition",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "options": [
+          {
+            "id": "balk_small",
+            "amount": 0.1
+          },
+          {
+            "id": "balk_med",
+            "amount": 0.3
+          },
+          {
+            "id": "balk_large",
+            "amount": 0.5
+          }
+        ],
+        "lineHasPerformedElementGuard": false
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 37
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-03",
+      "title": "Non-dance body-alignment row is offered on a squat turn and has a .3 severity",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "skillId": "2.507",
+        "options": [
+          {
+            "id": "body_posture_not_straight_small",
+            "amount": 0.1
+          },
+          {
+            "id": "body_posture_not_straight_med",
+            "amount": 0.3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 37
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/scoring/rules_engine.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-04",
+      "title": "Artistry total has incomplete severity choices",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "rows": [
+          [
+            {
+              "id": "art_posture",
+              "amount": 0.1
+            }
+          ],
+          [
+            {
+              "id": "art_music_express",
+              "amount": 0.1
+            }
+          ],
+          [
+            {
+              "id": "art_music_connect",
+              "amount": 0.1
+            }
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 57,
+          "section": "13.5"
+        },
+        {
+          "source": "helpdesk",
+          "page": 96
+        }
+      ],
+      "code": [
+        "src/scoring/e_jury_deductions.js",
+        "src/app/app.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-05",
+      "title": "Squat-turn catalogue permits a deep-squat landing fault without a landing-phase context",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "skillId": "2.507",
+        "options": [
+          {
+            "id": "landing_deep_squat",
+            "amount": 0.5
+          }
+        ],
+        "contextRequiredButNotStored": "distinguish prescribed squat, balance loss, genuine landing"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        },
+        {
+          "source": "helpdesk",
+          "page": 96
+        }
+      ],
+      "code": [
+        "src/scoring/rules_engine.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-06",
+      "title": "No automatic non-fall landing-only cap is applied",
+      "priority": "high",
+      "status": "addressed-new-profile-logic-tested-browser-pending",
+      "observation": {
+        "nineLandingStepsEach": 0.1,
+        "totalDeduction": 0.9,
+        "finalE": 9.1,
+        "currentOptionalCap": null,
+        "requiredScope": "landing episode, not all execution faults on one skill"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 37,
+          "section": "9.3"
+        }
+      ],
+      "code": [
+        "src/scoring/e_score.js",
+        "src/scoring/scoring_session.js",
+        "controllers/jury_controller.js"
+      ],
+      "professionalReview": false,
+      "scope": "New manual sessions using user-cop-e-v1 only; legacy records preserved; no full professional audit."
+    },
+    {
+      "id": "F38-07",
+      "title": "D devaluation still subtracts a flat amount without recognizing another element",
+      "priority": "high",
+      "status": "open",
+      "observation": {
+        "originalSkill": "2.403",
+        "countedSkillId": "2.403",
+        "countedDifficulty": "D",
+        "flatPenalty": 0.2,
+        "recognitionTargetInRecord": null
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29,
+          "section": "8.2.1"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        }
+      ],
+      "code": [
+        "src/scoring/d_score.js",
+        "src/scoring/d_jury_deductions.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-08",
+      "title": "One fixed D-penalty row mixes mismatching original difficulties",
+      "priority": "high",
+      "status": "open",
+      "observation": {
+        "skill": "2.204",
+        "catalogDifficulty": "B",
+        "legacyCondition": "自由腿掉下 (C降A, D降B, E降B)",
+        "fixedPenalty": 0.2
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 29,
+          "section": "8.2.1"
+        },
+        {
+          "source": "helpdesk",
+          "page": 21
+        }
+      ],
+      "code": [
+        "src/scoring/d_jury_deductions.js",
+        "src/scoring/d_score.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-09",
+      "title": "A geometric line with a single salto is treated as an acro line",
+      "priority": "high",
+      "status": "open",
+      "observation": {
+        "skillsInRoute": 1,
+        "cr3Awarded": true,
+        "acroClassification": "track.type === line && skills.length > 0"
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 56,
+          "section": "13.2,13.3"
+        },
+        {
+          "source": "helpdesk",
+          "page": 90
+        }
+      ],
+      "code": [
+        "src/scoring/d_score.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F38-10",
+      "title": "Coach-assistance and feet-not-first cases share one D card without their different final-score implications",
+      "priority": "high",
+      "status": "open",
+      "observation": {
+        "ruleName": "教练员提供帮助 / 摔倒脚未先落地",
+        "rawActions": {
+          "no_dv": true,
+          "no_cv": true,
+          "no_cr": true,
+          "no_dismount_bonus": true
+        },
+        "hasOwnNeutralPenalty": false
+      },
+      "sources": [
+        {
+          "source": "cop",
+          "page": 38,
+          "section": "9.3 D-Jury"
+        }
+      ],
+      "code": [
+        "src/scoring/d_jury_deductions.js",
+        "src/scoring/scoring_session.js"
+      ],
+      "professionalReview": false
+    },
+    {
+      "id": "F39-01",
+      "title": "换腿跳内部别名漏匹配特定扣分规则",
+      "status": "addressed-v2-logic-tested-browser-pending",
+      "kind": "bug",
+      "priority": "high",
+      "observation": {
+        "exampleSkill": "1.301-switch",
+        "missingRulePrefix": "split_leap_swing",
+        "staleTargets": [
+          "1.304",
+          "1.404",
+          "1.205"
+        ]
+      },
+      "next": "核对内部ID与CoP元素映射后修复；保留所有原ID。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 153
+        }
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ],
+      "closureScope": "user-cop-e-v2 only; v1 remains immutable. F39-02: E selection only; D invalidation/ND still pending.",
+      "evidence": "tests/d40_semantic_policy.cjs"
+    },
+    {
+      "id": "F39-02",
+      "title": "规定俯撑收尾仍可被选择手撑跌倒项目",
+      "status": "addressed-v2-logic-tested-browser-pending",
+      "kind": "bug",
+      "priority": "high",
+      "observation": {
+        "skillId": "1.108",
+        "offered": "landing_hand_support"
+      },
+      "next": "区分规定支撑与非预期跌倒；不能一概删除真实跌倒。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 155
+        },
+        {
+          "source": "cop",
+          "page": 37
+        }
+      ],
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ],
+      "closureScope": "user-cop-e-v2 only; v1 remains immutable. F39-02: E selection only; D invalidation/ND still pending.",
+      "evidence": "tests/d40_semantic_policy.cjs"
+    },
+    {
+      "id": "F39-03",
+      "title": "新增落地上限后列表与导出仍显示原始金额",
+      "status": "fixed-logic-tested-browser-pending",
+      "kind": "integration-bug-found-during-development",
+      "priority": "high",
+      "observation": "九次0.1原选0.9，列表与明细应与E/3D一致结算0.8。",
+      "evidence": "tests/d39_manual_policy.cjs: list/export presentation",
+      "tasks": [
+        "J3-06"
+      ]
+    },
+    {
+      "id": "F40-01",
+      "title": "剪交跳误匹配换腿跳前摆/摆腿弯曲规则",
+      "kind": "bug",
+      "status": "fixed-v2-logic-tested-browser-pending",
+      "priority": "high",
+      "observation": "1.202、1.302、1.402-tour曾被列入switch专属规则；旧规则内部ID语义冲突。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 32
+        },
+        {
+          "source": "cop",
+          "page": 153
+        }
+      ],
+      "evidence": "tests/d40_semantic_policy.cjs: switch-specific rows exclude tour-jete",
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ]
+    },
+    {
+      "id": "F40-02",
+      "title": "俯撑收尾变体缺少本类型专属姿态选项",
+      "kind": "bug",
+      "status": "fixed-v2-logic-tested-browser-pending",
+      "priority": "high",
+      "observation": "1.313b缺团跳膝高，1.214b缺狼跳伸腿高度；1.108b/1.208b缺分腿屈体姿态条目。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 31
+        },
+        {
+          "source": "cop",
+          "page": 155
+        },
+        {
+          "source": "cop",
+          "page": 158
+        },
+        {
+          "source": "cop",
+          "page": 159
+        }
+      ],
+      "evidence": "tests/d40_semantic_policy.cjs: wolf and tuck front-support variants",
+      "tasks": [
+        "R1-02",
+        "R1-03"
+      ]
+    },
+    {
+      "id": "F40-03",
+      "title": "CoP同箱变体使用不同内部ID，D引擎可能重复计DV",
+      "kind": "bug",
+      "status": "open-reproduced-not-fixed",
+      "priority": "high",
+      "observation": "1.313+1.313b当前DV=0.6，同带星号动作格按时间顺序仅认一次，应为0.3；另两组也已复现。",
+      "sources": [
+        {
+          "source": "cop",
+          "page": 155
+        },
+        {
+          "source": "cop",
+          "page": 158
+        },
+        {
+          "source": "cop",
+          "page": 159
+        }
+      ],
+      "evidence": "docs/verification/d40/d-same-box-counterexamples.json",
+      "tasks": [
+        "D2-01",
+        "D2-03",
+        "D2-05"
+      ],
+      "next": "把内部实例、CoP认可动作、同箱重复键分开，随D版本化改认一起修复，不能改历史报告。"
+    }
+  ]
+}

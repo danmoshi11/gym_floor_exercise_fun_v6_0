@@ -1,0 +1,37 @@
+✔ new policy is loaded before scoring session in the actual entry (0.900366ms)
+✔ all 132 catalogue skills get distinct draft traits without changing catalogue data (5.562137ms)
+✔ standing squat turn is ground movement, not a landing (0.134731ms)
+✔ double-salto .3 shape option is withdrawn from new selection (3.414084ms)
+✔ the same double-salto .3 deduction remains valid in an old unversioned report (2.426367ms)
+✔ new engine path rejects withdrawn amounts rather than silently charging them (5.494736ms)
+✔ empty-run amount is .3 and requires an explicit no-element attempt context (2.680678ms)
+✔ non-dance alignment row cannot be charged to a dance turn (1.907742ms)
+✔ body alignment .3 is not offered; separate early-pike .3 remains (3.20339ms)
+✔ wolf turns reject deep-squat landing and crossing legs, while allowing balance loss (2.043806ms)
+✔ non-fall landing total caps .9 at .8 without mutating raw choices (2.138006ms)
+✔ execution errors are not included in the landing cap (1.902425ms)
+✔ balance after squat turns is not included in landing max .8 (1.768144ms)
+✔ two repeated skill IDs have independent instance and landing budgets (2.658606ms)
+✔ two explicitly identified landing episodes on one action are assessed separately (1.797768ms)
+✔ landing fall is kept outside the no-fall cap (1.556097ms)
+✔ wrong instance, wrong amount and forged phase are refused (1.703367ms)
+✔ a rule exact-target mismatch cannot pass only because both skills are acro (1.607573ms)
+✔ artistry choices allow .2 posture and .3 musicality exactly once (2.657393ms)
+✔ new manual session opts into policy; cancellation restores original metadata and score key (7.326504ms)
+✔ an unsupported policy version fails explicitly instead of recalculating as legacy (1.575956ms)
+✔ frozen report stores capped ledger and raw document remains unchanged on replay (6.43403ms)
+✔ JSON roundtrip and replay restore keep policy ID, raw choices, frozen ledger and identities (6.274941ms)
+✔ missing, duplicate or tampered effective ledger cannot be used for attributed replay (5.413563ms)
+✔ new cards replace severity for the same fault, with explicit repeat support (3.275327ms)
+✔ canonical rule metadata prevents payload targets from granting a wrong deduction (2.660278ms)
+✔ UI subtotal displays effective capped amount alongside raw request (3.413664ms)
+✔ confirm route persists instance, phase, context and landing ID (5.937316ms)
+✔ list/export presentation uses the same effective amounts and preserves raw choices (2.663863ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 100.798045

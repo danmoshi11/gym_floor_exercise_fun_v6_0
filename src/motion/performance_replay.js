@@ -2,6 +2,7 @@
 (function(root){
  'use strict';
  const M=typeof module==='object'&&module.exports?require('./motion_plan.js'):root.MotionPlan;
+ const I=typeof module==='object'&&module.exports?require('../scoring/scoring_incidents_v2.js'):root.ScoringIncidents;
  const clone=x=>JSON.parse(JSON.stringify(x)),finite=Number.isFinite,round=x=>Math.round(x*1000)/1000;
  function freeze(x){if(x&&typeof x==='object'){Object.values(x).forEach(freeze);Object.freeze(x);}return x;}
  function create(input,options={}){
@@ -25,8 +26,15 @@
     if(e.inputKey&&options.scoreKey&&e.inputKey!==options.scoreKey)throw Error('评分输入与冻结记录不一致，不能关联扣分。');
     const verified=!!e.inputKey&&e.inputKey===options.scoreKey&&!!e.performanceId;
     if(verified&&doc.playbackMode==='manual_e'&&!e.isCustom){
+     const ledger=Array.isArray(e.effectiveDeductions)?e.effectiveDeductions:null;
+     if(e.policyId && (!ledger || new Set(ledger.map(f=>f.sourceId)).size!==ledger.length))throw Error('新评分记录的有效扣分清单缺失或重复。');
      const push=(fault,where)=>{
-      const amount=Number(fault.deduction);if(!finite(amount)||amount<0)throw Error('扣分金额无效。');
+      let amount=Number(fault.deduction);
+      if(e.policyId && where.category!=='artistry' && !fault.isDScore){
+       const assessed=ledger.find(f=>f.sourceId===where.sourceId);
+       if(!assessed||assessed.ruleId!==fault.ruleId||assessed.skillInstanceId!==where.instanceId||assessed.requested!==amount||!finite(assessed.amount)||assessed.amount<0||assessed.amount>amount)throw Error('有效扣分清单与动作记录不一致。');
+       amount=assessed.amount;
+      }if(!finite(amount)||amount<0)throw Error('扣分金额无效。');
       events.push({...where,faultId:source.performanceId+':'+where.sourceId,ruleId:typeof fault.ruleId==='string'?fault.ruleId:null,
        label:String(fault.faultName||fault.name||'未命名判罚'),amount,category:fault.isDScore?'D':where.category||'E',visualStatus:'text-only'});
      };
@@ -39,13 +47,24 @@
         action=plan.events.find(e=>e.trackId===track.id&&e.instanceId===track.skills[fault.skillIdx].instanceId);
         if(!action)throw Error('判罚动作缺少编排时间。');
        }
-       const global=!!fault.isArtistry,phase=fault.replayPhaseWindow||[0,1];
+       const global=!!fault.isArtistry,sharedPhase=e.incidentPolicy&&fault.scoringEvent?e.sharedIncidents?.find(g=>g.id===fault.scoringEvent.id)?.phaseWindow:null,phase=fault.replayPhaseWindow||sharedPhase||[0,1];
        if(!Array.isArray(phase)||phase.length!==2||!phase.every(finite)||phase[0]<0||phase[1]>1||phase[0]>=phase[1])throw Error('扣分展示阶段无效。');
        const start=global?plan.duration:action?action.start+(action.end-action.start)*phase[0]:path.start;
        const end=global?plan.duration:action?action.start+(action.end-action.start)*phase[1]:path.end;
        push(fault,{sourceId:track.id+':'+index,trackId:track.id,instanceId:global?null:action?.instanceId||null,
         actionName:global?'全局艺术':action?.name||'路线整体',start,end,at:global?plan.duration:action?.end||path.end,
         phaseWindow:action&&!global?phase:null,timingSource:fault.replayPhaseWindow?'explicit-phase':'schematic-action-or-route',category:global?'artistry':'E'});
+      }
+     }
+     if(e.incidentPolicy){
+      const incidents=I?.forProfile?I.forProfile(e.incidentPolicy):I;
+      if(e.incidentPolicy!==incidents?.id||doc.metadata.incidentProfile!==incidents.id)throw Error('冻结评分事件规则版本不匹配。');
+      const groups=incidents.groups(doc.tracks,doc.metadata.incidentPerformanceId);
+      for(const row of ledger.filter(a=>a.derivedFromIncident)){
+       const group=groups.find(g=>g.id===row.incidentId),action=plan.events.find(a=>a.trackId===row.trackId&&a.instanceId===row.skillInstanceId);
+       if(!group||!group.dSourceIds.length||!action||row.sourceId!=='incident:'+group.id||row.ruleId!=='landing_fall_on_mat'||row.requested!==1||row.amount!==1||row.performanceId!==e.performanceId||row.phase!==(group.phase||'landing')||JSON.stringify(row.phaseWindow||[0,1])!==JSON.stringify(group.phaseWindow||[0,1]))throw Error('共享落地扣分缺少可核验的D来源或编排时间。');
+       const phase=group.phaseWindow||[0,1];
+       events.push({sourceId:row.sourceId,trackId:row.trackId,instanceId:row.skillInstanceId,actionName:action.name,start:action.start+(action.end-action.start)*phase[0],end:action.start+(action.end-action.start)*phase[1],at:action.end,phaseWindow:phase,timingSource:group.phaseWindow?'shared-explicit-phase':'shared-incident-action-end',faultId:source.performanceId+':'+row.sourceId,ruleId:row.ruleId,label:'落地摔倒（与D判定共用事件）',amount:1,category:'E',visualStatus:'text-only',incidentId:row.incidentId});
       }
      }
      const seen=new Set();

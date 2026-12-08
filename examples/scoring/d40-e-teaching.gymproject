@@ -1,0 +1,739 @@
+{
+  "format": "gymchoreo/project",
+  "schemaVersion": 1,
+  "document": {
+    "format": "gymchoreo/routine",
+    "schemaVersion": 2,
+    "id": "d40-e-teaching-project",
+    "revision": 0,
+    "metadata": {
+      "name": "D40：E规则教学（非比赛成绩）",
+      "brand": "gymnova",
+      "gymnastMode": "none",
+      "documentId": "d40-e-teaching-project",
+      "notes": "Synthetic E-only teaching example. D is an unreviewed engine trial. No music/video restoration is claimed.",
+      "artistryDeductions": [],
+      "manualEProfile": "user-cop-e-v2",
+      "gymnastName": "",
+      "motionPlan": {
+        "schemaVersion": 1,
+        "dimensions": {
+          "width": 800,
+          "height": 800,
+          "margin": 0.07142857142857142
+        },
+        "bindings": [
+          {
+            "trackId": "d40-teaching-route-0",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "trackId": "d40-teaching-route-1",
+            "start": 2,
+            "end": 4
+          },
+          {
+            "trackId": "d40-teaching-route-2",
+            "start": 4,
+            "end": 6
+          }
+        ],
+        "actions": [
+          {
+            "instanceId": "d40-teaching-instance-0",
+            "skillId": "1.301-switch",
+            "timeStart": 0,
+            "timeEnd": 1,
+            "pathStart": 0,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "switch-schematic",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d40-teaching-instance-1",
+            "skillId": "1.108",
+            "timeStart": 0,
+            "timeEnd": 1,
+            "pathStart": 0,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d7-1.108-representative",
+            "confirmed": true
+          },
+          {
+            "instanceId": "d40-teaching-instance-2",
+            "skillId": "1.313b",
+            "timeStart": 0,
+            "timeEnd": 1,
+            "pathStart": 0,
+            "pathEnd": 1,
+            "facing": "auto",
+            "variantId": "d7-1.313b-representative",
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    "tracks": [
+      {
+        "id": "d40-teaching-route-0",
+        "type": "curve",
+        "skills": [
+          {
+            "id": "1.301-switch",
+            "legacyId": "1.301",
+            "catalogNumber": "1.301",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+            "nameZh": [
+              "交换腿跳",
+              "交换腿纵劈叉单脚(跨)跳"
+            ],
+            "image": "./cards/cardimages/group01/1_202.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d40-teaching-instance-0"
+          }
+        ],
+        "points": [
+          {
+            "x": 100,
+            "y": 100
+          },
+          {
+            "x": 140,
+            "y": 170
+          }
+        ],
+        "connections": [],
+        "manualDeductions": [
+          {
+            "ruleId": "split_leap_swing_insufficient",
+            "deduction": 0.1,
+            "faultName": "交换腿前摆不够(小错)",
+            "skillIdx": 0,
+            "skillInstanceId": "d40-teaching-instance-0",
+            "phase": "execution"
+          }
+        ],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d40-teaching-route-1",
+        "type": "curve",
+        "skills": [
+          {
+            "id": "1.108",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Straddle pike (both legs above horizontal), or side split jump landing in front lying support (also with ½ turn (180°))",
+            "nameZh": [
+              "分腿屈体成俯撑",
+              "分腿屈体跳(双腿高于水平)成俯撑落",
+              "横劈叉跳成俯撑落",
+              "分腿屈体跳转体180°成俯撑落",
+              "横劈叉跳转体180°成俯撑落"
+            ],
+            "image": "./cards/cardimages/group01/1_108.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d40-teaching-instance-1"
+          }
+        ],
+        "points": [
+          {
+            "x": 160,
+            "y": 100
+          },
+          {
+            "x": 200,
+            "y": 170
+          }
+        ],
+        "connections": [],
+        "manualDeductions": [
+          {
+            "ruleId": "landing_hand_touch_mat",
+            "deduction": 0.3,
+            "context": {
+              "unplannedContact": true
+            },
+            "faultName": "手触垫未摔倒(中错)",
+            "skillIdx": 0,
+            "skillInstanceId": "d40-teaching-instance-1",
+            "phase": "landing"
+          }
+        ],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      },
+      {
+        "id": "d40-teaching-route-2",
+        "type": "curve",
+        "skills": [
+          {
+            "id": "1.313b",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Tuck hop or jump with 2/1 turn (720°) also landing in front lying support",
+            "nameZh": [
+              "团跳720成俯撑",
+              "团身小跳转体720°成俯撑落",
+              "团身双脚跳转体720°成俯撑落"
+            ],
+            "image": "./cards/cardimages/group01/1_313b.png",
+            "tags": [],
+            "type": "leaps",
+            "instanceId": "d40-teaching-instance-2"
+          }
+        ],
+        "points": [
+          {
+            "x": 220,
+            "y": 100
+          },
+          {
+            "x": 260,
+            "y": 170
+          }
+        ],
+        "connections": [],
+        "manualDeductions": [
+          {
+            "ruleId": "tuck_jump_knees_low",
+            "deduction": 0.3,
+            "faultName": "团跳膝低(中错)",
+            "skillIdx": 0,
+            "skillInstanceId": "d40-teaching-instance-2",
+            "phase": "execution"
+          }
+        ],
+        "manualDeductionTotal": 0,
+        "cvValue": 0,
+        "dmtBonus": 0,
+        "connectionType": "direct"
+      }
+    ],
+    "reports": {
+      "d": {
+        "dv": 0.6,
+        "cr": 0,
+        "cv": 0,
+        "dmtBonus": 0,
+        "compositionPenalty": 0,
+        "totalD": 0.6,
+        "warnings": [
+          "⚠️ 技巧不足！当前 0/3 个。",
+          "⚠️ CR1未满足：缺少舞蹈串(含180°劈叉)。",
+          "⚠️ CR2未满足：空翻缺≥360°转体。",
+          "⚠️ CR3未满足：缺双周空翻。",
+          "⚠️ CR4未满足：成套中需同时包含【向前】和【向后】空翻。"
+        ],
+        "countedSkills": [
+          {
+            "id": "1.313b",
+            "difficulty": "C",
+            "value": "0.30",
+            "nameEn": "Tuck hop or jump with 2/1 turn (720°) also landing in front lying support",
+            "nameZh": [
+              "团跳720成俯撑",
+              "团身小跳转体720°成俯撑落",
+              "团身双脚跳转体720°成俯撑落"
+            ],
+            "image": "./cards/cardimages/group01/1_313b.png",
+            "tags": [],
+            "type": "leaps",
+            "instanceId": "d40-teaching-instance-2",
+            "_trace": {
+              "trackId": "d40-teaching-route-2",
+              "skillIndex": 0,
+              "instanceId": "d40-teaching-instance-2",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "isDance": true
+          },
+          {
+            "id": "1.301-switch",
+            "legacyId": "1.301",
+            "catalogNumber": "1.301",
+            "difficulty": "B",
+            "value": "0.20",
+            "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+            "nameZh": [
+              "交换腿跳",
+              "交换腿纵劈叉单脚(跨)跳"
+            ],
+            "image": "./cards/cardimages/group01/1_202.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d40-teaching-instance-0",
+            "_trace": {
+              "trackId": "d40-teaching-route-0",
+              "skillIndex": 0,
+              "instanceId": "d40-teaching-instance-0",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "isDance": true
+          },
+          {
+            "id": "1.108",
+            "difficulty": "A",
+            "value": "0.10",
+            "nameEn": "Straddle pike (both legs above horizontal), or side split jump landing in front lying support (also with ½ turn (180°))",
+            "nameZh": [
+              "分腿屈体成俯撑",
+              "分腿屈体跳(双腿高于水平)成俯撑落",
+              "横劈叉跳成俯撑落",
+              "分腿屈体跳转体180°成俯撑落",
+              "横劈叉跳转体180°成俯撑落"
+            ],
+            "image": "./cards/cardimages/group01/1_108.png",
+            "tags": [
+              "cr1"
+            ],
+            "type": "leaps",
+            "instanceId": "d40-teaching-instance-1",
+            "_trace": {
+              "trackId": "d40-teaching-route-1",
+              "skillIndex": 0,
+              "instanceId": "d40-teaching-instance-1",
+              "dvStatus": "counted"
+            },
+            "figInvalid": false,
+            "_noCV": false,
+            "_noCR": false,
+            "_noDMT": false,
+            "isDance": true
+          }
+        ],
+        "crDetails": {
+          "cr1": false,
+          "cr2": false,
+          "cr3": false,
+          "cr4": false
+        },
+        "crEvidence": {
+          "cr1": [],
+          "cr2": [],
+          "cr3": [],
+          "cr4": []
+        },
+        "downgradePenalty": 0,
+        "trackReports": [
+          {
+            "id": "d40-teaching-route-0",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d40-teaching-route-0",
+                "skillIndex": 0,
+                "instanceId": "d40-teaching-instance-0",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "B",
+                "id": "1.301-switch",
+                "name": "交换腿跳"
+              }
+            ],
+            "cvAwards": []
+          },
+          {
+            "id": "d40-teaching-route-1",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d40-teaching-route-1",
+                "skillIndex": 0,
+                "instanceId": "d40-teaching-instance-1",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "A",
+                "id": "1.108",
+                "name": "分腿屈体成俯撑"
+              }
+            ],
+            "cvAwards": []
+          },
+          {
+            "id": "d40-teaching-route-2",
+            "cvValue": 0,
+            "dmtBonus": 0,
+            "skills": [
+              {
+                "trackId": "d40-teaching-route-2",
+                "skillIndex": 0,
+                "instanceId": "d40-teaching-instance-2",
+                "dvStatus": "counted",
+                "invalid": false,
+                "noCR": false,
+                "noCV": false,
+                "ghost": false,
+                "difficulty": "C",
+                "id": "1.313b",
+                "name": "团跳720成俯撑"
+              }
+            ],
+            "cvAwards": []
+          }
+        ]
+      },
+      "e": {
+        "policyId": "user-cop-e-v2",
+        "source": {
+          "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+          "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+        },
+        "effectiveDeductions": [
+          {
+            "sourceId": "d40-teaching-route-0:0",
+            "trackId": "d40-teaching-route-0",
+            "skillInstanceId": "d40-teaching-instance-0",
+            "ruleId": "split_leap_swing_insufficient",
+            "requested": 0.1,
+            "amount": 0.1,
+            "phase": "execution",
+            "landingId": null,
+            "isFall": false
+          },
+          {
+            "sourceId": "d40-teaching-route-1:0",
+            "trackId": "d40-teaching-route-1",
+            "skillInstanceId": "d40-teaching-instance-1",
+            "ruleId": "landing_hand_touch_mat",
+            "requested": 0.3,
+            "amount": 0.3,
+            "phase": "landing",
+            "landingId": "d40-teaching-instance-1:landing-1",
+            "isFall": false
+          },
+          {
+            "sourceId": "d40-teaching-route-2:0",
+            "trackId": "d40-teaching-route-2",
+            "skillInstanceId": "d40-teaching-instance-2",
+            "ruleId": "tuck_jump_knees_low",
+            "requested": 0.3,
+            "amount": 0.3,
+            "phase": "execution",
+            "landingId": null,
+            "isFall": false
+          }
+        ],
+        "artistryItems": [],
+        "totalDeduction": 0.7,
+        "artisticDeduction": 0,
+        "fallCount": 0,
+        "fallDeduction": 0,
+        "fallTrackIds": [],
+        "finalEScore": 9.3,
+        "baseScore": 10,
+        "judgesScores": [],
+        "calculationPolicy": "user-cop-e-v2",
+        "details": [
+          "[d40-teaching-route-0] split_leap_swing_insufficient : -0.1",
+          "[d40-teaching-route-1] landing_hand_touch_mat : -0.3",
+          "[d40-teaching-route-2] tuck_jump_knees_low : -0.3"
+        ],
+        "performanceId": "d40-teaching-performance",
+        "seed": "d40-teaching-seed",
+        "playbackMode": "manual_e",
+        "inputKey": "v1:1610:1cd3a240:4b9ce18c",
+        "scoreSource": "manual-deductions",
+        "isFrozen": true,
+        "status": "completed"
+      },
+      "result": {
+        "performanceId": "d40-teaching-performance",
+        "dReport": {
+          "dv": 0.6,
+          "cr": 0,
+          "cv": 0,
+          "dmtBonus": 0,
+          "compositionPenalty": 0,
+          "totalD": 0.6,
+          "warnings": [
+            "⚠️ 技巧不足！当前 0/3 个。",
+            "⚠️ CR1未满足：缺少舞蹈串(含180°劈叉)。",
+            "⚠️ CR2未满足：空翻缺≥360°转体。",
+            "⚠️ CR3未满足：缺双周空翻。",
+            "⚠️ CR4未满足：成套中需同时包含【向前】和【向后】空翻。"
+          ],
+          "countedSkills": [
+            {
+              "id": "1.313b",
+              "difficulty": "C",
+              "value": "0.30",
+              "nameEn": "Tuck hop or jump with 2/1 turn (720°) also landing in front lying support",
+              "nameZh": [
+                "团跳720成俯撑",
+                "团身小跳转体720°成俯撑落",
+                "团身双脚跳转体720°成俯撑落"
+              ],
+              "image": "./cards/cardimages/group01/1_313b.png",
+              "tags": [],
+              "type": "leaps",
+              "instanceId": "d40-teaching-instance-2",
+              "_trace": {
+                "trackId": "d40-teaching-route-2",
+                "skillIndex": 0,
+                "instanceId": "d40-teaching-instance-2",
+                "dvStatus": "counted"
+              },
+              "figInvalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "isDance": true
+            },
+            {
+              "id": "1.301-switch",
+              "legacyId": "1.301",
+              "catalogNumber": "1.301",
+              "difficulty": "B",
+              "value": "0.20",
+              "nameEn": "Switch leap (leap fwd with leg change to 180° split)",
+              "nameZh": [
+                "交换腿跳",
+                "交换腿纵劈叉单脚(跨)跳"
+              ],
+              "image": "./cards/cardimages/group01/1_202.png",
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d40-teaching-instance-0",
+              "_trace": {
+                "trackId": "d40-teaching-route-0",
+                "skillIndex": 0,
+                "instanceId": "d40-teaching-instance-0",
+                "dvStatus": "counted"
+              },
+              "figInvalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "isDance": true
+            },
+            {
+              "id": "1.108",
+              "difficulty": "A",
+              "value": "0.10",
+              "nameEn": "Straddle pike (both legs above horizontal), or side split jump landing in front lying support (also with ½ turn (180°))",
+              "nameZh": [
+                "分腿屈体成俯撑",
+                "分腿屈体跳(双腿高于水平)成俯撑落",
+                "横劈叉跳成俯撑落",
+                "分腿屈体跳转体180°成俯撑落",
+                "横劈叉跳转体180°成俯撑落"
+              ],
+              "image": "./cards/cardimages/group01/1_108.png",
+              "tags": [
+                "cr1"
+              ],
+              "type": "leaps",
+              "instanceId": "d40-teaching-instance-1",
+              "_trace": {
+                "trackId": "d40-teaching-route-1",
+                "skillIndex": 0,
+                "instanceId": "d40-teaching-instance-1",
+                "dvStatus": "counted"
+              },
+              "figInvalid": false,
+              "_noCV": false,
+              "_noCR": false,
+              "_noDMT": false,
+              "isDance": true
+            }
+          ],
+          "crDetails": {
+            "cr1": false,
+            "cr2": false,
+            "cr3": false,
+            "cr4": false
+          },
+          "crEvidence": {
+            "cr1": [],
+            "cr2": [],
+            "cr3": [],
+            "cr4": []
+          },
+          "downgradePenalty": 0,
+          "trackReports": [
+            {
+              "id": "d40-teaching-route-0",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "skills": [
+                {
+                  "trackId": "d40-teaching-route-0",
+                  "skillIndex": 0,
+                  "instanceId": "d40-teaching-instance-0",
+                  "dvStatus": "counted",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "difficulty": "B",
+                  "id": "1.301-switch",
+                  "name": "交换腿跳"
+                }
+              ],
+              "cvAwards": []
+            },
+            {
+              "id": "d40-teaching-route-1",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "skills": [
+                {
+                  "trackId": "d40-teaching-route-1",
+                  "skillIndex": 0,
+                  "instanceId": "d40-teaching-instance-1",
+                  "dvStatus": "counted",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "difficulty": "A",
+                  "id": "1.108",
+                  "name": "分腿屈体成俯撑"
+                }
+              ],
+              "cvAwards": []
+            },
+            {
+              "id": "d40-teaching-route-2",
+              "cvValue": 0,
+              "dmtBonus": 0,
+              "skills": [
+                {
+                  "trackId": "d40-teaching-route-2",
+                  "skillIndex": 0,
+                  "instanceId": "d40-teaching-instance-2",
+                  "dvStatus": "counted",
+                  "invalid": false,
+                  "noCR": false,
+                  "noCV": false,
+                  "ghost": false,
+                  "difficulty": "C",
+                  "id": "1.313b",
+                  "name": "团跳720成俯撑"
+                }
+              ],
+              "cvAwards": []
+            }
+          ]
+        },
+        "eReport": {
+          "policyId": "user-cop-e-v2",
+          "source": {
+            "copSHA256": "12a2365b45e980c3a9b4215da59cab39ef7bb177deaec6aaf10b5dcd2ad3544a",
+            "helpDeskSHA256": "01c9a03cd8faf9cb0e200b0c60f4704702c2fdc8c2d228d6775357b71cc4d42c"
+          },
+          "effectiveDeductions": [
+            {
+              "sourceId": "d40-teaching-route-0:0",
+              "trackId": "d40-teaching-route-0",
+              "skillInstanceId": "d40-teaching-instance-0",
+              "ruleId": "split_leap_swing_insufficient",
+              "requested": 0.1,
+              "amount": 0.1,
+              "phase": "execution",
+              "landingId": null,
+              "isFall": false
+            },
+            {
+              "sourceId": "d40-teaching-route-1:0",
+              "trackId": "d40-teaching-route-1",
+              "skillInstanceId": "d40-teaching-instance-1",
+              "ruleId": "landing_hand_touch_mat",
+              "requested": 0.3,
+              "amount": 0.3,
+              "phase": "landing",
+              "landingId": "d40-teaching-instance-1:landing-1",
+              "isFall": false
+            },
+            {
+              "sourceId": "d40-teaching-route-2:0",
+              "trackId": "d40-teaching-route-2",
+              "skillInstanceId": "d40-teaching-instance-2",
+              "ruleId": "tuck_jump_knees_low",
+              "requested": 0.3,
+              "amount": 0.3,
+              "phase": "execution",
+              "landingId": null,
+              "isFall": false
+            }
+          ],
+          "artistryItems": [],
+          "totalDeduction": 0.7,
+          "artisticDeduction": 0,
+          "fallCount": 0,
+          "fallDeduction": 0,
+          "fallTrackIds": [],
+          "finalEScore": 9.3,
+          "baseScore": 10,
+          "judgesScores": [],
+          "calculationPolicy": "user-cop-e-v2",
+          "details": [
+            "[d40-teaching-route-0] split_leap_swing_insufficient : -0.1",
+            "[d40-teaching-route-1] landing_hand_touch_mat : -0.3",
+            "[d40-teaching-route-2] tuck_jump_knees_low : -0.3"
+          ],
+          "performanceId": "d40-teaching-performance",
+          "seed": "d40-teaching-seed",
+          "playbackMode": "manual_e",
+          "inputKey": "v1:1610:1cd3a240:4b9ce18c",
+          "scoreSource": "manual-deductions",
+          "isFrozen": true,
+          "status": "completed"
+        },
+        "neutralDeduction": 0,
+        "total": 9.9,
+        "inputKey": "v1:1610:1cd3a240:4b9ce18c",
+        "status": "completed"
+      }
+    },
+    "playbackMode": "manual_e",
+    "needsRecalculation": false,
+    "isViewing": false
+  },
+  "presentation": {
+    "schemaVersion": 1,
+    "visualEffects": true,
+    "cameraTrack": {
+      "schemaVersion": 1,
+      "shots": []
+    }
+  },
+  "audio": null
+}

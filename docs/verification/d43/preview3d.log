@@ -1,0 +1,14 @@
+PASS compile is pure and retains stable references
+PASS canvas margins map to correct floor boundaries
+PASS exact ID matching and missing asset is explicit
+PASS prototype properties cannot masquerade as animation mappings
+PASS start, boundary and endpoint sampling
+PASS arc length interpolation skips zero length segments
+PASS overlapping route times rejected
+PASS duplicate track and instance identifiers rejected
+PASS missing timing is labeled as estimated
+PASS nonfinite timing and points rejected
+PASS transit is retained without pretending to execute skills
+PASS gaps hold previous endpoint
+PASS invalid version, empty paths and canvas size rejected
+13 tests passed

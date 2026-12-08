@@ -1,0 +1,37 @@
+✔ new policy is loaded before scoring session in the actual entry (0.904768ms)
+✔ all 132 catalogue skills get distinct draft traits without changing catalogue data (6.237021ms)
+✔ standing squat turn is ground movement, not a landing (0.136735ms)
+✔ double-salto .3 shape option is withdrawn from new selection (2.316748ms)
+✔ the same double-salto .3 deduction remains valid in an old unversioned report (2.327313ms)
+✔ new engine path rejects withdrawn amounts rather than silently charging them (2.467994ms)
+✔ empty-run amount is .3 and requires an explicit no-element attempt context (1.962786ms)
+✔ non-dance alignment row cannot be charged to a dance turn (1.897929ms)
+✔ body alignment .3 is not offered; separate early-pike .3 remains (2.450067ms)
+✔ wolf turns reject deep-squat landing and crossing legs, while allowing balance loss (1.863407ms)
+✔ non-fall landing total caps .9 at .8 without mutating raw choices (1.879832ms)
+✔ execution errors are not included in the landing cap (1.713181ms)
+✔ balance after squat turns is not included in landing max .8 (1.701664ms)
+✔ two repeated skill IDs have independent instance and landing budgets (5.566575ms)
+✔ two explicitly identified landing episodes on one action are assessed separately (1.688624ms)
+✔ landing fall is kept outside the no-fall cap (1.512059ms)
+✔ wrong instance, wrong amount and forged phase are refused (1.501153ms)
+✔ a rule exact-target mismatch cannot pass only because both skills are acro (1.771769ms)
+✔ artistry choices allow .2 posture and .3 musicality exactly once (2.529556ms)
+✔ new manual session opts into policy; cancellation restores original metadata and score key (7.603162ms)
+✔ an unsupported policy version fails explicitly instead of recalculating as legacy (1.799821ms)
+✔ frozen report stores capped ledger and raw document remains unchanged on replay (6.592244ms)
+✔ JSON roundtrip and replay restore keep policy ID, raw choices, frozen ledger and identities (5.694336ms)
+✔ missing, duplicate or tampered effective ledger cannot be used for attributed replay (5.975429ms)
+✔ new cards replace severity for the same fault, with explicit repeat support (3.432152ms)
+✔ canonical rule metadata prevents payload targets from granting a wrong deduction (3.019081ms)
+✔ UI subtotal displays effective capped amount alongside raw request (3.692162ms)
+✔ confirm route persists instance, phase, context and landing ID (3.463248ms)
+✔ list/export presentation uses the same effective amounts and preserves raw choices (2.605631ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 95.705707

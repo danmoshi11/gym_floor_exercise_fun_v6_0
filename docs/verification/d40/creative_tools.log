@@ -1,0 +1,42 @@
+PASS canonical fixed-bone rig is valid with 15 joints
+PASS endpoint IK preserves all bones without mutating input
+PASS unreachable endpoint projects to finite arm reach
+PASS knee pole editing preserves the foot endpoint
+PASS locked feet remain fixed when hip height changes
+PASS locked foot cannot be dragged until explicitly unlocked
+PASS unreachable hand floor contact rejects without mutation
+PASS unsupported joints and nonfinite edit coordinates reject
+PASS invalid lengths and underfloor joints are rejected
+PASS custom schema, scoring flag, and rig versions are strict
+PASS keyframe coverage and strictly increasing time are required
+PASS locked contact cannot silently move across keyframes
+PASS dense custom sampling preserves lengths, contacts and floor
+PASS custom yaw and mirror transformation preserve distances
+PASS custom JSON roundtrip preserves identity and visible animation
+PASS bent knees visibly change the exact airborne layout instance
+PASS crossed legs retain bone lengths and change foot separation
+PASS fault severity amount never scales joint angles
+PASS wrong action instance and artistry never produce a visual fault
+PASS tuck, no twist and supported poses remain text-only
+PASS disabled effects, ground phase and unknown rules remain unchanged
+PASS visual effects do not mutate faults, samples or base geometry
+PASS phase boundaries have no discontinuous effect at zero/one
+PASS camera validation rejects overlap, duplicate ids and invalid ranges
+PASS camera track normalization sorts without mutating source
+PASS camera evaluation is deterministic when seeking backward
+PASS camera shot blends to wide continuously at both boundaries
+PASS all camera presets frame all joints in desktop and mobile sizes
+PASS camera follow target tracks actual avatar bounding center
+PASS camera suggestions are deterministic and valid for complete routine
+PASS custom transition embeds immutable source version and instance
+PASS custom transition stays on its anchor and renders keyframes
+PASS custom assets do not alter scoring reports or original ids
+PASS custom motion identity/version mismatch rejects instead of retargeting
+PASS custom walking and amplitude changes reject unsafe reinterpretation
+PASS assigning builtins or clearing custom clip removes embedded custom pose
+PASS custom JSON normalization and history snapshot retain embedded frames
+PASS D9 snapshots remain compatible without presentation metadata
+PASS D10 presentation snapshot roundtrip keeps original frozen scoring events
+PASS invalid presentation rejects before replacing a snapshot
+PASS nonfinite custom playback time rejects instead of leaking NaN coordinates
+{"passed":41,"failed":0}

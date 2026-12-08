@@ -1,0 +1,31 @@
+PASS v4 explicit opt-in retains old v1/v2/v3 data unchanged
+PASS v4 multipoint fixtures validate exact bone lengths
+PASS knees and hip/back support are actual low joints
+PASS new lower pelvis cannot be smuggled through old v2 validation
+PASS v4 wrong rig, nonunit quaternion, deep ground and unknown contacts reject
+PASS fixed knee and pelvis cannot silently drift under edits
+PASS contacts require actual ground reach, not guessed tags
+PASS ref_qin2025_seated-to-kneel v1 dense 1001 sample contact and bone audit
+PASS ref_qin2025_floor-bridge v1 dense 1001 sample contact and bone audit
+PASS ref_qin2025_kneeling-arms v1 dense 1001 sample contact and bone audit
+PASS ref_qin2025_low-side-reach v2 dense 1001 sample contact and bone audit
+PASS ref_qin2025_low-turn-reach v2 dense 1001 sample contact and bone audit
+PASS ref_qin2025_seated-return v1 dense 1001 sample contact and bone audit
+PASS ref_qin2025_final-lunge v2 dense 1001 sample contact and bone audit
+PASS seated turning phrase changes actual orientation and sampled facing
+PASS floor interpolation remains continuous at authored frame boundaries
+PASS source identities have four new IDs and three explicitly new versions
+PASS all new provenance is source-timed and unreviewed
+PASS mirror and heading keep all explicit support world anchors
+PASS seek is pure and reversible without persistent foot state
+PASS outgoing knee lock cannot move to a different frame point
+PASS explicit legacy upgrade copies poses and preserves exact local geometry
+PASS quaternion shortest path does not unwind unnecessarily
+PASS model endpoint orientation reconstruction survives exact floor pose
+PASS floor motion embeds into current routine document and package without global library
+PASS floor bridge preserves endpoint copies and explicit release intervals
+PASS actual floor neighbor endpoints generate a v4 bridge with preserved source IDs
+PASS basic playback skips stale E but never modifies or accepts it as valid scoring replay
+PASS D-only snapshot restores its mode, scores and stable action IDs
+PASS D-only still enforces confirmed techniques and valid motion references
+{"passed":30,"failed":0}

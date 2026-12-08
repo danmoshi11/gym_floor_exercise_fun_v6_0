@@ -1,0 +1,11 @@
+PASS single project retains exact accepted D32 bytes, ID, revision, music and reports
+PASS 1926 complete root and rendered pose samples match frozen D32 digest
+PASS metadata index matches all71 active payloads with no duplicate identities
+PASS all40 embedded example assets remain byte-equivalent to registry copies
+PASS historical embedded technical choice resolves without experimental modules or migration
+PASS all derived views tie to one master; 3D is not another editable timeline
+PASS exported53-row table,14-skill list and unknown interval preserve identities
+PASS active pages have no local missing scripts, experimental selections or stale demo links
+PASS native132 mappings and64 built-in transitions remain available
+PASS metadata/diagram exports contain no audio duplication and all stored refs remain valid
+{"passed":10,"densePoseSamples":1926,"masterBytesUnchanged":true,"assetVersions":71,"nativeMappings":132,"builtInTransitions":64,"professionalReview":false}

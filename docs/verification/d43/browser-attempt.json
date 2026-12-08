@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-08",
+  "surface": "cloud-browser",
+  "url": "http://127.0.0.1:8433",
+  "navigationAttempted": true,
+  "applicationLoaded": false,
+  "interactionExecuted": false,
+  "videoRecorded": false,
+  "errors": [
+    "net::ERR_CONNECTION_REFUSED",
+    "Browser security policy did not grant authority to observe the failed tab."
+  ],
+  "stoppedWithoutWorkaround": true,
+  "localPlaywrightPreviousBlocker": "Browser executable missing in D42; no alternate browser launched after current policy denial."
+}

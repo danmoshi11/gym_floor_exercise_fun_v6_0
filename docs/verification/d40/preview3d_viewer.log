@@ -1,0 +1,10 @@
+PASS example creates six rows without external services
+PASS play advances one shared preview clock
+PASS pause holds time
+PASS seek synchronizes active row and time
+PASS view change does not reset timeline
+PASS invalid import retains prior plan
+PASS audio currentTime becomes playback authority
+PASS removing audio stops and releases source
+PASS replay restarts without an additional renderer loop
+9 UI smoke checks passed (mock DOM)

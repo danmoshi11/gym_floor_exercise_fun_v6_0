@@ -1,0 +1,27 @@
+PASS new examples compile without changing frozen scoring or original skill instances
+PASS reference endpoints retain original source identity and finite joint targets
+PASS reference report is scoped to first/last editing frames
+PASS reference validation rejects duplicates missing and nonfinite joints
+PASS reference report distinguishes unreachable hand target
+PASS hip translation preserves bones and source input
+PASS locked contacts survive reachable translation, unreachable translation is atomic
+PASS reading refreshed endpoint references does not mutate embedded asset or plan
+PASS rotated and mirrored bridge references transform back to original world joints
+PASS new walk is opt-in v3 with explicit foot phases
+PASS walk schema rejects missing planner root drift hand supports and missing foot phases
+PASS walk template options enforce authoring limits
+PASS walk templates from 2 through 12 steps validate dense interpolation
+PASS dense actual-route playback preserves fixed bones ground clearance and root position
+PASS planted feet remain at one world coordinate throughout each support phase
+PASS lift and touchdown are continuous on either side of keyframe times
+PASS seeking backward forward and replay gives identical poses with no accumulated state
+PASS curve route follows arc length with finite smoothed orientation
+PASS mirrored and rotated feet still obey fixed support anchors
+PASS too long route mapping fails before changing the source plan or document
+PASS stationary v1/v2 keeps fixed anchor while explicit v3 can traverse route
+PASS zero-distance walk is valid but has explicit in-place warning
+PASS raw travel keyframes cannot be used as actual world bridge endpoints
+PASS MotionPlan and renderer use same route context and clock-derived progress
+PASS JSON roundtrip preserves route custom IDs reference targets and frozen scoring
+PASS old custom sampling remains exact against D11 fixture geometry
+{"passed":26,"failed":0}
